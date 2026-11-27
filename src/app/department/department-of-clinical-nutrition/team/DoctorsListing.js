@@ -5,6 +5,7 @@ import style from './doctor.module.css'
 import Image from 'next/image'
 import DoctorCard from '@/app/components/UI/DoctorCard';
 import DoctorForm from '@/app/components/DoctorForm/DoctorForm';
+import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA';
 
 
 export default function DoctorsListing({ doctors, departments, quickSearchDepartments }) {
@@ -54,6 +55,7 @@ export default function DoctorsListing({ doctors, departments, quickSearchDepart
 <div className={`static_page`}>
 <section className={style.topSection}>
   <div className={`container ${style.container}`}>
+    <BackToDepartmentCTA pageName="Department of Clinical Nutrition" link="/department/department-of-clinical-nutrition" />
     <h1 className='common_heading'>Find a <span>Doctor</span></h1>
 
   </div>

@@ -96,7 +96,8 @@ font-weight: 700;
 .treatmentPage .container .content>ul,
 .treatmentPage .container .content>div>ul,
 .treatmentPage .container .content>ul,
-.treatmentPage .container .content p{
+.treatmentPage .container .content p,
+.treatmentPage .container .content img{
     margin-bottom: 16px;
 }
 
@@ -251,6 +252,8 @@ line-height: 30px;
     font-size: 18px;
     line-height: 26px;
 }
+
+.treatmentPage .container .content img,
     .treatmentPage .container .content h2,
 .treatmentPage .container .content>h3,
 .treatmentPage .container .content>h4,

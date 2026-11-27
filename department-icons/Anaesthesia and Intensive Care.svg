@@ -1,0 +1,14 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_2482_6661" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="80">
+<path d="M0 7.62939e-06H80V80H0V7.62939e-06Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_2482_6661)">
+<path d="M12.7344 62.1094V62.8125C12.7344 58.3434 15.8625 54.6073 20.048 53.6677L19.6875 53.4375H12.5C7.32234 53.4375 3.125 57.6348 3.125 62.8125V62.1094C3.125 66.8125 6.9375 70.625 11.6406 70.625H21.25C16.5469 70.625 12.7344 66.8125 12.7344 62.1094ZM42.3437 58.5753C37.5977 58.5753 33.75 54.7278 33.75 49.9816V39.5C35.5 36 35.5 36.5 42.362 36C41.2098 37.4616 44 35.5 42.9687 36V50C42.9687 54.7461 46.8164 58.5938 51.5625 58.5938L42.3437 58.5753Z" fill="#F47502"/>
+<path d="M7.03125 46.4062C7.03125 50.2895 10.1792 53.4375 14.0625 53.4375C17.9458 53.4375 21.0938 50.2895 21.0938 46.4062C21.0938 42.523 17.9458 39.375 14.0625 39.375C10.1792 39.375 7.03125 42.523 7.03125 46.4062Z" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7280"/>
+<path d="M68.4375 70.9375V76.875" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7280"/>
+<path d="M12.5 70.9375V76.875" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7280"/>
+<path d="M76.875 32.0313V62.0313C76.875 66.7773 73.0275 70.625 68.2812 70.625H11.7187C6.9725 70.625 3.125 66.7773 3.125 62.0313C3.125 57.2852 6.9725 53.4375 11.7187 53.4375H22.3437" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7280"/>
+<path d="M64 58H42.4184C37.769 58 34 56.0644 34 53.6768V40.3233C34 37.932 37.78 35.9949 42.4364 36" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7280"/>
+<path d="M60.5 27.25C60.5 23.7876 57.7019 21 54.25 21C50.7981 21 48 23.8067 48 27.269C48.1217 33.2925 52.1323 38.1848 56.8836 41.7426C59.0237 43.345 61.9762 43.345 64.1164 41.7426C68.8677 38.1848 72.8783 33.2925 73 27.269C73 23.8067 70.2019 21 66.75 21C63.2981 21 60.5 23.7876 60.5 27.25Z" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7280"/>
+</g>
+</svg>

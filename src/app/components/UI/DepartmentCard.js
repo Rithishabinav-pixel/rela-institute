@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Button from './Button'
 
 export default function DepartmentCard({cardStyle,dept}) {
+
   return (
     <div className={`${style.deptCard} ${style[cardStyle]}`}>
         <div className={style.wrapper}>
@@ -21,7 +22,7 @@ export default function DepartmentCard({cardStyle,dept}) {
 
             <div className={style.bottom}>
                 <Button type="link" text="Find a Doctor" classname="orange_btn" link={dept.doctorLink}/>
-                <Button type="link" text="Learn More" classname="orange_btn" link={dept.departmentLink}/>
+                {dept.departmentLink && <Button type="link" text="Learn More" classname="orange_btn" link={dept.departmentLink}/>}
 
             </div>
 

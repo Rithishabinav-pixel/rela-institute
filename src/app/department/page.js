@@ -14,7 +14,6 @@ export default async function Page() {
   const departments = cards.map((card) => ({
     ...card,
     doctorLink: "/",
-    departmentLink: "/",
   }))
 
   return (

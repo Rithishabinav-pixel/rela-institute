@@ -36,7 +36,7 @@ export default function DoctorEditForm({
   const [imageUploading, setImageUploading] = useState(false)
   const [imageError, setImageError] = useState('')
   const [tabs, setTabs] = useState(
-    doctor?.tabs?.length ? doctor.tabs.map((t) => ({ heading: t.heading, content: t.content })) : [emptyTab()]
+    doctor?.tabs?.map((t) => ({ heading: t.heading, content: t.content })) ?? []
   )
   const [articleSlugs, setArticleSlugs] = useState(doctor?.articleSlugs ?? [])
   const [mediaArticleIds, setMediaArticleIds] = useState(doctor?.mediaArticleIds ?? [])
@@ -237,7 +237,7 @@ export default function DoctorEditForm({
 
       <div className={style.tabsSection}>
         <label className={style.label}>
-          Doctor Tabs <span className={style.required}>*</span>
+          Doctor Tabs
         </label>
 
         {tabs.map((tab, index) => (
@@ -249,7 +249,7 @@ export default function DoctorEditForm({
                 placeholder="Tab heading, e.g. Brief Profile"
                 value={tab.heading}
                 onChange={(event) => updateTab(index, { heading: event.target.value })}
-                required
+                
               />
               <div className={style.tabOrderButtons}>
                 <button
@@ -273,7 +273,6 @@ export default function DoctorEditForm({
                 <button
                   type="button"
                   className={style.iconButton}
-                  disabled={tabs.length === 1}
                   onClick={() => removeTab(index)}
                   aria-label="Remove tab"
                 >

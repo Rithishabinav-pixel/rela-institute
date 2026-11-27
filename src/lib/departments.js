@@ -5,6 +5,21 @@ import { prisma } from './prisma.js'
 import { parseCsv } from './csv.js'
 import { normalizeWhitespace, slugify } from './slug.js'
 
+// Some department records legitimately store a nested path (e.g. a child
+// department under a parent folder, like
+// 'institute-of-advanced-paediatrics/neonatology') to match its real frontend
+// route. The shared slugify() treats '/' as just another separator and would
+// collapse it into a hyphen, silently corrupting a nested slug on save. This
+// slugifies each '/'-separated segment independently and rejoins them, so a
+// plain root-level slug (no '/') behaves exactly as before.
+function slugifyDepartmentSlug(value) {
+  return normalizeWhitespace(value)
+    .split('/')
+    .map((segment) => slugify(segment))
+    .filter(Boolean)
+    .join('/')
+}
+
 const DOCTORS_CSV_PATH = path.join(process.cwd(), 'rela-doctors-data.csv')
 const DEPARTMENT_COLUMN_INDEX = 2 // Column C: Department
 const FIRST_DEPARTMENT_ID = 1001
@@ -240,7 +255,7 @@ export async function createDepartmentAdmin(input) {
 
   await assertNameNotDuplicate(input.name)
 
-  const slug = await ensureUniqueDepartmentSlug(slugify(input.slug))
+  const slug = await ensureUniqueDepartmentSlug(slugifyDepartmentSlug(input.slug))
   const departmentId = await getNextDepartmentId()
   const symptoms = dedupeSymptoms(input.symptoms)
 
@@ -273,7 +288,7 @@ export async function updateDepartmentAdmin(id, input) {
   const existing = await prisma.department.findUnique({ where: { id } })
   if (!existing) throw new Error('Department not found')
 
-  const requestedSlug = slugify(input.slug)
+  const requestedSlug = slugifyDepartmentSlug(input.slug)
   const slug =
     requestedSlug === existing.slug ? existing.slug : await ensureUniqueDepartmentSlug(requestedSlug, id)
 
@@ -376,11 +391,23 @@ export async function getCenterOfExcellenceCards() {
   return cachedGetCenterOfExcellenceCards()
 }
 
+// Department slugs are plain file-system routes under src/app/department/
+// (single segment for a root department, or 'parent/child' for a nested
+// child department - the slug already stores the complete path either way).
+// This checks that an actual page.js/page.jsx exists for it, so the listing
+// never links to a department that has no real frontend page.
+function departmentFrontendRouteExists(slug) {
+  if (!slug) return false
+  const dir = path.join(process.cwd(), 'src', 'app', 'department', ...slug.split('/'))
+  return fs.existsSync(path.join(dir, 'page.js')) || fs.existsSync(path.join(dir, 'page.jsx'))
+}
+
 async function getDepartmentListingCardsUncached() {
   const departments = await prisma.department.findMany({
     orderBy: { name: 'asc' },
     select: {
       name: true,
+      slug: true,
       icon: true,
       symptoms: { select: { name: true }, orderBy: { sortOrder: 'asc' } },
     },
@@ -390,6 +417,7 @@ async function getDepartmentListingCardsUncached() {
     name: department.name,
     icon: department.icon || '/assets/images/sample-ceo-icon.svg',
     specialities: department.symptoms.map((symptom) => symptom.name),
+    departmentLink: departmentFrontendRouteExists(department.slug) ? `/department/${department.slug}/` : null,
   }))
 }
 

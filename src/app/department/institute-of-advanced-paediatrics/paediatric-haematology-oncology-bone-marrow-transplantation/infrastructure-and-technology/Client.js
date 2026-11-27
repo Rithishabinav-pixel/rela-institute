@@ -52,7 +52,7 @@ export default function Client() {
       </div>
     </section>
 
-   <DepartmentReleaseSections departmentSlug="paediatric-haematology-oncology-bone-marrow-transplantation" />
+   <DepartmentReleaseSections departmentSlug="institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" />
 
     </>
   );
