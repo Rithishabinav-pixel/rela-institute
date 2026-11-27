@@ -8,7 +8,7 @@ import style from './GalleryLightbox.module.css'
  * Renders a gallery grid using the caller's existing markup/classNames (so the
  * host page's CSS is untouched) and adds a click-to-open lightbox overlay on top.
  */
-export default function GalleryLightbox({ images, galleryClassName, cardsClassName, imageClassName }) {
+export default function GalleryLightbox({ images, galleryClassName, cardsClassName, imageClassName, heading = 'Prints' }) {
   const [openIndex, setOpenIndex] = useState(null)
   const triggerRef = useRef(null)
   const dialogRef = useRef(null)
@@ -51,7 +51,7 @@ export default function GalleryLightbox({ images, galleryClassName, cardsClassNa
   return (
     <>
       <div className={galleryClassName}>
-        <h2>Prints</h2>
+        {heading && <h2>{heading}</h2>}
         <div className={cardsClassName}>
           {images.map((image, index) => (
             <div

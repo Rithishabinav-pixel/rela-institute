@@ -1,0 +1,17 @@
+.doctorSection .slide{
+  height: 100%;
+}
+
+.doctorSection :global(.swiper-wrapper){
+  padding: 5px 0;
+}
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+     .doctorSection :global(.padding_left_only){
+    padding-right: 0;
+  }
+
+}

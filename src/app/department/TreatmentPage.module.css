@@ -1,0 +1,312 @@
+.treatmentPage .container {
+    display: flex;
+    align-items: flex-start;
+}
+
+.treatmentPage .container .sidebar{
+    width: 25%;
+    padding: 24px;
+    background-color: var(--gray);
+    border-radius: 24px;
+}
+
+.treatmentPage .container .content{
+    width: 75%;
+}
+
+.treatmentPage .container .sidebar,
+.treatmentPage .container .sidebar ul{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.treatmentPage .container .sidebar .heading{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 600;
+    color: var(--orange);
+}
+
+.treatmentPage .container .sidebar .heading:not(:first-child){
+    padding-top: 16px;
+    border-top: solid var(--orange) 1px;
+}
+
+.treatmentPage .container .sidebar:not(:has(.subMenu)) .heading {
+    margin-bottom: 8px;
+}
+
+.treatmentPage .container .sidebar .subMenu{
+    padding-left: 20px;
+}
+
+.treatmentPage .container .sidebar ul li a{
+    color: black;
+    position: relative;
+}
+
+.treatmentPage .container .sidebar ul li a.active,
+.treatmentPage .container .sidebar ul li a:hover{
+    color: var(--orange)
+}
+
+.treatmentPage .container .sidebar ul li a.active{
+    font-weight: 600;
+}
+
+.treatmentPage .container .sidebar ul li a.active::before{
+    position: absolute;
+        content: "";
+    aspect-ratio: 90 / 5;
+    width: 90px;
+        height: auto;
+        background-image: url(/assets/images/curve-line.svg);
+    background-size: cover;
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    
+}
+
+.treatmentPage .container .content .pageHeading{
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 700;
+    margin-bottom: 32px;
+}
+
+.treatmentPage .container .content .subHeading{
+font-size: 32px;
+line-height: 40px;
+font-weight: 700;
+}
+
+.treatmentPage .container .content>h3{
+    margin-top: 24px;
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--orange);
+    font-weight: 600;
+}
+
+.treatmentPage .container .content h2,
+.treatmentPage .container .content>h3,
+.treatmentPage .container .content>h4,
+.treatmentPage .container .content>ul,
+.treatmentPage .container .content>div>ul,
+.treatmentPage .container .content>ul,
+.treatmentPage .container .content p{
+    margin-bottom: 16px;
+}
+
+.treatmentPage .container .content ul:has(ul) ul li:first-child{
+    margin-top: 16px;
+}
+
+.treatmentPage .container .content>ul li b{
+    display: inline-flex;
+}
+
+.lastHeading{
+    margin-bottom: 16px;
+}
+
+.treatmentPage .container .content a:not(.back_to a){
+    color: var(--orange);
+}
+
+.treatmentPage .container .content>p a,
+.treatmentPage .container .content>div>p a,
+.treatmentPage .container .content>ul a{
+    display: inline;
+}
+
+.back_to{
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 8px 8px 24px;
+    background-color: #F6F6F6;
+    border-radius: 50px;
+    box-shadow: 6px 7px 24px 0 rgba(0, 0, 0, 0.25);
+    z-index: 2;
+}
+
+
+/* responsive  */
+
+/* laptop  */
+
+@media screen and (max-width:1600px) {
+
+    .treatmentPage .container .content .pageHeading{
+    font-size: 34px;
+    line-height: 42px;
+    margin-bottom: 24px;
+}
+
+.treatmentPage .container .content .subHeading{
+font-size: 26px;
+line-height: 34px;
+}
+
+.treatmentPage .container .content>h3{
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 26px;
+}
+    
+}
+
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+    .mobileTitle{
+        display: flex;
+        gap: 16px;
+        justify-content: space-between;
+        width: 100%;
+        background-color: var(--gray);
+        padding: 16px;
+        position: sticky;
+        top: 61px;
+        box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+        z-index: 2;
+    }
+
+    :global(body:has(header[class*="__fixedHeader"])) .mobileTitle {
+  top: 125px;
+}
+
+.treatmentPage .container .sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    max-height: 100vh;
+    min-height: 100vh;
+    overflow-y: auto;
+    z-index: 99999;
+    background-color: white;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0px 0 10px rgba(0, 0, 0, 0.2);
+    border-radius: 0;
+    padding-top: 80px;
+    transform: translateX(100%);
+    transition: 0.3s all;
+}
+
+.treatmentPage .container .sidebar.active{
+    transform: translateX(0);
+}
+
+.treatmentPage .container .sidebar .close{
+    display: flex;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    border: none;
+    background: none;
+}
+
+    .mobileTitle button{
+        border: none;
+        background: none;
+    }
+
+    .mobileTitle .title{
+        font-size: 20px;
+        line-height: 28px;
+        font-weight: 600;
+    }
+
+     .treatmentPage .container {
+        flex-direction: column;
+     }
+
+     .treatmentPage .container .content{
+        width: 100%;
+     }
+
+    .treatmentPage .container .content .pageHeading{
+    font-size: 28px;
+    line-height: 36px;
+    margin-bottom: 20px;
+}
+
+.treatmentPage .container .content .subHeading{
+font-size: 22px;
+line-height: 30px;
+}
+
+.treatmentPage .container .content>h3{
+    margin-top: 16px;
+    font-size: 18px;
+    line-height: 26px;
+}
+    .treatmentPage .container .content h2,
+.treatmentPage .container .content>h3,
+.treatmentPage .container .content>h4,
+.treatmentPage .container .content>ul,
+.treatmentPage .container .content>ul,
+.treatmentPage .container .content p{
+    margin-bottom: 8px;
+}
+   .back_to{
+   white-space: nowrap;
+}
+}
+
+.treatmentPage .container .content .imageGallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 24px 0;
+}
+
+.treatmentPage .container .content .imageGalleryItem{
+    width: calc(33.33% - 16px);
+    aspect-ratio: 4 / 3;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+}
+
+.treatmentPage .container .content .imageGalleryItem img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media screen and (max-width:1200px) {
+    .treatmentPage .container .content .imageGalleryItem{
+        width: calc(50% - 12px);
+    }
+}
+
+/* mobile  */
+@media screen and (max-width:767px) {
+ .mobileTitle{
+        top: 64.7px;
+    }
+    :global(body:has(header[class*="__fixedHeader"])) .mobileTitle {
+  top: 105.7px;
+}
+
+.treatmentPage .container .content .imageGallery{
+    gap: 16px;
+}
+
+.treatmentPage .container .content .imageGalleryItem{
+    width: 100%;
+}
+
+}

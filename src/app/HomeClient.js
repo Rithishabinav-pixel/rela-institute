@@ -960,7 +960,7 @@ slidesPerView: 1.1,
           ))}
         </Swiper>
 
-<div className="slider_nav_container center orange">
+<div className="slider_nav_container center strict_center orange">
         <button className="slide_prev slider_nav " aria-label="Previous slide">
           <Image
             src="/assets/images/slider-prev-arrow.svg"

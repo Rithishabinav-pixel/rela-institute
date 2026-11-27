@@ -16,7 +16,7 @@ export default function DoctorForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [countryIso, setCountryIso] = useState("");
+  const [countryIso, setCountryIso] = useState("IN");
   const [stateIso, setStateIso] = useState("");
   const [enquiryType, setEnquiryType] = useState("");
   const [message, setMessage] = useState("");
@@ -101,7 +101,7 @@ export default function DoctorForm() {
         <div className={style.inputCont}>
           <PhoneInput
             international
-            defaultCountry="US"
+            defaultCountry="IN"
             value={phone}
             onChange={setPhone}
             placeholder="Enter phone number"

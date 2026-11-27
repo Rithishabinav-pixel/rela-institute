@@ -270,6 +270,33 @@ export async function listDoctorsPublic({ search = '', departmentId = '' } = {})
   return cachedListDoctorsPublic(search, departmentId)
 }
 
+async function listDoctorsByDepartmentSlugUncached(departmentSlug) {
+  const department = await prisma.department.findUnique({ where: { slug: departmentSlug }, select: { id: true } })
+  if (!department) return []
+
+  const doctors = await prisma.doctor.findMany({
+    where: {
+      OR: [
+        { specialityId: department.id },
+        { departments: { some: { departmentId: department.id } } },
+      ],
+    },
+    orderBy: { sortOrder: 'asc' },
+    select: doctorCardSelect,
+  })
+
+  return doctors.map(serializeDoctor)
+}
+
+const cachedListDoctorsByDepartmentSlug = unstable_cache(listDoctorsByDepartmentSlugUncached, ['doctors-public-by-department-slug'], {
+  tags: [DOCTORS_CACHE_TAG],
+  revalidate: PUBLIC_DOCTORS_REVALIDATE_SECONDS,
+})
+
+export async function listDoctorsByDepartmentSlug(departmentSlug) {
+  return cachedListDoctorsByDepartmentSlug(departmentSlug)
+}
+
 async function resolveDoctorArticleCards(doctorArticles) {
   if (!doctorArticles || doctorArticles.length === 0) return []
 

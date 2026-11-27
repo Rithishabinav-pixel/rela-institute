@@ -1,0 +1,34 @@
+.buttons,
+.text{
+    display: flex;
+}
+
+.text{
+    flex-direction: column;
+}
+
+.text{
+    gap: 16px;
+}
+
+.buttons{
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+/* responsive  */
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+      .buttons{
+    gap: 20px;
+}
+}
+
+/* mobile  */
+@media screen and (max-width:767px) {
+    .buttons{
+    gap: 16px;
+}
+}

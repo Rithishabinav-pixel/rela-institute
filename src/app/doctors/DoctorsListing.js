@@ -3,8 +3,9 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import style from './doctor.module.css'
 import Image from 'next/image'
-import DoctorCard from '../components/UI/DoctorCard'
-import DoctorForm from '../components/DoctorForm/DoctorForm'
+import DoctorCard from '../components/UI/DoctorCard';
+import DoctorForm from '../components/DoctorForm/DoctorForm';
+
 
 export default function DoctorsListing({ doctors, departments, quickSearchDepartments }) {
 

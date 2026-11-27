@@ -1,0 +1,153 @@
+.faq_section .container,
+.faq_section .faq .cards,
+.faq_section .container .faq,
+.faq_section .faq .card,
+.faq_section .faq .card .head{
+    display: flex;
+}
+
+.faq_section .faq .card,
+.faq_section .faq .cards{
+    flex-direction: column;
+}
+
+
+.faq_section .faq .card .head{
+    gap: 16px;
+}
+
+.faq_section .faq .card .head
+{
+    align-items: center;
+}
+.faq_section .container .faq{
+    width: 100%;
+    gap: 16px 30px;
+}
+
+.faq_section .container,
+.faq_section .faq .card .head{
+    justify-content: space-between;
+}
+
+.faq_section .container .top_heading{
+    max-width: 850px;
+}
+
+.faq_section .faq .cards{
+    width: calc(50% - 15px);
+    gap: 16px;
+}
+
+.faq_section .faq .card{
+    padding: 16px 24px;
+    border-radius: 16px;
+    background-color: white;
+}
+
+.faq_section .faq .card.gray{
+    background-color: var(--gray);
+}
+
+.faq_section .faq .card .head h3{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.faq_section .faq .card.active .head h3{
+    color: var(--orange);
+    transition: var(--transition);
+}
+
+.faq_section .faq .card .head button{
+    background: none;
+    border: none;
+    transition: var(--transition);
+}
+
+.faq_section .faq .card.active .head button{
+    transform: rotate(180deg);
+}
+
+.faq_section .faq .card .head button img{
+    width: 32px;
+}
+
+.faq_section .faq .card .body{
+    padding-right: 50px;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.faq_section .faq .card.active .body{
+animation: openFaq 3s forwards;
+}
+
+@keyframes openFaq {
+    to{
+max-height: 2500px;
+
+    }
+}
+
+.faq_section .faq .card .body div{
+    padding-top: 12px;
+}
+
+.faq_section .faq .card .head {
+    cursor: pointer;
+}
+
+
+
+/* responsive  */
+
+
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+    .faq_section .container .faq,
+    .faq_section .container{
+            flex-direction: column;
+}
+
+ .faq_section .faq .card{
+    padding: 16px 20px;
+}
+
+ .faq_section .container{
+        gap: 30px;
+    }
+
+       .faq_section .container .faq .cards,
+    .faq_section .container .title,
+.faq_section .container .faq{
+  width: 100%;
+}
+
+.faq_section .container .title{
+max-width: 500px;
+}
+
+}
+
+/* mobile  */
+@media screen and (max-width:767px) {
+
+       .faq_section .faq .card .head h3{
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.faq_section .faq .card .head button img{
+    width: 24px;
+}
+
+.faq_section .faq .card .body{
+    padding-right: 30px;
+}
+
+}

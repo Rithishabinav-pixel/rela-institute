@@ -1,0 +1,126 @@
+.diagnosis_section .container .image img{
+    width: 100%;
+}
+
+
+.diagnosis_section{
+    background-size: auto 100%;
+    background-position: top right;
+    background-repeat: no-repeat;
+    min-height: 75vh;
+}
+
+.diagnosis_section .container .content{
+    width: 50%;
+}
+
+.diagnosis_section .container .content .top_heading{
+    gap: 40px;
+}
+
+.diagnosis_section .container .content .cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px 50px;
+}
+
+.diagnosis_section .container .content .cards .card{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: calc(50% - 25px);
+}
+
+.diagnosis_section .container .content .cards .card h3{
+    text-transform: uppercase;
+    color: var(--orange);
+    font-size: 32px;
+    line-height: 40px;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.diagnosis_section .container .content .cards .card h4{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+
+@media screen and (max-width:1400px){
+
+    .diagnosis_section{
+    background-size: 50% auto;
+    background-position: right center;
+}
+.diagnosis_section .container .content{
+    width: 40%;
+}
+
+}
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+    .diagnosis_section .container .content .top_heading{
+    gap: 30px;
+}
+
+
+    .diagnosis_section .container .content .cards .card h3{
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.diagnosis_section .container .content .cards .card h4{
+    font-size: 18px;
+    line-height: 26px;
+}
+
+
+.diagnosis_section .container .content{
+    width: 100%;
+}
+
+
+
+.diagnosis_section .container .image img{
+    border-radius: 24px;
+}
+
+
+.diagnosis_section{
+    background-image: none;
+    min-height: unset;
+}
+
+}
+
+/* mobile  */
+@media screen and (max-width:767px) {
+
+    .diagnosis_section .container .image img{
+    border-radius: 16px;
+}
+
+.diagnosis_section .container .content .cards {
+    gap: 20px;
+}
+
+.diagnosis_section .container .content .cards .card{
+    width: 100%;
+}
+
+    .diagnosis_section .container .content .cards .card h3{
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.diagnosis_section .container .content .cards .card h4{
+    font-size: 18px;
+    line-height: 26px;
+}
+
+
+}

@@ -1,0 +1,163 @@
+
+.yourCare_section .container .blurLayer,
+.yourCare_section .statsArea{
+  border-radius: 24px;
+}
+
+
+.yourCare_section .statsArea{
+background: #23262F;
+padding: 0 60px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 30px;
+position: relative;
+}
+
+.yourCare_section .container .blurLayer{
+  position: absolute;
+  overflow: hidden;
+  inset: 0;
+}
+
+.yourCare_section .container .content{
+  width: 45%;
+}
+
+.yourCare_section .container .stats{
+  width: 35%;
+  display: flex;
+flex-direction: column;
+gap: 16px;
+}
+
+.yourCare_section .container .image{
+  width: 20%;
+  transform-origin: bottom center;
+  position: relative;
+  z-index: 2;
+  transform: scale(1.145);
+margin-top: auto;
+}
+
+.yourCare_section .container .blurLayer .center,
+.yourCare_section .container .blurLayer .right{
+position: absolute;
+width: 350px;
+height: auto;
+aspect-ratio: 1 / 1;
+background-color: var(--orange);
+filter: blur(50);
+z-index: 1;
+opacity: 0.2;
+}
+
+.yourCare_section .container .blurLayer .center{
+  top: 50%;
+  left: 50%;
+  transform: translate(-80%,-50%);
+}
+
+.yourCare_section .container .blurLayer .right{
+  right: 0;
+  top: 0;
+  transform: translate(10%,-30%);
+}
+
+.yourCare_section .container .image img{
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+
+
+
+
+
+/* responsive  */
+
+/* laptop  */
+
+@media screen and (max-width:1600px) {
+      .yourCare_section .container .content{
+  width: 40%;
+}
+}
+
+@media screen and (max-width:1400px) {
+  .yourCare_section .container .image{
+  transform: scale(1.21);
+}
+}
+
+/* tablet  */
+@media screen and (max-width:1200px) {
+
+
+
+     .yourCare_section .statsArea{
+    border-radius: 24px;
+  }
+
+   .yourCare_section .container .blurLayer .center{
+  top: unset;
+  bottom: 0;
+  transform: translate(-50%,0%);
+  width: 70%;
+}
+
+.yourCare_section .container .blurLayer .right{
+  display: none;
+}
+
+
+  .yourCare_section .statsArea{
+padding: 50px 0 0 0px;
+flex-direction: column;
+gap: 20px;
+align-items: center;
+overflow: hidden;
+}
+
+.yourCare_section .container .content{
+  text-align: center;
+}
+
+.yourCare_section .container .content,
+.yourCare_section .container .image,
+.yourCare_section .container .stats{
+  width: 100%;
+}
+
+.yourCare_section .container .content,
+.yourCare_section .container .stats{
+  padding: 0 20px;
+}
+
+.yourCare_section .container .image{
+  order: 3;
+}
+
+.yourCare_section .container .stats{
+  order: 2;
+align-items: center;
+text-align: center;
+}
+
+.yourCare_section .container .image{
+  transform: scale(1);
+}
+}
+
+/* mobile  */
+@media screen and (max-width:767px) {
+
+
+
+  .yourCare_section .statsArea{
+    border-radius: 16px;
+  }
+
+}

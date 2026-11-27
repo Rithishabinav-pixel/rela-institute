@@ -1,0 +1,47 @@
+
+
+.overviewSection .container .image{
+    width: 48%;
+    padding-top: 120px;
+}
+
+.overviewSection .container .image img{
+    width: 100%;
+}
+
+.overviewSection .container .content{
+    width: 50%;
+    padding: 120px 0;
+}
+
+
+
+.overviewSection .container .content p br{
+   line-height: 50px;
+}
+
+
+/* responsive  */
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+    .overviewSection{
+        padding: 50px 0 0 0 ;
+    }
+    .overviewSection .container{
+        flex-direction: column-reverse;
+    }
+     .overviewSection .container .image,
+      .overviewSection .container .content{
+        width: 100%;
+      }
+
+      .overviewSection .container .image,
+      .overviewSection .container .content{
+        padding: 0;
+      }
+      .overviewSection .container .image{
+        position: static;
+      }
+}

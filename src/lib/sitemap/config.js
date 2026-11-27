@@ -11,6 +11,7 @@ export const MAX_URLS_PER_SITEMAP = 50000
 // name here so the parent index picks it up.
 export const CHILD_SITEMAPS = [
   'pages',
+  'department',
   'doctors',
   'health-packages',
   'careers',

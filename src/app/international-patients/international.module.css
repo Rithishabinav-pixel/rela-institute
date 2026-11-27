@@ -502,12 +502,13 @@ font-weight: 600;
 max-width: 500px;
 }
 
+
   .whyChoose_section{
     display: flex;
     flex-direction: column;
     gap: 30px;
   padding-top: 0;
-
+    background-image: none;
   }
 
   .whyChoose_section img.mobileImg{

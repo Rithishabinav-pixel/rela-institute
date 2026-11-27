@@ -1,0 +1,15 @@
+export const treatmentLinks = [
+  { name: "Geriatric Dentistry", slug: "geriatric-dentistry" },
+  { name: "Sedation Dentistry", slug: "sedation-dentistry" },
+  { name: "Special Care Dentistry", slug: "special-care-dentistry" },
+  { name: "Aesthetic & Cosmetic Dentistry", slug: "aesthetic-and-cosmetic-dentistry" },
+  { name: "Paediatric Dentistry", slug: "paediatric-dentistry" },
+  { name: "Gum Diseases and Management – Periodontics", slug: "gum-diseases-and-management-periodontics" },
+  { name: "Teeth Replacement – Prosthodontics", slug: "teeth-replacement-prosthodontics" },
+  { name: "Teeth Straightening – Orthodontics", slug: "teeth-straightening-orthodontics" },
+  { name: "Oral & Maxillofacial Surgery", slug: "oral-maxillofacial-surgery" },
+  { name: "Root Canal Treatment – Endodontics", slug: "root-canal-treatment-endodontics" },
+  { name: "Preventive and Interceptive Dentistry", slug: "preventive-and-interceptive-dentistry" },
+  { name: "Conservative Dentistry – Preserving Tooth Structure", slug: "conservative-dentistry-preserving-tooth-structure" },
+  { name: "Oral Medicine – Diagnosis and Treatment Plan", slug: "oral-medicine-diagnosis-and-treatment-plan" },
+]

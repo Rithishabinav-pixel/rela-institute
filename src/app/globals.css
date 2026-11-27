@@ -126,6 +126,14 @@ button.link_btn{
   padding-left: 32px;
 }
 
+.common_list li a{
+  color: black
+}
+
+.common_list li a:hover{
+  color: var(--orange);
+}
+
 .common_list li::before{
   position: absolute;
   content: '';

@@ -1,0 +1,637 @@
+
+.journeySection .cards .column,
+.journeySection .cards,
+.journeySection .cards .column .card,
+.diagram_container .card{
+    display: flex;
+}
+
+.journeySection .cards{
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.diagram_container .card,
+.journeySection .cards .column,
+.journeySection .cards .column .card{
+    flex-direction: column;
+}
+
+.journeySection .cards .column{
+    width: 25%;
+    min-height: 592px;
+}
+
+.journeySection .cards .column .card{
+    padding: 24px;
+    gap: 16px;
+    height: 100%;
+}
+
+.diagram_container .card h3,
+.journeySection .cards .column .card h3{
+    font-family:"shelby";
+    font-size: 120px;
+    line-height: 120px;
+    margin-bottom: -40px;
+    font-weight: 600;
+}
+
+.journeySection .cards .column .card h4{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 500;
+}
+
+.journeySection .cards .card1,
+.journeySection .cards .card5{
+    background-color: #3F3F3F;
+}
+
+.journeySection .cards .card2,
+.journeySection .cards .card6{
+    background-color: var(--orange);
+}
+
+.journeySection .cards .card4{
+    background-color: var(--light-orange);
+}
+
+.journeySection .cards .card1 h4,
+.journeySection .cards .card1 p,
+.journeySection .cards .card2 h4,
+.journeySection .cards .card2 p,
+.journeySection .cards .card5 h4,
+.journeySection .cards .card5 p,
+.journeySection .cards .card6 p{
+    color: white;
+}
+
+.journeySection .cards .card1 h3,
+.journeySection .cards .card4 h3,
+.journeySection .cards .card4 h4,
+.journeySection .cards .card3 h4,
+.journeySection .cards .card5 h3,
+.journeySection .cards .card5 h4{
+    color: var(--orange)
+}
+
+.journeySection .cards .card3{
+    background-color: white;
+}
+
+.journeySection .cards .card2 h3,
+.journeySection .cards .card6 h3,
+.journeySection .cards .card6 h4{
+    color: #3F3F3F;
+}
+
+.journeySection .cards .card1,
+.journeySection .cards .card4{
+ background-size: 100% auto;
+    background-position: bottom left;
+    background-repeat: no-repeat;
+}
+
+.journeySection .cards .card1{
+    background-image: url(/assets/images/card1_bg.svg);
+}
+
+.journeySection .cards .card4{
+    background-image: url(/assets/images/card4_bg.svg);
+}
+
+.diagram_container{
+    position: relative;
+    padding-bottom: 220px;
+}
+
+.diagram_container .image{
+    width: 60%;
+    margin: auto;
+}
+
+.diagram_container .image img{
+    width: 100%;
+}
+
+.diagram_container .card{
+    position: absolute;
+    gap: 16px;
+    width: 100%;
+    max-width: 318px;
+}
+
+.diagram_container .card h3{
+    color: var(--orange);
+}
+
+.diagram_container .card:nth-of-type(2),
+.diagram_container .card:nth-of-type(4) {
+    top: 0;
+}
+
+.diagram_container .card:nth-of-type(2) {
+    left: 0;
+}
+
+.diagram_container .card:nth-of-type(3) {
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 0%);
+    align-items: center;
+    text-align: center;
+}
+
+.diagram_container .card:nth-of-type(4) {
+    right: 0;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.returnSection{
+    height: auto;
+    background-image: url(/assets/images/return-bg.png);
+    background-size: cover;
+    position: relative;
+    aspect-ratio: 1920 / 711;
+}
+
+.returnSection::before{
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 60%;
+    background: linear-gradient(to right,#23262F,transparent);
+    top: 0;
+    left: 0;
+}
+
+.returnSection .familyImg{
+    width: 35%;
+    position: absolute;
+    bottom: 0;
+    right: 18%;
+}
+
+
+.returnSection .container .content{
+    width: 40%;
+}
+
+.returnSection .container .lists{
+    padding: 24px;
+    background-color: white;
+    border-radius: 32px;
+    width: 40%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.returnSection .container .lists h3{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+}
+
+
+.returnSection .container .lists ul{
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.returnSection .container .lists ul li{
+    width: calc(50% - 8px);
+}
+
+.awardSection .cards{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.awardSection .cards .card{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    text-align: center;
+    width: calc(25% - 22.5px);
+}
+
+.awardSection .cards .card img{
+    margin-bottom: 8px;
+    width: 160px;
+}
+
+.awardSection .cards .card h3,
+.awardSection .cards .card h4{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.awardSection .cards .card h3{
+    font-weight: 600;
+}
+.awardSection .cards .card h4{
+    font-weight: 500;
+}
+
+
+.internationalSection{
+  background-color: #3F3F3F;
+  background-image: url(/assets/images/int-bg-curve.svg);
+  background-size: 105% auto;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.internationalSection .container{
+  display: flex;
+  align-items: stretch;
+}
+
+.internationalSection .container .left{
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 65px;
+}
+
+.internationalSection .container .left h2{
+  width: 90%;
+}
+
+.internationalSection .container .right{
+  width: 65%;
+  display: flex;
+  justify-content: space-evenly;
+  background-image: url(/assets/images/dot-maps.svg);
+  background-size: auto 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.internationalSection .container .right .userMarqueeWrapper{
+  height: 100%;
+  width: fit-content;
+  align-items: stretch;
+  overflow-y: clip;
+  max-height: 565px;
+  position: relative;
+}
+
+.internationalSection .container .right .userMarqueeWrapper::before,
+.internationalSection .container .right .userMarqueeWrapper::after{
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: 150px;
+  z-index: 2;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.internationalSection .container .right .userMarqueeWrapper::before{
+  top: 0;
+  background: linear-gradient(to bottom,#3F3F3F,rgba(63, 63, 63, 0.21),transparent);
+}
+
+.internationalSection .container .right .userMarqueeWrapper::after{
+  bottom: 0;
+  background: linear-gradient(to top,#3F3F3F,transparent);
+}
+
+.internationalSection .container .right .userMarqueeWrapper .wrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  animation: int 10s infinite linear;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .wrapper:hover{
+  animation-play-state: paused;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .wrapper.reverse{
+  animation-direction: reverse;
+}
+
+@keyframes int {
+  100%{
+    transform: translateY(-50%);
+  }
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: white;
+  border: solid var(--orange) 1px;
+  border-radius: 150px;
+  padding: 8px;
+  min-width: fit-content;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .image{
+  width: 100px;
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .image img{
+  width: 100%;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .detail{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .detail .name{
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .detail p{
+  color: #6B7280;
+}
+
+
+.internationalSection .container .left .trusted{
+background-color: white;
+border-radius: 150px;
+padding: 8px 16px 8px 8px;
+display: flex;
+align-items: center;
+gap: 16px;
+}
+
+.internationalSection .container .left .trusted img{
+  width: 60px;
+  min-width: 60px;
+  border-radius: 60px;
+  border: solid white 2px;
+}
+
+.internationalSection .container .left .trusted img:nth-child(2),
+.internationalSection .container .left .trusted img:nth-child(3){
+  margin-left:-45px;
+}
+
+
+.internationalSection .container .left .trusted div{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.internationalSection .container .left .trusted div span{
+  color: var(--orange);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+}
+
+
+/* responsive  */
+
+/* laptop    */
+
+@media screen and (max-width:1850px){
+    .returnSection .familyImg{
+    width: 32%;
+}
+
+}
+
+@media screen and (max-width:1650px){
+    .returnSection .familyImg{
+    width: 30%;
+}
+
+}
+
+@media screen and (max-width:1550px){
+    .returnSection .familyImg{
+    width: 28%;
+    right: 18%;
+}
+
+}
+
+@media screen and (max-width:1400px){
+    .returnSection .familyImg{
+    width: 28%;
+    right: 18%;
+}
+
+}
+
+@media screen and (max-width:1200px) {
+
+    .returnSection .container {
+        flex-direction: column;
+    }
+
+
+     .internationalSection .container .left,
+    .internationalSection .container .right,
+    .returnSection .container .content,
+    .returnSection .container .lists{
+        width: 100%;
+    }
+
+
+    
+    .returnSection .container .lists{
+        border-radius: 24px;
+    }
+.journeySection .cards .column{
+    width: calc(50% - 10px);
+}
+
+ .returnSection::before {
+        background: rgba(0, 0, 0, 0.5);
+        width: 100%;
+     }
+
+.journeySection .cards .column .card h4{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .detail .name{
+  font-size: 18px;
+  line-height: 26px;
+}
+
+  .internationalSection .container .right .userMarqueeWrapper .card .image{
+    width: 45px;
+  }
+
+  .internationalSection .container .right .userMarqueeWrapper{
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .internationalSection .container .right .userMarqueeWrapper::before,
+.internationalSection .container .right .userMarqueeWrapper::after{
+  width: 150px;
+  height: 100%;
+  top: 0%;
+  transform: translateX(0%);
+}
+
+.internationalSection .container .right .userMarqueeWrapper::before{
+  left: 0;
+  background: linear-gradient(to right,#3F3F3F,rgba(63, 63, 63, 0.21),transparent);
+}
+
+.internationalSection .container .right .userMarqueeWrapper::after{
+  right: 0;
+  left: unset;
+  background: linear-gradient(to left,#3F3F3F,rgba(63, 63, 63, 0.21),transparent);
+}
+
+
+    .internationalSection .container .right .userMarqueeWrapper{
+      overflow-y: auto;
+      overflow-x: clip;
+    }
+    
+  .internationalSection .container .right .userMarqueeWrapper .wrapper{
+  flex-direction: row;
+  gap: 20px;
+}
+
+@keyframes int {
+  100%{
+    transform: translateX(-50%);
+  }
+}
+
+ .internationalSection{
+  background-position: bottom center;
+ }
+
+  .internationalSection .container .right{
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .internationalSection .container{
+    flex-direction: column;
+    padding: 0;
+    gap: 50px;
+  }
+
+  .internationalSection .container .left{
+    gap: 30px;
+    padding: 0 20px;
+  }
+  
+  
+
+      .internationalSection .container .right .userMarqueeWrapper .card{
+  padding: 8px 20px 8px 8px;
+}
+
+.diagram_container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.diagram_container .card{
+    position: static;
+    width: calc(33.33% - 13.33px);
+}
+
+.diagram_container .card:nth-of-type(3) {
+    left: 0%;
+    transform: translate(0%, 0%);
+    align-items: flex-start;
+    text-align: left;
+}
+
+.diagram_container{
+    padding-bottom: 0;
+}
+
+.diagram_container .card h3{
+    font-size: 80px;
+    line-height: 80px;
+    margin-bottom: -20px;
+}
+
+}
+
+/* mobile    */
+
+@media screen and (max-width:767px) {
+
+     .returnSection .container .lists{
+        border-radius: 16px;
+    }
+
+    
+
+    .diagram_container .card{
+   width: 100%;
+}
+
+    .journeySection .cards .column{
+    width: 100%;
+    min-height: 0;
+}
+
+  .internationalSection .container .right .userMarqueeWrapper .card .detail .name{
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.internationalSection .container .right .userMarqueeWrapper .card .detail p{
+  font-size: 14px;
+  line-height: 16px;
+}
+
+     
+  .internationalSection .container .right .userMarqueeWrapper .wrapper{
+  gap: 10px;
+}
+
+   .internationalSection{
+  background-position: 60% 90%;
+  background-size: 200%;
+ }
+
+    .internationalSection .container .right .userMarqueeWrapper::before,
+.internationalSection .container .right .userMarqueeWrapper::after{
+  width: 70px;
+}
+
+.journeySection .cards .card1,
+.journeySection .cards .card4{
+    background-image: none;
+}
+
+.journeySection .cards .column .card{
+    padding: 20px;
+}
+
+.diagram_container .card h3,
+.journeySection .cards .column .card h3{
+    font-size: 80px;
+    line-height: 80px;
+    margin-bottom: -20px;
+}
+
+}

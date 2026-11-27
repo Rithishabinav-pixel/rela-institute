@@ -126,6 +126,22 @@ export async function getPublicDepartmentList() {
   return cachedListAllDepartments()
 }
 
+async function getDepartmentBySlugPublicUncached(slug) {
+  return prisma.department.findUnique({
+    where: { slug },
+    select: { id: true, departmentId: true, name: true, slug: true },
+  })
+}
+
+const cachedGetDepartmentBySlugPublic = unstable_cache(getDepartmentBySlugPublicUncached, ['department-public-by-slug'], {
+  tags: ['departments'],
+  revalidate: PUBLIC_DEPARTMENTS_REVALIDATE_SECONDS,
+})
+
+export async function getDepartmentBySlugPublic(slug) {
+  return cachedGetDepartmentBySlugPublic(slug)
+}
+
 async function ensureUniqueDepartmentSlug(baseSlug, excludeId = null) {
   let candidate = baseSlug || 'department'
   let suffix = 2
