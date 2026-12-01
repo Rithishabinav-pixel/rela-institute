@@ -228,4 +228,3 @@ git add -f rela-db.sql.age
 
 git commit -m "Update Rela database and application"
 
-git push origin main
