@@ -1,15 +1,17 @@
 import React from 'react'
 import style from './ImageSpaceContent.module.css'
 import Image from 'next/image'
+import Button from '../../UI/Button'
 
-export default function ImageSpaceContent({ImageSpaceContentData}) {
+
+export default function ImageSpaceContent({bg,reverse,ImageSpaceContentData}) {
   return (
-    <section className={`common_section`}>
-        <div className={`container section_container ${style.container}`}>
-            <div className={style.image} data-aos="fade-right">
+    <section className={`common_section ${bg}`}>
+        <div className={`container section_container ${reverse?style.reverse:""} ${style.container}`}>
+            <div className={style.image} data-aos={reverse?"fade-left":"fade-right"}>
                 <Image src={`/assets/images/${ImageSpaceContentData.image}`} width={750} height={574} alt=''/>
             </div>
-            <div className={`${style.content} ${style.right}`} data-aos="fade-left">
+            <div className={`${style.content} ${style.right}`} data-aos={reverse?"fade-right":"fade-left"}>
                 <div className='top_heading left'>
                 <h2 className="common_heading">{ImageSpaceContentData.title}</h2>
                 <p>{ImageSpaceContentData.text}</p>
@@ -25,6 +27,9 @@ export default function ImageSpaceContent({ImageSpaceContentData}) {
 
                 {ImageSpaceContentData.bottomText && 
                 <p>{ImageSpaceContentData.bottomText}</p>
+                }
+                {ImageSpaceContentData.link && 
+                <Button classname={`orange_btn`} text={"Book an Appointment"} link={ImageSpaceContentData.link}/>
                 }
                 </div>
             </div>

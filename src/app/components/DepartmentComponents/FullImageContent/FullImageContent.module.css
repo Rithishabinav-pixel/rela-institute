@@ -1,0 +1,52 @@
+.vision_section .container .image img{
+    width: 100%;
+}
+
+.vision_section .container .content{
+    width: 42%;
+    margin-left: auto;
+}
+
+   .vision_section .container .image{
+        width: 50%;
+      }
+
+      
+/* responsive */
+
+@media screen and (min-width:1501px) {
+    .vision_section{
+    background-image: url(/assets/images/rela-vision-bg.png);
+    background-size: auto 100% ;
+    background-position:  0 0;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+}
+
+@media screen and (max-width:1500px){
+
+  
+    .vision_section .container {
+        justify-content: space-between;
+    }
+   
+.vision_section .container .content{
+    width: 50%;
+}
+}
+
+
+/* tablet  */
+@media screen and (max-width:1200px) {
+
+      .vision_section .container{
+        flex-direction: column-reverse;
+    }
+
+    .vision_section .container .content,
+.vision_section .container .image{
+          width: 100%;
+          max-width: 100%;
+        }
+}

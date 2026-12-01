@@ -1,0 +1,52 @@
+"use client"
+
+import React, { useEffect, useState } from 'react'
+import style from './FullImageContent.module.css'
+import Image from 'next/image';
+import Button from '../../UI/Button';
+import commonStyle from "@/app/department/detail.module.css";
+
+export default function FullImageContent({FullImageContentData}) {
+
+     const [mobile, setMobile] = useState(false);
+          const [laptop,setLaptop] = useState(false);
+        
+          useEffect(() => {
+            const checkDevice = () => {
+              setMobile(window.innerWidth < 1200);setLaptop(window.innerWidth<1500);
+            }
+        
+            checkDevice()
+            window.addEventListener('resize', checkDevice)
+        
+            return () => {
+              window.removeEventListener('resize', checkDevice)
+            }
+          }, [])
+          
+
+  return (
+     <section className={`common_section ${style.vision_section}`}>
+    <div className={`container section_container ${style.container}`}>
+
+        {laptop && 
+<div className={style.image} data-aos="fade-right">
+    <Image src="/assets/images/rela-vision.png" width={885} height={721} alt=''/>
+</div>
+}
+
+<div className={`${style.content} top_heading left`} data-aos="fade-left">
+<h2 className='common_heading'>{FullImageContentData.title}</h2>
+<div className={style.text}>
+    <p dangerouslySetInnerHTML={{__html:FullImageContentData.text}}/>
+    </div>
+ <div className={commonStyle.buttons}>
+                    <Button classname="orange_btn" link={FullImageContentData.link} text={`${FullImageContentData.linkText?FullImageContentData.linkText:"View Profile"}`}/>
+
+                </div>
+</div>
+
+    </div>
+  </section>
+  )
+}

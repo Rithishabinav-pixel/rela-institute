@@ -245,6 +245,33 @@ function dedupeSymptoms(symptoms) {
   return [...seen.values()]
 }
 
+const DEPARTMENT_ICONS_DIR = path.join(process.cwd(), 'public', 'uploads', 'departments')
+
+// Keeps an uploaded icon's filename on disk in sync with slugify(departmentName),
+// matching the convention used for Department.slug. Renames the file in place
+// (never copies) and returns the updated '/uploads/departments/...' path, or the
+// original iconPath unchanged if there's nothing to rename or renaming isn't safe.
+function normalizeDepartmentIcon(iconPath, departmentName) {
+  if (!iconPath) return iconPath
+
+  const match = iconPath.match(/^\/uploads\/departments\/([^/]+)$/)
+  if (!match) return iconPath
+
+  const currentFilename = match[1]
+  const base = slugify(departmentName)
+  if (!base) return iconPath
+
+  const newFilename = `${base}${path.extname(currentFilename)}`
+  if (newFilename === currentFilename) return iconPath
+
+  const srcPath = path.join(DEPARTMENT_ICONS_DIR, currentFilename)
+  const destPath = path.join(DEPARTMENT_ICONS_DIR, newFilename)
+  if (!fs.existsSync(srcPath) || fs.existsSync(destPath)) return iconPath
+
+  fs.renameSync(srcPath, destPath)
+  return `/uploads/departments/${newFilename}`
+}
+
 export async function createDepartmentAdmin(input) {
   const errors = validateDepartmentInput(input)
   if (errors.length > 0) {
@@ -258,14 +285,16 @@ export async function createDepartmentAdmin(input) {
   const slug = await ensureUniqueDepartmentSlug(slugifyDepartmentSlug(input.slug))
   const departmentId = await getNextDepartmentId()
   const symptoms = dedupeSymptoms(input.symptoms)
+  const name = normalizeWhitespace(input.name)
+  const icon = normalizeDepartmentIcon(input.icon || null, name)
 
   const department = await prisma.department.create({
     data: {
       departmentId,
-      name: normalizeWhitespace(input.name),
-      nameNormalized: normalizeWhitespace(input.name).toLowerCase(),
+      name,
+      nameNormalized: name.toLowerCase(),
       slug,
-      icon: input.icon || null,
+      icon: icon || null,
       symptoms: { create: symptoms.map((name, index) => ({ name, sortOrder: index })) },
     },
   })
@@ -293,16 +322,18 @@ export async function updateDepartmentAdmin(id, input) {
     requestedSlug === existing.slug ? existing.slug : await ensureUniqueDepartmentSlug(requestedSlug, id)
 
   const symptoms = dedupeSymptoms(input.symptoms)
+  const name = normalizeWhitespace(input.name)
+  const icon = input.icon !== undefined ? normalizeDepartmentIcon(input.icon || null, name) : undefined
 
   await prisma.$transaction([
     prisma.departmentSymptom.deleteMany({ where: { departmentId: id } }),
     prisma.department.update({
       where: { id },
       data: {
-        name: normalizeWhitespace(input.name),
-        nameNormalized: normalizeWhitespace(input.name).toLowerCase(),
+        name,
+        nameNormalized: name.toLowerCase(),
         slug,
-        ...(input.icon !== undefined ? { icon: input.icon || null } : {}),
+        ...(icon !== undefined ? { icon: icon || null } : {}),
         symptoms: { create: symptoms.map((name, index) => ({ name, sortOrder: index })) },
       },
     }),

@@ -3,13 +3,18 @@
     align-items: center;
 }
 
+
+.container.reverse{
+    flex-direction: row-reverse;
+}
+
 .container .image,
 .container .content{
     width: 50%;
 }
 
 .container .content.right{
-    width: 40%;
+    width: 43%;
 }
 
 .container .image img{
@@ -21,6 +26,7 @@
 
 /* tablet  */
 @media screen and (max-width:1200px) {
+    .container.reverse,
 .container{
 flex-direction: column-reverse;
 }    

@@ -24,6 +24,18 @@
     gap: 30px 50px;
 }
 
+.diagnosis_section .container .content .splitList{
+    display: flex;
+    gap: 50px;
+}
+
+.diagnosis_section .container .content .splitList .column{
+    width: calc(50% - 25px);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
 .diagnosis_section .container .content .cards .card{
     display: flex;
     flex-direction: column;
@@ -63,6 +75,14 @@
 
 @media screen and (max-width:1200px) {
 
+    .diagnosis_section .container .content .splitList{
+    gap: 30px;
+}
+
+.diagnosis_section .container .content .splitList .column{
+    width: calc(50% - 15px);
+}
+
     .diagnosis_section .container .content .top_heading{
     gap: 30px;
 }
@@ -99,6 +119,14 @@
 
 /* mobile  */
 @media screen and (max-width:767px) {
+
+        .diagnosis_section .container .content .splitList{
+    flex-direction: column;
+}
+
+.diagnosis_section .container .content .splitList .column{
+    width: 100%;
+}
 
     .diagnosis_section .container .image img{
     border-radius: 16px;

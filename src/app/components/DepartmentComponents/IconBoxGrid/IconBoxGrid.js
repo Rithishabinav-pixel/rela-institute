@@ -13,7 +13,9 @@ export default function IconBoxGrid({bgType,IconBoxGridData}) {
  <div className={style.card} key={i}>
             <Image className={style.icon} src={`/assets/images/${item.icon}`} width={80} height={80} alt=''/>
             <h3>{item.title}</h3>
+            {item.text && 
             <p>{item.text}</p>
+            }
         </div>
         ))}
        

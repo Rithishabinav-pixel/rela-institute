@@ -1,0 +1,68 @@
+.transform_section{padding-bottom: 0;}
+
+.transform_section .container .image img{
+    width: 100%;
+}
+
+.transform_section .container{
+    justify-content: space-between;
+}
+
+.transform_section .container{
+    align-items: center;
+}
+
+
+.transform_section .container .image{
+    display: grid;
+    place-items: center;
+}
+
+
+.transform_section{
+    background-image: url(/assets/images/fill-vector.svg);
+    background-size: auto calc(100% - 80px);
+    background-position: 70% 0;
+    background-repeat: no-repeat;
+}
+
+
+
+.transform_section .container .image img{
+    max-width: 827px;
+}
+
+
+.transform_section .container .image{
+    width: 48%;
+}
+
+
+.transform_section .container .content{
+    width: 42%;
+}
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+
+      .transform_section .container .image,
+   .transform_section .container .content{
+width: 100%;
+}
+
+.transform_section .container {
+    align-items: flex-start;
+}
+
+.transform_section .container{
+    flex-direction: column;
+}
+
+.transform_section{
+    background-size: 60% auto;
+    background-position: bottom center;
+}
+
+}
