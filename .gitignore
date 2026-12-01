@@ -25,6 +25,11 @@ uploads/
 # production
 /build
 
+
+department-icons/
+public/assets/
+public/uploads/
+
 # misc
 .DS_Store
 *.pem
