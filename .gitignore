@@ -24,7 +24,10 @@ uploads/
 
 # production
 /build
+dist/
 
+
+/rela-db.sql.age
 
 department-icons/
 public/assets/
