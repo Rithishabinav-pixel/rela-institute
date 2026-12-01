@@ -1,0 +1,42 @@
+.container{
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container .image,
+.container .content{
+    width: 50%;
+}
+
+.container .content.right{
+    width: 40%;
+}
+
+.container .image img{
+    width: 100%;
+    border-radius: 24px;
+}
+
+/* responsive  */
+
+/* tablet  */
+@media screen and (max-width:1200px) {
+.container{
+flex-direction: column-reverse;
+}    
+.container .image,
+.container .content,
+.container .content.right{
+    width: 100%;
+}
+
+
+
+}
+
+/* mbile  */
+@media screen and (max-width:1200px) {
+.container .image img{
+    border-radius: 16px;
+}
+}

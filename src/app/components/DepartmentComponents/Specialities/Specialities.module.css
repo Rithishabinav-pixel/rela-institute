@@ -1,0 +1,122 @@
+
+.excellenceSection .container .section_container{
+  display: flex;
+  justify-content: space-between;
+}
+
+.excellenceSection .container .left{
+  width: 40%;
+}
+.excellenceSection .container .right{
+  width: 55%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 30px;
+}
+
+.excellenceSection .container .left p{
+  width: 80%;
+}
+
+
+.excellenceSection .container .right .card{
+  width: calc(50% - 15px);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: solid rgba(0, 0, 0, 0.2) 1px;
+  color: black;
+  transition: var(--transition);
+}
+
+.excellenceSection .container .right .card:nth-child(1),
+.excellenceSection .container .right .card:nth-child(2){
+    padding-top: 0;
+    border-top: none;
+}
+
+
+.excellenceSection .container .right .card:hover{
+  transform: translateX(5px);
+}
+
+.excellenceSection .container .right .card .icon{
+  width: 40px;
+  min-width: 40px;
+}
+
+.excellenceSection .container .right .card .icon img{
+  width: 100%;
+}
+
+.excellenceSection .container .right .card h3{
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.excellenceSection .container .right .card button{
+  margin-left: auto;
+  background: none;
+  border: none;
+}
+
+.excellenceSection .container .right .card button{
+  width: 16px;
+}
+
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+  .excellenceSection .section_container{
+ flex-direction: column;
+}
+
+.excellenceSection .section_container .right{
+  gap: 20px 30px;
+}
+
+.excellenceSection .section_container .right .card{
+  padding-top: 20px;
+}
+
+.excellenceSection .container .right,
+.excellenceSection .container .left{
+  width: 100%;
+}
+
+  .excellenceSection .container .left p{
+  width: 100%;
+}
+}
+
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+    
+  .excellenceSection .section_container .right .card{
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+ .excellenceSection .section_container .right .card .icon{
+  width: 100%;
+ }
+
+  .excellenceSection .section_container .right .card .icon img{
+    width: 60px;
+  }
+
+    .excellenceSection .section_container .right .card .title{
+      width: calc(100% - 40px);
+      margin-top: auto;
+    }
+
+    .excellenceSection .section_container .right .card button{
+      margin-top: auto;
+    }
+}

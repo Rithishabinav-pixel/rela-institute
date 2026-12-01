@@ -3,7 +3,8 @@
 }
 
 .heroSection .container .content{
-width: 40%;
+/* width: 40%; */
+max-width: 750px;
 }
 
 .heroSection .container{
@@ -14,6 +15,7 @@ width: 40%;
 
 .heroSection .container .content p{
     margin-top: 8px;
+    max-width: 550px;
 }
 
 .heroSection .container .content .buttons{
@@ -48,6 +50,7 @@ width: 40%;
 
     .heroSection .container .content{
         padding: 0 20px;
+        max-width: 100%;
     }
 
      .heroSection .container .content,

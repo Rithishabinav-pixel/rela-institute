@@ -12,10 +12,10 @@ import IconBoxGrid from '@/app/components/DepartmentComponents/IconBoxGrid/IconB
 import ContentWithBgRight from '@/app/components/DepartmentComponents/ContentWithBgRight/ContentWithBgRight'
 import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion'
 import Button from '@/app/components/UI/Button'
-import commonStyle from '../detail.module.css'
 import DoctorsSlider from '@/app/components/DepartmentComponents/DoctorsSlider/DoctorsSlider'
-import TestimonialSection from '@/app/components/TestimonialSection/TestimonialSection'
 import Treatment from '@/app/components/DepartmentComponents/Treatment/Treatment'
+import ContentListBg from '@/app/components/DepartmentComponents/ContentListBg/ContentListBg'
+import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
 
  const heroSectionData = {
         title:"Find the Right Care<br/><span>for Your Liver</span>",
@@ -170,61 +170,274 @@ import Treatment from '@/app/components/DepartmentComponents/Treatment/Treatment
 
     ]
     },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
+     {
+    title:"Liver Diseases & Metabolic Conditions",
+    list:[
+        {
+            name:"Liver Diseases",
+            link:"/"
+        },
+         {
+            name:"Liver Cirrhosis",
+            link:"/"
+        },
+         {
+            name:"Chronic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
+            link:"/"
+        },
+         {
+            name:"Alcoholic Liver Disease",
+            link:"/"
+        },
+         {
+            name:"Hepatitis B",
+            link:"/"
+        },
+         {
+            name:"Hepatitis C",
+            link:"/"
+        },
+         {
+            name:"Hepatomegaly",
+            link:"/"
+        }
+
+    ]
+    },
     
 ]
-
-
-const doctorsData = [
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-];
 
 
 const awardData = [
@@ -359,7 +572,32 @@ const faqData = [
     },
 ]
 
-export default function Clients({allTestimonials,featuredTestimonials}) {
+
+const ContentListBgData = {
+    title:"Helping You Return to <span>Everyday Life</span>",
+    bgImage:"return-bg.png",
+    image:"family.png",
+    imageWidth:35,
+    text:[
+        "Recovery continues beyond the transplant procedure.",
+        "Consistent follow-up and adherence to medical advice are essential for protecting the transplanted liver and supporting long-term health."
+    ],
+    listData:{
+        title:"Your post-transplant care includes:",
+        list:[
+            "Anti-rejection medications",
+            "Regular blood tests",
+            "Nutrition and healthy eating",
+            "Follow-up consultations",
+            "Physical activity and rehabilitation",
+            "Lifestyle modifications",
+            "Infection prevention",
+            "Recognising warning signs"
+        ]
+    }
+}
+
+export default function Clients({doctorsData}) {
 
         const [mobile,setMobile] = useState(false);
          const [laptop,setLaptop] = useState(false);
@@ -367,7 +605,7 @@ export default function Clients({allTestimonials,featuredTestimonials}) {
               
                   const checkDevice = () =>{
                   setMobile(window.innerWidth<1200);
-                  setLaptop(window.innerHeight<1400);
+                  setLaptop(window.innerWidth<1400);
                   }
               
                   checkDevice();
@@ -488,6 +726,7 @@ export default function Clients({allTestimonials,featuredTestimonials}) {
 <ContentWithBgRight ContentWithBgRightData={ContentWithBgRightData}/>
 
 <Treatment
+treatmentType="with_links"
 bg="gray_bg"
 title="The Scope of Liver Care At Rela"
 text="Rela Institute of Liver Disease & Transplantation provides specialised care for liver, biliary and related conditions in adults and children, from medical management and surgery to liver transplantation."
@@ -496,65 +735,14 @@ treatmentData={treatmentData}/>
 <Cta bg="gray_bg" CtaData={CtaData} paddingTop={0}/>
 
 {/* return section  */}
-<section className={`common_section ${style.returnSection}`}>
-    <div className={`container section_container ${style.container}`}>
-        <div className={style.content}>
-            <div className={`top_heading left`} data-aos="fade-right">
-                <h2 className='common_heading white_text'>Helping You Return to <span>Everyday Life</span></h2>
-                <div className={commonStyle.text}>
-                    <p className='white_text'>Recovery continues beyond the transplant procedure.</p>
-                    <p className='white_text'>Consistent follow-up and adherence to medical advice are essential for protecting the transplanted liver and supporting long-term health.</p>
-                    <div className={commonStyle.buttons}>
-                        <Button classname={`orange_btn`} text={`Book an Appointment`} link={`/`}/>
-                        <Button classname={`white_btn orange_stroke`} text={`Request a Second Opinion`} link={`/`}/>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-        <div className={style.lists} data-aos="fade-left">
-            <h3>Your post-transplant care includes:</h3>
-            <ul className='common_list'>
-                <li>Anti-rejection medications</li>
-                <li>Regular blood tests</li>
-                <li>Nutrition and healthy eating</li>
-                <li>Follow-up consultations</li>
-                <li>Physical activity and rehabilitation</li>
-                <li>Lifestyle modifications</li>
-                <li>Infection prevention</li>
-                <li>Recognising warning signs</li>
-            </ul>
-        </div>
-    </div>
-    {!laptop && (
-            <Image className={style.familyImg} src="/assets/images/family.png" width={719} height={423} alt=''/>
-            )}
-
-</section>
+<ContentListBg data={ContentListBgData}/>
 
 <Cta CtaData={CtaData} paddingBottom={0}/>
 
 <DoctorsSlider doctorsData={doctorsData}/>
 
 {/* awards  */}
-<section className={`common_section gray_bg ${style.awardSection}`}>
-    <div className={`container ${style.container}`}>
-        <div className={`top_heading center`} data-aos="fade-up">
-            <h2 className='common_heading'>A Journey of Progress, Innovation and Better Care.</h2>
-        </div>
-        <div className={style.cards} data-aos="fade-up">
-            {awardData.map((item,i)=>(
- <div className={style.card} key={i}>
-<Image src='/assets/images/award-icon.svg' width={160} height={160} alt=''/>
-<h3 className='orange_text'>{item.tag}</h3>
-<h4>{item.title}</h4>
-<p>{item.text}</p>
-            </div>
-            ))}
-           
-        </div>
-    </div>
-</section>
+<Awards awardData={awardData}/>
 
 
 <section className={`common_section  ${style.internationalSection}`}>
@@ -626,6 +814,9 @@ treatmentData={treatmentData}/>
 
 <Accordion bg="gray_bg" title="Your Questions About Liver Care, Answered." AccordionData={faqData}/>
 <Cta bg="gray_bg" CtaData={CtaData} paddingTop={0}/>
+
+
+
     </>
   )
 }

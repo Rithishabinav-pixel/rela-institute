@@ -1,3 +1,8 @@
+:global(.section_container.column).single{
+    flex-direction: row;
+    align-items: flex-start;
+}
+
 .faq_section .container,
 .faq_section .faq .cards,
 .faq_section .container .faq,
@@ -34,9 +39,13 @@
     max-width: 850px;
 }
 
+
 .faq_section .faq .cards{
     width: calc(50% - 15px);
     gap: 16px;
+}
+.faq_section .single .faq .cards{
+    width: 100%;
 }
 
 .faq_section .faq .card{
@@ -109,6 +118,7 @@ max-height: 2500px;
 
 @media screen and (max-width:1200px) {
 
+    :global(.section_container.column).single,
     .faq_section .container .faq,
     .faq_section .container{
             flex-direction: column;

@@ -1,0 +1,60 @@
+
+.awardSection .cards{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 30px;
+}
+
+.awardSection .cards .card{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    text-align: center;
+    width: calc(25% - 22.5px);
+}
+
+.awardSection .cards .card img{
+    margin-bottom: 8px;
+    width: 160px;
+}
+
+.awardSection .cards .card h3,
+.awardSection .cards .card h4{
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.awardSection .cards .card h3{
+    font-weight: 600;
+}
+.awardSection .cards .card h4{
+    font-weight: 500;
+}
+
+
+/* responsive  */
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+    
+    .awardSection .cards{
+gap: 20px;
+}
+
+.awardSection .cards .card{
+    width: calc(33.33% - 13.33px);
+}
+
+}
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+    .awardSection .cards .card{
+    width: 100%;
+}
+
+}

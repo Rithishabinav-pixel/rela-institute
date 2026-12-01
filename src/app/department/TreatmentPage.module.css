@@ -97,7 +97,7 @@ font-weight: 700;
 .treatmentPage .container .content>div>ul,
 .treatmentPage .container .content>ul,
 .treatmentPage .container .content p,
-.treatmentPage .container .content img{
+.treatmentPage .container .content img:global(.common_btn a){
     margin-bottom: 16px;
 }
 

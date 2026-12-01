@@ -9,14 +9,18 @@ import Image from "next/image";
 import Button from '../../UI/Button';
 import DoctorCard from '../../UI/DoctorCard';
 
-export default function DoctorsSlider({doctorsData}) {
+export default function DoctorsSlider({title,text,doctorsData,bg}) {
   return (
-    <section className={`common_section ${style.doctorSection}`}>
+    <section className={`common_section ${bg} ${style.doctorSection}`}>
 
 <div className={`section_container column ${style.section_container}`}>
  <div className={`container ${style.container}`}>
       <div className={`top_heading split ${style.top_heading}`} >
-<h2 className="common_heading" data-aos="fade-right">Advanced Medical Care In Trusted Hands</h2>
+        <div  className='left' data-aos="fade-right">
+<h2 className="common_heading" >
+  {title?title: `Advanced Medical Care In Trusted Hands`}</h2>
+  {text && <p>{text}</p>}
+  </div>
 
 <Button link="/doctors" classname="orange_btn" text="See All Doctors" data-aos="fade-left"/>
       </div>
@@ -75,6 +79,7 @@ slidesPerView: 1.8,
           ))}
         </Swiper>
 
+{doctorsData.length>5 && 
 <div className="slider_nav_container center orange">
         <button className=" prev_nav slider_nav " aria-label="Previous slide">
           <Image
@@ -84,6 +89,7 @@ slidesPerView: 1.8,
             alt=""
           />
         </button>
+        
       <div className="fraction_pagination doct_fraction_pagination"/>
 
         <button className="next_nav slider_nav" aria-label="Next slide">
@@ -95,6 +101,8 @@ slidesPerView: 1.8,
           />
         </button>
         </div>
+        }
+        
         </div>
 
 

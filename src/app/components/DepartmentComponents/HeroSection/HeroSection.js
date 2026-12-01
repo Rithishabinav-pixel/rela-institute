@@ -1,9 +1,25 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import style from './HeroSection.module.css'
 import Button from '../../UI/Button'
 import Image from 'next/image'
 
-export default function HeroSection({heroSectionData}) {
+export default function HeroSection({heroSectionData,width}) {
+
+  const [desktop,setDesktop] = useState(false);
+
+  useEffect(()=>{
+    const checkDevice = () =>{
+      setDesktop(window.innerWidth>1200);
+    }
+    checkDevice();
+    window.addEventListener("resize",checkDevice);
+    return(()=>{
+      window.removeEventListener("resize",checkDevice);
+    })
+    
+
+  })
+
   return (
    
 <>
@@ -11,7 +27,10 @@ export default function HeroSection({heroSectionData}) {
  {/* hero banner section  */}
     <section className={`${style.heroSection}`}>
         <div className={`${style.container} section_container container`}>
-            <div className={style.content}>
+            <div
+  className={style.content}
+  style={{ width: desktop && width ? `${width}%` : undefined }}
+>
               
                 <h1 className='common_heading' dangerouslySetInnerHTML={{__html:heroSectionData.title}}/>
                 <p>{heroSectionData.content}</p>

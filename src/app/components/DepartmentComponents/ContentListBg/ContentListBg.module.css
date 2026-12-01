@@ -1,0 +1,140 @@
+
+.returnSection{
+    height: auto;
+    background-image: url(/assets/images/return-bg.png);
+    background-size: cover;
+    position: relative;
+    aspect-ratio: 1920 / 711;
+}
+
+.returnSection::before{
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 60%;
+    background: linear-gradient(to right,#23262F,transparent);
+    top: 0;
+    left: 0;
+}
+
+.returnSection .familyImg{
+    position: absolute;
+    bottom: 0;
+    right: 18%;
+    transform-origin: bottom center;
+}
+
+
+.returnSection .container .content{
+    width: 40%;
+}
+
+.returnSection .container .lists{
+    padding: 24px;
+    background-color: white;
+    border-radius: 32px;
+    width: 40%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.returnSection .container .lists.full{
+    width: 50%;
+}
+
+.returnSection .container .lists h3{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+}
+
+
+.returnSection .container .lists ul{
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.returnSection .container .lists ul li{
+    width: calc(50% - 8px);
+}
+
+
+
+/* responsive  */
+
+/* laptop    */
+
+@media screen and (max-width:1850px){
+    .returnSection .familyImg{
+    /* width: 32%; */
+    transform: scale(0.9);
+}
+
+}
+
+@media screen and (max-width:1650px){
+    .returnSection .familyImg{
+    /* width: 30%; */
+    transform: scale(0.8);
+
+}
+
+}
+
+@media screen and (max-width:1550px){
+    .returnSection .familyImg{
+    /* width: 28%; */
+    transform: scale(0.75);
+
+}
+
+}
+
+@media screen and (max-width:1400px){
+    .returnSection .familyImg{
+    /* width: 28%;
+    right: 18%; */
+    transform: scale(0.55);
+
+}
+
+}
+
+
+@media screen and (max-width:1200px) {
+     .returnSection .container {
+        flex-direction: column;
+    }
+
+
+    .returnSection .container .lists.full,
+    .returnSection .container .content,
+    .returnSection .container .lists{
+        width: 100%;
+    }
+    
+    .returnSection .container .lists{
+        border-radius: 24px;
+    }
+    
+ .returnSection::before {
+        background: rgba(0, 0, 0, 0.5);
+        width: 100%;
+     }
+
+}
+
+
+/* mobile    */
+
+@media screen and (max-width:767px) {
+
+     .returnSection .container .lists{
+        border-radius: 16px;
+    }
+
+
+}

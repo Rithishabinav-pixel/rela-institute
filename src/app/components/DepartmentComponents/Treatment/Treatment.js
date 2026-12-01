@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 
 
-export default function Treatment({bg,title,text,treatmentData}) {
+export default function Treatment({treatmentType,bg,title,text,treatmentData}) {
 
 const splitIndex = Math.ceil(treatmentData.length / 2);
 const firstFaq = treatmentData.slice(0, splitIndex);
@@ -34,20 +34,23 @@ const secondFaq = treatmentData.slice(splitIndex);
   return (
     <section className={`common_section ${bg} ${style.faq_section}`}>
 <div className={`container section_container column ${style.container}`}>
-    <div className={`top_heading ${style.top_heading} center`}>
-    <div className={style.title}  data-aos="fade-up">
+    <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
+   
         <h2 className='common_heading'>{title}</h2>
        {text &&  <p>{text}</p> }
-    </div>
-    </div>
-  <div className={style.faq} data-aos="fade-left">
 
+    </div>
+  <div className={style.faq} >
+
+    {treatmentType === "with_links" ? 
+<>
     <div className={style.cards} data-aos="fade-right">
         {firstFaq.map((item, i) => (
             <div
                 className={`${style.card} ${activeFaq === i ? style.active : ""}`}
                 key={i}
             >
+                {item.title && 
                 <div
                     className={style.head}
                     onClick={() => setActiveFaq(prev => prev === i ? null : i)}
@@ -62,16 +65,33 @@ const secondFaq = treatmentData.slice(splitIndex);
                         />
                     </button>
                 </div>
+                }
 
-                  <div className={style.body}>
-                        {item.list && <ul className='common_list'>
-                            {item.list.map((item,i)=>(
-                                <li key={i}> <Link href={item.link}>{item.name}</Link> </li>
-                            ))}
-                            </ul>}
-                        {item.content && <div>{item.content}</div>}
-                        
-                    </div>
+                 <div className={style.body}>
+  {item.list && (
+    <ul className="common_list">
+      {item.list.map((listItem, i) => (
+        <li key={i}>
+          {typeof listItem === "string" ? (
+            listItem
+          ) : listItem.link ? (
+            <Link href={listItem.link}>{listItem.name}</Link>
+          ) : (
+            listItem.name
+          )}
+        </li>
+      ))}
+    </ul>
+  )}
+
+  {item.text && <p>{item.text}</p>}
+
+  {item.html && (
+    <div dangerouslySetInnerHTML={{ __html: item.html }} />
+  )}
+
+  {item.content && <div>{item.content}</div>}
+</div>
             </div>
         ))}
     </div>
@@ -85,34 +105,66 @@ const secondFaq = treatmentData.slice(splitIndex);
                     className={`${style.card} ${activeFaq === actualIndex ? style.active : ""}`}
                     key={actualIndex}
                 >
-                    <div
-                        className={style.head}
-                        onClick={() => setActiveFaq(prev => prev === actualIndex ? null : actualIndex)}
-                    >
-                        <h3>{item.title}</h3>
-                        <button>
-                            <Image
-                                src="/assets/images/faq-arrow.svg"
-                                width={32}
-                                height={32}
-                                alt=""
-                            />
-                        </button>
-                    </div>
+                   
 
-                    <div className={style.body}>
-                        {item.list && <ul className='common_list'>
-                            {item.list.map((item,i)=>(
-                                <li key={i}> <Link href={item.link}>{item.name}</Link> </li>
-                            ))}
-                            </ul>}
-                        {item.content && <div>{item.content}</div>}
-                        
-                    </div>
+                    {item.title && 
+                <div
+                    className={style.head}
+                    onClick={() => setActiveFaq(prev => prev === actualIndex ? null : actualIndex)}
+                >
+                    <h3>{item.title}</h3>
+                    <button>
+                        <Image
+                            src="/assets/images/faq-arrow.svg"
+                            width={32}
+                            height={32}
+                            alt=""
+                        />
+                    </button>
+                </div>
+                }
+
+                     <div className={style.body}>
+  {item.list && (
+    <ul className="common_list">
+      {item.list.map((listItem, i) => (
+        <li key={i}>
+          {typeof listItem === "string" ? (
+            listItem
+          ) : listItem.link ? (
+            <Link href={listItem.link}>{listItem.name}</Link>
+          ) : (
+            listItem.name
+          )}
+        </li>
+      ))}
+    </ul>
+  )}
+
+  {item.text && <p>{item.text}</p>}
+
+  {item.html && (
+    <div className={style.htmlSection} dangerouslySetInnerHTML={{ __html: item.html }} />
+  )}
+
+  {item.content && <div>{item.content}</div>}
+</div>
                 </div>
             );
         })}
     </div>
+    </>
+
+    :
+
+    <>
+    <ul className={`${style.listOnly} common_list`} data-aos="fade-up">
+        {treatmentData[0].list.map((item,i)=>(
+            <li key={i}>{item}</li>
+        ))}
+    </ul>
+    </>
+    }
 
 </div>
 </div>
