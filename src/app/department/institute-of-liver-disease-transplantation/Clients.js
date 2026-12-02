@@ -812,7 +812,7 @@ treatmentData={treatmentData}/>
   </div>
 </section>
 
-<Accordion bg="gray_bg" title="Your Questions About Liver Care, Answered." AccordionData={faqData}/>
+<Accordion  bg="gray_bg" title="Your Questions About Liver Care, Answered." AccordionData={faqData}/>
 <Cta bg="gray_bg" CtaData={CtaData} paddingTop={0}/>
 
 

@@ -16,6 +16,14 @@
     flex-direction: column;
 }
 
+.faq_section .container .image{
+    width: 50%;
+}
+
+.faq_section .container .image img{
+    width: 100%;
+    border-radius: 32px;
+}
 
 .faq_section .faq .card .head{
     gap: 16px;
@@ -41,9 +49,16 @@
 
 
 .faq_section .faq .cards{
-    width: calc(50% - 15px);
     gap: 16px;
+    width: 100%;
 }
+
+.faq_section:not(.image_with_accordion) .faq .cards{
+    width: calc(50% - 15px);
+}
+
+
+
 .faq_section .single .faq .cards{
     width: 100%;
 }
@@ -100,7 +115,8 @@ max-height: 2500px;
     }
 }
 
-.faq_section .faq .card .body div{
+.faq_section .faq .card .body div,
+.faq_section .faq .card .body ul{
     padding-top: 12px;
 }
 
@@ -117,6 +133,14 @@ max-height: 2500px;
 /* tablet  */
 
 @media screen and (max-width:1200px) {
+
+    .faq_section.image_with_accordion .container{
+        flex-direction: column-reverse;
+    }
+
+     .faq_section .container .image{
+        width: 100%;
+     }
 
     :global(.section_container.column).single,
     .faq_section .container .faq,
@@ -142,10 +166,17 @@ max-height: 2500px;
 max-width: 500px;
 }
 
+.faq_section .container .image img{
+    border-radius: 24px;
+}
 }
 
 /* mobile  */
 @media screen and (max-width:767px) {
+
+    .faq_section .container .image img{
+    border-radius: 16px;
+}
 
        .faq_section .faq .card .head h3{
     font-size: 18px;

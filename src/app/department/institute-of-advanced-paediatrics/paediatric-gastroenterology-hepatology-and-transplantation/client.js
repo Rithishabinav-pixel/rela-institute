@@ -1,5 +1,6 @@
 'use client';
 
+import Accordion from "@/app/components/DepartmentComponents/Accordion/Accordion";
 import ContentListBg from "@/app/components/DepartmentComponents/ContentListBg/ContentListBg";
 import ContentVectorImage from "@/app/components/DepartmentComponents/contentVectorImage/ContentVectorImage";
 import ContentWithBgRight from "@/app/components/DepartmentComponents/ContentWithBgRight/ContentWithBgRight";
@@ -168,6 +169,46 @@ const FullImageRightContentData ={
         ]
     }
 
+
+
+    const faqData = [
+    {
+        title:"Common gastro diseases in children",
+        list:[
+          "Celiac disease",
+          "Intussusception",
+          "Stomach ulcers",
+          "Crohn’s disease",
+          "Ulcerative qualities",
+          "Hirschsprung disease",
+          "Short bowel syndrome"
+        ]
+    },  {
+        title:"Common gastro diseases in children",
+        list:[
+          "Celiac disease",
+          "Intussusception",
+          "Stomach ulcers",
+          "Crohn’s disease",
+          "Ulcerative qualities",
+          "Hirschsprung disease",
+          "Short bowel syndrome"
+        ]
+    },
+      {
+        title:"Common gastro diseases in children",
+        list:[
+          "Celiac disease",
+          "Intussusception",
+          "Stomach ulcers",
+          "Crohn’s disease",
+          "Ulcerative qualities",
+          "Hirschsprung disease",
+          "Short bowel syndrome"
+        ]
+    },
+]
+
 export default function Client({doctorsData}) {
   return (
    <>
@@ -188,7 +229,7 @@ doctorsData={doctorsData}/>
 
 <IconBoxGrid bgType="" IconBoxGridData={IconBoxGridData}  />
 <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ContentWithBgRightData}/>
-
+<Accordion type="image_with_accordion" cardBg="gray" title="Common Gastro & Liver diseases in children" AccordionData={faqData}/>
    
    </>
   );

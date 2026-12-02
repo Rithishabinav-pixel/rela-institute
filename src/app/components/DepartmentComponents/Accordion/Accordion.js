@@ -6,6 +6,7 @@ import style from "./Accordion.module.css";
 import Image from "next/image";
 
 export default function Accordion({
+  type,
   bg,
   positionStyle,
   title,
@@ -51,11 +52,116 @@ export default function Accordion({
           </div>
 
           <div className={style.body}>
-            <div>{item.content}</div>
+            {item.content && <div>{item.content}</div>}
+
+            {item.list &&
+            <ul className="common_list">
+              {item.list.map((item,i)=>(
+                <li key={i}>{item}</li>
+              ))}
+            </ul>
+            }
+            
           </div>
         </div>
       );
     });
+
+
+
+    // accordion withg image start
+       if (type === "image_with_accordion") {
+      return (
+         <section
+      className={`common_section ${bg || ""} ${style.faq_section} ${type === "image_with_accordion"?style.image_with_accordion:""}`}
+      style={{ padding }}
+    >
+      <div
+        className={`container section_container ${
+          positionStyle === "single" ? style.single : ""
+        }  ${style.container}`}
+        style={{ padding }}
+      >
+
+<div className={style.image}>
+  <Image src="/assets/images/pu-sos.png" width={750} height={668} alt=""/>
+</div>
+
+<div className={style.content}>
+
+    <div className={`top_heading ${style.top_heading} left`}>
+          <div className={style.title} data-aos="fade-up">
+            {title && <h2 className="common_heading">{title}</h2>}
+          </div>
+
+          {text && <p data-aos="fade-up" dangerouslySetInnerHTML={{__html:text}}/>}
+
+           <div className={style.faq}>
+         
+
+          {positionStyle !== "single" && (
+            <div className={style.cards} data-aos="fade-left">
+              {renderFaq(AccordionData,0)}
+            </div>
+          )}
+        </div>
+
+        
+        </div>
+
+       
+        
+</div>
+
+      
+
+      </div>
+    </section>
+      );
+    }
+
+// accordion withg image end
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   return (
     <section
