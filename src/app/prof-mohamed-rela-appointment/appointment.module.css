@@ -35,11 +35,11 @@
 }
 
 .about_section.rela .container .content .stats .card{
-  width: 40%;
+  width: 50%;
 }
 
 .about_section.rela .container .content .stats{
-  max-width: 450px;
+  max-width: 500px;
   gap: 40px;
 }
 

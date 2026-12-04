@@ -1,5 +1,36 @@
-import Client from './client';
+import React from 'react'
+import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
+import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
+import Client from './client'
 
-export default function Page() {
-  return <Client />;
+const WomendepartmentName = "institute-of-womens-health"
+const ChildrendepartmentName = "women-childrens-hospital"
+
+const MAX_SLIDER_DOCTORS = 7
+
+
+
+export default async function Page() {
+
+    const WomendepartmentDoctors = await listDoctorsByDepartmentSlug(WomendepartmentName);
+    const ChildrendepartmentDoctors = await listDoctorsByDepartmentSlug(ChildrendepartmentName);
+
+  
+    const WomendoctorsData = WomendepartmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+      image: doctor.image || '/assets/images/doc-sample-img.png',
+      name: doctor.name,
+      speciality: doctor.speciality?.name || '',
+      position: doctor.position,
+      link: `/doctors/${doctor.slug}`,
+    }))
+
+    const ChildrendoctorsData = ChildrendepartmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+      image: doctor.image || '/assets/images/doc-sample-img.png',
+      name: doctor.name,
+      speciality: doctor.speciality?.name || '',
+      position: doctor.position,
+      link: `/doctors/${doctor.slug}`,
+    }))
+
+  return <Client womenExperts={WomendoctorsData} childrenExpert={ChildrendoctorsData} />;
 }

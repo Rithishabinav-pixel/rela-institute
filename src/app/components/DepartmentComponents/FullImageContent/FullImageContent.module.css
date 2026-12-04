@@ -11,6 +11,10 @@
         width: 50%;
       }
 
+       .vision_section .container .image img{
+        border-radius: 32px;
+       }
+
       
 /* responsive */
 
@@ -49,4 +53,17 @@
           width: 100%;
           max-width: 100%;
         }
+
+           .vision_section .container .image img{
+        border-radius: 24px;
+       }
+
+}
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+       .vision_section .container .image img{
+        border-radius: 16px;
+       }
 }

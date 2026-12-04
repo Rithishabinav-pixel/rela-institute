@@ -34,24 +34,24 @@ export default function page() {
         <div className={`container section_container ${style.container}`}>
              <div className={`${style.content} top_heading left`} data-aos="fade-right">
                 <div className={`${style.details} ${style.text}`}>
-                    <h2 className='common_heading'>Expert Liver Care with <span>Prof. Mohamed Rela</span></h2>
-                    <p>Consult Prof. Mohamed Rela, MS, FRCS, DSc, for liver disease, HPB surgery and liver transplantation. Choose your preferred language to begin your appointment request.</p>
+                    <h2 className='common_heading'>Take Charge Of Your Health With<br className='desktop_break'/> <span>Prof. Mohamed Rela</span></h2>
+                    <p>Make informed decisions about your health with Prof. Mohamed Rela. Discuss your concerns, explore appropriate treatment options and benefit from the experience and guidance of a specialist throughout your healthcare journey. </p>
                 </div>
-                                    <h3 className='orange_text'>Guinness World Record Holder for a transplant on a five-day-old baby</h3>
+                                    <h3 className='orange_text'>Guinness World Record Holder for a transplant on a five day old baby</h3>
 
             <div className={style.stats}>
                 <div className={style.card}>
-                    <h3 className="orange_text"><AnimatedCounter target={28} start={countersInView} /><span>+</span></h3>
-                    <p>Years of International Experience</p>
+                    <h3 className="orange_text"><AnimatedCounter target={800} start={countersInView} /><span>+</span></h3>
+                    <p>Peer-Reviewed Publications</p>
                 </div>
                  <div className={style.card}>
-                    <h3 className="orange_text"><AnimatedCounter target={4000} start={countersInView} /><span>+</span></h3>
-                    <p>Liver Transplant Surgeries</p>
+                    <h3 className="orange_text"><AnimatedCounter target={6000} start={countersInView} /><span>+</span></h3>
+                    <p>Liver Transplant</p>
                 </div>
             </div>
 
             <div className={style.buttons}>
-                {/* <Button classname="orange_btn" link="#" text="View Profile"/> */}
+                <Button classname="orange_btn" link="/about-us/from-the-desk-of-prof-mohamed-rela" text="View Profile"/>
                 <Button classname="white_btn orange_stroke" link="https://appointments.relainstitute.com:8080/" text="Book an Appointment"/>
             </div>
 

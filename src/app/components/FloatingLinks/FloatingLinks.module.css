@@ -1,0 +1,97 @@
+.floatingLinksContainer{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 9;
+}
+
+.floatingLinksContainer .icon{
+    width: 60px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    display: grid;
+    place-items: center;
+    border-radius: 100%;
+}
+
+.floatingLinksContainer .icon img{
+    width: 30px;
+}
+
+.floatingLinksContainer .icon.whatsapp{
+    background-color: #1db856;
+    animation: whatsapp 2s infinite alternate linear;
+}
+
+@keyframes whatsapp {
+    0%,10%,20%,30%,40%,50%{
+        transform: rotate(-5deg) ;
+    }
+    5%,15%,25%,35%,45%,55%{
+       transform: rotate(5deg) scale(1.01);
+    }
+    60%,100%{
+        transform: rotate(0);
+
+    }
+}
+
+
+.mobilewidget{
+    display: flex;
+    padding: 4px;
+    background-color: var(--orange);
+    position: fixed;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    z-index: 9;
+}
+
+.mobilewidget .card{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 0 4px 0;
+}
+
+.mobilewidget .card:nth-child(1){
+    border-right: solid rgba(255, 255, 255, 0.2) 1px;
+}
+
+.mobilewidget .card img{
+    width: 32px;
+}
+
+.mobilewidget .card p{
+    color: white;
+    font-size: 12px;
+    line-height: 20px;
+}
+
+
+/* responsive */
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+
+    .floatingLinksContainer{
+        bottom: 89px;
+        right: 15px;
+    }
+    
+    .floatingLinksContainer .icon{
+    width: 45px;
+}
+
+.floatingLinksContainer .icon img{
+    width: 24px;
+}
+
+}

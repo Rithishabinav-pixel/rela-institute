@@ -229,7 +229,7 @@ const otherLinks = [
       { label: "Kidney Transplantation", link: "/doctors" },
       { label: "Heart & Lung Transplantation", link: "/doctors" },
       { label: "Bone Marrow Transplantation", link: "/doctors" },
-      { label: "Robotic Surgery", link: "/doctors" },
+      { label: "Robotic Surgery", link: "/robotic-surgery" },
       { label: "Joint Replacement", link: "/doctors" },
       { label: "Cancer Treatment", link: "/doctors" },
       { label: "Cardiac Care", link: "/doctors" },

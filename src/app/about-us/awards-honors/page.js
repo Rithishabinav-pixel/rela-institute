@@ -8,25 +8,25 @@ import Button from '@/app/components/UI/Button'
 const awardsDatas = [
     {
         image:"/assets/images/award1.png",
-        title:"Lifetime Achievement Award to Prof. Mohamed Rela",
-        content:"Our Chairman, Prof. Mohamed Rela, the eminent Hepatopancreatobiliary Surgeon, was honoured with the Lifetime Achievement Award for his exemplary work in the field of Liver Transplantation. Dr. C. Vijayabaskar, Honourable Tamil Nadu Minister for Health & Family Welfare, graciously presented the award to Prof. Rela, which was collected by Dr. Gomathy Narasimhan at the Times Healthcare Achievers Awards."
+        title:"Lifetime Achievement Award To Prof. Mohamed Rela (2020)",
+        content:"Prof. Mohamed Rela, Chairman of Rela Hospital, received the Lifetime Achievement Award for his exemplary contributions to liver transplantation. Presented by Dr. C. Vijayabaskar, then Honourable Tamil Nadu Minister for Health & Family Welfare, at the Times Healthcare Achievers Awards, the honour recognised Prof. Rela's work in the field. Dr. Gomathy Narasimhan received the award on his behalf, marking a significant recognition of his contribution to specialised liver care."
     },
     {
         image:"/assets/images/award2.png",
-    title:"Best Emerging Hospitals Award",
-    content:"Rela Hospital  was also awarded the Prestigious Achiever Award in the Emerging Hospitals category at the Times Healthcare Achievers Awards."
-},
-{
+        title:"Best Emerging Hospitals (2020)",
+        content:"Rela Hospital received the Prestigious Achiever Award in the Emerging Hospitals category at the Times Healthcare Achievers Awards. The recognition marked an important milestone for the hospital, acknowledging its place among emerging healthcare institutions. It celebrated the hospital's progress and the dedication of its teams in building its presence in healthcare. The award recognised Rela Hospital's growing contribution to the healthcare sector."
+    },
+    {
         image:"/assets/images/award3.png",
-    title:"Best Liver Transplant Unit (2018-2019)",
-    content:"Rela Hospital was honoured with the Best Liver Transplant Unit by the Honourable Minister in appreciation of the excellent performance by Rela Hospital team in the field of Liver Transplant Surgery. The award was received by Dr. Gomathy Narasimhan and Dr. Dinesh Jothimani on behalf of Prof. Mohamed Rela and his team. The awards were presented during the Organ Donation Awareness Week Celebration organized by the Transplant Authority of Tamil Nadu on August 14th, 2019. We believe in continuing the good work and providing excellent patient care and medical excellence. We are confident of our expertise in the field, but awards always augment our desire to create new milestones because it is truly an honour to be honoured!"
-},
- {
+        title:"Best Liver Transplant Unit (2018–2019)",
+        content:"Rela Hospital was honoured with the Best Liver Transplant Unit award for 2018–2019 in recognition of the performance and contributions of its liver transplant team. The award celebrated the team's work in liver transplant surgery and was received by Dr. Gomathy Narasimhan and Dr. Dinesh Jothimani on behalf of Prof. Mohamed Rela and the team. The honour was presented during the Organ Donation Awareness Week Celebration organised by the Transplant Authority of Tamil Nadu."
+    },
+    {
         image:"/assets/images/award4.png",
-    title:"Best Performing Live Liver Transplant Team (2019-2020)",
-    content:"The liver transplant program at Dr. Rela Hospital, headed by Prof. Mohamed Rela has been awarded the Best Performing Live Liver Transplant Team by the Transplant Authority of Tamilnadu (TRANSTAN) on the occasion of 11th National Organ Donation day on Nov 27th, 2020. The award was received by Dr. Dinesh Jothimani, Director of Hepatology and Dr. Naresh Shanmugam, Director of Pediatric Hepatology on behalf of the team. Prof. Rela and his energetic team have performed close to 2500 liver transplants in India in the last decade and currently close to 25 liver transplants are performed per month at Dr. Rela Hospital, Chromepet, Chennai. It is the largest pediatric liver transplant centre in South Asia. Rela Hospital has a 32 bedded liver transplant ICU with all the advanced monitoring and therapeutic technologies and dedicated specialists to take care of adults and children with liver problems."
-},
-]
+        title:"Best Performing Live Liver Transplant Team (2019–2020)",
+        content:"Led by Prof. Mohamed Rela, Rela Hospital's liver transplant programme received the Best Performing Live Liver Transplant Team award for 2019–2020 from the Transplant Authority of Tamil Nadu (TRANSTAN). Presented on the occasion of the 11th National Organ Donation Day, the award recognised the team's contribution to live liver transplantation. Dr. Dinesh Jothimani, Director of Hepatology, and Dr. Naresh Shanmugam, Director of Pediatric Hepatology, received it on behalf of the team."
+    }
+];
 
 export default function page() {
 
@@ -41,8 +41,8 @@ export default function page() {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Achievement at <br className='desktop_break'/><span>Rela Hospital</span></h1>
-                <p className='white_text'>Celebrating the honours earned by Rela Hospital, recognising distinguished leadership, achievements in liver transplantation and the dedication of our clinical teams.</p>
+                <h1 className='white_text common_heading'>Recognised for the Care We <span>Believe In</span></h1>
+                <p className='white_text'>Every recognition reflects the commitment of our teams to quality, safety and better patient care. Explore the awards and achievements that mark our journey at Rela Hospital.</p>
             </div>
         </div>
     </section>
@@ -52,8 +52,8 @@ export default function page() {
 <section className={`common_section ${style.awards_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading left ${style.top_heading}`}>
-            <h2 className='common_heading'>Our Awards & Achievements</h2>
-            <p>Explore each award, the person or team it honoured, and the achievement behind the recognition.</p>
+            <h2 className='common_heading'>Recognising the People and Work Behind Every Milestone</h2>
+            <p>From individual honours to recognition for our transplant teams, each award celebrates the expertise, dedication and contributions of the people who make a difference at Rela Hospital.</p>
         </div>
 
 <div className={style.cards}>

@@ -1,7 +1,7 @@
 "use client"
 import React, { useEffect, useState } from 'react'
 import style from './evening.module.css'
-import Button from '../components/UI/Button'
+
 import Image from 'next/image'
 import Link from 'next/link'
 
@@ -10,7 +10,8 @@ import { Pagination,Navigation, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import DoctorCard from '../components/UI/DoctorCard'
+import Button from '@/app/components/UI/Button'
+import DoctorCard from '@/app/components/UI/DoctorCard'
 
 
 const coeData = [
@@ -90,61 +91,10 @@ const decisionsData = [
     },
 ]
 
-const doctorsData = [
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-  {
-    image:"/assets/images/doc-sample-img.png",
-    name:"Prof. Mohamed Rela",
-    speciality:"Liver Transplant Surgery",
-    position:"Chairman & Chief Surgeon",
-    link:"/doctors"
-  },
-];
 
 
 
-export default function page() {
+export default function Clients({doctorsData}) {
 
       const [mobile,setMobile] = useState(false);
   
@@ -225,6 +175,8 @@ export default function page() {
     </div>
 </section>
 
+
+{/* doctors section  */}
 <section className={`common_section ${style.doctorSection}`}>
 
 <div className={`section_container column ${style.section_container}`}>

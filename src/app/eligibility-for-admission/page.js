@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react'
 import style from './eligibility.module.css'
 import Button from '../components/UI/Button'
 import Image from 'next/image';
+import ImageSpaceContent from '../components/DepartmentComponents/ImageSpaceContent/ImageSpaceContent';
 
 
 const medicalData = {
@@ -103,6 +104,19 @@ const surgicalData = {
 };
 
 
+  const ImageSpaceContentData = {
+      image:"raising.png",
+      title:"Signs and symptoms of abdominal trauma",
+      list:[
+        "Abdominal pain is present",
+        "Pain is mild often obscured by accompanying painful injuries",
+        "Pain from splenic injury radiates to the left shoulder",
+        "Pain from small intestine perforation steadily increases over a few hours",
+        "Patients with renal injury may notice hematuria"
+      ]
+    }
+
+
 export default function page() {
 
      const [mobile,setMobile] = useState(false);
@@ -132,8 +146,8 @@ export default function page() {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Take the Next Step <br className='desktop_break'/><span>in Your Medical Career</span></h1>
-                <p className='white_text'>Ready to deepen your expertise? Explore Rela Hospital’s fellowship programmes and find the eligibility requirements that match your qualifications and clinical interests.</p>
+                <h1 className='white_text common_heading'>Ready To Take The Next Step In Your <br className='desktop_break'/><span>Medical Career?</span></h1>
+                <p className='white_text'>Discover fellowship opportunities across various specialities, with structured training to help you develop your clinical knowledge and skills. </p>
             </div>
         </div>
     </section>
@@ -145,8 +159,8 @@ export default function page() {
         <div className={`container section_container column ${style.container}`}>
               <div className={`top_heading split ${style.top_heading}`} >
                 <div className={`top_heading ${style.top_heading}`} data-aos="fade-right">
-<h2 className="common_heading">Find the Fellowship That Fits Your Qualifications</h2>
-<p>Explore medical and surgical fellowships across a range of specialities. Review the qualifications and training duration for each programme to understand where your next step could take you.</p>
+<h2 className="common_heading">Explore Fellowship Programmes Across Specialities</h2>
+<p>Discover specialised fellowship programmes at Rela Hospital designed to strengthen clinical knowledge and practical expertise. Gain focused experience through structured learning and guidance from experienced medical professionals.</p>
 </div>
 
 <Button link="/" classname="orange_btn" text="Enquire About Admissions" data-aos="fade-left"/>
@@ -223,13 +237,14 @@ export default function page() {
                 <p className='orange_text'><strong>Send your application and updated CV to the Academic Director</strong></p>
                 <a href='mailto:academics@relainstitute.com' target='_blank' className={style.mail}>academics@relainstitute.com</a>
                 </div>
-                <ul className='common_list'>
-                    <li><strong>Two admission sessions each year</strong><p>Fellowship sessions begin on 1 January and 1 July.</p></li>
-                    <li><strong>Admission and registration deadlines</strong><p>For the January session, admission is permitted until 31 January, with registration closing on 28 February. For the July session, admission is permitted until 31 July, with registration closing on 31 August.</p></li>
-                    <li><strong>Up to eight candidates per programme annually</strong><p>Places may be allocated across the January and July sessions, including an intake of four candidates per session, within the annual limit.</p></li>
-                    <li><strong>Maximum trainee-to-trainer ratio of 2:1</strong><p>At all times, each trainer may supervise no more than two trainees.</p></li>
-                    <li><strong>Apply ahead of your preferred session</strong><p>Applications open three months before the session begins and close one month before the fellowship start date. Submit an up-to-date CV with your application.</p></li>
-                </ul>
+               <ul className='common_list'>
+    <li><strong>Two admission sessions each year</strong><p>Fellowship sessions begin on 1 January and 1 July.</p></li>
+    <li><strong>Admission and registration deadlines</strong><p>For the January session, candidates admitted by 31 January must complete registration by 28 February. For the July session, candidates admitted by 31 July must complete registration by 31 August.</p></li>
+    <li><strong>Up to eight candidates per programme annually</strong><p>Each fellowship programme can admit up to eight candidates per year, with a maximum of four candidates per session.</p></li>
+    <li><strong>Maximum trainee-to-trainer ratio of 2:1</strong><p>The trainee-to-trainer ratio must not exceed 2:1.</p></li>
+    <li><strong>Application period</strong><p>Applications open three months before each session, in March for the July session and October for the January session.</p></li>
+    <li><strong>Application deadline</strong><p>Applications must be submitted at least one month before the fellowship start date.</p></li>
+</ul>
 <Button classname="orange_btn" link={`#`} text={`Enquire Now`}/>
 
 
@@ -244,6 +259,41 @@ export default function page() {
     </div>
 
 </section>
+
+ <section className={`common_section  ${style.programm_section}`}>
+        <div className={`container section_container ${style.container}`}>
+            <div className={style.image} data-aos={"fade-right"}>
+                <Image src={`/assets/images/${ImageSpaceContentData.image}`} width={750} height={574} alt=''/>
+            </div>
+            <div className={`${style.content} ${style.right}`} data-aos="fade-left">
+                <div className='top_heading left'>
+                <h2 className="common_heading">Who Can Apply for the Fellowship Programme?</h2>
+
+                <div className={style.text}>
+                <p><b>Indian Medical Graduates</b></p>
+
+               <ul className='common_list'>
+    <li>Candidates with recognised postgraduate medical qualifications in the relevant speciality.</li>
+    <li>Eligible degrees include MD, MS, DM, MCh and DNB.</li>
+</ul>
+</div>
+
+<div className={style.text}>
+    <p><b>International Medical Graduates</b></p>
+    <ul className='common_list'>
+        <li>Candidates with recognised postgraduate medical qualifications or equivalent speciality degrees in their country.</li>
+        <li>Eligible qualifications include clinical diplomas, FRCS, MRCP, MRCS, FRACS, AB and other equivalent degrees.</li>
+    </ul>
+</div>
+
+               
+            
+                <Button classname={`orange_btn`} text={"Enquire Now"} link="/"/>
+                
+                </div>
+            </div>
+        </div>
+    </section>
   
   </>
   )

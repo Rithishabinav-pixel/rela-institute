@@ -18,29 +18,48 @@ import "swiper/css/pagination";
 import SecondOpinionForm from '../components/SecondOpinionForm/SecondOpinionForm'
 
 
-
 const whyChooseData = [
     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Uncertain Diagnosis",
+        content:"When you have questions or concerns about your diagnosis."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Complex Conditions",
+        content:"When you're dealing with a rare or complicated medical condition."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Major Treatments",
+        content:"Before undergoing major surgery or a significant treatment."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Multiple Treatment Options",
+        content:"When you want to understand the different treatment choices available."
     },
     {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"No Improvement",
+        content:"When your condition isn't improving with the current treatment."
+    },
+    {
+        title:"New Symptoms",
+        content:"When new symptoms appear or your condition changes."
+    },
+    {
+        title:"Feeling Unheard",
+        content:"When you feel your concerns haven't been adequately addressed."
+    },
+    {
+        title:"Experimental Treatments",
+        content:"When you're considering a new or experimental treatment approach."
+    },
+    {
+        title:"Insurance Requirements",
+        content:"When your health insurance provider requires another medical opinion."
+    },
+    {
+        title:"Peace of Mind",
+        content:"When you want further reassurance about your diagnosis or treatment plan."
     }
-]
+];
 
 const decisionsData = [
     {
@@ -61,32 +80,28 @@ const decisionsData = [
     {
         icon:"/assets/images/emp.svg",
         title:"Employers",
-        text:"Employers may request a second opinion to verify medical certificates, recommended treatments or surgeries, and work-related injuries. "
-    },
-]
+        text:"Employers may request a second opinion to verify medical certificates, recommended treatments or surgeries, and work-related injuries."
+    }
+];
 
 const faq = [
     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does a Rela doctor examine me?",
+        content:"The second-opinion process involves a consultation with a specialist who reviews your medical information and discusses your condition and treatment options."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Who chooses the doctor who will provide my second opinion?",
+        content:"Our team reviews your request and helps schedule a consultation with an appropriate specialist based on your medical condition and healthcare needs. The team contacts the patient to schedule a specialist consultation."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Do I need my current doctor's approval to request a second opinion?",
+        content:"No. Patients can request a second opinion independently, with or without their current doctor's approval. A guardian or authorised representative can also make the request on their behalf."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
-    },
-    {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"What information do I need to provide when requesting a second opinion?",
+        content:"You will need to share your contact details and medical history through the online form. You can also provide relevant medical reports to help the specialist understand your condition."
     }
-]
+];
 
 
 export default function page() {
@@ -256,8 +271,8 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
 <section className={`common_section gray_bg ${style.decision_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
-            <h2 className='common_heading'>Advanced Diagnostics Behind Every Clinical Decision</h2>
-            <p>Rela Hospital's laboratory services combine automated diagnostic technologies with specialised testing capabilities to support timely and detailed clinical evaluation.</p>
+            <h2 className='common_heading'>Who Can Request a Second Opinion at Rela?</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {decisionsData.map((item,index)=>(
@@ -278,15 +293,15 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
     <div className={`container section_container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className='top_heading left'>
-            <h2 className='common_heading'>When Should You Get A Second Opinion?</h2>
-           <p>There are several situations in which another medical perspective may help you better understand your condition and treatment choices:</p>
-            <ul className='common_list'>
-                <li><b>Specialist Expertise:</b> Gain another medical perspective from Rela's specialists.</li>
-                <li><b>Collaborative Approach:</b> Benefit from specialists working closely to explore treatment options.</li>
-                <li><b>Advanced Medical Tools:</b> Access the advanced tools used by the medical team.</li>
-                <li><b>Informed Decisions:</b> Better understand your healthcare options before deciding on your next steps.</li>
-            </ul>
-            <Button classname="orange_btn" link={`#`} text={`Get a Second Opinion`}/>
+            <h2 className='common_heading'>When Should You Seek A Second Opinion?</h2>
+           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+           <ul className='common_list'>
+    <li><b>Specialist Expertise:</b> Gain another medical perspective from Rela's specialists.</li>
+    <li><b>Collaborative Approach:</b> Benefit from specialists working closely to explore treatment options.</li>
+    <li><b>Advanced Medical Tools:</b> Access the advanced tools used by the medical team.</li>
+    <li><b>Informed Decisions:</b> Better understand your healthcare options before deciding on your next steps.</li>
+</ul>
+            <Button classname="orange_btn" link={`#`} text={`Request a Second Opinion`}/>
 
             </div>
         </div>

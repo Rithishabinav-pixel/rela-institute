@@ -1,10 +1,14 @@
+'use client'
+
 import React from 'react'
 import style from '../detail.module.css'
 import Image from 'next/image'
 import Button from '@/app/components/UI/Button'
 import Link from 'next/link'
 import TestimonialSection from '@/app/components/TestimonialSection/TestimonialSection'
-import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
+import AllLocationsSlider from '@/app/components/AllLocationsSlider/AllLocationsSlider'
+
+
 
 
 const stats = [
@@ -25,148 +29,93 @@ const stats = [
 
 
 const coeData = [
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Liver Transplantation & Gastro care Services"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Emergency and Trauma"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Orthopaedics & Spine Surgery"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "ENT"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "General Surgery & Minimal Access Surgery"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "General Medicine & Internal Medicine"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Plastic Surgery"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Nephrology and Urology"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Dermatology"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Vascular Surgery"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "ICU and Critical Care Services"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Obstetrics & Gynaecology"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Psychiatry"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Neurology & Neurosurgery"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Cardiology"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Diabetology"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Oncology"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Pediatrics"
-  },
-  {
-    icon: "/assets/images/sample-l.svg",
-    title: "Pulmonology"
-  }
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"General Medicine"
+    },
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"Neuro Care"
+    },
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"Lung Care"
+    },
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"Orthopaedic Care"
+    },
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"Gastro Care"
+    },
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"Cancer Care"
+    },
+    {
+        icon:"/assets/images/sample-l.svg",
+        title:"Vascular Care"
+    }
 ];
 
 const whyChooseData = [
     {
         icon:"/assets/images/pharma.svg",
         title:"Pharmacy",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        text:"Access prescribed medicines conveniently within the hospital."
     },
     {
         icon:"/assets/images/ct.svg",
-        title:"CT Scan",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Radiology",
+        text:"Essential imaging services to support diagnosis and treatment."
     },
     {
         icon:"/assets/images/xray.svg",
-        title:"X-Ray",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Pathology",
+        text:"Laboratory investigations to support clinical evaluation."
     },
     {
         icon:"/assets/images/echo.svg",
-        title:"ECHO",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Endoscopy",
+        text:"Diagnostic procedures to help doctors assess digestive health."
     },
     {
         icon:"/assets/images/tmt.svg",
-        title:"TMT",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Hepatology",
+        text:"Specialised medical expertise in liver-related conditions."
     },
     {
         icon:"/assets/images/ecg.svg",
-        title:"ECG",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Rehabilitation",
+        text:"Support to help patients through their recovery journey."
     },
     {
         icon:"/assets/images/cathlab.svg",
-        title:"Cath Lab",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Counselling",
+        text:"Guidance to help patients and families understand treatment."
     },
     {
         icon:"/assets/images/uss.svg",
-        title:"Ultrasound Scan",
-        text:'Lorem ipsum dolor sit amet consectetur.'
+        title:"Monitoring",
+        text:"Close observation to support patients throughout treatment."
     },
-]
+];
 
-const locationData={
-    address:`4/833, GNT Road,<br>Padiyanallur, Redhills,<br>Chennai 600052`,
-    contact:["044-7111 1111"],
-    mail:["info@rimshospitals.com"]
+const locationData = {
+    address:`144, 6th St, Kamakoti Nagar,<br>Pallikaranai,<br>Chennai-600100`,
+    contact:["+91 93846 02718"],
 }
 
-export default async function page() {
-  const [allTestimonialsResult, featuredTestimonialsResult] = await Promise.all([
-    listAllTestimonialsPublic({ cursor: 0, limit: 20 }).catch(() => ({ items: [] })),
-    listFeaturedTestimonialsPublic({ cursor: 0, limit: 5 }).catch(() => ({ items: [] })),
-  ])
-  const allTestimonials = allTestimonialsResult.items
-  const featuredTestimonials = featuredTestimonialsResult.items
+export default function Client({ allTestimonials, featuredTestimonials }) {
   return (
   <>
    {/* hero section  */}
          <section className={`${style.bannerSection}`} style={{backgroundImage:`url(/assets/images/adyar-bg.png)`}}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <p className={`${style.locationName} white_text`}>Rela MS Hospital, Red Hills</p>
-                <h1 className='white_text common_heading'>One Stop Destination for <br className='desktop_break'/><span>Complete Health Care</span></h1>
+                <p className={`${style.locationName} white_text`}>Rela Clinic, Pallikaranai</p>
+                <h1 className='white_text common_heading'>Advanced Treartment, Right Around The<br className='desktop_break'/><span>  Corner</span></h1>
                 <Image className={style.ratingImg} src="/assets/images/rating-img-adyar.svg" width={231} height={76} alt=''/>
             </div>
         </div>
@@ -177,10 +126,10 @@ export default async function page() {
     <div className={`container section_container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className='top_heading left'>
-            <h2 className='common_heading'>Comprehensive Care, Closer to You</h2>
+            <h2 className='common_heading'>Bringing Trusted Healthcare Closer to You</h2>
             <div className={style.text}>
-                <p>Rela MS Hospital, Red Hills was established to extend advanced healthcare services to North Chennai and neighbouring communities. By bringing together Rela's clinical expertise with the established infrastructure of MS Hospital, the centre offers coordinated care across medical, surgical, critical care and emergency services.</p>
-                <p>With specialists across multiple disciplines and facilities equipped to manage both routine and complex conditions, the hospital is focused on delivering timely, accessible and high-quality care for every patient.</p>
+                <p>Bringing essential healthcare services closer to your neighbourhood. Located in Pallikaranai, Rela Clinic offers consultations across multiple specialities, essential diagnostic services and access to experienced doctors, making healthcare more convenient for you and your family.</p>
+                <p>We focus on understanding your health needs, offering clear medical guidance and helping you make informed decisions. From routine consultations to specialist advice, we're here to support your health.</p>
             </div>
             <div className={style.stats}>
 {stats.map((item,i)=>(
@@ -201,15 +150,15 @@ export default async function page() {
   </section>
 
 
-  
+
 <section className={`common_section gray_bg ${style.excellenceSection}`}>
   <div className={`container ${style.container}`}>
 
 <div className={`section_container ${style.section_container}`}>
     <div className={style.left} data-aos="fade-right">
       <div className={`top_heading ${style.top_heading}`}>
-<h2 className="common_heading">Services & Facilities Designed Around Your Care</h2>
-<p>Our specialists collaborate across departments to provide coordinated care for both everyday and complex health conditions.</p>
+<h2 className="common_heading">The Right Care for Every Health Concern</h2>
+<p>Rela Clinic – Pallikaranai offers consultations across key medical specialities, along with diagnostic services and expert guidance to help you get the right care at every step.</p>
 <Button link="https://appointments.relainstitute.com:8080/" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>
@@ -234,7 +183,7 @@ export default async function page() {
 <section className={`common_section ${style.why_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center`} data-aos="fade-up">
-            <h2 className='common_heading'>Why Choose Rela for Liver Transplant Care?</h2>
+            <h2 className='common_heading'>Why Choose Rela Clinic, Pallikaranai for Your Healthcare Needs?</h2>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {whyChooseData.map((item,i)=>(
@@ -256,8 +205,8 @@ export default async function page() {
 <div className={`container ${style.container}`} data-aos="fade-up">
         <div className={style.content} >
             <div className="top_heading left">
-                <h2 className='common_heading'>Your Route to Rela MS Hospital, Red Hills</h2>
-                <p>Conveniently located on GNT Road, Rela MS Hospital, Red Hills provides multispeciality and emergency healthcare services for patients across North Chennai and surrounding areas.</p>
+                <h2 className='common_heading'>Your Neighbourhood Clinic For Quality Treatment.</h2>
+                <p>Located in Kamakoti Nagar, Rela Clinic, Pallikaranai, brings medical services closer to residents in and around the neighbourhood. Its convenient location makes visiting for consultations easier and more accessible.</p>
                 <strong>Dr. Rela Institute & MS Hospital</strong>
                 <ul>
                     <li>
@@ -266,6 +215,7 @@ export default async function page() {
                    <p dangerouslySetInnerHTML={{ __html: locationData.address }} />
                     </div>
                     </li>
+                    {locationData.contact &&
                  <li>
                     <div className={style.icon}> <Image src="/assets/images/call.svg" width={32} height={32} alt=''/> </div>
                      <div className={style.detail}>
@@ -274,15 +224,18 @@ export default async function page() {
                         ))}
                     </div>
                     </li>
+                    }
+                    {locationData.mail &&
                     <li>
-                    <div className={style.icon}> <Image src="/assets/images/location.svg" width={32} height={32} alt=''/> </div>
+                    <div className={style.icon}> <Image src="/assets/images/mail-pin.svg" width={32} height={32} alt=''/> </div>
                      <div className={style.detail}>
                         {locationData.mail.map((mail,i)=>(
                             <a key={i} href={`mailto:${mail}`}>{mail}</a>
                         ))}
                     </div>
                     </li>
-                   
+                    }
+
                 </ul>
             </div>
         </div>
@@ -290,8 +243,14 @@ export default async function page() {
 
     <iframe className={style.mapFrame} src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.468916575973!2d80.24594998417403!3d13.00578368143212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526783c8fb58db%3A0x257cc233d5c0dee0!2sRela%20Clinic!5e0!3m2!1sen!2sin!4v1793792751511!5m2!1sen!2sin" allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
 
-    
+
 </section>
+
+
+
+{/* all locations  */}
+
+<AllLocationsSlider title="Find a Rela Clinic Near You" />
 
   </>
 

@@ -1,11 +1,11 @@
-.diagnosis_section .container .content div,
+.text,
 .tableContainer,
 .tableContainer .table,
 .tableContainer .table .row{
     display: flex;
 }
 
-.diagnosis_section .container .content div,
+.text,
 .tableContainer .table ,
 .tableContainer{
     flex-direction: column;
@@ -125,21 +125,31 @@ color: var(--orange);
 
 
 .diagnosis_section{
+    position: relative;
+}
+
+.diagnosis_section::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    top: 0;
+    right: 0;
     background-image: url(/assets/images/f-apply-bg.png);
-    background-size: auto 100%;
-    background-position: top right;
-    background-repeat: no-repeat;
+background-size: cover;
+background-position: center right;
+border-radius: 80px 0 0 80px;
 }
 
 .diagnosis_section .container .content{
     width: 45%;
 }
 
-.diagnosis_section .container .content .text{
+ .text{
     gap: 8px;
 }
 
-.diagnosis_section .container .content .text,
+.text,
 .diagnosis_section .container .content ul li strong{
     font-size: 18px;
     line-height: 26px;
@@ -173,6 +183,30 @@ color: var(--orange);
     color: var(--orange)
 }
 
+.programm_section .container{
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.programm_section .container.reverse{
+    flex-direction: row-reverse;
+}
+
+.programm_section .container .image,
+.programm_section .container .content{
+    width: 50%;
+}
+
+.programm_section .container .content.right{
+    width: 43%;
+}
+
+.programm_section .container .image img{
+    width: 100%;
+    border-radius: 24px;
+}
+
 
 
 /* responsive  */
@@ -201,6 +235,20 @@ color: var(--orange);
 /* tablet  */
 
 @media screen and (max-width:1200px) {
+
+        .programm_section .container.reverse,
+.programm_section .container{
+flex-direction: column-reverse;
+}    
+.programm_section .container .image,
+.programm_section .container .content,
+.programm_section .container .content.right{
+    width: 100%;
+}
+
+    .diagnosis_section::before{
+        content: unset;
+    }
 
       .bannerSection{
     min-height: 400px;
@@ -270,6 +318,10 @@ color: var(--orange);
 }
 
 @media screen and (max-width:767px) {
+
+    .programm_section .container .image img{
+    border-radius: 16px;
+}
 
         .diagnosis_section .container .image img{
     border-radius: 16px;

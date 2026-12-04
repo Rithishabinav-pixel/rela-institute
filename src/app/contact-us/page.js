@@ -7,70 +7,65 @@ import ContactForm from '../components/ContactForm/ContactForm';
 
 const locationData = [
   {
-    name: "Dr. Rela Institute & Medical Center",
-    unit: "A Unit of Jr Super Speciality Ltd.",
+    name: "Dr. Rela Institute & Medical Centre",
+    unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-institute-medical-center.png",
     location: "#7, CLC Works Road, Chromepet, Chennai 600044.",
-    locationLink: "https://maps.app.goo.gl/vc9dp3FrmSMmMy7g6",
+    locationLink: "https://www.google.com/maps/search/?api=1&query=Dr+Rela+Institute+Chromepet+Chennai&utm_source=chatgpt.com",
     contact: ["044 66667777", "044 71111117"],
     mail: "info@relainstitute.com",
-    link:"/"
+    link: "/"
   },
   {
     name: "Kumaran Hospitals & Rela Institute",
-    unit: "A unit of Kumaran Hospital Pvt Ltd.",
+    unit: "A Unit of Kumaran Hospital Pvt Ltd.",
     image: "/assets/images/kumaran-hospital.png",
-    location:
-      "214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai - 600 010.",
-    locationLink: "",
+    location: "#214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai 600 010.",
+    locationLink: "https://www.google.com/maps/place/Kumaran+Hospitals/@13.0779486,80.2434399,18z/data=!4m5!3m4!1s0x3a52667774826f89:0x817da7e6bfe04b9e!8m2!3d13.0779486!4d80.2445341?hl=en-US&utm_source=chatgpt.com",
     contact: ["+91 98410 04625"],
     mail: "kumaranhospitals@hotmail.com",
-    link:"/locations/kumaran"
+    link: "/locations/kumaran-hospitals-rela-institute/"
   },
   {
-    name: "Rela MS Hospital - Red Hills",
-    unit: "A unit of Harsha Management",
+    name: "Rela MS Hospital – Red Hills",
+    unit: "A Unit of Harsha Management",
     image: "/assets/images/rims-hospital.png",
-    location:
-      "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052",
-    locationLink: "",
+    location: "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052.",
+    locationLink: "https://www.google.com/maps?ll=13.201895,80.176599&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=12196324294935677170&utm_source=chatgpt.com",
     contact: ["044-7111 1111"],
     mail: "info@rimshospitals.com",
-    link:"/locations/red-hills"
+    link: "/locations/rela-ms-hospital-red-hills/"
   },
   {
-    name: "Rela Clinics, Nanganallur",
-    unit: "A unit of JR Super Speciality Ltd.",
+    name: "Rela Clinics – Nanganallur",
+    unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-nanganallur.png",
-    location:
-      "No 35, 1st Main Rd, Opp. to Bata Showroom, Nanganallur, Chennai-600 061.",
-    locationLink: "",
-    contact: ["044 66667777", "044 71111117"],
+    location: "Sri Vari Illam, No. 35, 1st Main Road, opposite Bata Showroom, Nanganallur, Chennai, Tamil Nadu 600 061.",
+    locationLink: "https://www.google.com/maps/place/Rela+Clinics/@12.9829285,80.1922545,920m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a525d00423c7577:0x494bb43e123915e3!8m2!3d12.9829285!4d80.1922545!16s%2Fg%2F11mkymqbvf?entry=ttu&utm_source=chatgpt.com",
+    contact: ["93846 02207"],
     mail: "nanganallur@relainstitute.com",
-    link:"/locations/nanganallur"
+    link: "/locations/rela-clinic-nanganallur/"
   },
-    {
-    name: "Rela Clinic, Adyar",
-    unit: "A unit of JR Super Speciality Ltd.",
+  {
+    name: "Rela Clinic – Adyar",
+    unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-adyar.png",
-    location:
-      "34, 29, Second Main Rd, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
-    locationLink: "",
+    location: "34, 29, Second Main Road, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
+    locationLink: "/locations/google.com/maps/place/Rela+Clinic/data=!4m2!3m1!1s0x0:0x257cc233d5c0dee0?sa=X&ved=1t:2428&ictx=111&utm_source=chatgpt.com",
     contact: ["93846 02201"],
     mail: "adyar@relainstitute.com",
-    link:"/locations/adyar"
+    link: "/locations/rela-clinic-adyar/"
   },
   {
-    name: "Rela Clinic, Pallikaranai",
-    unit: "A unit of JR Super Speciality Ltd.",
+    name: "Rela Clinic – Pallikaranai",
+    unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-pallikaranai.png",
-    location:
-      "144, 6th St, Kamakoti Nagar, Pallikaranai, Chennai, Tamil Nadu 600100",
-    locationLink: "",
+    location: "144, 6th Street, Kamakoti Nagar, Pallikaranai, Chennai, Tamil Nadu 600100.",
+    locationLink: "https://maps.app.goo.gl/ucFWFd81RvVbJwUk7",
     contact: ["93846 02718"],
-    mail: "pallikaranai@relainstitute.com",
-    link:"/locations/pallikaranai"
-  },
+    mail: "",
+    link: "/locations/pallikaranai/"
+  }
 ];
 
 
@@ -79,12 +74,12 @@ const stats = [
   {
     icon:"/assets/images/doctor.svg",
     title:"Find a Doctor",
-    link:"/"
+    link:"/doctors"
   },
     {
     icon:"/assets/images/b_app.svg",
     title:"Book an Appointment",
-    link:"/"
+    link:"https://appointments.relainstitute.com:8080/"
   },
     {
     icon:"/assets/images/emer_core.svg",
@@ -94,17 +89,17 @@ const stats = [
     {
     icon:"/assets/images/health_pack.svg",
     title:"Health Packages",
-    link:"/"
+    link:"/health-packages"
   },
     {
     icon:"/assets/images/inter_patients.svg",
     title:"International Patients",
-    link:"/"
+    link:"/international-patients"
   },
     {
     icon:"/assets/images/locat.svg",
     title:"Find a Location",
-    link:"/"
+    link:"/locations"
   },
 
 ]
@@ -112,26 +107,26 @@ const stats = [
 
 const faq = [
     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"What documents should I bring for my hospital appointment?",
+        content:"Please bring any previous medical reports, prescriptions, scan results and relevant health records, along with a valid ID."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital provide follow-up consultations after treatment?",
+        content:"Yes, follow-up consultations help doctors monitor recovery, review treatment progress and guide patients on further care."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Are international patients assisted with travel and treatment arrangements?",
+        content:"Yes, the hospital's international patient services team can assist with treatment coordination and relevant arrangements for patients travelling from abroad."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"What medical specialities are available at Rela Hospital?",
+        content:"Rela Hospital offers care across multiple medical specialities, including gastroenterology, neurology, oncology, orthopaedics and more."
     },
     {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital offer treatment for children?",
+        content:"Yes, the hospital provides specialised paediatric services, including consultations and treatment for various conditions."
     }
-]
+];
 
 
 export default function page() {
@@ -164,12 +159,12 @@ export default function page() {
     <div className={style.contentArea}>
 
         <div className={style.topSection} data-aos="fade-right">
-        <h1 className='common_heading'>We’re Here to Help You Find the <span>Right Care</span></h1>
-        <p>Whether you need help with an appointment, medical enquiry, location, or patient support, our team is here to assist you.</p>
+        <h1 className='common_heading'>Connect With Us For The  <span>Right Guidance</span></h1>
+        <p>Have questions or need assistance? Reach out to our team for appointments, enquiries and guidance. We're here to make things easier!</p>
 
         <div className={`${style.emergency} top_heading`}>
-            <h2>For Medical Emergencies, <br className='desktop_break'/>Help Is Just a Call Away</h2>
-            <p>If you require urgent medical attention, contact Rela's emergency services directly.</p>
+            <h2>Access Emergency Medical Support 24/7</h2>
+            <p>Need immediate medical assistance? Contact our emergency number urgently.</p>
         </div>
         </div>
 
@@ -178,7 +173,6 @@ export default function page() {
                     <li data-aos="fade-up" data-aos-delay="100"> 
                         <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/ambulance.svg" width={40} height={40} alt=''/></div>
-
                             <div className={style.content}>
                                 <p className={style.label}>Ambulance:</p>
                                 <p className={style.text}>+91 44 66667788</p>
@@ -186,13 +180,12 @@ export default function page() {
                         </a>
                          </li>
                          <li data-aos="fade-up" data-aos-delay="200"> 
-                        <a href='tel:+914466667777'>
+                        <a href='tel:+914471111117'>
                             <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Emergency:</p>
-                                <p className={style.text}>+91 44 66667777</p>
-                                </div>
-                             
+                                <p className={style.text}>+91 44 7111 1117</p>
+                                </div>            
                         </a>
                          </li>
                          <li data-aos="fade-up" data-aos-delay="300"> 
@@ -202,15 +195,14 @@ export default function page() {
                                 <p className={style.label}>Appointment:</p>
                                 <p className={style.text}>+91 9384681770</p>
                                 </div>
-                             
                         </a>
                          </li>
                 </ul>
             </div>
 
             <div className={`${style.locationContainer} top_heading`} data-aos="fade-right">
-<h2>Find a Rela Location Near You</h2>
-<p>Access Rela's hospitals and clinics across Chennai. Choose a location to view its services, contact details and directions.</p>
+<h2>Locate A Rela Centre Near You</h2>
+<p>With multiple locations to serve you, we make accessing consultations and medical services more convenient.</p>
 
 <div className={style.locationCards} data-aos="fade-up">
 
@@ -245,11 +237,13 @@ export default function page() {
 
             </div>
           </li>
+          {item.mail && 
            <li>
            <div className={style.icon}> <Image src="/assets/images/mail-pin.svg" width={32} height={32} alt=""/></div>
           <div className={style.link}><a href={`mailto:${item.mail}`}>{item.mail}</a></div>
 
           </li>
+          }
       </ul>
     </div>
 
@@ -290,7 +284,7 @@ export default function page() {
     </div>
     <div className={style.stats} data-aos="fade-left">
       {stats.map((item,index)=>(
-        <Link key={index} href={item.link} className={style.card} >
+        <Link key={index} href={item.link} target={item.link.includes("https")?"_blank":""} className={style.card} >
           <Image src={item.icon} width={40} height={40} alt={item.title}/>
           <p className="white_text">{item.title}</p>
         </Link>

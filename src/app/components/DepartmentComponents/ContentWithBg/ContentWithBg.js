@@ -41,9 +41,19 @@ const [mobile,setMobile] = useState(false);
         {ContentWithBgData.text && 
         <p dangerouslySetInnerHTML={{__html:ContentWithBgData.text}}/>
         }
+        {ContentWithBgData.list1Title && <p><b>{ContentWithBgData.list1Title}</b></p>}
         {ContentWithBgData.list && 
         <ul className={`common_list`}>
             {ContentWithBgData.list.map((item,i)=>(
+                <li key={i}>{item}</li>
+            ))}
+        </ul>
+        }
+
+        {ContentWithBgData.list2Title && <p><b>{ContentWithBgData.list2Title}</b></p>}
+        {ContentWithBgData.list2 && 
+        <ul className={`common_list`}>
+            {ContentWithBgData.list2.map((item,i)=>(
                 <li key={i}>{item}</li>
             ))}
         </ul>

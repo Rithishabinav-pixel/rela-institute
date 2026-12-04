@@ -35,6 +35,7 @@
         flex-wrap: wrap;
       }
 
+
 .vision_section .container .image img,
 .about_section .container .image img{
     width: 100%;
@@ -105,9 +106,7 @@
        }
 
 
-  .philosopy_section .container .top_heading{
-    max-width: 900px;
-  }
+
 
     .philosopy_section .container .top_heading p{
         max-width: 500px;

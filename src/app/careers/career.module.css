@@ -78,9 +78,12 @@ background: rgba(0, 0, 0, 0.3);
 
 .careerTable th,
 .careerTable td{
-    width: 100%;
-    min-width: fit-content;
+    width: calc(25% - 6.4px);
     padding: 16px;
+}
+
+.careerTable td a{
+    white-space: nowrap;
 }
 
 .careerTable tr{

@@ -490,6 +490,10 @@ align-items: flex-start;
 /* mobile  */
 @media screen and (max-width:767px) {
 
+  body{
+    padding-bottom: 74px;
+  }
+
   .common_list li::before{
   width: 18px;
   top: 4px;

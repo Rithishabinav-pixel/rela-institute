@@ -71,20 +71,20 @@ const partnerData = [
 const awardData = [
     {
         title:"Lifetime Achievement Award to Prof. Mohamed Rela",
-        year:"2025"
+        year:"2020"
     },
-     {
+    {
         title:"Best Emerging Hospitals Award",
-        year:"2025"
+        year:"2020"
     },
-     {
+    {
         title:"Best Liver Transplant Unit",
-        year:"2025"
+        year:"2019"
     },
-     {
+    {
         title:"Best Performing Live Liver Transplant Team",
-        year:"2019-2020"
-    },
+        year:"2020"
+    }
 ]
 
 
@@ -122,8 +122,8 @@ export default function page() {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>About <br className='desktop_break'/><span>Rela Hospital</span></h1>
-                <p className='white_text'>Rela Hospital brings together clinical expertise, advanced technology and compassionate care to deliver comprehensive healthcare for patients from India and around the world.</p>
+                <h1 className='white_text common_heading'>The People, The Purpose & The<br className='desktop_break'/><span> Promise of Rela. </span></h1>
+                <p className='white_text'>Discover the journey behind Rela Hospital, established to bring together medical expertise, advanced infrastructure and compassionate care.</p>
 
             </div>
         </div>
@@ -137,8 +137,8 @@ export default function page() {
             <Image src="/assets/images/advance-healthcare.png" width={827} height={714} alt=''/>
         </div>
         <div className={style.content} data-aos="fade-left">
-            <h2 className="common_heading">Advancing Healthcare.<br/><span>Transforming Lives.</span></h2>
-            <p>Rela Hospital is a quaternary care multispeciality hospital committed to delivering advanced, patient-focused healthcare across a wide range of medical specialities. Established with a strong focus on clinical excellence, the hospital brings together experienced medical professionals, advanced technology and modern infrastructure to manage both routine and highly complex healthcare needs. With expertise spanning critical care, organ transplantation, surgery, diagnostics and comprehensive medical services, Rela Hospital is designed to provide coordinated care under one roof. Guided by a commitment to compassion, innovation, ethics and continuous learning, the hospital continues to serve patients from India and across the world with a focus on better outcomes, greater accessibility and a more reassuring healthcare experience.</p>
+            <h2 className="common_heading">A Stronger Foundation for  Better  <br className='desktop_break'/><span>Patient Care.</span></h2>
+            <p>At Rela Hospital, your health is at the centre of everything we do. Established under the leadership of Prof. Mohamed Rela, our quaternary-care multispeciality hospital in Chromepet, Chennai, brings together experienced medical professionals, advanced infrastructure and specialised expertise across disciplines. From primary and secondary care to complex treatments and multi-organ transplantation, our teams work collaboratively to understand individual needs and guide patients through every stage of care. We combine clinical knowledge, modern technology and coordinated medical services to support diagnosis and treatment. Alongside patient care, we value education, research and progress in medicine. Guided by compassion and a commitment to clinical excellence, we strive to make comprehensive healthcare more accessible while treating every patient with attention, dignity and respect.</p>
         </div>
     </div>
 </section>
@@ -154,41 +154,43 @@ export default function page() {
 
   <div className={style.left} data-aos="fade-right">
       <div className={`top_heading column ${style.top_heading}`}>
-<h2 className="common_heading">At the Heart of Everything We Do</h2>
+<h2 className="common_heading">The Scale, Strength and Reach of Rela Hospital</h2>
 <Button link="/" classname="orange_btn" text="Discover Rela Hospital"/>
       </div>
       {!mobile &&
-      <p>Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. Our focus is on clinical excellence, innovation and compassionate care.</p>
+      <p>Rela Hospital brings together dedicated facilities to support patients through diagnosis, treatment and follow-up care. Its outpatient infrastructure includes 72 dedicated consultation suites, a preventive health check lounge and integrated services such as laboratory investigations, radiology and specialist consultations, helping patients access essential healthcare services in one place.
+</p>
    }
       </div>
 
 <div className={style.center} data-aos="zoom-in" data-aos-delay="500">
 <div className="" data-aos="zoom-in" data-aos-delay="500">
-<h3 className="white_text"><AnimatedCounter target={32} start={countersInView} /><span>+</span></h3>
-<p className="white_text">Years of Clinical Expertise</p>
+<h3 className="white_text"><AnimatedCounter target={200} start={countersInView} /><span>+</span></h3>
+<p className="white_text">Doctors</p>
 </div>
 </div>
 
 <div className={style.right}>
   <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={500} start={countersInView} /><span>+</span></h3>
-<p className="">Specialist Doctors</p>
+    <h3 className="orange_text"><AnimatedCounter target={14} start={countersInView} /><span>+</span></h3>
+<p className="">Operating Rooms</p>
   </div>
 
    <div className={style.counter} data-aos="zoom-in" >
-    <h3 className="orange_text"><AnimatedCounter target={6000} start={countersInView} /><span>+</span></h3>
-<p className="">Liver Transplants</p>
+    <h3 className="orange_text"><AnimatedCounter target={450} start={countersInView} /><span>+</span></h3>
+<p className="">Hospital Beds</p>
   </div>
 
    <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={98} start={countersInView} /><span>%</span></h3>
-<p className="">Patient Satisfaction</p>
+    <h3 className="orange_text"><AnimatedCounter target={130} start={countersInView} /><span>+</span></h3>
+<p className="">Critical Care Beds</p>
   </div>
 </div>
 
 
   {mobile &&
-      <p data-aos="fade-up">Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. Our focus is on clinical excellence, innovation and compassionate care.</p>
+      <p data-aos="fade-up">Rela Hospital brings together dedicated facilities to support patients through diagnosis, treatment and follow-up care. Its outpatient infrastructure includes 72 dedicated consultation suites, a preventive health check lounge and integrated services such as laboratory investigations, radiology and specialist consultations, helping patients access essential healthcare services in one place.
+</p>
    }
 
     </div>
@@ -203,7 +205,7 @@ export default function page() {
 <section className={`common_section ${style.misvis_section}`}>
     <div className={`container section_container column ${style.container}`}>
 <div className='top_heading' data-aos="fade-up">
-    <h2 className='common_heading'>A shared purpose that shapes how innovate and grow.</h2>
+    <h2 className='common_heading'>A Commitment to Your Health, Every Step of the Way</h2>
 </div>
 
 <div className={style.boxContainer}>
@@ -211,14 +213,14 @@ export default function page() {
     <div className={style.left} data-aos="fade-right">
         <div className={style.motto}>
             <div>
-            <h3 className='common_heading'><span>Motto</span></h3>
-            <p className='white_text'>Transforming Healthcare with Compassion And Innovation</p>
+            <h3 className='common_heading'><span>Our Motto</span></h3>
+            <p className='white_text'>Transforming Healthcare with Compassion and Innovation</p>
             </div>
         </div>
          <div className={style.vision}>
             <div>
-            <h3 className='common_heading'><span className='black_text'>Vision</span></h3>
-            <p className=''>Rela Hospital aims to bring International standards to compassionate healthcare. We envision a patient-centric system dedicated to transforming lives through excellent clinical quality, which is accessible with unmatched physician and employee commitment.</p>
+            <h3 className='common_heading'><span className='black_text'>Our Vision</span></h3>
+            <p className=''>We envision a healthcare environment where clinical excellence and compassionate care go hand in hand. At Rela Hospital, we are committed to making quality healthcare more accessible through international standards of care and the dedication of our doctors and staff, always keeping patients and their well-being at the heart of everything we do.</p>
         </div>
         </div>
     </div>
@@ -226,13 +228,13 @@ export default function page() {
     <div className={style.right} data-aos="fade-left">
         <div>
             <h3 className='common_heading'><span className='black_text'>Mission</span></h3>
-            <ul className='common_list'>
-                <li>To cure disease and preserve health by providing comprehensive, ethical and affordable healthcare, delivered with kindness.</li>
-                <li>To bring to the patient highly qualified medical professionals who are pioneers in their respective fields in our quaternary care institute.</li>
-                <li>To provide primary, secondary & tertiary care to all sections of the society and international patients.</li>
-                <li>To create a supportive team by helping drive innovation and focusing on positive outcomes.</li>
-                <li>To foster growth through academics and research.</li>
-            </ul>
+           <ul className='common_list'>
+    <li><b>Cure and preserve health</b> through comprehensive, ethical and affordable care delivered with kindness.</li>
+    <li><b>Bring expertise closer to patients</b> by bringing together highly qualified medical professionals and pioneers in their fields.</li>
+    <li><b>Make healthcare accessible</b> by providing primary, secondary and tertiary care to all sections of society, including international patients.</li>
+    <li><b>Foster innovation and collaboration</b> through a supportive team focused on positive outcomes.</li>
+    <li><b>Advance knowledge</b> through academics, research and continuous learning.</li>
+</ul>
        </div>
     </div>
 </div>
@@ -246,7 +248,7 @@ export default function page() {
     <div className='section_container column'>
     <div className={`container  ${style.container}`}>
         <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
-            <h2 className='common_heading'>The Values and Beliefs That Define the Spirit of RELA</h2>
+            <h2 className='common_heading'>The Values That Shape Our Approach to Better Healthcare</h2>
         </div>
         </div>
 
@@ -268,11 +270,12 @@ export default function page() {
 <section className={`common_section ${style.better_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
-            <h2 className='common_heading'>A Vision That Started with <span>Better Care</span></h2>
+            <h2 className='common_heading'>Meet the Surgeon Behind a Legacy of Liver<span>  Transplantation
+</span></h2>
             <div className={style.text}>
-                <p>Rela Hospital was established under the able guidance of Prof. Dr. Mohamed Rela, who is a pioneer in liver transplantation with over 28 years of experience. He started the Institute of Liver Disease and Transplantation at Gleneagles Global Health City in 2009. It quickly became the largest liver transplant program in India. Since its inception, the program has performed more than 1500 Liver Transplantation Surgeries. He has moved from Gleneagles Global group of hospitals and started Rela Hospital.</p>
-                <p>Dr. Rela's vision is to address health-care issues of local population with facilities of international standards to provide cost-effective high-end treatments like multi-organ transplantation. He has performed over 4000 liver transplant surgeries. He is one of the most accomplished surgeons in the world in this field with over 400 scientific articles and papers on liver transplantation, complex hepatobiliary pancreatic surgery and more.</p>
-                <p>To elaborate, in December 1997, a team led by him performed a successful liver transplantation on a 5-day-old girl, which registered his name in the Guinness Book of World Records in 2000. The girl is now is leading a bright and enriched 20 years of life studying law. He has pioneered the technique of split liver transplantation where one cadaver liver is split into two and transplanted into two individuals. He is also one of the most innovative paediatric surgeons alive as per an article published by “Top Master’s in Healthcare Administration”.</p>
+                <p>Prof. Mohamed Rela is a pioneering liver transplant surgeon whose work has helped shape the field of liver transplantation. With over 28 years of experience, he has dedicated his career to advancing surgical care for adults and children with complex liver conditions.</p>
+<p>In 1997, a team led by Prof. Rela performed a liver transplant on a five-day-old girl, marking a significant milestone in paediatric liver transplantation. In 2009, he established the Institute of Liver Disease and Transplantation at Gleneagles Global Health City, creating a dedicated centre for specialised liver care.</p>
+<p> His contribution to the field is reflected in the scale of his work, with over 1,500 liver transplants performed by the programme and more than 4,000 transplants performed by Prof. Rela himself. Beyond his surgical achievements, he continues to contribute to the advancement of liver transplantation through clinical expertise, specialised care and a commitment to improving possibilities for patients with complex liver conditions.</p>
             </div>
         </div>
 
@@ -291,7 +294,7 @@ export default function page() {
     <div className={`container section_container column ${style.container}`}>
 <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
     <h2 className='common_heading'>Leadership That Continues to Shape the Future of Rela</h2>
-    <p>Whether you are an experienced healthcare professional or building your career in healthcare, explore opportunities across Rela.</p>
+    <p>Established under the guidance of Prof. Dr. Mohamed Rela, Rela Hospital brings together experienced medical professionals committed to advancing healthcare through clinical expertise, innovation and compassionate care.</p>
 </div>
 
       <div className="sliderContainer" data-aos="fade-up">
@@ -372,11 +375,12 @@ slidesPerView: 2,
     <div className={`container section_container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className='top_heading left'>
-                <h2 className='common_heading'>The Guiding Force Behind Rela</h2>
+                <h2 className='common_heading'>A Legacy of Excellence in Transplant Care</h2>
                 <div className={style.text}>
-                    <p>Rela Hospital was established under the able guidance of Prof. Dr. Mohamed Rela, who is a pioneer in liver transplantation with over 28 years of experience. He started the Institute of Liver Disease and Transplantation at Gleneagles Global Health City in 2009. It quickly became the largest liver transplant program in India. Since its inception, the program has performed more than 1500 Liver Transplantation Surgeries. He has moved from Gleneagles Global group of hospitals and started Rela Hospital.</p>
-                    <p>Dr. Rela's vision is to address health-care issues of local population with facilities of international standards to provide cost-effective high-end treatments like multi-organ transplantation. He has performed over 4000 liver transplant surgeries. He is one of the most accomplished surgeons in the world in this field with over 400 scientific articles and papers on liver transplantation, complex hepatobiliary pancreatic surgery and more.</p>
-                    <p>To elaborate, in December 1997, a team led by him performed a successful liver transplantation on a 5-day-old girl, which registered his name in the Guinness Book of World Records in 2000. The girl is now is leading a bright and enriched 20 years of life studying law. He has pioneered the technique of split liver transplantation where one cadaver liver is split into two and transplanted into two individuals. He is also one of the most innovative paediatric surgeons alive as per an article published by “Top Master’s in Healthcare Administration”.</p>
+                    <p>Prof. Dr. Mohamed Rela is a globally recognised liver transplant surgeon with over three decades of experience in liver transplantation and complex hepatobiliary surgery. His contributions to the field have helped advance transplant care, particularly in the areas of paediatric liver transplantation, living donor transplantation and complex surgical techniques.</p>
+                    <p>In 2009, he established the Institute of Liver Disease and Transplantation at Gleneagles Global Health City, Chennai. Under his leadership, the programme grew into one of India's leading liver transplant programmes. In 2018, he founded Rela Hospital with a vision to bring advanced, internationally benchmarked healthcare within reach of patients through high-quality and affordable treatment, including complex multi-organ transplantation.</p>
+                    <p>Having performed over 6,000 liver transplants, Prof. Rela has made significant contributions to the evolution of transplant surgery. His pioneering work includes split liver transplantation, a technique in which a single donor liver is divided to help two recipients. His achievements also include leading the surgical team that successfully performed a liver transplant on a five-day-old girl in December 1997, an achievement recognised by Guinness World Records in 2000.</p>
+                    <p>Beyond his surgical practice, Prof. Rela has contributed extensively to medical research, education and the development of transplant care. His work reflects a continuing commitment to advancing medical capabilities while making specialised treatment more accessible to patients who need it.</p>
                 </div>
             </div>
         </div>

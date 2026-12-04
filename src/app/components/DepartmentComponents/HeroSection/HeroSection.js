@@ -35,8 +35,10 @@ export default function HeroSection({heroSectionData,width}) {
                 <h1 className='common_heading' dangerouslySetInnerHTML={{__html:heroSectionData.title}}/>
                 <p>{heroSectionData.content}</p>
                 <div className={style.buttons}>
+                  {heroSectionData.expertLink && 
                   <Button classname={`orange_btn`} text={`Meet Our Experts`} link={heroSectionData.expertLink}/>
-                  <Button classname={`white_btn orange_stroke`} text={`Book an Appointment`} link={`#`}/>
+                  }
+                  <Button classname={`${heroSectionData.expertLink?"white_btn orange_stroke":"orange_btn"}`} text={`Book an Appointment`} link={`#`}/>
                 </div>
              
             </div>

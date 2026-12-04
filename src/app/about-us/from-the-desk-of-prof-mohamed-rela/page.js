@@ -54,10 +54,11 @@ export default function page() {
              <div className={`${style.content} top_heading left`} data-aos="fade-right">
                 <div className={`${style.details} ${style.text}`}>
                     <h2 className='common_heading'>From the Desk of <br/><span>Prof. Mohamed Rela</span></h2>
-                    <p><strong>Dear Friends & Colleagues,</strong></p>
+                    <p><strong>A Few Words From Prof. Mohamed Rela</strong></p>
                 </div>
                 <div className={style.text}>
-                    <p>Rela Hospital has been established with a vision to provide outstanding clinical care. Here, we have integrated highly qualified medical professionals, who are best in their respective fields, with state-of-the-art infrastructure. We have dedicated ourselves to transforming the health of people we serve. We aim to innovate and lead by maintaining the highest standards in patient care. We guarantee complete doctor and employee commitment. We may be regarded as one of the most scientifically advanced hospitals in India because we believe that technology bridges therapeutic gaps. Above all, we believe that compassion cures.</p>
+                    <p>Dear Friends & Colleagues,</p>
+                    <p>At Rela Hospital, we believe that good healthcare goes beyond treating an illness. It is about understanding every patient, listening to their concerns and helping them feel cared for at every step. With a team of experienced doctors, skilled healthcare professionals and advanced medical facilities, we strive to provide the right care for every patient. We continuously work towards better treatment, new ideas and high standards of healthcare. While technology helps us deliver advanced medical care, we believe it is compassion, trust and a personal touch that make all the difference.</p>
                 </div>
 
                 <div className={style.detail}>
@@ -85,10 +86,10 @@ export default function page() {
 }
 
 <div className={`${style.content} top_heading left`} data-aos="fade-left">
-<h2 className='common_heading'>The Man Behind the Vision</h2>
+<h2 className='common_heading'>The Story Behind A Medical Pioneer</h2>
 <div className={style.text}>
-    <p>The sum and substance of a man is essentially routed in his origins but the raw material is moulded by the wealth of experience that life deals out. Prof. Mohamed Rela was born in a small village in the Thanjavur district which is known as the rice bowl of south India. It has also been the heart land of the Tamil culture for centuries. Essentially, this is who Prof. Rela is- a proud son of the soil with a native soul. He was moulded by an education at the eclectic Kalakshetra school in Chennai, an institute of formidable repute known for its deep rooted “Indianess”. After his formal medical education in Stanley Medical College, his sojourn to the UK and his subsequent life there honed his personality to include western ethics into Indian ethos. The man he is now, is a combination of keen intelligence, principles, diligence and generosity with a hint of vulnerability.</p>
-    <p>Prof. Mohamed Rela has many accolades to his credit. He stood first in the first ever state level postgraduate entrance examination, as he enrolled for the Masters in Surgery course at Stanley Medical College, Chennai. After completing another Masters in Surgery, he cleared the Fellowship exams of the Royal College of Surgeons in the UK. He spent his initial few years in the UK rotating across surgical specialities fine tuning his surgical skills.</p>
+    <p>Prof. Mohamed Rela completed his MBBS and Master of Surgery at the University of Madras before pursuing surgical training in the UK, where he earned his FRCS from the Royal College of Surgeons of Edinburgh. After working in the UK for over 20 years, he became Professor of Liver Surgery and Transplantation at King’s College Hospital, London, in 2005. During his career, he contributed to advances in auxiliary, split-liver and living-donor transplantation. He also performed a successful liver transplant on a five-day-old baby.</p>
+    <p>In 2009, Prof. Rela returned to India and established a liver transplant programme at Global Hospital, Chennai, which went on to perform over 1,500 transplants. He has trained and mentored surgeons, helped establish transplant programmes and contributed to medical education and research. His academic contributions include over 800 peer-reviewed publications, an H-index of 73 and 30 book chapters. In 2013, he was recognised as one of the 20 Most Innovative Paediatric Surgeons Alive Today. He has also received three honorary Doctor of Science degrees. In 2018, he established Dr. Rela Institute & Medical Centre in Chennai, where he serves as Chairman and Managing Director.</p>
 </div>
  <div className={style.buttons}>
                     <Button classname="orange_btn" link="/doctors/prof-dr-mohamed-rela" text={`View Profile`}/>
@@ -105,7 +106,7 @@ export default function page() {
 <section className={`common_section dark_bg ${style.advancement_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-            <h2 className='common_heading white_text'>Pioneering Advancements in Medicine</h2>
+            <h2 className='common_heading white_text'>Lorem ipsum dolor sit amet, consectetur </h2>
         </div>
 
 <div className={style.cards} >
@@ -126,15 +127,15 @@ export default function page() {
 <section className={`common_section  ${style.philosopy_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-            <h2 className='common_heading'>The Philosophy Behind His Vision</h2>
-            <p>Explore each award, the person or team it honoured, and the achievement behind the recognition.</p>
+            <h2 className='common_heading'>The Principles That Guide His Work</h2>
+            <p>Bringing together medical expertise, compassion and opportunity to make a difference in people's lives.</p>
         </div>
 
 <div className={style.cards}>
     <div className={`${style.card} ${style.vision}`} data-aos="fade-right">
         <div className={style.innerCard}>
         <h3 className="common_heading"><span className='black_text'>His Vision</span></h3>
-        <p>Prof. Mohamed Rela’s vision is to bring international standards to healthcare. He envisions a patient-centric system dedicated to transforming lives through excellent clinical quality, easily accessible to all. His focus is on complex diseases requiring extensive treatment as well as primary healthcare.</p>
+        <p>Prof. Mohamed Rela believes that quality healthcare should be accessible to everyone. His vision is to bring international standards of medical care within reach of all, with a strong focus on patient well-being, clinical excellence and treatment across every level of care, from primary healthcare to complex medical conditions.</p>
     </div>
     </div>
 
@@ -147,13 +148,13 @@ export default function page() {
         <div className={`${style.card} ${style.mission}`} data-aos="fade-left">
             <div className={style.innerCard}>
         <h3 className="common_heading"><span className='black_text'>His Mission</span></h3>
-        <ul className='common_list'>
-            <li>To cure disease and preserve health by providing comprehensive, ethical and affordable healthcare, delivered with kindness</li>
-            <li>To bring to the patient highly qualified medical professionals who are pioneers in their respective field in our quaternary care Institute</li>
-            <li>To provide primary, secondary and tertiary care to all sections of the society and international patients</li>
-            <li>To create a supportive team by helping drive innovation, focusing on positive outcomes</li>
-            <li>To foster growth through academics and research</li>
-        </ul>
+       <ul className='common_list'>
+    <li>To provide complete, ethical and affordable healthcare with compassion, respect and kindness.</li>
+    <li>To bring experienced and highly qualified medical professionals together to provide specialised medical care.</li>
+    <li>To make primary, secondary and tertiary healthcare accessible to all sections of society, including international patients.</li>
+    <li>To create a supportive work environment that encourages teamwork, new ideas and better patient outcomes.</li>
+    <li>To strengthen healthcare through medical education, academic development and research.</li>
+</ul>
     </div>
     </div>
 

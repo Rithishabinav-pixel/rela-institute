@@ -32,7 +32,7 @@ align-items: center;
 }
 
 .heroSection .slide .container .content{
-  width: 40%;
+  width: 45%;
   gap: 30px;
   margin-bottom: 60px;
 }
@@ -92,7 +92,6 @@ line-height: 45px;
 .yourCare_section .container .blurLayer,
 .yourCare_section .statsArea{
   border-radius: 24px;
-
 }
 
 .yourCare_section .statsArea{
@@ -398,8 +397,6 @@ right: -20%;
 
 
 
-.locationCards .card,
-.locationCards .card .top,
 .packageSection .container .packages .card{
   border-radius: 32px;
 }
@@ -648,7 +645,7 @@ color: #6B7280;
 
 .internationalSection .container .right .userMarqueeWrapper{
   height: 100%;
-  width: fit-content;
+  width: 280px;
   align-items: stretch;
   overflow-y: clip;
   max-height: 565px;
@@ -705,7 +702,7 @@ color: #6B7280;
   border: solid var(--orange) 1px;
   border-radius: 150px;
   padding: 8px;
-  min-width: fit-content;
+  min-width: 100%;
 }
 
 .internationalSection .container .right .userMarqueeWrapper .card .image{
@@ -770,112 +767,6 @@ gap: 16px;
   font-weight: 600;
 }
 
-
-.locationCards :global(.swiper-slide){
-  height: auto;
-}
-
-.locationCards .card{
-display: flex;
-height: 100%;
-flex-direction: column;
-background-color: var(--brown);
-box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.075);
-}
-
-.locationCards .card,
-.locationCards .card .top img{
-  transition: var(--transition);
-}
-
-.locationCards .card,
-.locationCards .card .top{
-overflow: hidden;
-}
-
-.locationCards .card .top{
-position: relative;
-}
-
-.locationCards .card .top .image{
-  display: flex;
-  position: relative;
-}
-
-.locationCards .card .top .image::before{
- position: absolute;
- content: '';
- inset: 0; 
- background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 61.21%, #000 100%), rgba(211, 211, 211, 0) 50% / cover no-repeat;
-z-index: 3;
-}
-
-.locationCards .card .top .content{
-  position: absolute;
-  width: calc(100% - (16px*2));
-  left: 16px;
-  bottom: 16px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.locationCards .card .top .content h3{
-  font-size: 20px;
-  line-height: 28px;
-  font-weight: 500;
-}
-
-.locationCards .card .top img{
-  width: 100%;
-}
-
-.locationCards .card:hover .top img{
-  transform: scale(1.025);
-}
-
-.locationCards .card .detail{
-  padding: 16px;
-flex-grow: 1;
-}
-
-.locationCards .card .detail,
-.locationCards .card .detail ul{
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-
-}
-
-
-.locationCards .card .detail .locationLink{
-    margin-top: auto;
-}
-
-.locationCards .card .detail ul li{
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-}
-
-.locationCards .card .detail ul li a{
-  color: black;
-}
-
-.locationCards .card .detail ul li a:hover{
-  color: var(--orange);
-}
-
-.locationCards .card .detail ul li .icon{
-  width: 32px;
-  min-width: 32px;
-  display: flex;
-}
-
-.locationCards .card .detail ul li .icon img{
-  width: 100%;
-}
 
 .roboticSection .content{
   width: 42%;
@@ -996,14 +887,6 @@ right: -20%;
       justify-content: flex-start;
     }
 
-  .locationSection .top_heading{
-    padding: 0 20px;
-  }
-
-    .locationSection .container{
-      padding: 0;
-    }
-
   .roboticSection{
     background-image: none;
   }
@@ -1017,30 +900,15 @@ right: -20%;
         margin-left: unset;
       }
 
-  .locationCards .card,
-.locationCards .card .top,
    .yourCare_section .statsArea,
   .packageSection .container .packages .card{
     border-radius: 24px;
   }
 
-  .locationCards{
-  display: block;
-  padding-left: 20px;
-}
-  .locationCards :global(.swiper-slide){
-    height: auto;
-  }
-
-  .locationCards .card{
-    width: auto;
-    height: 100%;
-  }
 
 
 
 
-   
 
   .internationalSection .container .right .userMarqueeWrapper .card .detail .name{
   font-size: 18px;
@@ -1366,6 +1234,7 @@ padding-top: 50px;
 
   .internationalSection .container .right .userMarqueeWrapper .card{
   padding: 8px 20px 8px 8px;
+  min-width: fit-content;
 }
 
 }
@@ -1396,14 +1265,7 @@ padding-top: 50px;
   max-height: unset;
  }
 
-  .locationCards .card .top .content h3{
-  font-size: 16px;
-  line-height: 24px;
-}
-
-    .locationCards .card,
-.locationCards .card .top,
-   .yourCare_section .statsArea,
+    .yourCare_section .statsArea,
   .packageSection .container .packages .card{
     border-radius: 16px;
   }

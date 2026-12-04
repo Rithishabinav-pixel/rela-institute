@@ -2,7 +2,9 @@
     height: auto;
 }
 
-
+:global(.swiper-slide):has(.doctorCard) :global(.slide){
+    height: 100%;
+}
 
 .doctorCard{
     display: flex;

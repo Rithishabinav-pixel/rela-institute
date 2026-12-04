@@ -54,76 +54,75 @@ const expertiseCards = [
     {
         icon:"/assets/images/multispeciality-expertise.svg",
         title:"Multispeciality Expertise",
-        content:"Access specialists across a wide range of medical disciplines under one healthcare ecosystem."
+        content:"Access specialists across 50+ medical disciplines within one healthcare centre."
     },
     {
         icon:"/assets/images/advanced-infrastructure.svg",
         title:"Advanced Infrastructure",
-        content:"Modern operating suites, diagnostic capabilities and critical-care infrastructure support complex treatment."
+        content:"Hospital facilities include 450 beds, 130 critical care beds and 9 operation suites."
     },
     {
         icon:"/assets/images/dedicated-support.svg",
-        title:"Dedicated Support",
+        title:"Dedicated Patient Support",
         content:"Our international patient team helps coordinate the practical aspects of your healthcare journey."
     },
     {
         icon:"/assets/images/personalised-care.svg",
-        title:"Personalised Care",
-        content:"Your medical needs, treatment plan and circumstances are considered throughout the care journey."
-    },
-]
+        title:"Personalised Medical Care",
+        content:"Our specialists guide you towards care suited to your medical needs and treatment requirements."
+    }
+];
 
 const journeyCards = [
     {
         title:"Share Your Medical Information",
-        content:"Provide your medical reports and relevant healthcare details."
+        content:"Send us your medical reports and relevant healthcare details for an initial review."
     },
     {
         title:"Connect With the Right Specialist",
-        content:"Our team helps match your needs with the appropriate doctor and service."
+        content:"Our team will help identify the appropriate doctors and medical services for your needs."
     },
-    
     {
         title:"Understand Your Treatment Options",
-        content:"Discuss your condition, recommended care and the next steps with the medical team."
+        content:"Discuss your condition, possible treatment options and next steps with the medical team."
     },
     {
         title:"Plan Your Visit",
-        content:"Once treatment is planned, our team can assist with the practical arrangements around your visit."
+        content:"Once your treatment is planned, our team can assist with travel-related and accommodation arrangements."
     },
-]
+];
 
 
 const careCards = [
     {
         icon:"/assets/images/visa-assistance.svg",
-        title:"Visa Assistance",
-        content:"Receive support with the documentation and processes involved in arranging a medical visit to India.",
+        title:"Medical Assistance",
+        content:"Connect with our doctors and nurses to understand your healthcare needs and find the appropriate specialists and services.",
     },
     {
         icon:"/assets/images/treatment-cost-estimates.svg",
-        title:"Treatment Cost Estimates",
-        content:"Receive an estimated cost of treatment to help you plan your healthcare journey and financial requirements. Rela Hospital",
+        title:"Visa and Travel Assistance",
+        content:"Get assistance with the documentation and processes involved in arranging your medical visit to India.",
     },
     {
         icon:"/assets/images/medical-assistance.svg",
-        title:"Medical Assistance",
-        content:"Connect with doctors and nurses who can help understand your healthcare needs and guide you towards the appropriate services.",
+        title:"Hotel and Stay Assistance",
+        content:"We can help arrange suitable accommodation for you and your accompanying family members, taking your requirements and budget into consideration.",
     },
     {
         icon:"/assets/images/international-surgeries.svg",
-        title:"International Surgeries",
-        content:"Access specialised surgical care supported by Rela's multidisciplinary medical teams.",
+        title:"Language Assistance",
+        content:"Our language translators help international patients communicate more comfortably and understand their care.",
     },
     {
         icon:"/assets/images/language-assistance.svg",
-        title:"Language Assistance",
-        content:"Language should never become a barrier to understanding your care. Translation support is available to help international patients communicate more comfortably.",
+        title:"Treatment Cost Estimates",
+        content:"Receive a treatment cost estimate to understand the expected expenses and plan your healthcare journey. Our team can help you make informed financial arrangements before travelling.",
     },
     {
         icon:"/assets/images/hotel-assistance.svg",
-        title:"Hotel Assistance",
-        content:"Our team can assist patients and accompanying family members with hotel arrangements suited to their requirements and budget. Rela Hospital",
+        title:"Online Consultation",
+        content:"Connect with your doctor remotely before travelling to Rela Hospital. Your doctor can also stay in touch after you return home to address concerns and provide follow-up guidance.",
     },
 ]
 
@@ -131,26 +130,38 @@ const careCards = [
 
 const faq = [
     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Can I consult a Rela doctor before travelling to India?",
+        content:"Yes. Rela Hospital offers online consultations so that international patients can connect with doctors remotely before travelling. This allows you to discuss your medical concerns and understand the next steps in your care."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"How can I find the right specialist for my condition?",
+        content:"Rela's international patient team can understand your healthcare needs and help connect you with the appropriate doctors and medical services."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Can Rela Hospital help with visa arrangements?",
+        content:"Yes. You can contact the International Patients Desk for assistance with the documentation and processes involved in arranging a medical visit to India."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Can the hospital help arrange accommodation for my family?",
+        content:"Yes. Rela's team can assist with hotel bookings for patients and accompanying family members, taking their accommodation requirements and budget into consideration."
     },
     {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Will language assistance be available during my visit?",
+        content:"Language translators are available to help international patients communicate more comfortably and understand their care."
+    },
+    {
+        title:"Can I receive an estimated treatment cost before travelling?",
+        content:"Rela Hospital provides treatment cost estimates to help patients understand the expected financial requirements and plan their visit."
+    },
+    {
+        title:"Will I receive medical support after returning to my country?",
+        content:"Rela Hospital offers remote consultation and follow-up communication. Your doctor can stay in touch before and after your visit to address concerns and provide guidance."
+    },
+    {
+        title:"How can I contact the International Patients Desk?",
+        content:"You can submit an enquiry through the International Patients page to connect with the hospital's dedicated team. The team can guide you on medical consultations and the practical arrangements involved in your visit."
     }
-]
+];
 
 
 export default function InternationalPatientsClient({deptData, allTestimonials, featuredTestimonials}) {
@@ -185,12 +196,10 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
   <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading}`} data-aos="fade-right">
-                <h1 className='white_text common_heading'>International Care, <br className=''/><span>Without the Distance</span></h1>
-                <p className='white_text'>Access specialised medical care at Rela Hospital with dedicated support from your first enquiry through treatment and beyond.
-Whether you are travelling for a complex procedure, seeking specialist expertise or exploring treatment options, our international patient team is here to help make your healthcare journey simpler and more comfortable.</p>
+                <h1 className='white_text common_heading'>Travelling for Treatment? <br className=''/><span>Let Us Guide You.</span></h1>
+                <p className='white_text'>Access specialised medical care in India with a dedicated team to guide you through treatment planning, travel arrangements and more.</p>
                 <div className={style.buttons}>
-                    <Button classname="orange_btn" text="Request a Medical Opinion" link=""/>
-                    <Button classname="white_btn orange_stroke" text="Talk to Our International Patient Team" link=""/>
+                    <Button classname="orange_btn" text="Explore International Patient Services" link=""/>
                 </div>
             </div>
         </div>
@@ -232,11 +241,9 @@ Whether you are travelling for a complex procedure, seeking specialist expertise
     <div className={`container ${style.container} section_container`}>
         <div className={style.content}>
             <div className={`top_heading`} data-aos="fade-right">
-                <h2 className='common_heading'>World-Class Care, Personalised for You</h2>
+                <h2 className='common_heading'>Medical Expertise, With Support That Goes Beyond Borders</h2>
                 <div className={style.para}>
-                <p>Travelling to another country for medical treatment can feel overwhelming. From finding the right specialist to understanding your treatment, arranging travel and planning your stay, there is a lot to consider.</p>
-                <p>At Rela Hospital, our dedicated team helps international patients navigate these steps with medical guidance and practical support.</p>
-                <p>Our doctors and nurses help understand your healthcare needs and connect you with the appropriate specialists and services.</p>
+                <p>Travelling abroad for medical treatment involves important decisions, from choosing the right specialist to planning your visit. At Rela Hospital, our dedicated international patient team helps you navigate each step by connecting you with the right doctors and medical services, understanding your healthcare needs, and providing guidance and practical assistance throughout your treatment journey.</p>
                     </div>
                     <Button classname="orange_btn" text="Request a Medical Opinion" link=""/>
 
@@ -252,7 +259,7 @@ Whether you are travelling for a complex procedure, seeking specialist expertise
   </div>
 
    <div className={style.counter} data-aos="zoom-in" >
-    <h3 className="orange_text"><AnimatedCounter target={1000} start={countersInView} /><span>+</span></h3>
+    <h3 className="orange_text"><AnimatedCounter target={100} start={countersInView} /><span>+</span></h3>
 <p className="">Surgeries</p>
   </div>
 
@@ -276,8 +283,8 @@ Whether you are travelling for a complex procedure, seeking specialist expertise
      <section className={`common_section gray_bg ${style.expertise_section}`} >
         <div className={`container ${style.container} section_container column`}>
             <div className='top_heading center' data-aos="fade-up">
-                <h2 className='common_heading'>More Than a Job. A Role in Better Healthcare.</h2>
-                <p>Healthcare is built by people. At Rela, your expertise becomes part of a multidisciplinary environment where people work together to deliver advanced and compassionate care.</p>
+                <h2 className='common_heading'>What Makes Rela a Preferred Healthcare Destination?</h2>
+                <p>Choosing a hospital abroad is an important decision. At Rela Hospital, medical expertise, advanced infrastructure and personalised attention come together to support your care.</p>
             </div>
 
 <div className={style.cards} data-aos="fade-up">
@@ -297,8 +304,9 @@ Whether you are travelling for a complex procedure, seeking specialist expertise
     <section className={`common_section ${style.journey_section}`}>
         <div className={`container ${style.container} section_container column`}>
             <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-                <h2 className='common_heading'>Your Care Journey Can Begin Before You Travel</h2>
-                <Button classname="orange_btn" text="Request a Medical Opinion" link=""/>
+                <h2 className='common_heading'>Begin Your Care Journey from Wherever You Are</h2>
+                <p>You don't have to wait until you arrive in India to begin planning your treatment. Connect with our team to understand your options and prepare for your visit.</p>
+                {/* <Button classname="orange_btn" text="Request a Medical Opinion" link=""/> */}
             </div>
 
             <div className={style.journeyContainer}>
@@ -342,6 +350,7 @@ Whether you are travelling for a complex procedure, seeking specialist expertise
         <div className={`container ${style.container} section_container column`}>
             <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
                 <h2 className='common_heading'>Support Beyond Medical Care</h2>
+                <p>Planning treatment in another country involves more than medical decisions. Our international patient team can help you and your family with essential arrangements for your visit.</p>
             </div>
 
 <div className={style.cards} data-aos="fade-up">
@@ -363,8 +372,9 @@ Whether you are travelling for a complex procedure, seeking specialist expertise
 <div className={`section_container column ${style.section_container}`}>
  <div className={`container ${style.container}`}>
       <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-<h2 className="common_heading">Where Expertise Comes Together</h2>
-<Button link="/" classname="orange_btn" text="Explore Specialities"/>
+<h2 className="common_heading">Explore Your Treatment Options at Rela</h2>
+<p>Rela Hospital brings together specialists across multiple medical disciplines, allowing patients to explore treatment options within a multispeciality healthcare setting.</p>
+<Button link="/department" classname="orange_btn" text="Explore Specialities"/>
       </div>
     </div>
 
@@ -459,18 +469,18 @@ slidesPerView: 1.5,
    
     <div className={style.content}>
       <div className='top_heading'>
-        <h2 className='common_heading'>Why Patients <br className='desktop_break'/>Choose Rela</h2>
-        <p>Rela's international patient experience is built around three things:</p>
-        <ul className={`common_list`}>
-          <li>Acute liver failure</li>
-          <li>Liver cirrhosis</li>
-          <li>Liver cancer in selected patients</li>
-          <li>Biliary disorders</li>
-          <li>Metabolic liver diseases</li>
-          <li>Inherited liver conditions</li>
-          <li>Paediatric liver diseases</li>
-          <li>Complications of end-stage liver disease</li>
-        </ul>
+        <h2 className='common_heading'>Specialised Care That Brings Patients to Rela</h2>
+        <p>Patients from across the world travel to Rela Hospital for specialised medical care and treatment. Our Centres of Excellence bring together experienced specialists, advanced medical technology and multidisciplinary expertise to address a wide range of healthcare needs. Explore the areas of care where our teams offer focused expertise:</p>
+        <ul className='common_list'>
+    <li>Liver Disease & Transplantation</li>
+    <li>Advanced Paediatrics</li>
+    <li>Cardiac Sciences</li>
+    <li>Gastro Sciences</li>
+    <li>Neuroscience</li>
+    <li>Cancer Care</li>
+    <li>Orthopaedics</li>
+    <li>Anaesthesia & Critical Care</li>
+</ul>
       </div>
     </div>
   </div>
@@ -482,7 +492,7 @@ slidesPerView: 1.5,
 <section className={`common_section gray_bg  ${style.faq_section}`}>
 <div className={`container ${style.container}`}>
     <div className={style.title}  data-aos="fade-right">
-        <h2 className='common_heading'>Common Questions About Liver Transplantation</h2>
+        <h2 className='common_heading'>Common Questions About International Patients </h2>
     </div>
     <div className={style.faq} data-aos="fade-left">
         {faq.map((item,i)=>(

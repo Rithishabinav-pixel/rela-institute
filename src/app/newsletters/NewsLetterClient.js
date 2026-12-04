@@ -122,7 +122,10 @@ export default function NewsLetterClient({ initial }) {
 <div className={`static_page`}>
 <section className={style.topSection}>
   <div className={`container ${style.container}`}>
-    <h1 className='common_heading'>Beyond the Headlines at Rela</h1>
+    <div className='top_heading left'>
+    <h1 className='common_heading'>More Than Medicine: The Rela Journala</h1>
+    <p>Explore patient journeys, expert perspectives and healthcare stories from Rela Institute & Medical Centre.</p>
+    </div>
   </div>
 </section>
 

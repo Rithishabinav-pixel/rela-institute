@@ -18,6 +18,10 @@
     background-color: white;
 }
 
+.card.threeCard{
+    width: calc(33.33% - 20px);
+}
+
 .card .icon{
     width: 80px;
     margin-bottom: 8px;
@@ -49,12 +53,18 @@
     width: calc(50% - 10px);
 }
 
+.card,
+.card.threeCard{
+   width: calc(50% - 10px)
+}
+
 }
 
 /* mobile  */
 
 @media screen and (max-width:767px) {
     
+    .card.threeCard,
     .card{
     border-radius: 16px;
     width:100%;

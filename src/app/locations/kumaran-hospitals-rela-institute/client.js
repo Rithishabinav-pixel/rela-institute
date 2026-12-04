@@ -1,10 +1,12 @@
+'use client'
+
 import React from 'react'
 import style from '../detail.module.css'
 import Image from 'next/image'
 import Button from '@/app/components/UI/Button'
 import Link from 'next/link'
 import TestimonialSection from '@/app/components/TestimonialSection/TestimonialSection'
-import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
+import AllLocationsSlider from '@/app/components/AllLocationsSlider/AllLocationsSlider'
 
 
 const stats = [
@@ -27,95 +29,84 @@ const stats = [
 const coeData = [
     {
         icon:"/assets/images/sample-l.svg",
-        title:"Anesthesiologist, 24 hrs a day"
+        title:"General Medicine"
     },
     {
         icon:"/assets/images/sample-l.svg",
-        title:"Pain care center experts in pre & post operative pain management services"
+        title:"Neuro Care"
     },
     {
         icon:"/assets/images/sample-l.svg",
-        title:"Sophisticated post operative case with laminar air flow and HEPA filters"
+        title:"Lung Care"
     },
     {
         icon:"/assets/images/sample-l.svg",
-        title:"24 hrs Information Center"
+        title:"Orthopaedic Care"
     },
     {
         icon:"/assets/images/sample-l.svg",
-        title:"Dietary Center"
+        title:"Gastro Care"
     },
     {
         icon:"/assets/images/sample-l.svg",
-        title:"House-keeping"
+        title:"Cancer Care"
     },
     {
         icon:"/assets/images/sample-l.svg",
-        title:"Maintenance & Engg. Dept."
+        title:"Vascular Care"
     }
 ];
 
 const whyChooseData = [
     {
         icon:"/assets/images/pharma.svg",
-        title:"Accredited Quality Standards",
-        text:"NABH Accredited Hospital"
+        title:"Pharmacy",
+        text:"Access prescribed medicines conveniently within the hospital."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Nursing Excellence",
-        text:"NABH for Nursing Excellence"
+        title:"Radiology",
+        text:"Essential imaging services to support diagnosis and treatment."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Certified Laboratory Services",
-        text:"NABL for Laboratory Services"
+        title:"Pathology",
+        text:"Laboratory investigations to support clinical evaluation."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Comprehensive Medical Care",
-        text:"125 bed super speciality & multi-speciality 24/7 medical care"
+        title:"Endoscopy",
+        text:"Diagnostic procedures to help doctors assess digestive health."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Advanced Medical Infrastructure",
-        text:"15 consultation rooms and 4 operation theaters equipped with cutting-edge tools in medicine"
+        title:"Hepatology",
+        text:"Specialised medical expertise in liver-related conditions."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Expert Medical Professionals",
-        text:"Super speciality care with best medical professionals in their fields"
+        title:"Rehabilitation",
+        text:"Support to help patients through their recovery journey."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Experienced Nursing & Support Team",
-        text:"High caliber nursing professionals and paramedical staff, with performance driven by a dynamic managerial team"
+        title:"Counselling",
+        text:"Guidance to help patients and families understand treatment."
     },
     {
         icon:"/assets/images/pharma.svg",
-        title:"Patient-Centric Dietary Services",
-        text:"Dietary services for patients and attendants"
-    },
-    {
-        icon:"/assets/images/pharma.svg",
-        title:"Clinical Research & Innovation",
-        text:"Multiple Drug / Clinical Trials and Research Programs are conducted"
+        title:"Monitoring",
+        text:"Close observation to support patients throughout treatment."
     }
 ];
 
-const locationData={
-    address:`4/833, GNT Road,<br>Padiyanallur, Redhills,<br>Chennai 600052`,
-    contact:["044-7111 1111"],
-    mail:["info@rimshospitals.com"]
+const locationData = {
+    address:`#214,<br>E.V.R Periyar Salai,<br>Poonamallee High Road,<br>Kilpauk, Chennai,<br>Tamil Nadu- 600 010`,
+    contact:["+919841004625"],
+    mail:["kumaranhospitals@hotmail.com"]
 }
 
-export default async function page() {
-  const [allTestimonialsResult, featuredTestimonialsResult] = await Promise.all([
-    listAllTestimonialsPublic({ cursor: 0, limit: 20 }).catch(() => ({ items: [] })),
-    listFeaturedTestimonialsPublic({ cursor: 0, limit: 5 }).catch(() => ({ items: [] })),
-  ])
-  const allTestimonials = allTestimonialsResult.items
-  const featuredTestimonials = featuredTestimonialsResult.items
+export default function Client({ allTestimonials, featuredTestimonials }) {
   return (
   <>
    {/* hero section  */}
@@ -123,7 +114,7 @@ export default async function page() {
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
                 <p className={`${style.locationName} white_text`}>Kumaran Hospitals & Rela Institute</p>
-                <h1 className='white_text common_heading'>One Stop Destination for <br className='desktop_break'/><span>Complete Health Care</span></h1>
+                <h1 className='white_text common_heading'>A Partnership Focused on <br className='desktop_break'/><span> Better Patient Care</span></h1>
                 <Image className={style.ratingImg} src="/assets/images/rating-img-adyar.svg" width={231} height={76} alt=''/>
             </div>
         </div>
@@ -134,10 +125,10 @@ export default async function page() {
     <div className={`container section_container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className='top_heading left'>
-            <h2 className='common_heading'>Comprehensive Care, Closer to You</h2>
+            <h2 className='common_heading'>Bringing Trusted Healthcare Closer to You</h2>
             <div className={style.text}>
-                <p>Kumaran Hospitals & Rela Institute was established to extend advanced healthcare services to North Chennai and neighbouring communities. By bringing together Rela's clinical expertise with the established infrastructure of MS Hospital, the centre offers coordinated care across medical, surgical, critical care and emergency services.</p>
-                <p>With specialists across multiple disciplines and facilities equipped to manage both routine and complex conditions, the hospital is focused on delivering timely, accessible and high-quality care for every patient.</p>
+                <p>Established in 1989 by Dr. S. Palaniswamy and Dr. P. Manimekalai, Kumaran Hospitals is a multi-speciality and super-speciality healthcare centre committed to providing quality medical care at affordable costs.</p>
+                <p>Kumaran Hospitals Joins Hands with Rela Institute with a 125-bed facility, the hospital offers a wide range of medical services supported by experienced doctors, skilled nursing professionals and modern medical infrastructure.</p>
             </div>
             <div className={style.stats}>
 {stats.map((item,i)=>(
@@ -158,15 +149,15 @@ export default async function page() {
   </section>
 
 
-  
+
 <section className={`common_section gray_bg ${style.excellenceSection}`}>
   <div className={`container ${style.container}`}>
 
 <div className={`section_container ${style.section_container}`}>
     <div className={style.left} data-aos="fade-right">
       <div className={`top_heading ${style.top_heading}`}>
-<h2 className="common_heading">Services & Facilities Designed Around Your Care</h2>
-<p>Our specialists collaborate across departments to provide coordinated care for both everyday and complex health conditions.</p>
+<h2 className="common_heading">The Right Care for Every Health Concern</h2>
+<p>Kumaran Hospitals & Rela Institute offers consultations across key medical specialities, supported by diagnostic services and specialist medical guidance.</p>
 <Button link="https://appointments.relainstitute.com:8080/" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>
@@ -191,7 +182,7 @@ export default async function page() {
 <section className={`common_section ${style.why_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center`} data-aos="fade-up">
-            <h2 className='common_heading'>Why Choose Rela for Liver Transplant Care?</h2>
+            <h2 className='common_heading'>Why Choose Us Your Healthcare Needs?</h2>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {whyChooseData.map((item,i)=>(
@@ -213,9 +204,9 @@ export default async function page() {
 <div className={`container ${style.container}`} data-aos="fade-up">
         <div className={style.content} >
             <div className="top_heading left">
-                <h2 className='common_heading'>Your Route to Kumaran Hospitals & Rela Institute</h2>
-                <p>Conveniently located on GNT Road, Kumaran Hospitals & Rela Institute provides multispeciality and emergency healthcare services for patients across North Chennai and surrounding areas.</p>
-                <strong>Dr. Rela Institute & MS Hospital</strong>
+                <h2 className='common_heading'>Your Neighbourhood Clinic For Quality Treatment.</h2>
+                <p>Residents in and around the area can access medical services at Kumaran Hospitals & Rela Institute with greater convenience. From consultations to essential healthcare services, the hospital offers individuals and families support for their everyday medical needs.</p>
+                <strong>Kumaran Hospitals & Rela Institute</strong>
                 <ul>
                     <li>
                     <div className={style.icon}> <Image src="/assets/images/location.svg" width={32} height={32} alt=''/> </div>
@@ -223,6 +214,7 @@ export default async function page() {
                    <p dangerouslySetInnerHTML={{ __html: locationData.address }} />
                     </div>
                     </li>
+                    {locationData.contact && 
                  <li>
                     <div className={style.icon}> <Image src="/assets/images/call.svg" width={32} height={32} alt=''/> </div>
                      <div className={style.detail}>
@@ -231,6 +223,8 @@ export default async function page() {
                         ))}
                     </div>
                     </li>
+                    }
+                    {locationData.mail && 
                     <li>
                     <div className={style.icon}> <Image src="/assets/images/location.svg" width={32} height={32} alt=''/> </div>
                      <div className={style.detail}>
@@ -239,7 +233,8 @@ export default async function page() {
                         ))}
                     </div>
                     </li>
-                   
+                    }
+
                 </ul>
             </div>
         </div>
@@ -247,8 +242,12 @@ export default async function page() {
 
     <iframe className={style.mapFrame} src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.468916575973!2d80.24594998417403!3d13.00578368143212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526783c8fb58db%3A0x257cc233d5c0dee0!2sRela%20Clinic!5e0!3m2!1sen!2sin!4v1793792751511!5m2!1sen!2sin" allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
 
-    
+
 </section>
+
+{/* all locations  */}
+
+<AllLocationsSlider title="Find a Rela Clinic Near You" />
 
   </>
 

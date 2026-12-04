@@ -40,10 +40,25 @@ export default function FullImageContent({FullImageContentData}) {
 <div className={style.text}>
     <p dangerouslySetInnerHTML={{__html:FullImageContentData.text}}/>
     </div>
+
+    {FullImageContentData.list && 
+    <ul className='common_list'>
+      {FullImageContentData.list.map((item,i)=>(
+        <li key={i}>{item}</li>
+      ))}
+    </ul>
+    }
+
+    {FullImageContentData.bottomText &&
+    <p>{FullImageContentData.bottomText}</p>
+    }
+
+    {FullImageContentData.link && 
  <div className={commonStyle.buttons}>
                     <Button classname="orange_btn" link={FullImageContentData.link} text={`${FullImageContentData.linkText?FullImageContentData.linkText:"View Profile"}`}/>
 
                 </div>
+                }
 </div>
 
     </div>

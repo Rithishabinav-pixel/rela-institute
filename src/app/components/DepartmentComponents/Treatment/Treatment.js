@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 
 
-export default function Treatment({treatmentType,bg,title,text,treatmentData}) {
+export default function Treatment({treatmentType,order,cardBg,bg,title,text,treatmentData}) {
 
 const splitIndex = Math.ceil(treatmentData.length / 2);
 const firstFaq = treatmentData.slice(0, splitIndex);
@@ -32,7 +32,7 @@ const secondFaq = treatmentData.slice(splitIndex);
            },[])
 
   return (
-    <section className={`common_section ${bg} ${style.faq_section}`}>
+    <section className={`common_section ${bg}  ${style.faq_section}`}>
 <div className={`container section_container column ${style.container}`}>
     <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
    
@@ -47,7 +47,7 @@ const secondFaq = treatmentData.slice(splitIndex);
     <div className={style.cards} data-aos="fade-right">
         {firstFaq.map((item, i) => (
             <div
-                className={`${style.card} ${activeFaq === i ? style.active : ""}`}
+                className={`${style.card} ${cardBg} ${activeFaq === i ? style.active : ""}`}
                 key={i}
             >
                 {item.title && 
@@ -67,7 +67,7 @@ const secondFaq = treatmentData.slice(splitIndex);
                 </div>
                 }
 
-                 <div className={style.body}>
+                 <div className={`${style.body} ${item.order==='textFirst'?style.textFirst:""}`} >
   {item.list && (
     <ul className="common_list">
       {item.list.map((listItem, i) => (
@@ -96,13 +96,13 @@ const secondFaq = treatmentData.slice(splitIndex);
         ))}
     </div>
 
-    <div className={style.cards} data-aos="fade-left">
+    <div className={`${style.cards} `} data-aos="fade-left">
         {secondFaq.map((item, i) => {
             const actualIndex = i + splitIndex;
 
             return (
                 <div
-                    className={`${style.card} ${activeFaq === actualIndex ? style.active : ""}`}
+                    className={`${style.card} ${cardBg} ${activeFaq === actualIndex ? style.active : ""}`}
                     key={actualIndex}
                 >
                    
@@ -124,7 +124,7 @@ const secondFaq = treatmentData.slice(splitIndex);
                 </div>
                 }
 
-                     <div className={style.body}>
+                     <div className={`${style.body} ${item.order==='textFirst'?style.textFirst:""}`} >
   {item.list && (
     <ul className="common_list">
       {item.list.map((listItem, i) => (
@@ -158,11 +158,17 @@ const secondFaq = treatmentData.slice(splitIndex);
     :
 
     <>
-    <ul className={`${style.listOnly} common_list`} data-aos="fade-up">
-        {treatmentData[0].list.map((item,i)=>(
-            <li key={i}>{item}</li>
-        ))}
-    </ul>
+ <ul className={`${style.listOnly} common_list`} data-aos="fade-up">
+  {treatmentData[0].list.map((item, i) => (
+    <li key={i}>
+      {item.link ? (
+        <Link href={item.link}>{item.title}</Link>
+      ) : (
+        item.title || item
+      )}
+    </li>
+  ))}
+</ul>
     </>
     }
 

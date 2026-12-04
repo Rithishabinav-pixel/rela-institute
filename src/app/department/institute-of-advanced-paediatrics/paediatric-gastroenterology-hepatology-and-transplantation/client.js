@@ -5,6 +5,7 @@ import ContentListBg from "@/app/components/DepartmentComponents/ContentListBg/C
 import ContentVectorImage from "@/app/components/DepartmentComponents/contentVectorImage/ContentVectorImage";
 import ContentWithBgRight from "@/app/components/DepartmentComponents/ContentWithBgRight/ContentWithBgRight";
 import ContentWithSubCards from "@/app/components/DepartmentComponents/ContentWithSubCards/ContentWithSubCards";
+import ContentWithVectorSubCards from "@/app/components/DepartmentComponents/ContentWithVectorSubCards/ContentWithVectorSubCards";
 import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/DoctorsSlider";
 import FullImageContent from "@/app/components/DepartmentComponents/FullImageContent/FullImageContent";
 import FullImageRightContent from "@/app/components/DepartmentComponents/FullImageRightContent/FullImageRightContent";
@@ -209,6 +210,30 @@ const FullImageRightContentData ={
     },
 ]
 
+
+const ContentWithVectorSubCardsData = {
+  title:"Endoscopic & Gastro procedures for children",
+  text:"Endoscopy is a daycare procedure where the patient has to be admitted in the morning and would be discharged in the evening. Usually, the doctor who has examined the child and has requested the investigation",
+  image:"isccm-img.png",
+  services:[
+{
+  icon:"sample-ceo-icon.svg",name:"Intensive Care",link:"/"
+},
+  ],
+  list:[
+    "Upper GI endoscopy","Barium follow through",
+    "Colonoscopy","Barium enema",
+    "Sigmoidoscopy","Endoscopic retrograde cholangitis pancreatography",
+    "Esophageal manometry","Polypectomy",
+    "Anorectal manometry","Endoscopic stricture dilatation",
+    "Barium swallow","Rectal suction biopsy"
+  ],
+  listSplit:true,
+}
+
+
+
+
 export default function Client({doctorsData}) {
   return (
    <>
@@ -230,6 +255,7 @@ doctorsData={doctorsData}/>
 <IconBoxGrid bgType="" IconBoxGridData={IconBoxGridData}  />
 <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ContentWithBgRightData}/>
 <Accordion type="image_with_accordion" cardBg="gray" title="Common Gastro & Liver diseases in children" AccordionData={faqData}/>
+<ContentWithVectorSubCards ContentWithVectorSubCardsData={ContentWithVectorSubCardsData} reverse={true}/>
    
    </>
   );

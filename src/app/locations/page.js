@@ -5,96 +5,90 @@ import Button from '../components/UI/Button';
 
 const locationData = [
   {
-    name: "Dr. Rela Institute & Medical Center",
-    unit: "A Unit of Jr Super Speciality Ltd.",
+    name: "Dr. Rela Institute & Medical Centre",
+    unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-institute-medical-center.png",
     location: "#7, CLC Works Road, Chromepet, Chennai 600044.",
-    locationLink: "https://maps.app.goo.gl/vc9dp3FrmSMmMy7g6",
+    locationLink: "https://www.google.com/maps/search/?api=1&query=Dr+Rela+Institute+Chromepet+Chennai&utm_source=chatgpt.com",
     contact: ["044 66667777", "044 71111117"],
     mail: "info@relainstitute.com",
-    link:"/"
+    link: "/"
   },
   {
     name: "Kumaran Hospitals & Rela Institute",
-    unit: "A unit of Kumaran Hospital Pvt Ltd.",
+    unit: "A Unit of Kumaran Hospital Pvt Ltd.",
     image: "/assets/images/kumaran-hospital.png",
-    location:
-      "214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai - 600 010.",
-    locationLink: "",
+    location: "#214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai 600 010.",
+    locationLink: "https://www.google.com/maps/place/Kumaran+Hospitals/@13.0779486,80.2434399,18z/data=!4m5!3m4!1s0x3a52667774826f89:0x817da7e6bfe04b9e!8m2!3d13.0779486!4d80.2445341?hl=en-US&utm_source=chatgpt.com",
     contact: ["+91 98410 04625"],
     mail: "kumaranhospitals@hotmail.com",
-    link:"/locations/kumaran"
+    link: "/locations/kumaran-hospitals-rela-institute/"
   },
   {
-    name: "Rela MS Hospital - Red Hills",
-    unit: "A unit of Harsha Management",
+    name: "Rela MS Hospital – Red Hills",
+    unit: "A Unit of Harsha Management",
     image: "/assets/images/rims-hospital.png",
-    location:
-      "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052",
-    locationLink: "",
+    location: "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052.",
+    locationLink: "https://www.google.com/maps?ll=13.201895,80.176599&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=12196324294935677170&utm_source=chatgpt.com",
     contact: ["044-7111 1111"],
     mail: "info@rimshospitals.com",
-    link:"/locations/red-hills"
+    link: "/locations/rela-ms-hospital-red-hills/"
   },
   {
-    name: "Rela Clinics, Nanganallur",
-    unit: "A unit of JR Super Speciality Ltd.",
+    name: "Rela Clinics – Nanganallur",
+    unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-nanganallur.png",
-    location:
-      "Sri Vari Illam, No. 35, 1st Main Road, opposite Bata Showroom, Nanganallur, Chennai, Tamil Nadu 600 061.",
-    locationLink: "",
+    location: "Sri Vari Illam, No. 35, 1st Main Road, opposite Bata Showroom, Nanganallur, Chennai, Tamil Nadu 600 061.",
+    locationLink: "https://www.google.com/maps/place/Rela+Clinics/@12.9829285,80.1922545,920m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a525d00423c7577:0x494bb43e123915e3!8m2!3d12.9829285!4d80.1922545!16s%2Fg%2F11mkymqbvf?entry=ttu&utm_source=chatgpt.com",
     contact: ["93846 02207"],
     mail: "nanganallur@relainstitute.com",
-    link:"/locations/nanganallur"
-  },
-    {
-    name: "Rela Clinic, Adyar",
-    unit: "A unit of JR Super Speciality Ltd.",
-    image: "/assets/images/rela-clinic-adyar.png",
-    location:
-      "34, 29, Second Main Road, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
-    locationLink: "",
-    contact: ["93846 02201"],
-    mail: "adyar@relainstitute.com",
-    link:"/locations/adyar"
+    link: "/locations/rela-clinic-nanganallur/"
   },
   {
-    name: "Rela Clinic, Pallikaranai",
-    unit: "A unit of JR Super Speciality Ltd.",
-    image: "/assets/images/rela-clinic-pallikaranai.png",
-    location:
-      "144, 6th Street, Kamakoti Nagar, Pallikaranai, Chennai, Tamil Nadu 600100.",
-    locationLink: "",
-    contact: ["93846 02718"],
-    mail: "pallikaranai@relainstitute.com",
-    link:"/locations/pallikaranai"
+    name: "Rela Clinic – Adyar",
+    unit: "A Unit of JR Super Speciality Ltd.",
+    image: "/assets/images/rela-clinic-adyar.png",
+    location: "34, 29, Second Main Road, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
+    locationLink: "/locations/google.com/maps/place/Rela+Clinic/data=!4m2!3m1!1s0x0:0x257cc233d5c0dee0?sa=X&ved=1t:2428&ictx=111&utm_source=chatgpt.com",
+    contact: ["93846 02201"],
+    mail: "adyar@relainstitute.com",
+    link: "/locations/rela-clinic-adyar/"
   },
+  {
+    name: "Rela Clinic – Pallikaranai",
+    unit: "A Unit of JR Super Speciality Ltd.",
+    image: "/assets/images/rela-clinic-pallikaranai.png",
+    location: "144, 6th Street, Kamakoti Nagar, Pallikaranai, Chennai, Tamil Nadu 600100.",
+    locationLink: "https://maps.app.goo.gl/ucFWFd81RvVbJwUk7",
+    contact: ["93846 02718"],
+    mail: "",
+    link: "/locations/pallikaranai/"
+  }
 ];
 
 
 const cardData = [
     {
         icon:"/assets/images/me.svg",
-        title:"Multispeciality Expertise",
-        text:"Access specialists across a wide range of medical disciplines under one healthcare ecosystem."
+        title:"Care Closer to You",
+        text:"With hospitals and clinics across Chennai, find a Rela healthcare facility that's convenient for your location."
     },
     {
         icon:"/assets/images/ai.svg",
-        title:"Advanced Infrastructure",
-        text:"Modern operating suites, diagnostic capabilities and critical-care infrastructure support complex treatment."
+        title:"Hospitals and Clinics",
+        text:"Choose from multispeciality hospitals and neighbourhood clinics based on your healthcare needs."
     },
     {
         icon:"/assets/images/ds.svg",
-        title:"Dedicated Support",
-        text:"Our international patient team helps coordinate the practical aspects of your healthcare journey."
+        title:"Easy Access to Care",
+        text:"Find location details, contact information and directions to help plan your visit with ease."
     },
     {
         icon:"/assets/images/pc.svg",
-        title:"Personalised Care",
-        text:"Your medical needs, treatment plan and circumstances are considered throughout the care journey."
+        title:"The Care You Need, Within Reach",
+        text:"Explore Rela locations to find the right facility for consultations, medical services and treatment."
     },
 ];
-
 
 export default function page() {
   return (
@@ -107,7 +101,7 @@ export default function page() {
 <div className={`section_container column`}>
   <div className={`top_heading left ${style.top_heading}`} data-aos="fade-up">
     <h2 className="common_heading">Closer to You. <span>Here When You Need Us.</span> </h2>
-    <p>Explore Rela's network of hospitals and clinics to find a location that works for you.</p>
+    <p>Explore Rela's network of hospitals and clinics to find a location that works for you. Our team is here to assist you.</p>
   </div>
 
 
@@ -145,10 +139,12 @@ export default function page() {
 
             </div>
           </li>
+          {item.mail && 
            <li>
            <div className={style.icon}> <Image src="/assets/images/mail-pin.svg" width={32} height={32} alt=""/></div>
           <div className={style.link}><a href={`mailto:${item.mail}`}>{item.mail}</a></div>
           </li>
+          }
       </ul>
       <Button type="link" link={item.link} classname={`orange_btn ${style.locationLink}`} text="View location"/>
 
@@ -174,7 +170,7 @@ export default function page() {
 <section className={`common_section gray_bg ${style.trust_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
-            <h2 className='common_heading'>Advanced Diagnostics Behind Every Clinical Decision</h2>
+            <h2 className='common_heading'>Your Healthcare Journey Starts at a Rela Location</h2>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {cardData.map((item,index)=>(

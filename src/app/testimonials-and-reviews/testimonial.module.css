@@ -202,7 +202,7 @@ display: grid;
 position: relative;
 z-index: 2;
 width: 100%;
-max-width: 800px;
+max-width: 600px;
 overflow: hidden;
 border-radius: 24px;
 max-height: 80vh;
@@ -279,15 +279,7 @@ background-color: rgb(225, 225, 225);
 /* laptop  */
 @media screen and (max-width:1600px) {
 
-    .articlesGrid .doctorsListing{
-    width: calc(74% - 15px);
-}
 
-.articlesGrid .form{
-    width:calc(26% - 15px);
-    position: sticky;
-    top: 0;
-}
 
 
   .topSection .container .quickSearch_container h2{

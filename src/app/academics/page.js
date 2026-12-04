@@ -6,106 +6,106 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 const biherData = [
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "HPB Surgery and Liver Transplantation",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Liver Intensive Care",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Liver Transplant and HPB Anesthesia",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Transplant Hepatology",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Paediatric Gastroenterology & Hepatology",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Paediatric Transplant Hepatology",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Interventional Radiology",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "General Surgery (Minimal Access)",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Gynaec Surgery (Minimal Access)",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "High-Rish Obstretrics",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Critical Care",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Orthopedics - Sports Medicine",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Orthopedics - Spine Medicine",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Orthopedics - Arthroplasty",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Apheresis Medicine",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Medical Gastroenterology and Advanced Endoscopy",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Neonatology",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Infectious Disease",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Infection Prevention & Control",
-    link: "/"
-  },
-  {
-    icon: "/assets/images/sample-ceo-icon.svg",
-    title: "Reproductive Medicine",
-    link: "/"
-  }
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "HPB Surgery and Liver Transplantation",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Liver Intensive Care",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Liver Transplant and HPB Anaesthesia",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Transplant Hepatology",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Paediatric Gastroenterology & Hepatology",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Paediatric Transplant Hepatology",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Interventional Radiology",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "General Surgery (Minimal Access)",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Gynaecological Surgery (Minimal Access)",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "High-Risk Obstetrics",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Critical Care",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Orthopaedics – Sports Medicine",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Orthopaedics – Spine Medicine",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Orthopaedics – Arthroplasty",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Apheresis Medicine",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Medical Gastroenterology and Advanced Endoscopy",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Neonatology",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Infectious Disease",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Infection Prevention & Control",
+        link: "/"
+    },
+    {
+        icon: "/assets/images/sample-ceo-icon.svg",
+        title: "Reproductive Medicine",
+        link: "/"
+    }
 ];
 
 
@@ -198,9 +198,11 @@ export default function page() {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Fellowships at Rela Hospital <br className='desktop_break'/><span>Learn. Lead. Innovate.</span></h1>
-                <p className='white_text'>Rela Institute & Medical Centre is dedicated to advancing medical education through structured training, clinical excellence, and research-driven learning. Our Academic Department offers a wide range of postgraduate and fellowship programs aimed at shaping the next generation of healthcare professionals.</p>
-           <Button classname="orange_btn" text="Book a Health Check-up" link="/health-packages"/>
+                <h1 className='white_text common_heading'>Learning Today To Lead Tomorrow's Healthcare: <br className='desktop_break'/><span>Fellowships at Rela Hospital
+</span></h1>
+                <p className='white_text'>Explore structured fellowship and postgraduate programmes designed to strengthen clinical skills, build specialised expertise and support the next generation of healthcare professionals.
+</p>
+           <Button classname="orange_btn" text="Explore Our Programmes " link="/health-packages"/>
             </div>
         </div>
     </section>
@@ -213,12 +215,12 @@ export default function page() {
             <Image src="/assets/images/academic-about.png" width={1920} height={500} alt=''/>
         </div>
         <div className={`${style.content} top_heading left`} data-aos="fade-left">
-<h2 className='common_heading'>Academics at Rela Hospital</h2>
+<h2 className='common_heading'>Advance Your Practice Through Specialised Medical Training</h2>
 <div className={style.text}>
-    <p>Rela Institute & Medical Centre is dedicated to advancing medical education through structured training, clinical excellence, and research-driven learning. Our Academic Department offers a wide range of postgraduate and fellowship programs aimed at shaping the next generation of healthcare professionals.</p>
-    <p>We offer prestigious fellowship programs in collaboration with renowned institutions such as Bharath Institute of Higher Education and Research (BIHER), Liver Transplant Society of India (LTSI), Society for Emergency Medicine India (SEMI), and the Indian Diploma in Critical Care Medicine (IDCCM).</p>
-    <p>RIMC is also a recognized center for the National Board of Examinations in Medical Sciences (NBEMS), offering Diplomate of National Board (DNB), Doctorate of National Board (DrNB), and Fellowship of National Board (FNB) courses across various specialties.</p>
-    <p>With a focus on academic excellence, hands-on clinical experience, and interdisciplinary education, Rela Institute provides a robust platform for medical professionals to grow, lead, and innovate in their fields.</p>
+  <p>Advance your clinical knowledge, strengthen your practical skills and explore new areas of medical expertise at Rela Institute & Medical Centre. Our Academic Department offers postgraduate and fellowship programmes designed to help medical professionals deepen their specialisation through structured learning, hands-on clinical experience and research-driven education.</p>
+  <p>Through collaborations with institutions and professional bodies such as Bharath Institute of Higher Education and Research (BIHER), Liver Transplant Society of India (LTSI), Society for Emergency Medicine India (SEMI) and the Indian Diploma in Critical Care Medicine (IDCCM), we offer specialised training opportunities across various medical disciplines.</p>
+  <p>Rela Institute is also a recognised centre for the National Board of Examinations in Medical Sciences (NBEMS), offering Diplomate of National Board (DNB), Doctorate of National Board (DrNB) and Fellowship of National Board (FNB) programmes across multiple specialities.</p>
+  <p>With experienced faculty, interdisciplinary learning and opportunities for hands-on clinical exposure, our programmes aim to equip aspiring specialists with the knowledge and practical capabilities to take their medical careers further.</p>
 </div>
         </div>
     </div>
@@ -235,8 +237,8 @@ export default function page() {
     <div className={`${style.card} ${style.card1} top_heading left`} data-aos="fade-right">
 <h3 className='orange_text'>Overview</h3>
 <div className={style.text}>
-    <p className='white_text'>Keeping in view the explosion of knowledge in modern medicine, Rela hospital (accredited Bharat Institute of Higher Education & Research) has introduced a series of Post-Doctoral Fellowship Programmes in different disciplines (specialty or sub-specialty), wherein suitable candidates will be imparted training in the concerned area.</p>
-    <p className='white_text'>These Post-Doctoral Fellowship Programmes aim that the candidates get exposure in the concerned disciplines with particular emphasis on their clinical skills. The course is meant to give intensive hands–on clinical training with periodic evaluation by experienced teaching staff.</p>
+    <p className='white_text'>As medical knowledge and clinical practices continue to advance, specialised training plays an important role in developing expertise across different disciplines. Rela Hospital, in association with Bharath Institute of Higher Education and Research (BIHER), offers Post-Doctoral Fellowship Programmes across various specialities and subspecialities.</p>
+    <p className='white_text'>Designed for medical professionals seeking to deepen their expertise, these programmes emphasise focused clinical exposure and practical skill development. Through intensive hands-on training and periodic evaluations by experienced teaching faculty, candidates have the opportunity to strengthen their clinical knowledge, refine their skills and gain valuable experience in their chosen fields.</p>
 </div>
     </div>
 
@@ -247,10 +249,10 @@ export default function page() {
 </div>
 
    <div className={`${style.card} ${style.card2} top_heading left`} data-aos="fade-left">
-<h3 className='orange_text'>Eligibility For Admission</h3>
+<h3 className='orange_text'>Who Can Apply?</h3>
 <div className={style.text}>
-    <p className='white_text'>Candidates who have passed Medical Post Graduate Degree Courses recognized by the Medical Council of India are eligible to join in Post–Doctoral Fellowship Programme. This includes M.D., M.S., D.M., M.Ch., & D.N.B., in the concerned specialty.</p>
-    <p className='white_text'>Candidates who have studied in foreign countries (outside India) and qualified in Medical P.G, Diploma in Clinical Courses, FRCS, MRCP, MRCS, FRACS & AB or any other equivalent specialty degree in their country of concerned specialty are also eligible to join the Post-Doctoral Fellowship Programme</p>
+    <p className='white_text'>Candidates who have completed postgraduate medical degree programmes recognised by the Medical Council of India are eligible to apply for the Post-Doctoral Fellowship Programmes. Eligible qualifications include MD, MS, DM, MCh and DNB in the relevant speciality.</p>
+    <p className='white_text'>Medical professionals who have completed their postgraduate medical education outside India may also apply. Candidates holding qualifications such as postgraduate medical degrees, diplomas in clinical disciplines, FRCS, MRCP, MRCS, FRACS, AB or other equivalent speciality qualifications recognised in their respective countries are eligible for admission to the relevant fellowship programmes.</p>
 </div>
     </div>
 
@@ -270,9 +272,9 @@ export default function page() {
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">BIHER Fellowship Program</h2>
 <ul className='common_list'>
-    <li>BIHER is a deemed-to-be-university, recognized by the University Grants Commission (UGC) and accredited by NAAC. Located in Chennai, India, BIHER offers various undergraduate, postgraduate, and doctoral programs in fields like medicine, dentistry, nursing, engineering, and more.</li>
-    <li>At BIHER, we strive for academic excellence, innovative research, and holistic development. Our faculty and infrastructure provide students with a conducive learning environment.</li>
-    <li>As an affiliate of BIHER, Dr. Rela Institute and Medical Centre collaborates to offer high- quality medical education and training, adhering to BIHER's standards and regulations.</li>
+    <li>Bharath Institute of Higher Education and Research (BIHER) is a deemed-to-be university recognised by the University Grants Commission (UGC) and accredited by NAAC. Based in Chennai, BIHER offers undergraduate, postgraduate and doctoral programmes across disciplines including medicine, dentistry, nursing and engineering.</li>
+    <li>Through its academic collaboration with BIHER, Dr. Rela Institute & Medical Centre offers fellowship programmes that combine structured academic learning with clinical training.</li>
+    <li>The programmes are designed to support professional development through experienced faculty, clinical exposure and an academic environment aligned with the university's standards and regulations.</li>
 </ul>
       </div>
     </div>
@@ -303,9 +305,11 @@ export default function page() {
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">National Board of Examinations in Medical Sciences (NBEMS)</h2>
 <ul className='common_list'>
-    <li>The National Board of Examinations in Medical Sciences (NBEMS) is an autonomous organization under the Ministry of Health and Family Welfare, Government of India. NBEMS conducts postgraduate medical entrance examinations, diplomas, and fellowships in various specialties.</li>
-    <li>At Dr. Rela Institute and Medical Centre, we are committed to providing high-quality education and training in medical sciences, aligning with NBEMS standards.</li>
-    <li>Our faculty and programs are designed to prepare students for NBEMS examinations and equip them with the knowledge, skills, and expertise required for excellence in their chosen specialties."
+    <li>The National Board of Examinations in Medical Sciences (NBEMS) is an autonomous organisation under the Ministry of Health and Family Welfare, Government of India. It conducts postgraduate medical examinations and offers diploma, degree and fellowship programmes across various medical specialities.
+</li>
+    <li>As a recognised NBEMS training centre, Dr. Rela Institute & Medical Centre provides postgraduate medical education through DNB, DrNB and FNB programmes.
+</li>
+    <li>With structured academic training, clinical exposure and guidance from experienced faculty, these programmes support candidates in developing the knowledge and clinical skills required in their chosen specialities.
 </li>
 </ul>
       </div>
@@ -332,9 +336,10 @@ export default function page() {
 <section className={`common_section no_padding_bottom ${style.liver_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={`${style.content} top_heading left`}>
-            <h2 className='common_heading'>Liver Transplant Soceity of India</h2>
-            <p>In collaboration with LTSI, RIMC offers fellowship program - comperhensive training in liver transplant specialties</p>
-            <h3 className='orange_text'>Key features</h3>
+            <h2 className='common_heading'>Liver Transplant Society of India (LTSI)</h2>
+            <p>In collaboration with the Liver Transplant Society of India (LTSI), Rela Institute & Medical Centre offers fellowship programmes focused on specialised training in liver transplantation and related disciplines. The programmes combine structured academic learning with clinical training, providing candidates with focused exposure to liver transplant specialities.
+</p>
+            <h3 className='orange_text'>Programme Highlights</h3>
             <ul className='common_list'>
                 <li><b>Course Regulations:</b> <span>Developed by LTSI</span></li>
                 <li><b>Candidate Selection and Training:</b> <span>Conducted and regulated by RIMC</span></li>
@@ -376,15 +381,17 @@ export default function page() {
         </div>
 
          <div className={`${style.content} top_heading left`}>
-            <h2 className='common_heading'>Intensive Care Fellowship Program by Indian Society of Critical Care Medicine (ISCCM)</h2>
-            <p>In collaboration with ISCCM offers a 1-year Intensive Care Fellowship Program (IDCCM).</p>
+            <h2 className='common_heading'>Intensive Care Fellowship Programme – ISCCM</h2>
+            <p>In collaboration with the Indian Society of Critical Care Medicine (ISCCM), Rela Institute & Medical Centre offers a one-year Intensive Care Fellowship Programme (IDCCM).
+              The programme provides specialised training in intensive care medicine, combining clinical exposure with structured learning:
+            </p>
             <h3 className='orange_text'>Key features</h3>
             <ul className='common_list'>
                 <li><b>Course Regulations:</b> <span>Designed by ISCCM</span></li>
                 <li><b>Candidate Selection, Training, and Stipends:</b> <span>Managed and regulated by RIMC</span></li>
                 <li><b>Exit Exam and Degree Certificate:</b> <span> Conducted and awarded by ISCCM</span></li>
                 <li><b>Course Start Dates:</b> <span> January and July</span></li>
-                <li><b>Fees and Examination:</b> <span>Managed by LTSI</span></li>
+                <li><b>Programme Duration:</b> <span> 1 year</span></li>
 
             </ul>
         </div>
@@ -399,8 +406,8 @@ export default function page() {
 
          <div className={`${style.content} top_heading left`}>
             <h2 className='common_heading'>Society for Emergency Medicine India (SEMI)</h2>
-            <p>In collaboration with of Society for Emergency Medicine India (SEMI), RIMC offers a 3-year Emergency Medicine Fellowship Program.</p>
-            <h3 className='orange_text'>Key features</h3>
+            <p>In collaboration with the Society for Emergency Medicine India (SEMI), Rela Institute & Medical Centre offers a three-year Emergency Medicine Fellowship Programme. The programme is designed to provide structured training and clinical exposure in emergency medicine, supported by experienced faculty and a focused learning environment.</p>
+            <h3 className='orange_text'>Programme Highlights</h3>
             <ul className='common_list'>
                 <li><b>Course Regulations:</b> <span>Designed by SEMI</span></li>
                 <li><b>Program Duration: </b> <span>3 years</span></li>
@@ -443,23 +450,30 @@ export default function page() {
 
          <div className={`${style.content} top_heading left`}>
             <h2 className='common_heading'>M.Sc. Physician Associate in Clinical Neuroscience</h2>
-            <p>Admissions Open for 2026-2027<br/>Build a Career in Advanced Neurocare</p>
-            <p>Course starting on <strong>1st August</strong><br/>
-            Last date of application : <strong>15-Jul-2026</strong><br/>
-            Interview: <strong>23-Jul-2026</strong></p>
+            <p>Dr. Rela Institute & Medical Centre offers the M.Sc. Physician Associate in Clinical Neuroscience programme in affiliation with Bharath Institute of Higher Education & Research (BIHER). The programme combines academic learning with clinical training to prepare candidates for roles in specialised neuroscience care.</p>
 
             <h3 className='orange_text'>Programme Highlights:</h3>
+           <ul className='common_list'>
+    <li><b>Duration:</b> <span>2 years + clinical training</span></li>
+    <li><b>Course Start Date:</b> <span>1 August 2026</span></li>
+    <li><b>Last Date for Applications:</b> <span>15 July 2026</span></li>
+    <li><b>Interview Date:</b> <span>23 July 2026</span></li>
+    <li><b>Fees:</b> <span>₹2 lakhs per annum</span></li>
+</ul>
+
+
+<h3 className='orange_text'>Programme Highlights</h3>
             <ul className='common_list'>
-                <li><b>Duration:</b> <span>2 Years + Clinical Training</span></li>
-                <li>Exposure to advanced neurodiagnostic techniques / simulation-based learning</li>
-            </ul>
+    <li>Exposure to advanced neurodiagnostic techniques.</li>
+    <li>Simulation-based learning.</li>
+</ul>
 
              <h3 className='orange_text'>Eligibility for Admission</h3>
-            <ul className='common_list'>
-                <li>B.Sc. in Allied Health Sciences / Life Sciences. Background in Biology preferred.</li>
-                <li>As per institutional and NCAHP norms</li>
-                <li><b>Fees: </b><span>2 lakhs per annum</span></li>
-            </ul>
+           <ul className='common_list'>
+    <li>B.Sc. in Allied Health Sciences or Life Sciences.</li>
+    <li>Background in Biology preferred.</li>
+    <li>Eligibility as per institutional and NCAHP norms.</li>
+</ul>
 
             <Button classname="orange_btn" text="Read More" link="/"/>
 

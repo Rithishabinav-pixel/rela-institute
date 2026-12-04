@@ -18,6 +18,10 @@
     width: 100%;
 }
 
+.doctorSection .slide{
+  height: 100%;
+}
+
 .about_section .container {
     justify-content: space-between;
 }

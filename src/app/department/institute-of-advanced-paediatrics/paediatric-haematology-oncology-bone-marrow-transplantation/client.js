@@ -161,7 +161,8 @@ export default function Client({doctorsData}) {
 
        <Treatment
        treatmentType="with_links"
-       bg="gray_bg"
+       cardBg="gray_bg"
+       bg=""
        title="The Scope of Liver Care At Rela"
        text="Rela Institute of Liver Disease & Transplantation provides specialised care for liver, biliary and related conditions in adults and children, from medical management and surgery to liver transplantation."
        treatmentData={treatmentData}/>

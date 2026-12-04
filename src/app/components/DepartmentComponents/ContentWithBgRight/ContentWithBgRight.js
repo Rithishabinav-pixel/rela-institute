@@ -26,8 +26,14 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
 
 
   return (
-   <section className={`common_section ${bg} ${style.diagnosis_section}`} style={{backgroundImage:!mobile?`url(/assets/images/${ContentWithBgRightData.image})`:""}}>
-
+<section
+  className={`common_section ${bg} ${style.diagnosis_section}`}
+  style={{
+    "--bg-image": !mobile
+      ? `url(/assets/images/${ContentWithBgRightData.image})`
+      : "none"
+  }}
+>
     <div className={`container section_container column ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className={`top_heading ${style.top_heading} left`}>
@@ -48,7 +54,7 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
 
 
 {ContentWithBgRightData.splitList && (
-  <div className={style.splitList}>
+  <div className={`${style.splitList} ${ContentWithBgRightData.splitType==="column"?style.column:""}`}>
     {ContentWithBgRightData.splitList.map((item, i) => (
       <div className={style.column} key={i}>
         <b>{item.title}</b>

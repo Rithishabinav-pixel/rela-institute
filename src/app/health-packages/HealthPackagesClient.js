@@ -8,25 +8,25 @@ import PackageCard from '../components/UI/PackageCard'
 const healthCheckData = [
     {
         icon:"/assets/images/confident.svg",
-        title:"Confidential & Secure",
-        text:"Your privacy is always protected."
+        title:"Trusted Expertise",
+        text:"Benefit from experienced specialists and medical expertise."
     },
-     {
+    {
         icon:"/assets/images/accurate.svg",
-        title:"Accurate Results",
-        text:"NABL accredited labs with advanced technology."
+        title:"Accurate Diagnostics",
+        text:"Gain confidence through accurate diagnostic assessments."
     },
-     {
+    {
         icon:"/assets/images/expert.svg",
-        title:"Expert Team",
-        text:"Tests reviewed by experienced professionals."
+        title:"Comprehensive Screening",
+        text:"Access multiple health assessments under one roof."
     },
-     {
+    {
         icon:"/assets/images/qa.svg",
-        title:"Quick Turnaround",
-        text:"Reports available within 12–48 hours."
-    },
-]
+        title:"Personalised Guidance",
+        text:"Make informed decisions with specialist recommendations."
+    }
+];
 
 const stats = [
   {
@@ -48,46 +48,58 @@ const stats = [
 
 const faq = [
     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"How long does it take to receive test reports?",
+        content:"Report turn around times vary depending on the investigation. Some test reports may be available within 24 hours."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Are paediatric speciality services available at Rela Hospital?",
+        content:"Yes, the hospital offers specialised medical services for infants, children and adolescents."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"How can I get information about treatment costs?",
+        content:"You can contact the hospital directly for information about consultation fees, investigations and treatment estimates."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital provide intensive care services?",
+        content:"Yes, the hospital has intensive care facilities for patients requiring close medical monitoring and specialised support."
     },
     {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
-    },
-     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital perform liver transplants?",
+        content:"Yes, Rela Hospital is recognised for its specialised liver transplantation services."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital have pharmacy facilities?",
+        content:"Yes, pharmacy services are available to support patients with prescribed medications."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"How can I find the right specialist for my health concern?",
+        content:"You can contact the hospital's appointment team for guidance on selecting the appropriate speciality."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital offer preventive health check-ups?",
+        content:"Yes, patients can enquire about available health check-up packages and screening options."
     },
     {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"How do I choose the right health check-up package?",
+        content:"The right package depends on factors such as your age, medical history, lifestyle and existing health concerns. A doctor can help you identify the investigations relevant to your needs."
+    },
+    {
+        title:"How often should I undergo a health check-up?",
+        content:"The recommended frequency depends on your age, medical history, lifestyle and risk factors. Your doctor can suggest an appropriate screening schedule."
+    },
+    {
+        title:"Do I need a doctor's prescription to get a blood test?",
+        content:"Certain tests may require a doctor's prescription, depending on the investigation. Contact the hospital's laboratory or appointment team for guidance."
+    },
+    {
+        title:"Can I get multiple blood tests done during one visit?",
+        content:"Yes. Multiple blood investigations can generally be performed during the same visit, depending on the tests prescribed and their preparation requirements."
+    },
+    {
+        title:"Can I undergo blood tests while taking medication?",
+        content:"Some medications may influence test results. Inform your doctor about all medicines and supplements you take before undergoing investigations. Do not stop prescribed medication unless advised by your doctor."
     }
-]
+];
 
 const splitIndex = Math.max(5, Math.ceil(faq.length / 2));
 
@@ -122,8 +134,8 @@ export default function HealthPackagesClient({ packages }) {
        <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Stay One Step <br className='desktop_break'/><span>Ahead of Your Health</span></h1>
-                <p className='white_text'>Regular health check-ups can help identify potential health risks early, monitor important health indicators, and support timely medical care. Our comprehensive health check-up packages are designed for individuals of different ages, lifestyles, and healthcare needs.</p>
+                <h1 className='white_text common_heading'>Don't Wait For Symptoms <span> To Check In</span></h1>
+                <p className='white_text'>Take a proactive approach to your health with comprehensive check-up packages at Rela Hospital. From essential screenings to advanced assessments, explore options designed to help you understand your health better and make informed decisions about your well-being.</p>
                 <div className={style.buttons}>
 <button onClick={() => {
     document.getElementById("packages")?.scrollIntoView({
@@ -149,8 +161,8 @@ export default function HealthPackagesClient({ packages }) {
             <Image src="/assets/images/checkup.png" width={730} height={797} alt=''/>
         </div>
         <div className={`${style.content} ${style.top_heading} top_heading inner`}  data-aos="fade-left">
-            <h2 className='common_heading'>More Than a Checkup. A Step Towards Better Health.</h2>
-            <p>At present, people ignore minor health problems and don’t consider them a big deal that later becomes a significant cause of major diseases. Therefore, everyone should pay attention to every symptom and sign the body shows. When the body reacts differently often, it is essential to take a full body checkup. It is a routine test in which all the body systems are tested, such as blood tests, urine tests, stool tests, diabetes tests, thyroid tests, etc. However, by getting the entire body examined, diseases can be detected in advance. Over and above that, to keep the body healthy, a complete body check-up must be done at least once a year.</p>
+            <h2 className='common_heading'>Everything You Need To Know About Our Packages</h2>
+            <p>Your health is worth looking into, not leaving it to chance. From essential screenings to more comprehensive assessments, Rela Hospital offers a range of health check-up packages to suit different needs. Get a closer look at the tests, specialist consultations and package inclusions before making your choice. A clearer understanding of your health can be the first step towards making informed choices for your well-being.</p>
             <Button classname="orange_btn" type="download" text="Download Brochure" link="/assets/pdf/MHC.pdf"/>
         </div>
     </div>
@@ -160,7 +172,7 @@ export default function HealthPackagesClient({ packages }) {
 <section className={`common_section dark_bg ${style.healthCheck_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center`} data-aos="fade-up">
-            <h2 className='common_heading white_text'>Everything You Need for a Complete Health Check</h2>
+            <h2 className='common_heading white_text'>The Benefits Of Choosing Rela Hospital For Health Screening</h2>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {healthCheckData.map((item,i)=>(
@@ -179,8 +191,8 @@ export default function HealthPackagesClient({ packages }) {
 <section className={`common_section ${style.packages_section}`} id='packages'>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center`} data-aos="fade-up">
-            <h2 className='common_heading'>Find the Right Health Check for You</h2>
-            <p>Whether you are an experienced healthcare professional or building your career in healthcare, explore opportunities across Rela.</p>
+            <h2 className='common_heading'>Take A Closer Look At Our Health Packages</h2>
+            <p>From essential screenings to advanced assessments, discover options that bring trusted expertise, accurate diagnostics and greater confidence to your health decisions.</p>
         </div>
 
 
@@ -203,10 +215,20 @@ export default function HealthPackagesClient({ packages }) {
       <div className={style.center}></div>
     </div>
     <div className={`${style.content} top_heading left`} data-aos="fade-right">
-      <h2 className="common_heading white_text">Your Health Check, Made Simple</h2>
+      <h2 className="common_heading white_text">A Simple, Smooth Health Screening Experience</h2>
       <div className={style.actions}>
-        <Button classname={`orange_btn`} link="#" text="Book a Health Checkup"/>
-        <Button classname={`white_btn orange_stroke`} link="#" text="Download Brochure "/>
+        <button onClick={() => {
+    document.getElementById("packages")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }}
+  className="common_btn white_btn orange_btn">
+  Book a Health Check-up
+  <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
+</button> 
+        <Button classname="orange_btn" type="download" text="Download Brochure" link="/assets/pdf/MHC.pdf"/>
+        
 
       </div>
     </div>

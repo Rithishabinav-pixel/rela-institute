@@ -12,8 +12,8 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 
  const heroSectionData = {
-        title:"Find the Right Care<br/><span>for Your Liver</span>",
-        content:"Get the right guidance, specialised treatment and support at every step of your liver care journey.",
+        title:"Rela Hospital Institute <br/><span>Of Cardiac Sciences</span>",
+        content:"Rela Institute of Cardiac Sciences brings together expert teams, advanced technology and coordinated care at every stage of cardiac problems, from diagnosis and interventional cardiology to complex heart surgery and heart and lung transplantation.",
         image:"liver-transplant-hero.png",
         expertLink:"/"
     }
@@ -21,7 +21,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
     const ImageContentData = {
         image:"cardiac-overview.png",
         title:"Advancing The Possibilities Of Heart Care",
-        text:"The liver plays an important role in digestion, metabolism and overall health. When liver disease affects its function, specialised care can help manage the condition and determine the right treatment.<br /><br /> At Rela Institute of Liver Disease & Transplantation (RILDT), liver specialists, surgeons, nurses and supporting teams work together to provide medical treatment, surgery and liver transplantation when needed.<br /><br /> From initial evaluation to treatment, recovery and long-term follow-up, care is planned around each patient's condition and individual needs."
+        text:"At the Institute of Cardiac Sciences at Rela Hospital, Chennai, expert cardiac care comes together across cardiology, cardiac surgery, cardiac anaesthesia, intensive care, paediatric cardiology, and heart and lung transplantation. From early detection to advanced procedures, surgery and emergency care, our multidisciplinary teams bring together specialised expertise, advanced technology and evidence-based treatments to deliver comprehensive care for every heartbeat."
     }
 
       const ContentWithBgData = {
@@ -57,110 +57,127 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
       ]
     }
 
-      const treatmentData = [
+   const treatmentData = [
     {
-    title:"Heart Transplantation & Advanced Heart-Lung Support",
-    list:[
-        {
-            name:"Heart Transplantation",
-            link:"/"
-        },
-         {
-            name:"Lung Transplantation",
-            link:"/"
-        },
-         {
-            name:"Extracorporeal Membrane Oxygenation (ECMO)",
-            link:"/"
-        },
-    ]
+        title: "Heart Transplantation & Advanced Heart-Lung Support",
+        list: [
+            {
+                name: "Heart Transplantation",
+                link: "/department/institute-of-cardiac-sciences/heart-transplantation"
+            },
+            {
+                name: "Lung Transplantation",
+                link: "/department/institute-of-cardiac-sciences/lung-transplantation"
+            },
+            {
+                name: "Extracorporeal Membrane Oxygenation (ECMO)",
+                link: "/department/institute-of-cardiac-sciences/ecmo"
+            }
+        ]
     },
-     {
-    title:"Coronary Artery & Interventional Procedures",
-    list:[
-        {
-            name:"Heart Transplantation",
-            link:"/"
-        },
-         {
-            name:"Lung Transplantation",
-            link:"/"
-        },
-         {
-            name:"Extracorporeal Membrane Oxygenation (ECMO)",
-            link:"/"
-        },
-    ]
+    {
+        title: "Coronary Artery & Interventional Procedures",
+        list: [
+            {
+                name: "Coronary Artery Bypass Grafting (CABG)",
+                link: "/department/cardiovascular-thoracic-surgery/coronary-artery-bypass-grafting"
+            },
+            {
+                name: "Interventional Cardiology",
+                link: "/department/institute-of-cardiac-sciences/interventional-cardiology"
+            },
+            {
+                name: "Primary Angioplasty / Percutaneous Coronary Intervention (PCI)",
+                link: "/"
+            },
+            {
+                name: "Pacemaker Insertion & Battery Change",
+            }
+        ]
     },
-     {
-    title:"Heart Valve & Aortic Procedures",
-    list:[
-        {
-            name:"Heart Transplantation",
-            link:"/"
-        },
-         {
-            name:"Lung Transplantation",
-            link:"/"
-        },
-         {
-            name:"Extracorporeal Membrane Oxygenation (ECMO)",
-            link:"/"
-        },
-    ]
+    {
+        title: "Heart Valve & Aortic Procedures",
+        list: [
+            {
+                name: "Aortic Valve Replacement / Repair",
+                link: "/"
+            },
+            {
+                name: "Mitral Valve Surgery",
+                link: "/department/cardiovascular-thoracic-surgery/mitral-valve-surgery"
+            },
+            {
+                name: "Valve-Sparing or Valve-Repair Surgery",
+            },
+            {
+                name: "Aortic Aneurysm Surgery",
+            },
+            {
+                name: "Thoracic Endovascular Aortic Repair (TEVAR)",
+                text:"Thoracic Endovascular Aortic Repair or TEVAR is a minimally invasive procedure, that would repair the major blood vessel in the body, called aorta. To repair any dysfunction of aorta, the surgeon inserts stent graft through a minimal incision made in the groin region. The metal-mesh device repairs the aorta and keeps it open allowing good flow of oxygen-rich blood throughout the body. It is done if the patient is suffering either from stenosis, aneurysm, transection and dissection."
+            },
+            {
+                name: "Bentall Procedure",
+            },
+            {
+                name: "Maze Procedure",
+            },
+            {
+                name: "Pulmonary Endarterectomy",
+            }
+        ]
     },
-     {
-    title:"Minimally Invasive & Repeat Surgery",
-    list:[
-        {
-            name:"Heart Transplantation",
-            link:"/"
-        },
-         {
-            name:"Lung Transplantation",
-            link:"/"
-        },
-         {
-            name:"Extracorporeal Membrane Oxygenation (ECMO)",
-            link:"/"
-        },
-    ]
+    {
+        title: "Minimally Invasive & Repeat Surgery",
+        list: [
+            {
+                name: "Minimally Invasive Cardiac Surgery (MICS)",
+            },
+            {
+                name: "Redo Sternotomy / Redo Cardiac & Thoracic Procedures",
+                link: "/department/cardiovascular-thoracic-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
+            }
+        ]
     },
-     {
-    title:"Paediatric Liver Diseases & Transplantation",
-    list:[
-        {
-            name:"Heart Transplantation",
-            link:"/"
-        },
-         {
-            name:"Lung Transplantation",
-            link:"/"
-        },
-         {
-            name:"Extracorporeal Membrane Oxygenation (ECMO)",
-            link:"/"
-        },
-    ]
+    {
+        title: "Paediatric & Congenital Heart Procedures",
+        list: [
+            {
+                name: "Atrial Septal Defect (ASD) Closure",
+            },
+            {
+                name: "Ventricular Septal Defect (VSD) Closure",
+            },
+            {
+                name: "Patent Ductus Arteriosus (PDA) Ligation",
+            },
+            {
+                name: "Invasive Paediatric Procedures",
+                link: "/department/institute-of-cardiac-sciences/invasive-paediatric-procedures"
+            }
+        ]
     },
-     {
-    title:"Bile Duct & Gallbladder Diseases",
-    list:[
-        {
-            name:"Heart Transplantation",
-            link:"/"
-        },
-         {
-            name:"Lung Transplantation",
-            link:"/"
-        },
-         {
-            name:"Extracorporeal Membrane Oxygenation (ECMO)",
-            link:"/"
-        },
-    ]
-    },
-]
+    {
+        title: "Thoracic Surgery & Other Procedures",
+        list: [
+            {
+                name: "Lung Resection",
+            },
+            {
+                name: "Video-Assisted Thoracoscopic Surgery (VATS)",
+            },
+            {
+                name: "Decortication",
+            },
+            {
+                name: "Thoracic Trauma Surgery",
+            },
+            {
+                name: "Mediastinal Tumour",
+            }
+        ]
+    }
+];
     
 const SpecialitiesData = {
   title:"Advanced Treatment Options For Better Heart Health",
@@ -168,53 +185,48 @@ const SpecialitiesData = {
   buttonLink:"",  
   lists: [{
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Heart Transplantation",
+    link:"/department/institute-of-cardiac-sciences/heart-transplantation"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Lung Transplantation",
+    link:"/department/institute-of-cardiac-sciences/lung-transplantation"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Extracorporeal membrane oxygenation (ECMO) ",
+    link:"/department/institute-of-cardiac-sciences/ecmo"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Coronary Artery Bypass Grafting",
+    link:"/department/cardiovascular-thoracic-surgery/coronary-artery-bypass-grafting"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Aortic Valve Replacements/ Repair",
+    link:"/department/cardiovascular-thoracic-surgery/aortic-valve-replacements-repair"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Mitral Valve Surgery",
+    link:"/department/cardiovascular-thoracic-surgery/mitral-valve-surgery"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Mitral Valve Surgery",
+    link:"/department/cardiovascular-thoracic-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
   },
-  {
+   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Redo Sternotomy/Redo Cardiac & Thoracic Procedures",
+    link:"/department/cardiovascular-thoracic-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
   },
-  {
+   {
     icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
-  },
-  {
-    icon:"/assets/images/sample-ceo-icon.svg",
-    title:"Liver & Digestive Health",
-    link:"/doctors"
+    title:"Invasive Paediatric Procedures",
+    link:"/department/institute-of-cardiac-sciences/invasive-paediatric-procedures"
   },
     ]
   }
@@ -226,25 +238,25 @@ const SpecialitiesData = {
     icon:"/assets/images/hlt.svg",
     name:"Heart & Lung Transplantation",
     content:"Specialised transplant services for eligible patients with advanced heart or lung disease.",
-    link:"/"
+    link:""
   },
   {
     icon:"/assets/images/ahft.svg",
     name:"Advanced Heart Failure Therapy",
     content:"Specialised care for advanced heart failure, including heart and lung transplantation and ECMO support when needed.",
-    link:"/"
+    link:""
   },
   {
     icon:"/assets/images/cic.svg",
     name:"Cardiac Intensive Care",
     content:"Specialised monitoring and intensive care for patients who need close support during critical illness or after complex procedures.",
-    link:"/"
+    link:""
   },
   {
     icon:"/assets/images/ecs.svg",
     name:"Emergency Cardiac Services",
     content:"Emergency cardiac care is available 24/7, with round-the-clock access to the cardiac procedures.",
-    link:"/"
+    link:""
   },
   
     ]
@@ -252,29 +264,28 @@ const SpecialitiesData = {
 
 
 
-  const faqData = [
+const faqData = [
     {
-        title:"Who may need a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+        title: "What specialities are available at the Institute of Cardiac Sciences?",
+        content: "The Institute of Cardiac Sciences offers specialised services across cardiology, cardiac surgery, paediatric cardiology, transplantation, electrophysiology, intensive care and advanced heart failure treatment."
     },
-      {
-        title:"What is the minimum age for a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "What treatments and procedures are available?",
+        content: "The department lists a range of services, including coronary angioplasty, coronary artery bypass grafting, valve surgery, minimally invasive cardiac surgery, heart and lung transplantation, ECMO, paediatric heart procedures and thoracic surgery."
     },
-      {
-        title:"What are the different types of liver transplants?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "Does Rela Hospital provide emergency cardiac care?",
+        content: "The cardiac team provides round-the-clock services across a wide range of procedures and emergency care. Contact the hospital ambulance directly for urgent assistance!"
     },
-      {
-        title:"When is it too late for a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "How do I find the right cardiac specialist?",
+        content: "Explore our specialities or browse the ‘Our Experts’ directory to find the right cardiac specialist for you."
     },
-
-      {
-        title:"Who may not be eligible for a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
-    },
-]
+    {
+        title: "How can I book an appointment?",
+        content: "Use the ‘Book an Appointment’ option or submit an enquiry through the hospital's contact form."
+    }
+];
 
 export default function Client({doctorsData}) {
   return (

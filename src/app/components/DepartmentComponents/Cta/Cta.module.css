@@ -161,3 +161,21 @@ text-align: center;
   }
 
 }
+
+@media screen and (max-width:400px) {
+  .yourCare_section .container .stats .card{
+ width: calc(50%);
+}
+.yourCare_section .container .stats .card:nth-child(3n)::before{
+  opacity: 1;
+}
+
+.yourCare_section .container .stats .card:nth-child(even)::before{
+  opacity: 0;
+}
+
+.yourCare_section .container .stats .card:not(:nth-last-child(-n+2)) {
+  border-bottom: solid rgba(255, 255, 255, 0.2) 1px;
+}
+
+}

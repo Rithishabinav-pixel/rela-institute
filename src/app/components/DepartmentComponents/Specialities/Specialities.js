@@ -6,9 +6,9 @@ import Image from 'next/image'
 
 
 
-export default function Specialities({SpecialitiesData}) {
+export default function Specialities({bg,SpecialitiesData}) {
   return (
-    <section className={`common_section ${style.excellenceSection}`}>
+    <section className={`common_section ${bg} ${style.excellenceSection}`}>
   <div className={`container ${style.container}`}>
 
 <div className={`section_container ${style.section_container}`}>

@@ -15,8 +15,8 @@ import DepartmentCard from "./components/UI/DepartmentCard";
 import DoctorCard from "./components/UI/DoctorCard";
 import AnimatedCounter from "./components/UI/AnimatedCounter";
 import useSectionInView from "./components/UI/useSectionInView";
-import React from "react";
 import TestimonialSection from "./components/TestimonialSection/TestimonialSection";
+import AllLocationsSlider from "./components/AllLocationsSlider/AllLocationsSlider";
 
 
 const stats = [
@@ -53,152 +53,56 @@ const stats = [
 
 ]
 
-
 const internationalPatients = [
   {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-
-]
-
-
-
-
-
-const locationData = [
-  {
-    name: "Dr. Rela Institute & Medical Center",
-    unit: "A Unit of Jr Super Speciality Ltd.",
-    image: "/assets/images/rela-institute-medical-center.png",
-    location: "#7, CLC Works Road, Chromepet, Chennai 600044.",
-    locationLink: "https://maps.app.goo.gl/vc9dp3FrmSMmMy7g6",
-    contact: ["044 66667777", "044 71111117"],
-    mail: "info@relainstitute.com",
-    link:"/"
+    name:"A.K. Kaluhendiwela",
+    location:"Sri Lanka"
   },
   {
-    name: "Kumaran Hospitals & Rela Institute",
-    unit: "A unit of Kumaran Hospital Pvt Ltd.",
-    image: "/assets/images/kumaran-hospital.png",
-    location:
-      "214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai - 600 010.",
-    locationLink: "",
-    contact: ["+91 98410 04625"],
-    mail: "kumaranhospitals@hotmail.com",
-    link:"/locations/kumaran"
+    image:"/assets/images/int.png",
+    name:"Ameela Jeewantha",
+    location:"Sri Lanka"
   },
   {
-    name: "Rela MS Hospital - Red Hills",
-    unit: "A unit of Harsha Management",
-    image: "/assets/images/rims-hospital.png",
-    location:
-      "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052",
-    locationLink: "",
-    contact: ["044-7111 1111"],
-    mail: "info@rimshospitals.com",
-    link:"/locations/red-hills"
+    image:"/assets/images/int.png",
+    name:"Aanish Naaser",
+    location:""
   },
   {
-    name: "Rela Clinics, Nanganallur",
-    unit: "A unit of JR Super Speciality Ltd.",
-    image: "/assets/images/rela-clinic-nanganallur.png",
-    location:
-      "No 35, 1st Main Rd, Opp. to Bata Showroom, Nanganallur, Chennai-600 061.",
-    locationLink: "",
-    contact: ["044 66667777", "044 71111117"],
-    mail: "nanganallur@relainstitute.com",
-    link:"/locations/nanganallur"
-  },
-    {
-    name: "Rela Clinic, Adyar",
-    unit: "A unit of JR Super Speciality Ltd.",
-    image: "/assets/images/rela-clinic-adyar.png",
-    location:
-      "34, 29, Second Main Rd, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
-    locationLink: "",
-    contact: ["93846 02201"],
-    mail: "adyar@relainstitute.com",
-    link:"/locations/adyar"
+    image:"/assets/images/int.png",
+    name:"K. Thiyaganathan",
+    location:"Sri Lanka"
   },
   {
-    name: "Rela Clinic, Pallikaranai",
-    unit: "A unit of JR Super Speciality Ltd.",
-    image: "/assets/images/rela-clinic-pallikaranai.png",
-    location:
-      "144, 6th St, Kamakoti Nagar, Pallikaranai, Chennai, Tamil Nadu 600100",
-    locationLink: "",
-    contact: ["93846 02718"],
-    mail: "pallikaranai@relainstitute.com",
-    link:"/locations/pallikaranai"
+    image:"/assets/images/int.png",
+    name:"Nibir Mahmud",
+    location:"Bangladesh"
   },
+  {
+    image:"/assets/images/int.png",
+    name:"Morad Hady",
+    location:"Sudan"
+  },
+  {
+    image:"/assets/images/int.png",
+    name:"Abdulwali Rahmani",
+    location:"Afghanistan"
+  },
+  {
+    image:"/assets/images/int.png",
+    name:"Madyan Al Balushi",
+    location:"Sultanate of Oman"
+  },
+  {
+    image:"/assets/images/int.png",
+    name:"Boris Milieiev",
+    location:"Ukraine"
+  }
 ];
+
+
+
 
 export default function HomeClient({ coeData, deptData, doctorsData, heroBanners, healthPackages, allTestimonials, featuredTestimonials }) {
 
@@ -341,10 +245,10 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
 <div className={`section_container ${style.section_container}`}>
     <div className={style.left} data-aos="fade-right">
       <div className={`top_heading ${style.top_heading}`}>
-        <h2 className="common_heading">Where Expertise Comes Together</h2>
+        <h2 className="common_heading">Expert Care for the Conditions That Need It Most</h2>
 
-<p>Our specialists work across disciplines to provide coordinated care for a wide range of health conditions, from routine consultations to complex treatments.</p>
-<Button link="/department" classname="orange_btn" text="Explore All Specialities"/>
+<p>Our Centres of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
+<Button link="/department" classname="orange_btn" text="Explore Our Centres of Excellence"/>
       </div>
     </div>
 
@@ -370,8 +274,8 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
 <div className={`section_container column ${style.section_container}`}>
  <div className={`container ${style.container}`}>
       <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-<h2 className="common_heading">The Strength of Specialised Care.</h2>
-<p>Our specialists work across disciplines to provide coordinated care for a wide range of health conditions, from routine consultations to complex treatments.</p>
+<h2 className="common_heading">Your Health Needs, Our Many Areas of Expertise</h2>
+<p>Explore Rela Hospital's medical departments to find experienced specialists and the care you need. From consultations and diagnosis to advanced treatments, our teams work across specialities to support your health at every stage.</p>
 <Button link="/department" classname="orange_btn" text="Explore All Specialities"/>
       </div>
     </div>
@@ -464,9 +368,13 @@ slidesPerView: 1.5,
 <div className={`section_container column ${style.section_container}`}>
  <div className={`container ${style.container}`}>
       <div className={`top_heading split ${style.top_heading}`} data-aos="fade-right">
+        <div className="left">
 <h2 className="common_heading">Advanced Medical Care In Trusted Hands</h2>
+<p>Meet our experienced specialists across medical disciplines, dedicated to guiding your care with expertise and attention.
+</p>
+</div>
 
-<Button link="/doctors" classname="orange_btn" text="See All Doctors" data-aos="fade-left"/>
+<Button link="/doctors" classname="orange_btn" text="Find a Doctor" data-aos="fade-left"/>
       </div>
     </div>
 
@@ -561,12 +469,12 @@ slidesPerView: 1.8,
         A Healthier Tomorrow Starts <span>Today</span>
       </h2>
       <p>Take a proactive approach to your health with preventive screening packages designed to help you stay informed.</p>
-      <Button classname="orange_btn" link="/health-packages" text="Explore Health Packages"/>
+      <Button classname="orange_btn" link="/health-packages" text="Book a Health Check"/>
     </div>
     <div className={style.image} data-aos="fade-up">
       <span>Comprehensive<br/>Screening Packages</span>
       <span>Seamless Follow-Up Care</span>
-      <span>Specialist-Led Health<br/>Assessments</span>
+      <span>Specialist-Led Health <br/>Assessments</span>
       <span>Advanced Diagnostic<br/>Technology</span>
 
       <Image src="/assets/images/happy-doctor.png" width={430} height={405} alt="Doctor with a patient"/>
@@ -700,21 +608,20 @@ slidesPerView: 1.5,
 <Button link="/about-us" classname="orange_btn" text="Discover Rela Hospital"/>
       </div>
       {!mobile &&
-      <p>Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. Our focus is on clinical excellence, innovation and compassionate care.
-</p>
+      <p>Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. With a focus on clinical excellence, innovation and compassionate care, our teams work together to support patients with dedicated attention throughout their care journey. We put patient needs at the centre of care.</p>
    }
       </div>
 
 <div className={style.center} data-aos="zoom-in" data-aos-delay="500">
 <div className="" data-aos="zoom-in" data-aos-delay="500">
-<h3 className="white_text"><AnimatedCounter target={32} start={countersInView} /><span>+</span></h3>
-<p className="white_text">Years of Clinical Expertise</p>
+<h3 className="white_text"><AnimatedCounter target={99.2} start={countersInView} /><span>%</span></h3>
+<p className="white_text">Patient Survival Rate for Liver Transplants</p>
 </div>
 </div>
 
 <div className={style.right}>
   <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={500} start={countersInView} /><span>+</span></h3>
+    <h3 className="orange_text"><AnimatedCounter target={200} start={countersInView} /><span>+</span></h3>
 <p className="">Specialist Doctors</p>
   </div>
 
@@ -731,8 +638,7 @@ slidesPerView: 1.5,
 
 
   {mobile &&
-      <p data-aos="fade-up">Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. Our focus is on clinical excellence, innovation and compassionate care.
-</p>
+      <p data-aos="fade-up">Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. With a focus on clinical excellence, innovation and compassionate care, our teams work together to support patients with dedicated attention throughout their care journey. We put patient needs at the centre of care.</p>
    }
 
     </div>
@@ -751,7 +657,7 @@ slidesPerView: 1.5,
 
   <div className={style.left} data-aos="fade-right">
       <div className={`top_heading column ${style.top_heading}`}>
-<h2 className="common_heading">From the Desk Of<br/><span>Prof. Mohamed Rela</span></h2>
+<h2 className="common_heading">A Vision for <br className="desktop_break"/><span>Better Healthcare</span></h2>
 <Button text={"Read more"} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
       </div>
       </div>
@@ -761,7 +667,8 @@ slidesPerView: 1.5,
       </div>
 
 <div className={style.right} data-aos="fade-left">
-<strong>Dear Friends and Colleagues,</strong>
+  <strong>From the desk of Prof. Mohamed Rela</strong>
+<p>Dear Friends and Colleagues,</p>
 <p>Rela Hospital was established with a vision to provide outstanding clinical care by bringing together highly qualified medical professionals and state-of-the-art infrastructure.</p>
 <p>We remain committed to transforming the health of the people we serve through innovation, high standards of patient care and the dedication of our doctors and employees.</p>
 <p>We believe technology can bridge therapeutic gaps. Above all, we believe that compassion cures.</p>
@@ -848,9 +755,9 @@ slidesPerView: 1.5,
 <section className={`common_section gray_bg ${style.roboticSection}`}>
 <div className={`container section_container column ${style.container}`}>
   <div className={`top_heading ${style.content}`} data-aos="fade-left">
-<h2 className="common_heading">Robotic <br className="desktop_break"/>Surgery for More <br className="desktop_break"/>Precise Care </h2>
+<h2 className="common_heading">Robotic Surgery for <br className="desktop_break"/>More Precise Care</h2>
 <Button link="" classname="orange_btn" text="Explore Robotic Surgery"/>
-<p>Explore robotic-assisted surgical procedures and the technology supporting advanced treatment at Rela Hospital.</p>
+<p>Discover how robotic technology and surgical expertise come together at Rela Hospital. Using the Da Vinci Robotic System, our specialists perform complex procedures with enhanced precision, control and a minimally invasive approach. This technology supports delicate surgical movements while keeping patient safety at the centre of care, with the aim of supporting recovery and treatment experiences.</p>
   </div>
   {mobile &&
   <Image className={style.roboticImage} data-aos="fade-right" src="/assets/images/robotic-img.png" width={945} height={625} alt="Robotic surgery system"/>
@@ -867,137 +774,7 @@ slidesPerView: 1.5,
 
 
 
-
-<section className={`common_section gray_bg ${style.locationSection}`}>
-  <div className={`container ${style.container}`}>
-
-<div className={`section_container column`}>
-  <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-    <h2 className="common_heading">We're Here When You Need Us</h2>
-  </div>
-
-
-
-<div className={style.locationCards} data-aos="fade-up">
-
-
-      <div className="sliderContainer">
-        <Swiper
-          modules={[Navigation,Pagination]}
-          spaceBetween={20}
-          speed={800}
-          slidesPerView={2}
-          navigation={{
-            prevEl: ".slide_prev",
-            nextEl: ".slide_next",
-          }}
-          pagination={{
-          type: 'fraction',
-          el: '.location_fraction_pagination',
-        }}
-          className=''
-          loop={true}
-          breakpoints={{
-            0:{
-slidesPerView: 1.1,
-            },
-          700: {
-            slidesPerView: 1.9,
-          },
-          1200:{
-            slidesPerView: 3,
-          },
-          1600:{
-            slidesPerView: 4,
-          }
-
-        }}
-        >
-          {locationData.map((item, i) => (
-            <SwiperSlide key={i}>
-              <div className={style.card} key={i}>
-
-    <div className={style.top}>
-      <div className={style.image}>
-        <Image src={item.image} width={360} height={375} alt={item.name} />
-      </div>
-      <div className={style.content}>
-        <h3 className="white_text">{item.name}</h3>
-        <p className="white_text">{item.unit}</p>
-      </div>
-    </div>
-
-    <div className={style.detail}>
-      <ul>
-        <li>
-           <div className={style.icon}> <Image src="/assets/images/map-pin.svg" width={32} height={32} alt=""/></div>
-          <div className={style.link}><a href={item.locationLink} target="_blank" rel="noopener noreferrer">{item.location}</a></div>
-
-          </li>
-          <li>
-            <div className={style.icon}> <Image src="/assets/images/call-pin.svg" width={32} height={32} alt=""/></div>
-          <div className={style.link}>
-            {item.contact && item.contact.map((tel,i)=>(
-              <React.Fragment key={i}>
-<a href={`tel:${tel.replaceAll(" ","")}`}>{tel}</a>
-              </React.Fragment>
-            ))}
-
-            </div>
-          </li>
-           <li>
-           <div className={style.icon}> <Image src="/assets/images/mail-pin.svg" width={32} height={32} alt=""/></div>
-          <div className={style.link}><a href={`mailto:${item.mail}`}>{item.mail}</a></div>
-
-          </li>
-      </ul>
-            <Button type="link" link={item.link} classname={`orange_btn ${style.locationLink}`} text="View location"/>
-
-    </div>
-
-  </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
-
-<div className="slider_nav_container center strict_center orange">
-        <button className="slide_prev slider_nav " aria-label="Previous slide">
-          <Image
-            src="/assets/images/slider-prev-arrow.svg"
-            width={32}
-            height={32}
-            alt=""
-          />
-        </button>
-      <div className="location_fraction_pagination fraction_pagination"/>
-
-        <button className="slide_next slider_nav" aria-label="Next slide">
-          <Image
-            src="/assets/images/slider-next-arrow.svg"
-            width={32}
-            height={32}
-            alt=""
-          />
-        </button>
-        </div>
-        </div>
-
-
-
-
-</div>
-
-
- 
-
-
-</div>
-
-
-
-
-  </div>
-</section>
+<AllLocationsSlider />
 
 
    </>

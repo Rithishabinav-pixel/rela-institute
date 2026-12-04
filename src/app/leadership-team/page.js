@@ -8,26 +8,26 @@ import DoctorCard from '../components/UI/DoctorCard'
 
 const faq = [
     {
-    title:"How can I book an appointment at Rela Hospital?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"What areas of expertise does Rela Hospital's leadership team bring together?",
+        content:"Rela Hospital's leadership brings together experience in liver and multi-organ transplantation, hepatobiliary surgery, orthopaedics, healthcare administration, medical affairs, hospital operations and business development."
     },
     {
-    title:"How do I find the right doctor?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"What makes Rela Hospital's leadership team multidisciplinary?",
+        content:"The leadership team brings together professionals from different areas of healthcare, including clinical practice, medical administration, healthcare operations and research. Their varied backgrounds contribute to the hospital's clinical and organisational development."
     },
     {
-    title:"How can I contact Rela in an emergency?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"How does the leadership team contribute to maintaining quality in healthcare?",
+        content:"The leadership team brings experience in quality improvement, process reengineering, accountability and attention to detail. These areas of expertise support the hospital's efforts to improve healthcare services and patient experience."
     },
     {
-    title:"Can international patients consult Rela doctors remotely?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"Does Rela Hospital's leadership contribute to medical education and research?",
+        content:"Yes. Academic development and research form an important part of the leadership's contributions. These include medical publications, academic initiatives, specialised training and participation in professional healthcare organisations."
     },
     {
-    title:"How do I find the nearest Rela facility?",
-    content:"You can book an appointment online or contact our patient-care team for assistance in finding the right specialist."
+        title:"What experience does Rela Hospital's leadership bring to hospital management?",
+        content:"The leadership team includes professionals with extensive experience in healthcare administration, medical affairs, finance, operational management, institutional growth and international healthcare collaborations. This experience supports the hospital's administrative functions and organisational development."
     }
-]
+];
 
 
 const doctorsData = [
@@ -90,8 +90,8 @@ export default function page() {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Leadership at <br className='desktop_break'/><span>Rela Hospital</span></h1>
-                <p className='white_text'>Meet the leaders who set the direction for patient care at Rela Hospital. Their work spans clinical standards, specialist services and the day-to-day operations that support patients and their families.</p>
+                <h1 className='white_text common_heading'>The Leaders Guiding Your Journey Towards <br className='desktop_break'/><span>Better Healthcare</span></h1>
+                <p className='white_text'>Meet the leaders whose experience and vision guide our clinical standards, medical expertise and commitment to patient care.</p>
             </div>
         </div>
     </section>
@@ -104,13 +104,16 @@ export default function page() {
             </div>
             <div className={`${style.content} top_heading left`}>
                 <div className={`${style.details} ${style.text}`}>
-                    <h2 className='common_heading'>Prof. Mohamed Rela </h2>
+                    <h2 className='common_heading'>Prof. Mohamed Rela</h2>
                     <p>MS, FRCS, DSc</p>
                     <p className='orange_text'>Chairman and Managing Director, Dr. Rela Institute & Medical Centre</p>
                 </div>
                 <div className={style.text}>
-                    <p>Prof. Mohamed Rela is a pioneering figure in liver transplantation with over three decades of experience. He started India’s largest liver transplant program in 2009, and has been performing over 300 liver transplants annually since then. In 2018, he founded Rela Hospital to provide high-quality, affordable medical care, including advanced multi-organ transplantation.</p>
+                    <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009.</p>
+                    <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009.</p>
+
                 </div>
+           
                 <div className={style.buttons}>
                     <Button classname="orange_btn" link="/prof-mohamed-rela-appointment" text={`View Profile`}/>
                     <Button classname="white_btn orange_stroke" link="https://appointments.relainstitute.com:8080/" text={`Book an Appointment`}/>
@@ -160,7 +163,7 @@ export default function page() {
 <section className={`common_section gray_bg  ${style.faq_section}`}>
 <div className={`container ${style.container}`}>
     <div className={style.title}  data-aos="fade-right">
-        <h2 className='common_heading'>Common Questions About Liver Transplantation</h2>
+        <h2 className='common_heading'>Your Questions About Rela, Answered</h2>
     </div>
     <div className={style.faq} data-aos="fade-left">
         {faq.map((item,i)=>(

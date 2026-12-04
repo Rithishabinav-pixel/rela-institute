@@ -280,6 +280,7 @@ width: 50%;
 
 .behind_section .container .image img{
 width: 100%;
+border-radius: 32px;
 }
 
 .behind_section .container .content{
@@ -343,12 +344,26 @@ width: 100%;
 }
 
 @media screen and (min-width:1700px) {
-.behind_section {
-    background-image: url(/assets/images/behind-bg.png);
-    background-size: auto 100%;
-    background-position: top right;
+
+.behind_section{
+  position: relative;
+}
+
+.behind_section::before{
+  position: absolute;
+  content: '';
+  width: 50%;
+  height: 100%;
+  top: 0;
+  right: 0;
+  border-radius: 80px 0 0 80px;
+  background-image: url(/assets/images/behind-bg.png);
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
 }
+
+
 }
 
 @media screen and (max-width:1600px) {

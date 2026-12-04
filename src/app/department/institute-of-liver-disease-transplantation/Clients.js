@@ -57,7 +57,7 @@ import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
     }
 
     const IconCardWithDoctorData = {
-        title:"Know Your Options",
+        title:"Liver Transplant Options",
         cards: [
         {
             icon:"living-donor.svg",
@@ -131,313 +131,108 @@ import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
     }
 
 
-    const treatmentData = [
+const treatmentData = [
     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+        title: "Liver Diseases & Metabolic Conditions",
+        list: [
+            { name: "Liver Diseases", link: "/" },
+            { name: "Liver Cirrhosis", link: "/" },
+            { name: "Chronic Liver Disease", link: "/" },
+            { name: "Non-Alcoholic Fatty Liver Disease (NAFLD)", link: "/" },
+            { name: "Alcoholic Liver Disease", link: "/" },
+            { name: "Hepatitis B", link: "/" },
+            { name: "Hepatitis C", link: "/" },
+            { name: "Hepatomegaly", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Complications & Related Liver Conditions",
+        list: [
+            { name: "Ascites", link: "/" },
+            { name: "Hepatic Encephalopathy", link: "/" },
+            { name: "Portal Hypertension", link: "/" },
+            { name: "Budd–Chiari Syndrome", link: "/" },
+            { name: "Primary Biliary Cholangitis", link: "/" },
+            { name: "Hepatorenal Syndrome", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Acute & Advanced Liver Failure",
+        list: [
+            { name: "Acute Liver Failure", link: "/" },
+            { name: "Management of Chronic Liver Disease", link: "/" },
+            { name: "Management of Acute Liver Failure", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Liver Cancer & Tumours",
+        list: [
+            { name: "Liver Cancer", link: "/" },
+            { name: "Liver Tumours", link: "/" },
+            { name: "Primary Hepatocellular Carcinoma (HCC)", link: "/" },
+            { name: "Liver Metastasis", link: "/" },
+            { name: "Liver Adenoma", link: "/" },
+            { name: "Liver Haemangioma", link: "/" },
+            { name: "Hepatoblastoma", link: "/" },
+            { name: "Bile Duct Tumours", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Paediatric Liver Diseases & Transplantation",
+        list: [
+            { name: "Paediatric Liver Disease", link: "/" },
+            { name: "Paediatric Liver Transplantation", link: "/" },
+            { name: "Wilson’s Disease", link: "/" },
+            { name: "Crigler–Najjar Syndrome", link: "/" },
+            { name: "Galactosemia", link: "/" },
+            { name: "Hepatoblastoma", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Bile Duct & Gallbladder Diseases",
+        list: [
+            { name: "Gallbladder Diseases", link: "/" },
+            { name: "Gallstone Disease", link: "/" },
+            { name: "Gallbladder Polyps", link: "/" },
+            { name: "Choledocholithiasis (Bile Duct Stones)", link: "/" },
+            { name: "Cholangitis", link: "/" },
+            { name: "Primary Biliary Cholangitis", link: "/" },
+            { name: "Bile Duct Tumours", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Pancreatic Diseases",
+        list: [
+            { name: "Diseases of the Pancreas", link: "/" },
+            { name: "Acute Pancreatitis", link: "/" }
+        ]
     },
-     {
-    title:"Liver Diseases & Metabolic Conditions",
-    list:[
-        {
-            name:"Liver Diseases",
-            link:"/"
-        },
-         {
-            name:"Liver Cirrhosis",
-            link:"/"
-        },
-         {
-            name:"Chronic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Non-Alcoholic Fatty Liver Disease (NAFLD)",
-            link:"/"
-        },
-         {
-            name:"Alcoholic Liver Disease",
-            link:"/"
-        },
-         {
-            name:"Hepatitis B",
-            link:"/"
-        },
-         {
-            name:"Hepatitis C",
-            link:"/"
-        },
-         {
-            name:"Hepatomegaly",
-            link:"/"
-        }
-
-    ]
+    {
+        title: "Liver Surgery & Transplantation",
+        list: [
+            { name: "Liver Transplantation", link: "/" },
+            { name: "Living Donor Liver Transplantation", link: "/" },
+            { name: "Deceased Donor Liver Transplantation", link: "/" },
+            { name: "Paediatric Liver Transplantation", link: "/" },
+            { name: "Combined Liver and Kidney Transplantation", link: "/" },
+            { name: "Liver Resection", link: "/" }
+        ]
     },
-    
-]
+    {
+        title: "Pancreas & Kidney Transplantation",
+        list: [
+            { name: "Pancreas Transplant", link: "/" },
+            { name: "Kidney Transplant", link: "/" },
+            { name: "Combined Pancreas & Kidney Transplant", link: "/" }
+        ]
+    },
+    {
+        title: "Vascular Access for Dialysis",
+        list: [
+            { name: "Vascular Access – Fistula Formation for Dialysis", link: "/" }
+        ]
+    }
+];
 
 
 const awardData = [
@@ -550,27 +345,86 @@ const internationalPatients = [
 
 const faqData = [
     {
-        title:"Who may need a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+        title: "Who may need a liver transplant?",
+        content: "A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
     },
-      {
-        title:"What is the minimum age for a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "What are the different types of liver transplants?",
+        content: "The two main types are living donor liver transplantation (LDLT), in which a living donor donates a portion of their liver, and deceased donor liver transplantation (DDLT), in which a liver from a deceased donor is transplanted into the recipient. Other procedures, including split, auxiliary and swap transplantation, may be considered in selected circumstances. The appropriate option depends on medical assessment, donor availability and other clinical factors."
     },
-      {
-        title:"What are the different types of liver transplants?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "What is the minimum age for a liver transplant?",
+        content: "There is no single minimum age that applies to every liver transplant. Infants and children may undergo transplantation when they have serious liver conditions that cannot be adequately managed with other treatments. Eligibility is determined by a specialised paediatric transplant team."
     },
-      {
-        title:"When is it too late for a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "When is it too late for a liver transplant?",
+        content: "Eligibility depends on the severity of liver disease, the patient's overall health and other medical factors. Some conditions may make transplantation too risky, but age alone does not determine eligibility. A transplant team must assess each case individually."
     },
-
-      {
-        title:"Who may not be eligible for a liver transplant?",
-        content:"A liver transplant may be recommended for patients with severe liver failure, advanced cirrhosis, selected liver cancers or certain inherited and metabolic liver conditions. A transplant team must evaluate the patient's condition to determine whether transplantation is appropriate."
+    {
+        title: "Who may not be eligible for a liver transplant?",
+        content: "Eligibility depends on individual medical circumstances. Certain uncontrolled infections, cancers that cannot be adequately treated, severe medical conditions or circumstances that prevent safe long-term treatment may affect eligibility. The transplant team assesses the potential benefits and risks before making a recommendation."
     },
-]
+    {
+        title: "How much liver can be donated?",
+        content: "In living donor liver transplantation, a portion of the donor's liver is transplanted into the recipient. The portion selected depends on the donor's anatomy, the recipient's needs and the transplant team's assessment. Both the donor's remaining liver and the transplanted portion undergo regeneration and growth over time, although recovery varies."
+    },
+    {
+        title: "Is living liver donation safe?",
+        content: "Living liver donation involves major surgery and carries risks for the donor. Potential donors undergo detailed medical and psychological evaluation to assess suitability and protect their health. The transplant team should explain the risks, benefits and alternatives before any decision is made."
+    },
+    {
+        title: "What are the risks of a liver transplant?",
+        content: "Potential complications include bleeding, infection, blood clots, bile duct problems, rejection of the transplanted liver, reactions to anaesthesia and side effects of immunosuppressive medicines. The original liver disease may also recur in some cases. The transplant team explains the risks and measures used to manage them."
+    },
+    {
+        title: "What is the success rate of a liver transplant?",
+        content: "Outcomes vary depending on the recipient's health, the underlying disease, transplant-related factors and follow-up care. The transplant team can explain relevant outcome data and what it may mean for an individual patient."
+    },
+    {
+        title: "How long can a liver transplant patient live?",
+        content: "Many liver transplant recipients live for many years, and some live for decades. Individual outcomes depend on several factors, including overall health, the cause of liver failure, complications and adherence to prescribed care."
+    },
+    {
+        title: "How many people live 20 years after a liver transplant?",
+        content: "Long-term survival varies across patient groups and transplant centres. Reliable figures should be based on current, clearly defined transplant outcome data. A transplant specialist can explain the available statistics and their relevance to an individual patient."
+    },
+    {
+        title: "Can a person live normally after a liver transplant?",
+        content: "Many recipients return to everyday activities after recovery. Ongoing medical reviews, prescribed medicines, blood tests and lifestyle guidance remain important for long-term health. Recovery and activity levels differ from person to person."
+    },
+    {
+        title: "What is the patient's quality of life after transplant surgery?",
+        content: "Quality of life can improve following transplantation, although recovery varies. The first few months often involve close monitoring, medication adjustments and gradual recovery. Patients should follow their transplant team's advice and attend all scheduled reviews."
+    },
+    {
+        title: "How long does recovery take?",
+        content: "Recovery depends on the patient's health, the type of transplant and whether complications occur. The transplant team provides individual guidance on hospital discharge, activity, rehabilitation and returning to daily routines."
+    },
+    {
+        title: "Will the patient experience excessive pain after surgery?",
+        content: "Pain and discomfort can occur after transplant surgery. The care team monitors pain and provides appropriate treatment. Patients should report severe, worsening or unexpected pain to their medical team."
+    },
+    {
+        title: "Is the scar large?",
+        content: "The size and appearance of surgical scars depend on the procedure and surgical approach. The surgeon can explain what to expect in the patient's specific case."
+    },
+    {
+        title: "Are lifelong medications required?",
+        content: "Liver transplant recipients generally need long-term immunosuppressive medication to help prevent rejection. The type and dose depend on individual circumstances. Patients should never stop or change prescribed medicines without consulting their transplant team."
+    },
+    {
+        title: "Can liver disease recur after a transplant?",
+        content: "Some underlying liver diseases can recur after transplantation, while others may not. The likelihood depends on the original condition and other clinical factors. Regular monitoring helps the team identify and manage potential problems."
+    },
+    {
+        title: "What are the first signs of liver rejection?",
+        content: "Possible signs may include fatigue, jaundice, abdominal discomfort, fever or changes in blood test results. Rejection can also occur without obvious symptoms, which is why scheduled monitoring is important. Contact the transplant team promptly if you notice concerning symptoms, and seek urgent medical attention for severe symptoms."
+    },
+    {
+        title: "What should not be eaten after a liver transplant?",
+        content: "Dietary advice depends on the patient's medical needs and recovery. General precautions may include avoiding raw or undercooked foods that increase infection risk, following guidance on salt and sugar intake, and avoiding alcohol when advised. Patients should follow their transplant team's or dietitian's individual recommendations."
+    }
+];
 
 
 const ContentListBgData = {
@@ -596,6 +450,34 @@ const ContentListBgData = {
         ]
     }
 }
+
+
+const CtaData2 = {
+        title:"Need help finding <br/><span>the right specialist?</span>",
+        content:"Our team can guide you towards an appropriate consultation based on your condition and medical needs.",
+        link:"/",
+        linkText:"Book an Appointment",
+        desktopImage:"your-care.svg",
+        mobileImage:"your-care-m.svg"
+    }
+
+    const CtaData3 = {
+        title:"Have Questions About Liver<br/><span> Transplantation?</span>",
+        content:"Speak with our transplant team to understand the evaluation process and determine the next steps for your care.",
+        link:"/",
+        linkText:"Book an Appointment",
+        desktopImage:"your-care.svg",
+        mobileImage:"your-care-m.svg"
+    }
+
+     const CtaData4 = {
+        title:"Take the Next Step Towards Advanced<br/><span>Liver Care</span>",
+        content:"Speak with a specialist to understand your condition, explore treatment options and discuss the next steps in your care.",
+        link:"/",
+        linkText:"Book an Appointment",
+        desktopImage:"your-care.svg",
+        mobileImage:"your-care-m.svg"
+    }
 
 export default function Clients({doctorsData}) {
 
@@ -732,14 +614,16 @@ title="The Scope of Liver Care At Rela"
 text="Rela Institute of Liver Disease & Transplantation provides specialised care for liver, biliary and related conditions in adults and children, from medical management and surgery to liver transplantation."
 treatmentData={treatmentData}/>
 
-<Cta bg="gray_bg" CtaData={CtaData} paddingTop={0}/>
+<Cta bg="gray_bg" CtaData={CtaData2} paddingTop={0}/>
 
 {/* return section  */}
 <ContentListBg data={ContentListBgData}/>
 
-<Cta CtaData={CtaData} paddingBottom={0}/>
+<Cta CtaData={CtaData3} paddingBottom={0}/>
 
-<DoctorsSlider doctorsData={doctorsData}/>
+<DoctorsSlider
+title="Trusted Doctors. Advanced Care."
+doctorsData={doctorsData}/>
 
 {/* awards  */}
 <Awards awardData={awardData}/>
@@ -812,8 +696,8 @@ treatmentData={treatmentData}/>
   </div>
 </section>
 
-<Accordion  bg="gray_bg" title="Your Questions About Liver Care, Answered." AccordionData={faqData}/>
-<Cta bg="gray_bg" CtaData={CtaData} paddingTop={0}/>
+<Accordion  bg="gray_bg" title="Understanding Liver Transplantation" AccordionData={faqData}/>
+<Cta bg="gray_bg" CtaData={CtaData4} paddingTop={0}/>
 
 
 

@@ -14,12 +14,14 @@ export default function ImageSpaceContent({bg,reverse,ImageSpaceContentData}) {
             <div className={`${style.content} ${style.right}`} data-aos={reverse?"fade-right":"fade-left"}>
                 <div className='top_heading left'>
                 <h2 className="common_heading">{ImageSpaceContentData.title}</h2>
-                <p>{ImageSpaceContentData.text}</p>
+                {ImageSpaceContentData.text && 
+                <p dangerouslySetInnerHTML={{__html:ImageSpaceContentData.text}}/>
+                }
 
                 {ImageSpaceContentData.list && 
                 <ul className='common_list'>
                     {ImageSpaceContentData.list.map((item,k)=>(
-                        <li key={k}>{item}</li>
+                        <li key={k} dangerouslySetInnerHTML={{__html:item}}></li>
                     ))}
                    
                 </ul>
