@@ -26,6 +26,7 @@
     gap: 30px;
 }
 
+.behind_section .container,
 .about_section .container{
     align-items: center;
 }
@@ -41,6 +42,7 @@
     width: 100%;
 }
 
+.behind_section .container,
 .about_section .container{
     justify-content: space-between;
 }
@@ -78,6 +80,7 @@
     margin-left: auto;
 }
 
+.behind_section .container .image,
  .philosopy_section .container .cards .card,
    .vision_section .container .image{
         width: 50%;
@@ -161,15 +164,59 @@ width: 70%;
             z-index: -1;
         }
 
+
+        .vision_section .container .image img,
+        .behind_section .container .image img{
+width: 100%;
+border-radius: 32px;
+}
+
+.behind_section .container .content{
+    width: 42%;
+    padding: 80px 0;
+}
+
+
 /* responsive */
 
 @media screen and (min-width:1501px) {
-    .vision_section{
-    background-image: url(/assets/images/rela-vision-bg.png);
-    background-size: auto 100% ;
-    background-position:  0 0;
+    .vision_section,
+.behind_section{
+  position: relative;
+}
+
+
+
+.vision_section::before{
+  position: absolute;
+  content: '';
+  width: 50%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border-radius:0 80px 80px 0;
+  background-image: url(/assets/images/rela-vision-bg.png);
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
 }
+
+
+
+.behind_section::before{
+  position: absolute;
+  content: '';
+  width: 50%;
+  height: 100%;
+  top: 0;
+  right: 0;
+  border-radius: 80px 0 0 80px;
+  background-image: url(/assets/images/behind-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 }
 
 @media screen and (max-width:1500px){
@@ -182,11 +229,13 @@ width: 70%;
 }
 }
 
+
 /* tablet  */
 @media screen and (max-width:1200px) {
 
 
   
+    .behind_section .container,
     .about_section.rela .container{
         flex-direction: column;
     }
@@ -195,6 +244,8 @@ width: 70%;
         flex-direction: column-reverse;
     }
 
+     .behind_section .container .content,
+     .behind_section .container .image,
         .philosopy_section .container .cards .card .innerCard,
         .philosopy_section .container .cards .card,
 .vision_section .container .content,
@@ -245,6 +296,18 @@ width: 70%;
         padding: 30px;
      }
     
+         .behind_section {
+    padding: 50px 0 ;
+}
+
+.about_section.rela .container .image img,
+    .behind_section .container .image img{
+    border-radius:24px;
+}
+
+ .behind_section .container .content{
+padding: 0; 
+}
 }
 
 /* mobile  */
@@ -273,5 +336,8 @@ width: 70%;
             line-height: 24px;
            }
 
-
+           .about_section.rela .container .image,
+   .behind_section .container .image img{
+    border-radius:16px;
+}
 }

@@ -6,6 +6,7 @@ import {
   getContentEnquiryByIdAdmin,
   getDoctorEnquiryByIdAdmin,
   getPackageEnquiryByIdAdmin,
+  getAppointmentEnquiryByIdAdmin,
 } from '@/lib/enquiries'
 
 const GET_FNS = {
@@ -14,6 +15,7 @@ const GET_FNS = {
   content: getContentEnquiryByIdAdmin,
   doctor: getDoctorEnquiryByIdAdmin,
   package: getPackageEnquiryByIdAdmin,
+  appointment: getAppointmentEnquiryByIdAdmin,
 }
 
 export async function GET(request, { params }) {

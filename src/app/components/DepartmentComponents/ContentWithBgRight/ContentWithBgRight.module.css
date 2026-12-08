@@ -55,10 +55,11 @@
     gap: 24px;
 }
 
-
+.diagnosis_section .container .content .splitList.column .column{
+    width: calc(50% - 25px);
+}
 
 .diagnosis_section .container .content .splitList .column{
-    width: calc(50% - 25px);
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -112,7 +113,7 @@
     gap: 30px;
 }
 
-.diagnosis_section .container .content .splitList .column{
+.diagnosis_section .container .content .splitList.column .column{
     width: calc(50% - 15px);
 }
 

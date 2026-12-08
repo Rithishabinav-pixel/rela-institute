@@ -7,22 +7,22 @@ import PackageCard from '../components/UI/PackageCard'
 
 const healthCheckData = [
     {
-        icon:"/assets/images/confident.svg",
+        icon:"/assets/images/hp_card1.svg",
         title:"Trusted Expertise",
         text:"Benefit from experienced specialists and medical expertise."
     },
     {
-        icon:"/assets/images/accurate.svg",
+        icon:"/assets/images/hp_card2.svg",
         title:"Accurate Diagnostics",
         text:"Gain confidence through accurate diagnostic assessments."
     },
     {
-        icon:"/assets/images/expert.svg",
+        icon:"/assets/images/hp_card3.svg",
         title:"Comprehensive Screening",
         text:"Access multiple health assessments under one roof."
     },
     {
-        icon:"/assets/images/qa.svg",
+        icon:"/assets/images/hp_card4.svg",
         title:"Personalised Guidance",
         text:"Make informed decisions with specialist recommendations."
     }

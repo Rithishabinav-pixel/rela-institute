@@ -14,6 +14,8 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import DepartmentCard from '../components/UI/DepartmentCard'
 import TestimonialSection from '../components/TestimonialSection/TestimonialSection'
+import SecondOpinionForm from '../components/SecondOpinionForm/SecondOpinionForm'
+import InternationalPatientsForm from '../components/InternationalPatientsForm/InternationalPatientsForm'
 
 const stats = [
     {
@@ -52,22 +54,22 @@ const stats = [
 
 const expertiseCards = [
     {
-        icon:"/assets/images/multispeciality-expertise.svg",
+        icon:"/assets/images/in_card1.svg",
         title:"Multispeciality Expertise",
         content:"Access specialists across 50+ medical disciplines within one healthcare centre."
     },
     {
-        icon:"/assets/images/advanced-infrastructure.svg",
+        icon:"/assets/images/in_card2.svg",
         title:"Advanced Infrastructure",
         content:"Hospital facilities include 450 beds, 130 critical care beds and 9 operation suites."
     },
     {
-        icon:"/assets/images/dedicated-support.svg",
+        icon:"/assets/images/in_card3.svg",
         title:"Dedicated Patient Support",
         content:"Our international patient team helps coordinate the practical aspects of your healthcare journey."
     },
     {
-        icon:"/assets/images/personalised-care.svg",
+        icon:"/assets/images/in_card4.svg",
         title:"Personalised Medical Care",
         content:"Our specialists guide you towards care suited to your medical needs and treatment requirements."
     }
@@ -95,7 +97,7 @@ const journeyCards = [
 
 const careCards = [
     {
-        icon:"/assets/images/visa-assistance.svg",
+        icon:"/assets/images/medical-assistance.svg",
         title:"Medical Assistance",
         content:"Connect with our doctors and nurses to understand your healthcare needs and find the appropriate specialists and services.",
     },
@@ -489,7 +491,22 @@ slidesPerView: 1.5,
 
 <TestimonialSection allTestimonials={allTestimonials} featuredTestimonials={featuredTestimonials}/>
 
-<section className={`common_section gray_bg  ${style.faq_section}`}>
+<section className={`common_section gray_bg ${style.form_section}`} id='book'>
+    <div className={`container section_container ${style.container}`}>
+        <div className={style.content}>
+            <div className={`top_heading`}>
+                <h2 className='common_heading'>Begin Your Care Journey with Rela</h2>
+                <p>Whether you are exploring treatment options, seeking a specialist consultation or planning a visit to India, share your details with us. Our International Patient Services team will get in touch to guide you through the next steps.</p>
+            </div>
+        </div>
+        <div className={style.formArea}>
+            <InternationalPatientsForm bgStyle={`white_form`}/>
+        </div>
+    </div>
+</section>
+
+
+<section className={`common_section  ${style.faq_section}`}>
 <div className={`container ${style.container}`}>
     <div className={style.title}  data-aos="fade-right">
         <h2 className='common_heading'>Common Questions About International Patients </h2>

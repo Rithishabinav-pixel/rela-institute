@@ -560,6 +560,41 @@ model DoctorEnquiry {
   @@map("doctor_enquiries")
 }
 
+model AppointmentEnquiry {
+  id            Int      @id @default(autoincrement())
+  source        String   @default("prof-mohamed-rela")
+  firstName     String
+  lastName      String
+  gender        String
+  dateOfBirth   DateTime
+  email         String
+  phone         String
+  country       String
+  medicalIssue  String   @db.Text
+  reportMethod  String
+  reportUrl     String?
+  preferredWeek DateTime
+  pageUrl       String?
+  emailStatus   String   @default("pending")
+  createdAt     DateTime @default(now())
+
+  reportFiles AppointmentReportFile[]
+
+  @@map("appointment_enquiries")
+}
+
+model AppointmentReportFile {
+  id                   Int    @id @default(autoincrement())
+  appointmentEnquiryId Int
+  storedPath           String
+  originalName         String
+  sortOrder            Int    @default(0)
+
+  appointmentEnquiry AppointmentEnquiry @relation(fields: [appointmentEnquiryId], references: [id], onDelete: Cascade)
+
+  @@map("appointment_report_files")
+}
+
 model HealthPackage {
   id              Int      @id @default(autoincrement())
   slug            String   @unique

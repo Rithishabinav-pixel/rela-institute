@@ -407,6 +407,36 @@ bottom: 20%;
     background-position: 10% 0;
 }
 
+.form_section .container{
+    justify-content: space-between;
+}
+
+
+.form_section .container .formArea :global(.note),
+.form_section .container .content{
+    width: 50%;
+}
+
+.form_section .container .formArea{
+    width: 42%;
+}
+
+
+.form_section .container .formArea{
+    max-width: 745px;
+}
+
+.form_section .container .formArea :global(.note){
+    margin-left: auto;
+}
+
+.form_section{
+    background-image: url(/assets/images/rela_vector.svg);
+    background-size: auto 60%;
+    background-repeat: no-repeat;
+    background-position: calc((100vw - var(--container)) / 2) 100%;
+}
+
 
 /* responsive  */
 
@@ -538,6 +568,7 @@ right:0%;
 }
 
 
+.form_section .container,
 .neuroscience_section .container,
     .semi_section .container,
 .isccm_section .container,
@@ -548,6 +579,10 @@ right:0%;
  flex-direction: column;
 }
 
+
+    .form_section .container .formArea :global(.note),
+  .form_section .container .content,
+    .form_section .container .formArea,
 .neuroscience_section .container .image,
 .neuroscience_section .container .content,
  .semi_section .container .image,
@@ -684,6 +719,7 @@ right:0%;
   padding-top: 20px;
 }
 
+  .form_section,
 .isccm_section,
 .liver_section{
     background-image:unset;

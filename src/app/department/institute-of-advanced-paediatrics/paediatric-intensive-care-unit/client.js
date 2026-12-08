@@ -96,7 +96,7 @@ bottomText:"Overall, the reasons for admission to the PICU can be varied and com
       const CtaData = {
         title:"Looking for the<br/><span>Paediatric Care?</span>",
         content:"Get expert guidance to understand your condition and explore the treatment options available to you.",
-        link:"/",
+        link:"/department/institute-of-advanced-paediatrics/paediatric-intensive-care-unit/infrastructure-and-technology",
         linkText:"View Infrastructure",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"

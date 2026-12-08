@@ -27,7 +27,7 @@ export default function Accordion({
 
       return (
         <div
-          className={`${style.card} ${style[cardBg] || ""} ${
+          className={`${style.card}  ${style[cardBg]  || ""} ${
             activeFaq === actualIndex ? style.active : ""
           }`}
           key={actualIndex}
@@ -73,7 +73,7 @@ export default function Accordion({
        if (type === "image_with_accordion") {
       return (
          <section
-      className={`common_section ${bg || ""} ${style.faq_section} ${type === "image_with_accordion"?style.image_with_accordion:""}`}
+      className={`common_section ${bg || ""}  ${style.faq_section} ${type === "image_with_accordion"?style.image_with_accordion:""}`}
       style={{ padding }}
     >
       <div
@@ -165,7 +165,7 @@ export default function Accordion({
 
   return (
     <section
-      className={`common_section ${bg || ""} ${style.faq_section}`}
+      className={`common_section ${bg || ""} ${style.faq_section}`} 
       style={{ padding }}
     >
       <div

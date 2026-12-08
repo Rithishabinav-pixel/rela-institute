@@ -32,6 +32,10 @@
 
 @media screen and (max-width:1200px) {
 
+    .noPaddingMobile{
+        padding: 0;
+    }
+
     .fertility_section .image img{
     border-radius: 24px;
 }

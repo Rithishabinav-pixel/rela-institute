@@ -5,6 +5,7 @@ import * as careerTemplate from './email/templates/career.js'
 import * as contentTemplate from './email/templates/content.js'
 import * as doctorTemplate from './email/templates/doctor.js'
 import * as packageTemplate from './email/templates/package.js'
+import * as appointmentTemplate from './email/templates/appointment.js'
 
 async function dispatchEmails(model, id, data, template) {
   try {
@@ -70,6 +71,23 @@ export async function createPackageEnquiry(input) {
   return record
 }
 
+export async function createAppointmentEnquiry(input) {
+  const { reportFiles, ...rest } = input
+
+  const record = await prisma.appointmentEnquiry.create({
+    data: {
+      ...rest,
+      reportFiles: reportFiles?.length
+        ? { create: reportFiles.map((file, index) => ({ storedPath: file.storedPath, originalName: file.originalName, sortOrder: index })) }
+        : undefined,
+    },
+    include: { reportFiles: true },
+  })
+
+  await dispatchEmails(prisma.appointmentEnquiry, record.id, { ...record }, appointmentTemplate)
+  return record
+}
+
 const PAGE_SIZE = 20
 
 export async function listContactEnquiriesAdmin(page = 1) {
@@ -130,4 +148,35 @@ export async function listPackageEnquiriesAdmin(page = 1) {
 
 export async function getPackageEnquiryByIdAdmin(id) {
   return prisma.packageEnquiry.findUnique({ where: { id } })
+}
+
+export async function listAppointmentEnquiriesAdmin(page = 1, search = '') {
+  const trimmedSearch = (search || '').trim()
+  const where = trimmedSearch
+    ? {
+        OR: [
+          { firstName: { contains: trimmedSearch, mode: 'insensitive' } },
+          { lastName: { contains: trimmedSearch, mode: 'insensitive' } },
+          { email: { contains: trimmedSearch, mode: 'insensitive' } },
+          { phone: { contains: trimmedSearch, mode: 'insensitive' } },
+          { country: { contains: trimmedSearch, mode: 'insensitive' } },
+        ],
+      }
+    : undefined
+
+  const [total, items] = await Promise.all([
+    prisma.appointmentEnquiry.count({ where }),
+    prisma.appointmentEnquiry.findMany({
+      where,
+      orderBy: { createdAt: 'desc' },
+      skip: (page - 1) * PAGE_SIZE,
+      take: PAGE_SIZE,
+      include: { reportFiles: true },
+    }),
+  ])
+  return { items, total, page, pageSize: PAGE_SIZE, totalPages: Math.max(1, Math.ceil(total / PAGE_SIZE)) }
+}
+
+export async function getAppointmentEnquiryByIdAdmin(id) {
+  return prisma.appointmentEnquiry.findUnique({ where: { id }, include: { reportFiles: true } })
 }

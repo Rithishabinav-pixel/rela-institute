@@ -272,7 +272,7 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
             <h2 className='common_heading'>Who Can Request a Second Opinion at Rela?</h2>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Understand who can seek a second opinion at Rela, the circumstances in which it can be requested, and who is responsible for the associated expenses. </p>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {decisionsData.map((item,index)=>(
@@ -294,7 +294,7 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
         <div className={style.content} data-aos="fade-right">
             <div className='top_heading left'>
             <h2 className='common_heading'>When Should You Seek A Second Opinion?</h2>
-           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+           <p>A second opinion offers specialist insights and collaborative expertise to help you understand your condition, explore treatment options and make informed healthcare decisions. </p>
            <ul className='common_list'>
     <li><b>Specialist Expertise:</b> Gain another medical perspective from Rela's specialists.</li>
     <li><b>Collaborative Approach:</b> Benefit from specialists working closely to explore treatment options.</li>

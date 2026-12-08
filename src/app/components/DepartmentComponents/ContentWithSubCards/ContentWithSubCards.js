@@ -6,11 +6,11 @@ import Link from 'next/link'
 
 
 
-export default function ContentWithSubCards({ContentWithSubCardsData}) {
+export default function ContentWithSubCards({reverse,ContentWithSubCardsData}) {
   return (
-    <section className={`common_section no_padding_bottom ${style.semi_section}`}>
-      <div className={`container section_container ${style.container}`}>
-        <div className={`${style.content} top_heading left`} data-aos="fade-right">
+    <section className={`common_section no_padding_bottom  ${style.semi_section}`}>
+      <div className={`container section_container ${reverse?style.reverse:""} ${style.container}`}>
+        <div className={`${style.content} top_heading left`} data-aos={reverse?"fade-left":"fade-right"}>
           <h2 className="common_heading">{ContentWithSubCardsData.title}</h2>
           {ContentWithSubCardsData.text && 
           <p dangerouslySetInnerHTML={{__html:ContentWithSubCardsData.text}}/>
@@ -22,9 +22,26 @@ export default function ContentWithSubCards({ContentWithSubCardsData}) {
               </li>
             ))}
           </ul>
+
+{ContentWithSubCardsData.contactDetail && 
+          <div className={style.contactDetail}>
+            <h3>{ContentWithSubCardsData.contactDetail.title}</h3>
+            <ul>
+              {ContentWithSubCardsData.contactDetail.mobile && 
+              <li> <a href={`tel:${(ContentWithSubCardsData.contactDetail.mobile).replaceAll(" ","")}`}> <Image src="/assets/images/call.svg" width={24} height={24} alt=''/>{ContentWithSubCardsData.contactDetail.mobile} </a> </li>
+              }
+               {ContentWithSubCardsData.contactDetail.email && 
+               <li> <a href={`mailto:${(ContentWithSubCardsData.contactDetail.email)}`}> <Image src="/assets/images/mail-pin.svg" width={24} height={24} alt=''/>{ContentWithSubCardsData.contactDetail.email} </a> </li>
+              }
+
+            </ul>
+          </div>
+          }
+
+
         </div>
 
-        <div className={style.image} data-aos="fade-left">
+        <div className={style.image} data-aos={reverse?"fade-right":"fade-left"}>
           <Image
             className={style.mainImg}
             src={`/assets/images/${ContentWithSubCardsData.image}`}

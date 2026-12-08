@@ -31,13 +31,6 @@ const faq = [
 
 
 const doctorsData = [
-    {
-        image:"/assets/images/rela-l.png",
-        name:"Prof. Mohamed Rela",
-        speciality:"Liver Transplant Surgery",
-        position:"Chairman & Chief Surgeon",
-        link:"#"
-    },
      {
         image:"/assets/images/gauthaman-l.png",
         name:"Dr. DC Gauthaman",
@@ -109,8 +102,8 @@ export default function page() {
                     <p className='orange_text'>Chairman and Managing Director, Dr. Rela Institute & Medical Centre</p>
                 </div>
                 <div className={style.text}>
-                    <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009.</p>
-                    <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009.</p>
+                    <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009. His contributions include over 400 peer-reviewed publications, founding the annual Master Class in Liver Disease in 2011, and serving as a council member of the ILTS and Past-chair of its Pediatric Committee. His transplant programme performs over 200 liver transplants annually.
+</p>
 
                 </div>
            

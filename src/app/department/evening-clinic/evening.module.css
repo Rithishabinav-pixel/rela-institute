@@ -24,6 +24,7 @@
 
 .about_section .container {
     justify-content: space-between;
+    align-items: flex-end;
 }
 
 .excellenceSection .container .section_container{

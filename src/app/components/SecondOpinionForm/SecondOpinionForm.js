@@ -89,7 +89,7 @@ export default function SecondOpinionForm({bgStyle}) {
           </div>
 
          <div className={`${style.inputCont} ${style.half_cont}`}>
-          <label htmlFor="resume"> <Image src="/assets/images/upload.svg" width={24} height={24} alt="" /> {resume ? resume.name : "Upload Resume"}</label>
+          <label htmlFor="resume"> <Image src="/assets/images/upload.svg" width={24} height={24} alt="" /> {resume ? resume.name : "Upload medical reports"}</label>
           <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" hidden onChange={handleResumeChange} />
         </div>
         

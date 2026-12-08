@@ -1,0 +1,66 @@
+.transfusion_section .container .image img{
+    width: 100%;
+}
+
+
+.transfusion_section{
+    background-image: url(/assets/images/transfusion-bg.png);
+    background-size: cover;
+    background-position: center bottom;
+    position: relative;
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+.transfusion_section::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right,#23262F 0% , transparent 50%);
+}
+
+.transfusion_section .container .content{
+max-width: 490px;
+}
+
+
+
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+    .transfusion_section .container .image img{
+    border-radius: 24px;
+}
+
+.transfusion_section{
+    background-image: none;
+    min-height: unset;
+}
+
+
+.transfusion_section h2,
+.transfusion_section p,
+.transfusion_section ul li{
+    color: black;
+}
+
+.transfusion_section::before{
+    content: none;
+}
+
+.transfusion_section{
+    background-color: var(--gray);
+}
+
+}
+
+/* mobile  */
+@media screen and (max-width:767px) {
+
+    .transfusion_section .container .image img{
+    border-radius: 16px;
+}
+
+}

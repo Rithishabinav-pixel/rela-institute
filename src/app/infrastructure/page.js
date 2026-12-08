@@ -10,24 +10,24 @@ import useSectionInView from '../components/UI/useSectionInView'
 
 const decisionsData = [
     {
-        icon:"/assets/images/automated.svg",
-        title:"Automated Cryostat for Frozen Section",
-        text:"Lorem ipsum dolor sit amet consectetur. Eget nibh cursus libero semper a sit ut tellus cras."
+        icon: "/assets/images/automated.svg",
+        title: "Advanced Diagnostic Facilities",
+        text: "Modern laboratory, microbiology and radiology facilities support early detection and help doctors make informed treatment decisions."
     },
     {
-        icon:"/assets/images/stainer.svg",
-        title:"Automated Immunohistochemistry Stainer",
-        text:"Lorem ipsum dolor sit amet consectetur. Eget nibh cursus libero semper a sit ut tellus cras."
+        icon: "/assets/images/stainer.svg",
+        title: "Comprehensive Organ Support",
+        text: "Ventilators, dialysis systems and ECMO equipment provide specialised support for patients with complex medical needs."
     },
     {
-        icon:"/assets/images/test.svg",
-        title:"Liquid-Based Cytology Test",
-        text:"Lorem ipsum dolor sit amet consectetur. Eget nibh cursus libero semper a sit ut tellus cras."
+        icon: "/assets/images/test.svg",
+        title: "Bedside Diagnostic Technology",
+        text: "Dedicated ultrasound, X-ray and echocardiogram equipment allow essential investigations to be performed within the ICU."
     },
     {
-        icon:"/assets/images/maldi.svg",
-        title:"MALDI-TOF for Rapid Identification of Microbes",
-        text:"Lorem ipsum dolor sit amet consectetur. Eget nibh cursus libero semper a sit ut tellus cras."
+        icon: "/assets/images/maldi.svg",
+        title: "Specialised ICU Infrastructure",
+        text: "Individual patient cubicles, isolation facilities and specialised mattresses support patient comfort, safety and infection prevention."
     },
 ]
 
@@ -60,8 +60,8 @@ export default function page() {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Infrastructure Built for <br className='desktop_break'/><span>Advanced Care</span></h1>
-                <p className='white_text'>From specialised critical care units and modern diagnostic facilities to integrated outpatient and inpatient services, Rela Hospital is equipped with advanced infrastructure designed to support complex care, accurate diagnosis and better patient outcomes.</p>
+                <h1 className='white_text common_heading'>Research And Technology Behind<br className='desktop_break'/><span> Every Breakthrough</span></h1>
+                <p className='white_text'>Rela Hospital combines advanced medical technology, specialised equipment and experienced critical care teams to support timely diagnosis, continuous monitoring and treatment for patients with complex medical needs.</p>
             </div>
         </div>
     </section>
@@ -72,8 +72,8 @@ export default function page() {
     <div className={`container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
         
-                <h2 className='common_heading'>Designed to Support <span>Care at Every Step</span></h2>
-                <p>Rela Hospital brings together thoughtfully planned outpatient, inpatient and critical care facilities to support patients through every stage of their healthcare journey. From dedicated consultation suites and integrated diagnostic services to comfortable inpatient spaces and specialised intensive care units, the hospital infrastructure is designed to make care more coordinated, accessible and efficient.</p>
+                <h2 className='common_heading'>The Science And Systems <span>Behind Patient Care</span></h2>
+                <p>Rela Hospital brings together advanced diagnostic facilities, specialised equipment and experienced medical teams to support patients who need intensive care. From continuous monitoring and organ support to complex bedside procedures, every capability is designed to help doctors make timely decisions and provide appropriate treatment.</p>
                 <Button classname="orange_btn" link="https://appointments.relainstitute.com:8080/" text="Book an Appointment"/>
      
         </div>
@@ -84,18 +84,18 @@ export default function page() {
   </div>
 
      <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={72} start={countersInView} /><span>+</span></h3>
-<p className="">Outpatient Consultation Suites</p>
+    <h3 className="orange_text"><AnimatedCounter target={130} start={countersInView} /><span></span></h3>
+<p className="">Critical Care Beds</p>
   </div>
 
      <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={150} start={countersInView} /><span>+</span></h3>
-<p className="">Intensive Care Beds</p>
+    <h3 className="orange_text"><AnimatedCounter target={50} start={countersInView} /><span>+</span></h3>
+<p className=""> Medical Disciplines</p>
   </div>
 
      <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={360} start={countersInView} /><span>+</span></h3>
-<p className="">Outpatient Services</p>
+    <h3 className="orange_text"><AnimatedCounter target={8} start={countersInView} /><span></span></h3>
+<p className="">Operating Suites</p>
   </div>
             <Image src="/assets/images/support.png" width={600} height={600} alt=''/>
         </div>
@@ -109,14 +109,14 @@ export default function page() {
 <div className={`container section_container column ${style.container}`}>
     <div className={style.content} data-aos="fade-left">
         <div className='top_heading left'>
-            <h2 className='common_heading'>Advanced Fertility Care for Men and Women</h2>
-            <p>Rela Hospital's dedicated fertility centre provides specialised reproductive care supported by advanced assisted reproductive technologies and multidisciplinary expertise.</p>
-            <ul className='common_list'>
-                <li><strong>Intra Cytoplasmic Sperm Injection (ICSI)</strong><br/>Lorem ipsum dolor sit amet consectetur. Sapien sagittis velit accumsan aliquam ut. Tincidunt laoreet risus at suscipit neque.</li>
-                 <li><strong>Laser Assisted Hatching (LAH)</strong><br/>Lorem ipsum dolor sit amet consectetur. Sapien sagittis velit accumsan aliquam ut. Tincidunt laoreet risus at suscipit neque.</li>
-                <li><strong>Pre-implantation Genetics</strong><br/>Lorem ipsum dolor sit amet consectetur. Sapien sagittis velit accumsan aliquam ut. Tincidunt laoreet risus at suscipit neque.</li>
-                 <li><strong>Uterine Transplant</strong><br/>Lorem ipsum dolor sit amet consectetur. Sapien sagittis velit accumsan aliquam ut. Tincidunt laoreet risus at suscipit neque.</li>
-            </ul>
+            <h2 className='common_heading'>Every Space Designed With Patient Needs In Mind</h2>
+            <p>Rela Hospital’s advanced infrastructure brings together specialised ICU facilities, bedside diagnostics and dedicated equipment to support timely, coordinated patient care. </p>
+           <ul className='common_list'>
+    <li><strong>Intra Cytoplasmic Sperm Injection (ICSI)</strong><br/>An advanced fertility technique in which a single sperm is directly injected into an egg to support fertilisation.</li>
+    <li><strong>Laser Assisted Hatching (LAH)</strong><br/>A specialised laser technique that helps the embryo hatch from its outer shell, supporting the implantation process.</li>
+    <li><strong>Pre-implantation Genetics</strong><br/>Advanced genetic testing of embryos before transfer to help identify specific genetic conditions and support informed treatment decisions.</li>
+    <li><strong>Uterine Transplant</strong><br/>A specialised surgical procedure that offers selected women with uterine factor infertility the possibility of carrying a pregnancy.</li>
+</ul>
         </div>
     </div>
     {mobile && 
@@ -132,14 +132,13 @@ export default function page() {
 <section className={`common_section ${style.technology_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
-            <h2 className='common_heading'>Imaging Technology for <span>Clearer Clinical Decisions</span></h2>
-            <p>Advanced radiology and imaging facilities support clinicians with detailed diagnostic information for accurate assessment, treatment planning and ongoing care.</p>
-            <ul className='common_list'>
-                <li><strong>128 Slice CT</strong> <br/>A high-speed CT scanner that captures detailed cross-sectional images of the body and supports faster, more precise diagnosis.</li>
-                <li><strong>3 Tesla MRI</strong> <br/>A high-speed CT scanner that captures detailed cross-sectional images of the body and supports faster, more precise diagnosis.</li>
-                <li><strong>Cardiac MRI</strong> <br/>A high-speed CT scanner that captures detailed cross-sectional images of the body and supports faster, more precise diagnosis.</li>
-
-            </ul>
+            <h2 className='common_heading'>Specialised Equipment For  <span>Complex Medical Needs</span></h2>
+            <p>Rela Hospital uses specialised medical equipment to monitor vital functions, support essential organs and help doctors deliver timely treatment.</p>
+          <ul className='common_list'>
+    <li><strong>Innovative Ventilation And Respiratory Support</strong><br/>Ventilators, transport ventilators, high-flow nasal cannula and non-invasive ventilation systems help patients who need breathing support.</li>
+    <li><strong>Monitoring And Diagnostic Equipment</strong><br/>Dedicated ICU ABG machines, ultrasound systems, bedside X-ray, echocardiogram and EEG machines help doctors assess and monitor patients.</li>
+    <li><strong>Advanced Organ Support Systems</strong><br/>Specialised dialysis machines, including CRRT systems, ECMO equipment and liver assist devices support patients with complex organ-related conditions.</li>
+</ul>
         </div>
         <div className={style.image} data-aos="fade-left">
             <Image src="/assets/images/tech.png" width={768} height={579} alt=''/>
@@ -152,14 +151,14 @@ export default function page() {
     <div className={`container section_container column ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
 <div className={`top_heading left`}>
-    <h2 className='common_heading white_text'>Comprehensive Support for Transfusion Care</h2>
-    <p className='white_text'>Rela Hospital's blood bank and transfusion medicine facility is equipped to support routine, surgical and complex clinical requirements with specialised blood processing and therapeutic services.</p>
+    <h2 className='common_heading white_text'>Blood Bank And Transfusion Services</h2>
+    <p className='white_text'>Rela Hospital’s blood bank supports critical care by providing essential blood components for patients who need transfusions as part of their treatment.</p>
                     <Button classname="orange_btn" link="https://appointments.relainstitute.com:8080/" text="Book an Appointment"/>
 
     <ul className='common_list'>
-        <li className='white_text'>Automated 1H500 Analyzer</li>
-        <li className='white_text'>Blood Component Separation & Therapy</li>
-        <li className='white_text'>Therapeutic Apheresis Unit</li>
+        <li className='white_text'>Blood Component Availability</li>
+        <li className='white_text'>Safe Transfusion Practices</li>
+        <li className='white_text'>Continuous Patient Monitoring</li>
     </ul>
 </div>
         </div>
@@ -176,8 +175,8 @@ export default function page() {
 <section className={`common_section ${style.decision_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
-            <h2 className='common_heading'>Advanced Diagnostics Behind Every Clinical Decision</h2>
-            <p>Rela Hospital's laboratory services combine automated diagnostic technologies with specialised testing capabilities to support timely and detailed clinical evaluation.</p>
+            <h2 className='common_heading'>Infrastructure Built Around Patient Needs</h2>
+            <p>From specialised ICU facilities to advanced diagnostic technology, every infrastructure feature supports timely assessment, continuous monitoring and specialised treatment.</p>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {decisionsData.map((item,index)=>(
@@ -199,15 +198,15 @@ export default function page() {
     <div className={`container section_container column ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className={`top_heading left`}>
-                <h2 className='common_heading'>Advanced Endoscopy for Diagnosis and Intervention</h2>
-                <p>Dedicated endoscopy facilities at Rela Hospital support a range of advanced diagnostic and therapeutic procedures using specialised endoscopic technologies.</p>
-                <ul className='common_list'>
-                    <li>ERCP & EUS Suite</li>
-                    <li>Endoscopic Ultrasound</li>
-                    <li>Spyglass Cholangioscopy</li>
-                    <li>Capsule Endoscopy</li>
-                    <li>Capsule Endoscopy</li>
-                </ul>
+                <h2 className='common_heading'>Continuous Monitoring For Effective Clinical Management</h2>
+                <p>Specialised monitoring systems provide doctors with real-time clinical information to assess patient conditions and guide timely treatment decisions.</p>
+               <ul className='common_list'>
+    <li>Advanced Blood Gas Analysis</li>
+    <li>Point-Of-Care Coagulation Testing</li>
+    <li>Advanced Haemodynamic Monitoring</li>
+    <li>Continuous Neurological Function Monitoring</li>
+    <li>Bedside Cerebral Oxygen Monitoring</li>
+</ul>
             </div>
         </div>
         {mobile && 

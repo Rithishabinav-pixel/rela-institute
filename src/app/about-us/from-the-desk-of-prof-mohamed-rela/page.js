@@ -6,24 +6,24 @@ import Button from '@/app/components/UI/Button'
 
 const advancementsData = [
     {
-        icon:"/assets/images/liver-transplantation.svg",
-        title:"Liver Transplantation",
-        content:"A pioneer in liver transplantation, Prof. Rela has advanced complex surgical techniques and improved transplant care, giving patients renewed hope."
+        icon: "/assets/images/liver-transplantation.svg",
+        title: "Surgical Innovation",
+        content: "He made significant contributions to split liver and auxiliary liver transplantation, advancing techniques that have helped expand treatment options for patients."
     },
-     {
-        icon:"/assets/images/medical-education.svg",
-        title:"Medical Education",
-        content:"Dedicated to nurturing future surgeons, Prof. Rela has trained and mentored medical professionals, sharing his expertise in advanced surgical care."
+    {
+        icon: "/assets/images/medical-education.svg",
+        title: "Research Leadership",
+        content: "With over 800 peer-reviewed publications, 30 book chapters and an H-index of 73, his work continues to contribute to medical research."
     },
-     {
-        icon:"/assets/images/research-innovation.svg",
-        title:"Research & Innovation",
-        content:"Through clinical research and surgical innovation, Prof. Rela continues to explore new techniques that enhance transplant outcomes and patient care."
+    {
+        icon: "/assets/images/research-innovation.svg",
+        title: "Global Mentorship",
+        content: "He has trained and mentored surgeons worldwide, helping establish liver transplant programmes and strengthen specialist expertise across India and neighbouring countries."
     },
-     {
-        icon:"/assets/images/international-contributions.svg",
-        title:"International Contributions",
-        content:"Prof. Rela's global contributions to liver transplantation have helped advance surgical expertise and strengthen international medical collaboration."
+    {
+        icon: "/assets/images/international-contributions.svg",
+        title: "Academic Leadership",
+        content: "He established India's first university recognised post-doctoral fellowship in liver transplantation and surgery in 2012, strengthening specialist medical training in the field."
     }
 ]
 
@@ -88,8 +88,8 @@ export default function page() {
 <div className={`${style.content} top_heading left`} data-aos="fade-left">
 <h2 className='common_heading'>The Story Behind A Medical Pioneer</h2>
 <div className={style.text}>
-    <p>Prof. Mohamed Rela completed his MBBS and Master of Surgery at the University of Madras before pursuing surgical training in the UK, where he earned his FRCS from the Royal College of Surgeons of Edinburgh. After working in the UK for over 20 years, he became Professor of Liver Surgery and Transplantation at King’s College Hospital, London, in 2005. During his career, he contributed to advances in auxiliary, split-liver and living-donor transplantation. He also performed a successful liver transplant on a five-day-old baby.</p>
-    <p>In 2009, Prof. Rela returned to India and established a liver transplant programme at Global Hospital, Chennai, which went on to perform over 1,500 transplants. He has trained and mentored surgeons, helped establish transplant programmes and contributed to medical education and research. His academic contributions include over 800 peer-reviewed publications, an H-index of 73 and 30 book chapters. In 2013, he was recognised as one of the 20 Most Innovative Paediatric Surgeons Alive Today. He has also received three honorary Doctor of Science degrees. In 2018, he established Dr. Rela Institute & Medical Centre in Chennai, where he serves as Chairman and Managing Director.</p>
+    <p>Prof. Mohamed Rela’s journey began in a small village in the Thanjavur district of Tamil Nadu, where his early years shaped a deep connection to his roots and culture. His education at Kalakshetra, Chennai, exposed him to a rich blend of Indian traditions and perspectives</p>
+    <p>A distinguished student, he secured the first rank in Tamil Nadu’s first state-level postgraduate entrance examination and pursued his Master’s in Surgery at Stanley Medical College. Driven to deepen his surgical expertise, he moved to the United Kingdom, where he completed his FRCS from the Royal College of Surgeons.</p>
 </div>
  <div className={style.buttons}>
                     <Button classname="orange_btn" link="/doctors/prof-dr-mohamed-rela" text={`View Profile`}/>
@@ -101,12 +101,32 @@ export default function page() {
     </div>
   </section>
 
+  <section className={`gray_bg ${style.behind_section}`}>
+    <div className={`container section_container ${style.container}`}>
+        <div className={style.content} data-aos="fade-right">
+            <div className='top_heading left'>
+                <h2 className='common_heading'>The Journey That Shaped His Legacy</h2>
+                <div className={style.text}>
+                    <p>His early years in the UK involved training across various surgical specialities, helping him refine his skills and broaden his understanding of medicine.In 1997, he performed a liver transplant on a five-day-old baby girl, an achievement recognised by Guinness World Records. He went on to spend close to three decades at King’s College Hospital, London, becoming Professor of Liver Surgery and Transplantation.</p>
+                    <p>During this time, he played an important role in advancing auxiliary, split-liver and living-donor liver transplantation. His journey was shaped not only by surgical milestones but also by a commitment to learning, innovation and sharing knowledge with the medical community.</p>
+                    <p>In 2009, Prof. Rela returned to Tamil Nadu with a vision to strengthen liver transplantation                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             services in India and make specialised care accessible to more patients. He went on to establish Rela Hospital, build a successful liver transplant programme, extend specialised services to other cities and government hospitals, and nurture the next generation of specialists. These efforts reflect his enduring commitment to advancing healthcare and making specialised treatment accessible to more people.</p>
+                </div>
+            </div>
+        </div>
+        {laptop && 
+        <div className={style.image} data-aos="fade-left">
+            <Image src="/assets/images/behind-mobile.png" width={945} height={829} alt=''/>
+        </div>
+        }
+    </div>
+</section>
+
 
 {/* advancements  */}
 <section className={`common_section dark_bg ${style.advancement_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-            <h2 className='common_heading white_text'>Lorem ipsum dolor sit amet, consectetur </h2>
+            <h2 className='common_heading white_text'>A Legacy Of Medical Milestones</h2>
         </div>
 
 <div className={style.cards} >

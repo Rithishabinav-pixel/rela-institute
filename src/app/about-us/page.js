@@ -137,7 +137,7 @@ export default function page() {
             <Image src="/assets/images/advance-healthcare.png" width={827} height={714} alt=''/>
         </div>
         <div className={style.content} data-aos="fade-left">
-            <h2 className="common_heading">A Stronger Foundation for  Better  <br className='desktop_break'/><span>Patient Care.</span></h2>
+            <h2 className="common_heading">Committed to Better <br className='desktop_break'/><span>Patient Care.</span></h2>
             <p>At Rela Hospital, your health is at the centre of everything we do. Established under the leadership of Prof. Mohamed Rela, our quaternary-care multispeciality hospital in Chromepet, Chennai, brings together experienced medical professionals, advanced infrastructure and specialised expertise across disciplines. From primary and secondary care to complex treatments and multi-organ transplantation, our teams work collaboratively to understand individual needs and guide patients through every stage of care. We combine clinical knowledge, modern technology and coordinated medical services to support diagnosis and treatment. Alongside patient care, we value education, research and progress in medicine. Guided by compassion and a commitment to clinical excellence, we strive to make comprehensive healthcare more accessible while treating every patient with attention, dignity and respect.</p>
         </div>
     </div>
@@ -220,7 +220,7 @@ export default function page() {
          <div className={style.vision}>
             <div>
             <h3 className='common_heading'><span className='black_text'>Our Vision</span></h3>
-            <p className=''>We envision a healthcare environment where clinical excellence and compassionate care go hand in hand. At Rela Hospital, we are committed to making quality healthcare more accessible through international standards of care and the dedication of our doctors and staff, always keeping patients and their well-being at the heart of everything we do.</p>
+            <p className=''>We envision healthcare where clinical excellence and compassionate care go hand in hand, making quality treatment more accessible through international standards and dedicated teams, with patients always at the heart of what we do.</p>
         </div>
         </div>
     </div>

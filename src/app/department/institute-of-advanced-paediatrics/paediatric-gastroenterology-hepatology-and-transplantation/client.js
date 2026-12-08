@@ -232,6 +232,12 @@ const ContentWithVectorSubCardsData = {
 }
 
 
+const ContentVectorImageData = {
+  title:"A Better Understanding of Your Diagnosis and Treatment Options",
+  text:"When faced with a medical diagnosis or a major treatment decision, you may want another specialist's perspective before deciding how to proceed.<br/><br/>At Rela Hospital, our specialists use advanced tools and collaborate closely to explore available treatment options and help you make informed decisions about your health.<br/><br/>Whether you're dealing with a complex condition or seeking reassurance, a second opinion can offer another perspective on your healthcare journey.",
+  image:"so-about-img.png"
+}
+
 
 
 export default function Client({doctorsData}) {
@@ -242,7 +248,7 @@ export default function Client({doctorsData}) {
        <ImageContent ImageContentData={ImageContentData}/>
        <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={ImageSpaceContentData}/>
        <FullImageContent FullImageContentData = {FullImageContentData}/>
-       <ContentVectorImage/>
+       <ContentVectorImage  bg="gray_bg" ContentVectorImageData={ContentVectorImageData}/>
        <ImageSpaceContent ImageSpaceContentData={whyChooseData}/>
        <ContentListBg data={ContentListBgData} listWrap=""/>
        <ContentWithSubCards ContentWithSubCardsData={ContentWithSubCardsData}/>

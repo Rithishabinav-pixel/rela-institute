@@ -207,7 +207,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
     <div className={style.left} data-aos="fade-right">
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">Specialised Care for Your Health Needs</h2>
-<p>Our specialists collaborate across departments to provide coordinated care for both everyday and complex health conditions.</p>
+<p>Rela MS Hospital- Red Hills offers patient consultations across key medical specialties, supported by diagnostic services and specialist guidance.</p>
 <Button link="https://appointments.relainstitute.com:8080/" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>

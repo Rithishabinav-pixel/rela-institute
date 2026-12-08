@@ -4,6 +4,7 @@ import style from './academic.module.css'
 import Button from '../components/UI/Button'
 import Image from 'next/image'
 import Link from 'next/link'
+import AcademicForm from '../components/AcademicForm/AcademicForm'
 
 const biherData = [
     {
@@ -230,7 +231,7 @@ export default function page() {
 <section className={`common_section no_padding_bottom ${style.overview_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading ${style.top_heading} left`} data-aos="fade-right">
-            <h2 className='common_heading white_text'>Lorem ipsum dolor sit amet, consectetur</h2>
+            <h2 className='common_heading white_text'>Your Guide to Fellowship Programmes at Rela</h2>
         </div>
 
 <div className={style.cards}>
@@ -479,6 +480,22 @@ export default function page() {
 
         </div>
 
+    </div>
+</section>
+
+
+<section className={`common_section ${style.form_section}`} id='book'>
+    <div className={`container section_container ${style.container}`}>
+        <div className={style.content}>
+            <div className={`top_heading`}>
+                <h2 className='common_heading'>Apply for an Academic Programme</h2>
+                <p>Interested in advancing your medical career at Rela Hospital? Share your details and academic interests with us. Our academic team will get in touch to guide you through the available programmes and application process.
+</p>
+            </div>
+        </div>
+        <div className={style.formArea}>
+            <AcademicForm bgStyle={``}/>
+        </div>
     </div>
 </section>
 

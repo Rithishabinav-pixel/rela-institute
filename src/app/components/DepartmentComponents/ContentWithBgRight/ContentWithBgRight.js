@@ -38,7 +38,7 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
         <div className={style.content} data-aos="fade-right">
             <div className={`top_heading ${style.top_heading} left`}>
                 <h2 className='common_heading'>{ContentWithBgRightData.title}</h2>
-
+{ContentWithBgRightData.text && <p>{ContentWithBgRightData.text}</p>}
 
                 {ContentWithBgRightData.card && 
               <div className={style.cards}>
@@ -57,7 +57,8 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
   <div className={`${style.splitList} ${ContentWithBgRightData.splitType==="column"?style.column:""}`}>
     {ContentWithBgRightData.splitList.map((item, i) => (
       <div className={style.column} key={i}>
-        <b>{item.title}</b>
+        {item.title &&  <b>{item.title}</b>}
+       
         <ul className="common_list">
           {item.list.map((listItem, index) => (
             <li key={index}>{listItem}</li>
@@ -68,6 +69,10 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
   </div>
 )}
 
+
+{ContentWithBgRightData.bottomText && 
+<p>{ContentWithBgRightData.bottomText}</p>
+}
 
 
             </div>

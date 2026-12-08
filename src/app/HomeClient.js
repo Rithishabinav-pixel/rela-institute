@@ -222,7 +222,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
     <div className={style.image}>
       {mobile?<Image src="/assets/images/your-care-m.svg" width={347} height={299} alt=""/>
       :
-      <Image src="/assets/images/your-care.svg" width={700} height={679} alt=""/>
+      <Image src="/assets/images/your-care.png" width={328} height={297} alt=""/>
       }
     </div>
     <div className={style.stats} data-aos="fade-left">

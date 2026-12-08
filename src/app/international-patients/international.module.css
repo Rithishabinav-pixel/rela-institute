@@ -49,7 +49,7 @@
 .faq_section .faq .card{
     padding: 16px 24px;
     border-radius: 16px;
-    background-color:white;
+    background-color:var(--gray);
 }
 
 .faq_section .faq .card .head h3{
@@ -454,6 +454,35 @@ font-weight: 600;
   padding: 0px 0;
 }
 
+.form_section .container{
+    justify-content: space-between;
+}
+
+
+.form_section .container .formArea :global(.note),
+.form_section .container .content{
+    width: 50%;
+}
+
+.form_section .container .formArea{
+    width: 42%;
+}
+
+
+.form_section .container .formArea{
+    max-width: 745px;
+}
+
+.form_section .container .formArea :global(.note){
+    margin-left: auto;
+}
+
+.form_section{
+    background-image: url(/assets/images/rela_vector.svg);
+    background-size: auto 60%;
+    background-repeat: no-repeat;
+    background-position: calc((100vw - var(--container)) / 2) 100%;
+}
 
 
 /* responsive  */
@@ -489,6 +518,8 @@ font-weight: 600;
 
    
 
+    .form_section .container .content,
+    .form_section .container .formArea,
     .faq_section .container .title,
 .faq_section .container .faq{
           width: 100%;
@@ -524,6 +555,7 @@ max-width: 500px;
     content: unset;
   }
 
+  .form_section,
   .whyChoose_section,
   .care_section{
     background-image: none;
@@ -573,6 +605,7 @@ max-width: 500px;
     width: 100%;
 }
 
+.form_section .container,
     .countersSection .container{
         flex-direction: column;
     }
@@ -678,6 +711,7 @@ overflow: hidden;
 
 
 
+    .form_section .container .formArea :global(.note),
 .expertise_section .cards .card,
     .expertise_section.care_section .cards .card:nth-child(1),
 .expertise_section.care_section .cards .card:nth-child(2),

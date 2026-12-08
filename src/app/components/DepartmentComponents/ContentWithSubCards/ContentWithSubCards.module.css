@@ -11,6 +11,10 @@
     align-items: center;
 }
 
+.semi_section .container.reverse{
+    flex-direction: row-reverse;
+}
+
  .semi_section .container .image .mainImg{
     width: 100%;
  }
@@ -34,6 +38,10 @@
 
 .semi_section .container .image{
 margin: auto 5% 0 0;
+}
+
+.semi_section .container.reverse .image{
+margin: auto  0 0 5%;
 }
 
 .semi_section .container .image{
@@ -98,6 +106,30 @@ top: 50%;
     width: 80px;
 }
 
+
+.contactDetail,
+.contactDetail ul,
+.contactDetail ul li a{
+    display: flex;
+}
+
+
+.contactDetail,
+.contactDetail ul{
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contactDetail ul li a{
+    gap: 8px;
+}
+
+.contactDetail ul li a{
+    color: black;
+}
+
+
+
 /* responsive  */
 
 @media screen and (max-width:1450px){
@@ -133,6 +165,7 @@ right: 0%;
 
 
 
+.semi_section .container.reverse,
     .semi_section .container{
  flex-direction: column;
  align-items: flex-start;

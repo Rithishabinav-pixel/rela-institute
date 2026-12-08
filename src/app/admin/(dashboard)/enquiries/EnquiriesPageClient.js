@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ENQUIRY_TYPES } from './enquiryTypes'
 import adminStyle from '../../content/content-admin.module.css'
 import style from './enquiries.module.css'
@@ -12,6 +12,8 @@ function formatValue(value) {
 }
 
 function DetailModal({ typeConfig, enquiry, onClose }) {
+  const dateFields = new Set(['createdAt', ...(typeConfig.dateFields || [])])
+
   return (
     <div className={style.overlay} onClick={onClose}>
       <div className={style.modal} onClick={(event) => event.stopPropagation()}>
@@ -21,7 +23,7 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
           <div className={style.detailRow} key={key}>
             <div className={style.detailLabel}>{label}</div>
             <div className={style.detailValue}>
-              {key === 'createdAt' ? formatValue(new Date(enquiry[key])) : formatValue(enquiry[key])}
+              {dateFields.has(key) && enquiry[key] ? formatValue(new Date(enquiry[key])) : formatValue(enquiry[key])}
             </div>
           </div>
         ))}
@@ -41,6 +43,29 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
           </div>
         )}
 
+        {typeConfig.hasReports && (
+          <div className={style.detailRow}>
+            <div className={style.detailLabel}>Reports</div>
+            <div className={style.detailValue}>
+              {enquiry.reportFiles?.length > 0 ? (
+                enquiry.reportFiles.map((file) => (
+                  <div key={file.id}>
+                    <a
+                      href={`/api/admin/appointment-enquiries/${enquiry.id}/report/${file.id}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {file.originalName}
+                    </a>
+                  </div>
+                ))
+              ) : (
+                '—'
+              )}
+            </div>
+          </div>
+        )}
+
         <button type="button" className={style.closeButton} onClick={onClose}>
           Close
         </button>
@@ -49,22 +74,27 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
   )
 }
 
+const SEARCH_DEBOUNCE_MS = 250
+
 export default function EnquiriesPageClient({ initialResults }) {
   const [activeType, setActiveType] = useState(ENQUIRY_TYPES[0].key)
   const [results, setResults] = useState(initialResults)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [detailEnquiry, setDetailEnquiry] = useState(null)
+  const [search, setSearch] = useState('')
 
   const activeTypeConfig = ENQUIRY_TYPES.find((t) => t.key === activeType)
   const activeResult = results[activeType]
 
-  const loadPage = async (type, page) => {
+  const loadPage = async (type, page, searchTerm = '') => {
     setLoading(true)
     setError('')
 
     try {
-      const res = await fetch(`/api/admin/enquiries/${type}?page=${page}`)
+      const params = new URLSearchParams({ page: String(page) })
+      if (searchTerm) params.set('search', searchTerm)
+      const res = await fetch(`/api/admin/enquiries/${type}?${params.toString()}`)
       if (!res.ok) throw new Error('Could not load enquiries')
       const data = await res.json()
       setResults((prev) => ({ ...prev, [type]: data }))
@@ -75,6 +105,22 @@ export default function EnquiriesPageClient({ initialResults }) {
     }
   }
 
+  const handleTypeChange = (type) => {
+    setActiveType(type)
+    setSearch('')
+  }
+
+  useEffect(() => {
+    if (!activeTypeConfig.hasSearch) return
+
+    const timer = setTimeout(() => {
+      loadPage(activeType, 1, search)
+    }, SEARCH_DEBOUNCE_MS)
+
+    return () => clearTimeout(timer)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [search])
+
   return (
     <>
       <div className={style.tabs}>
@@ -83,12 +129,24 @@ export default function EnquiriesPageClient({ initialResults }) {
             key={type.key}
             type="button"
             className={`${style.tabButton} ${activeType === type.key ? style.tabButtonActive : ''}`}
-            onClick={() => setActiveType(type.key)}
+            onClick={() => handleTypeChange(type.key)}
           >
             {type.label}
           </button>
         ))}
       </div>
+
+      {activeTypeConfig.hasSearch && (
+        <div className={adminStyle.pageHeader}>
+          <input
+            type="text"
+            className={adminStyle.searchInput}
+            placeholder="Search by name, email, phone, or country..."
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+          />
+        </div>
+      )}
 
       <div className={adminStyle.card}>
         <table className={adminStyle.table}>
@@ -125,7 +183,7 @@ export default function EnquiriesPageClient({ initialResults }) {
               activeResult.items.map((enquiry) => (
                 <tr key={enquiry.id}>
                   {activeTypeConfig.columns.map((col) => (
-                    <td key={col.key}>{formatValue(enquiry[col.key])}</td>
+                    <td key={col.key}>{col.render ? col.render(enquiry) : formatValue(enquiry[col.key])}</td>
                   ))}
                   <td>{new Date(enquiry.createdAt).toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })}</td>
                   <td>
@@ -143,7 +201,7 @@ export default function EnquiriesPageClient({ initialResults }) {
             <button
               type="button"
               disabled={activeResult.page <= 1}
-              onClick={() => loadPage(activeType, activeResult.page - 1)}
+              onClick={() => loadPage(activeType, activeResult.page - 1, search)}
             >
               Prev
             </button>
@@ -153,7 +211,7 @@ export default function EnquiriesPageClient({ initialResults }) {
             <button
               type="button"
               disabled={activeResult.page >= activeResult.totalPages}
-              onClick={() => loadPage(activeType, activeResult.page + 1)}
+              onClick={() => loadPage(activeType, activeResult.page + 1, search)}
             >
               Next
             </button>

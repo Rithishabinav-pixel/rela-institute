@@ -6,6 +6,7 @@ import {
   listContentEnquiriesAdmin,
   listDoctorEnquiriesAdmin,
   listPackageEnquiriesAdmin,
+  listAppointmentEnquiriesAdmin,
 } from '@/lib/enquiries'
 
 const LIST_FNS = {
@@ -14,6 +15,7 @@ const LIST_FNS = {
   content: listContentEnquiriesAdmin,
   doctor: listDoctorEnquiriesAdmin,
   package: listPackageEnquiriesAdmin,
+  appointment: listAppointmentEnquiriesAdmin,
 }
 
 export async function GET(request, { params }) {
@@ -28,6 +30,7 @@ export async function GET(request, { params }) {
   }
 
   const page = Number(request.nextUrl.searchParams.get('page')) || 1
-  const result = await listFn(page)
+  const search = request.nextUrl.searchParams.get('search') || ''
+  const result = await listFn(page, search)
   return NextResponse.json(result)
 }

@@ -16,52 +16,52 @@ import DoctorCard from '@/app/components/UI/DoctorCard'
 
 const coeData = [
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-gp.svg",
         title:"General Paediatrics",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-cardio.svg",
         title:"Cardiology",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-im.svg",
         title:"Internal Medicine",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-gs.svg",
         title:"General Surgery",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-og.svg",
         title:"Obstetrics and Gynaecology",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-p.svg",
         title:"Psychiatry",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-neonatology.svg",
         title:"Neonatology",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-pn.svg",
         title:"Paediatric Neurology",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-pulmonology.svg",
         title:"Pulmonology",
         link:"/"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/images/e-urology.svg",
         title:"Urology",
         link:"/"
     },
@@ -70,24 +70,24 @@ const coeData = [
 
 const decisionsData = [
     {
-        icon:"/assets/images/patients.svg",
-        title:"Patients and Their Representatives",
-        text:"Patients can request a second opinion independently or through a guardian or authorised representative, at their own expense."
+        icon: "/assets/images/ecard1.svg",
+        title: "Consultations Beyond Office Hours",
+        text: "Meet experienced specialists after your workday, without having to take time off for medical appointments."
     },
     {
-        icon:"/assets/images/doctors.svg",
-        title:"Doctors",
-        text:"With the patient's prior approval, their current doctor can request a second opinion on their behalf, at the patient's expense."
+        icon: "/assets/images/ecard2.svg",
+        title: "More Time With Specialists",
+        text: "Get an opportunity to discuss your health concerns and seek medical guidance at a convenient hour."
     },
     {
-        icon:"/assets/images/hic.svg",
-        title:"Health Insurance Companies",
-        text:"A health insurance company may request a second opinion, with the expense covered by the insurance company."
+        icon: "/assets/images/ecard3.svg",
+        title: "Easier Access To Follow-Ups",
+        text: "Plan review consultations and ongoing medical appointments without disrupting your regular weekday commitments."
     },
     {
-        icon:"/assets/images/emp.svg",
-        title:"Employers",
-        text:"Employers may request a second opinion to verify medical certificates, recommended treatments or surgeries, and work-related injuries. "
+        icon: "/assets/images/ecard4.svg",
+        title: "Medical Attention For Busy Schedules",
+        text: "Make room for important health consultations even when your daytime schedule leaves little room for appointments."
     },
 ]
 
@@ -122,8 +122,8 @@ export default function Clients({doctorsData}) {
          <section className={`${style.bannerSection}`}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
-                <h1 className='white_text common_heading'>Specialist Care <br className='desktop_break'/><span>That Fits Your Day</span></h1>
-                <p className='white_text'>Make time for your health after work or school. Rela Hospital’s Evening Clinic offers specialist consultations for you and your family, at a time that works around your commitments.</p>
+                <h1 className='white_text common_heading'>Quality Care That Goes Beyond<br className='desktop_break'/><span>  Office Hours.</span></h1>
+                <p className='white_text'>Whether work keeps you busy through the day or appointments are hard to fit in, our evening clinics bring healthcare beyond the nine-to-five. </p>
             </div>
         </div>
     </section>
@@ -134,8 +134,8 @@ export default function Clients({doctorsData}) {
 <div className={`section_container ${style.section_container}`}>
     <div className={style.left} data-aos="fade-right">
       <div className={`top_heading ${style.top_heading}`}>
-<h2 className="common_heading">Specialist Care for Every Stage of Life</h2>
-<p>From children’s health to adult and women’s healthcare, explore the specialities available at our Evening Clinic and find the care you need.</p>
+<h2 className="common_heading">More Time To Address Your Medical Needs</h2>
+<p>Explore a range of specialised medical services delivered by experienced doctors, with convenient evening consultations that make expert medical attention easier to fit into your schedule.</p>
       </div>
     </div>
 
@@ -160,7 +160,7 @@ export default function Clients({doctorsData}) {
 <section className={`common_section dark_bg ${style.decision_section}`}>
     <div className={`container section_container column ${style.container}`}>
         <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
-            <h2 className='common_heading white_text'>The Convenience You Need. The Care You Trust.</h2>
+            <h2 className='common_heading white_text'>Your Schedule Shouldn't Limit Your Healthcare Choices</h2>
         </div>
         <div className={style.cards} data-aos="fade-up">
             {decisionsData.map((item,index)=>(
@@ -182,9 +182,9 @@ export default function Clients({doctorsData}) {
 <div className={`section_container column ${style.section_container}`}>
  <div className={`container ${style.container}`}>
       <div className={`top_heading split ${style.top_heading}`} data-aos="fade-right">
-<h2 className="common_heading">Advanced Medical Care In Trusted Hands</h2>
+<h2 className="common_heading">Meet Our Evening Clinic Specialists</h2>
 
-<Button link="/" classname="orange_btn" text="See All Doctors" data-aos="fade-left"/>
+<Button link="/" classname="orange_btn" text="Explore Doctors" data-aos="fade-left"/>
       </div>
     </div>
 
@@ -277,12 +277,12 @@ slidesPerView: 1.8,
             <Image src="/assets/images/ec-about.png" width={695} height={522} alt=''/>
         </div>
         <div className={`${style.content} top_heading left`} data-aos="fade-left">
-<h2 className='common_heading'>Expert Care, Beyond Your Busy Day</h2>
+<h2 className='common_heading'>Now, Finding Time For Care Is Easier With Convenient Clinic Hours</h2>
 <div className={style.text}>
-    <p>At Rela Hospital, we know that life doesn’t pause for health concerns, and getting care during regular hours isn’t always possible.</p>
-    <p>Maalai Maruthuvam, our Evening Clinics initiative, offers a flexible and accessible solution. Operating from Monday to Saturday, 5:30 PM to 8:30 PM, the clinic brings together a team of experienced specialists across multiple departments—all under one roof, in a patient-friendly environment.</p>
-    <p>Whether it’s a routine consultation, follow-up, or first-time evaluation, our evening clinics are designed to ensure you receive timely, expert care without disrupting your day.</p>
-    <Button classname="orange_btn" link="/second-opinion" text="Get a Second Opinion"/>
+  <p>Your busy schedule shouldn't keep you from getting the medical attention you need. Rela Hospital makes evening consultations easier.</p>
+  <p>Through Maalai Maruthuvam – Evening Clinics, you can consult experienced specialists across multiple departments, Monday to Saturday, from 5:30 PM to 8:30 PM. Whether it’s a routine check-up, follow-up or first consultation, expert care fits more easily into your day.</p>
+  <p>With shorter waiting times, a comfortable, family-friendly setting and all specialities on one floor, evening consultations are convenient for professionals, parents and caregivers looking to make time for their health.</p>
+    <Button classname="orange_btn" link="/second-opinion" text="Book An Appointment"/>
     </div>
         </div>
     </div>

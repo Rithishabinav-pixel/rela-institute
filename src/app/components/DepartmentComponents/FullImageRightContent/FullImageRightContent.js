@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react'
 import style from './FullImageRightContent.module.css'
 import Image from 'next/image';
 
-export default function FullImageRightContent({FullImageRightContentData}) {
+export default function FullImageRightContent({noPaddingMobile,FullImageRightContentData}) {
 
      const [mobile,setMobile] = useState(false);
         
@@ -24,7 +24,7 @@ export default function FullImageRightContent({FullImageRightContentData}) {
                },[])
 
   return (
-<section className={`${style.fertility_section} common_section`}>
+<section className={`${style.fertility_section} ${noPaddingMobile?style.noPaddingMobile:""} common_section`}>
 <div className={`container section_container column ${style.container}`}>
     <div className={style.content} data-aos="fade-left">
         <div className='top_heading left'>
@@ -33,7 +33,7 @@ export default function FullImageRightContent({FullImageRightContentData}) {
             {FullImageRightContentData.list && 
             <ul className='common_list'>
                 {FullImageRightContentData.list.map((item,i)=>(
-                    <li key={i}>{item}</li>
+                     <li key={i} dangerouslySetInnerHTML={{__html:item}}/>
                 ))}
                 </ul>
             }
@@ -41,7 +41,7 @@ export default function FullImageRightContent({FullImageRightContentData}) {
             {FullImageRightContentData.list2 && 
             <ul className='common_list'>
                 {FullImageRightContentData.list2.map((item,i)=>(
-                    <li key={i}>{item}</li>
+                    <li key={i} dangerouslySetInnerHTML={{__html:item}}/>
                 ))}
                 </ul>
             }

@@ -134,6 +134,10 @@ max-height: 2500px;
 
 @media screen and (max-width:1200px) {
 
+    .faq_section.noPaddingBottomMobile{
+        padding-bottom: 0;
+    }
+
     .faq_section.image_with_accordion .container{
         flex-direction: column-reverse;
     }

@@ -6,7 +6,7 @@ import Image from 'next/image';
 import Button from '../../UI/Button';
 import commonStyle from "@/app/department/detail.module.css";
 
-export default function FullImageContent({FullImageContentData}) {
+export default function FullImageContent({bg,FullImageContentData}) {
 
      const [mobile, setMobile] = useState(false);
           const [laptop,setLaptop] = useState(false);
@@ -26,7 +26,7 @@ export default function FullImageContent({FullImageContentData}) {
           
 
   return (
-     <section className={`common_section ${style.vision_section}`}>
+     <section className={`common_section ${bg} ${style.vision_section}`}>
     <div className={`container section_container ${style.container}`}>
 
         {laptop && 
@@ -37,9 +37,12 @@ export default function FullImageContent({FullImageContentData}) {
 
 <div className={`${style.content} top_heading left`} data-aos="fade-left">
 <h2 className='common_heading'>{FullImageContentData.title}</h2>
+
+{FullImageContentData.text && 
 <div className={style.text}>
     <p dangerouslySetInnerHTML={{__html:FullImageContentData.text}}/>
     </div>
+    }
 
     {FullImageContentData.list && 
     <ul className='common_list'>
