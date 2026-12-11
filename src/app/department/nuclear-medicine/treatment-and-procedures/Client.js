@@ -4,13 +4,35 @@ import Link from 'next/link'
 import TreatmentSidebar from '@/app/components/DepartmentComponents/TreatmentSidebar/TreatmentSidebar'
 import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA'
 
-const CURRENT_SLUG = 'paediatric-liver-transplantation'
-const PAGE_NAME = 'Institute of Liver Disease & Transplantation'
+const PAGE_NAME = 'Nuclear Medicine'
 
 export const treatmentLinks = [
-  { name: "Overview", slug: "" },
-  { name: "Infrastructure-and-technology", slug: "paediatric-liver-transplantation" },
-  { name: "Liver Cancer", slug: "liver-cancer" },
+  { name: "Treatments and Procedures", id: "top" },
+  { name: "Theranostics Patient Journey", id: "theranostics-patient-journey" },
+  { name: "Therapy", id: "therapy" },
+  {
+    name: "PET/CT", id: "pet-ct",
+    subLinks: [
+      { name: "Oncologic F-18 FDG PET/CT", id: "oncologic-pet-ct" },
+      { name: "Cardiac F-18 FDG PET", id: "cardiac-pet" },
+      { name: "Neurologic F-18 FDG PET/CT", id: "neurologic-pet-ct" },
+      { name: "F-18 FDG PET/CT for Infection and Inflammation", id: "infection-inflammation-pet-ct" },
+    ]
+  },
+  {
+    name: "SPECT/CT", id: "spect-ct",
+    subLinks: [
+      { name: "Skeletal System", id: "skeletal-system" },
+      { name: "Nervous System", id: "nervous-system" },
+      { name: "Endocrine System", id: "endocrine-system" },
+      { name: "Gastrointestinal System", id: "gastrointestinal-system" },
+      { name: "Renal System", id: "renal-system" },
+      { name: "Cardiovascular System", id: "cardiovascular-system" },
+      { name: "Lymphatic System", id: "lymphatic-system" },
+      { name: "Respiratory System", id: "respiratory-system" },
+      { name: "Tumour Imaging", id: "tumour-imaging" },
+    ]
+  },
 ]
 
 export default function Client() {
@@ -18,29 +40,28 @@ export default function Client() {
     <section className={`common_section ${style.treatmentPage}`}>
         <div className={`container section_container ${style.container}`}>
             <TreatmentSidebar
-                mode="links"
+                mode="anchors"
                 items={treatmentLinks}
-                deptSlug="nuclear-medicine"
-                currentSlug={CURRENT_SLUG}
-                title="Treatments & Procedures"
+                title={treatmentLinks[0].name}
             />
 
 <div className={style.content}>
 
 {/* back to main department CTA  */}
-<BackToDepartmentCTA pageName={PAGE_NAME} link="/institute-of-liver-disease-transplantation" />
+<BackToDepartmentCTA pageName={PAGE_NAME} link="/department/nuclear-medicine" />
 
 
 {/* page heading here  */}
-{/* page heading here */}
+<div id="top">
 <h1 className={style.pageHeading}>Nuclear Medicine</h1>
 
 {/* sub heading here */}
 <h2 className={style.subHeading}>Treatments and Procedures</h2>
+</div>
 
 {/* page contents here */}
 
-<h3>Theranostics Patient Journey</h3>
+<h3 id="theranostics-patient-journey">Theranostics Patient Journey</h3>
 <p><b>From Molecular Imaging to Targeted Treatment</b></p>
 <ul className="common_list">
     <li><b>Clinical Evaluation:</b> Review of history, prior treatment and relevant reports.</li>
@@ -52,7 +73,7 @@ export default function Client() {
     <li><b>Follow-up Molecular Imaging and Clinical Response Assessment:</b> To guide further management.</li>
 </ul>
 
-<h3>Therapy</h3>
+<h3 id="therapy">Therapy</h3>
 <p>Nuclear medicine offers targeted radionuclide treatments and therapeutic procedures for selected malignant, endocrine and other medical conditions.</p>
 <ul className="common_list">
     <li>Palliative treatment of painful bone metastases.</li>
@@ -62,9 +83,9 @@ export default function Client() {
     <li>Lutetium/Actinium therapy for prostatic carcinoma.</li>
 </ul>
 
-<h3>PET/CT</h3>
+<h3 id="pet-ct">PET/CT</h3>
 
-<h4>Oncologic F-18 FDG PET/CT</h4>
+<h4 id="oncologic-pet-ct">Oncologic F-18 FDG PET/CT</h4>
 <ul className="common_list">
     <li>Benign versus malignant lesions.</li>
     <li>Cancer of Unknown Primary Site (CUPS).</li>
@@ -75,28 +96,28 @@ export default function Client() {
     <li>Radiation therapy planning.</li>
 </ul>
 
-<h4>Cardiac F-18 FDG PET</h4>
+<h4 id="cardiac-pet">Cardiac F-18 FDG PET</h4>
 <ul className="common_list">
     <li>Assessment of viable or hibernating myocardium.</li>
     <li>Coronary Flow Reserve assessment.</li>
 </ul>
 
-<h4>Neurologic F-18 FDG PET/CT</h4>
+<h4 id="neurologic-pet-ct">Neurologic F-18 FDG PET/CT</h4>
 <ul className="common_list">
     <li>Evaluation of neurodegenerative dementia.</li>
     <li>Assessment of regional cerebral metabolism.</li>
     <li>Detection of epileptogenic focus.</li>
 </ul>
 
-<h4>F-18 FDG PET/CT for Infection and Inflammation</h4>
+<h4 id="infection-inflammation-pet-ct">F-18 FDG PET/CT for Infection and Inflammation</h4>
 <ul className="common_list">
     <li>Investigation of long-standing fever or Pyrexia of Unknown Origin (PUO).</li>
     <li>Evaluation of unexplained physical or laboratory findings.</li>
 </ul>
 
-<h3>SPECT/CT</h3>
+<h3 id="spect-ct">SPECT/CT</h3>
 
-<h4>Skeletal System</h4>
+<h4 id="skeletal-system">Skeletal System</h4>
 <p><b>Bone Scintigraphy</b></p>
 <ul className="common_list">
     <li>Detection of bone metastases and arthritides.</li>
@@ -106,7 +127,7 @@ export default function Client() {
     <li>Investigation of unexplained bone pain.</li>
 </ul>
 
-<h4>Nervous System</h4>
+<h4 id="nervous-system">Nervous System</h4>
 <p><b>Brain Perfusion SPECT</b></p>
 <ul className="common_list">
     <li>Evaluation of cerebrovascular disease.</li>
@@ -120,7 +141,7 @@ export default function Client() {
     <li>Assessment of brain blood flow in suspected brain death.</li>
 </ul>
 
-<h4>Endocrine System</h4>
+<h4 id="endocrine-system">Endocrine System</h4>
 <p><b>Parathyroid (Sestamibi)</b></p>
 <ul className="common_list">
     <li>Localization of hyperfunctioning parathyroid tissue.</li>
@@ -142,7 +163,7 @@ export default function Client() {
     <li>Detection of thyroid cancer metastases.</li>
 </ul>
 
-<h4>Gastrointestinal System</h4>
+<h4 id="gastrointestinal-system">Gastrointestinal System</h4>
 <p><b>Hepatobiliary (HIDA)</b></p>
 <ul className="common_list">
     <li>Evaluation of functional biliary pain syndromes and gallbladder ejection fraction (GBEF).</li>
@@ -188,7 +209,7 @@ export default function Client() {
     <li>Assessment of gastroesophageal reflux.</li>
 </ul>
 
-<h4>Renal System</h4>
+<h4 id="renal-system">Renal System</h4>
 <p><b>Diuretic Renography</b></p>
 <ul className="common_list">
     <li>Evaluation of pelviureteric junction obstruction (PUJO) and vesicoureteric junction obstruction (VUJO).</li>
@@ -214,7 +235,7 @@ export default function Client() {
     <li>Assessment of bladder dysfunction.</li>
 </ul>
 
-<h4>Cardiovascular System</h4>
+<h4 id="cardiovascular-system">Cardiovascular System</h4>
 <p><b>Equilibrium Radionuclide Ventriculography (MUGA)</b></p>
 <ul className="common_list">
     <li>Assessment of systolic and diastolic congestive heart failure (CHF).</li>
@@ -232,13 +253,13 @@ export default function Client() {
     <li>Preoperative cardiac risk assessment before major surgery.</li>
 </ul>
 
-<h4>Lymphatic System</h4>
+<h4 id="lymphatic-system">Lymphatic System</h4>
 <p><b>Lymphoscintigraphy</b></p>
 <ul className="common_list">
     <li>Sentinel lymph node mapping in breast carcinoma and melanoma.</li>
 </ul>
 
-<h4>Respiratory System</h4>
+<h4 id="respiratory-system">Respiratory System</h4>
 <p><b>Lung Scintigraphy</b></p>
 <ul className="common_list">
     <li>Evaluation of pulmonary embolism.</li>
@@ -247,7 +268,7 @@ export default function Client() {
     <li>Assessment of right-to-left shunts.</li>
 </ul>
 
-<h4>Tumour Imaging</h4>
+<h4 id="tumour-imaging">Tumour Imaging</h4>
 <p><b>Brain Tumour Imaging (MIBI)</b></p>
 <ul className="common_list">
     <li>Differentiation of post-radiation fibrosis from viable tumour.</li>

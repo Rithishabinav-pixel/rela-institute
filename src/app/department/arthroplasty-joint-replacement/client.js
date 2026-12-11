@@ -1,9 +1,54 @@
 'use client';
 
-export default function Client() {
+import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/DoctorsSlider";
+import HeroSection from "@/app/components/DepartmentComponents/HeroSection/HeroSection";
+import ImageContent from "@/app/components/DepartmentComponents/ImageContent/ImageContent";
+import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment";
+
+ const heroSectionData = {
+        title:"Department of Arthroplasty (Joint Replacement)",
+        content:"All contemporary surgical methods in total joint replacement with the most advanced techniques like computer navigation will be offered on an outpatient/ short stay basis using accelerated rehabilitation and pain management protocols.",
+        image:"liver-transplant-hero.png",
+        expertLink:""
+    }
+
+    const ImageContentData = {
+        image:"pediatric-overview.png",
+        title:"Department Overview",
+        text:"All contemporary surgical methods in total joint replacement with the most advanced techniques like computer navigation will be offered on an outpatient/ short stay basis using accelerated rehabilitation and pain management protocols. The unit has tremendous experience and expertise in the field of revision joint replacement surgery to help patients regain mobility after a failed joint replacement. It is also one of the few units in India offering muscle sparing direct anterior hip replacement surgeries to patients helping patients to return home and recover faster."
+    }
+
+const treatmentData = [
+    {
+        title: "Treatments and Procedures",
+        list: [
+            { title: "Computer assisted and robotic joint replacement surgery", link: "" },
+            { title: "Minimal access total joint replacement", link: "" },
+            { title: "Out - patient hip replacement (Direct anterior hip replacement)", link: "" },
+            { title: "Out - patient knee replacement (Uni-condylar replacement)", link: "" },
+            { title: "Patient specific (customized) knee replacement", link: "" },
+            { title: "Shoulder, Elbow and Ankle replacement surgery", link: "" },
+            { title: "Joint replacement surgery", link: "" },
+            { title: "Joint preserving surgeries (Osteotomies)", link: "" },
+        ]
+    },
+];
+
+export default function Client({doctorsData}) {
   return (
-    <main>
-      <h1>Arthroplasty Joint Replacement</h1>
-    </main>
+    <>
+      <HeroSection heroSectionData={heroSectionData}/>
+      <ImageContent ImageContentData={ImageContentData}/>
+      <DoctorsSlider
+      bg={`gray_bg`}
+      title="Our Experts"
+      text="Meet and talk to our experts !"
+      doctorsData={doctorsData}/>
+      <Treatment
+      treatmentType=""
+      title="Treatments and Procedures"
+      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+      treatmentData={treatmentData}/>
+    </>
   );
 }

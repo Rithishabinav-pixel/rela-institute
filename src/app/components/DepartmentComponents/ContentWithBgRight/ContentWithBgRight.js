@@ -38,7 +38,7 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
         <div className={style.content} data-aos="fade-right">
             <div className={`top_heading ${style.top_heading} left`}>
                 <h2 className='common_heading'>{ContentWithBgRightData.title}</h2>
-{ContentWithBgRightData.text && <p>{ContentWithBgRightData.text}</p>}
+{ContentWithBgRightData.text && <p dangerouslySetInnerHTML={{__html:ContentWithBgRightData.text}}/> }
 
                 {ContentWithBgRightData.card && 
               <div className={style.cards}>

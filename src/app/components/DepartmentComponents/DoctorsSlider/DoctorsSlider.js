@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import style from "./DoctorsSlider.module.css";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Navigation } from "swiper/modules";
@@ -11,10 +11,38 @@ import Image from "next/image";
 import Button from "../../UI/Button";
 import DoctorCard from "../../UI/DoctorCard";
 
-export default function DoctorsSlider({ title, text, doctorsData, bg }) {
-  const prevRef = useRef(null);
-  const nextRef = useRef(null);
-  const paginationRef = useRef(null);
+export default function DoctorsSlider({ title, text, doctorsData = [], bg }) {
+  const swiperRef = useRef(null);
+  const [prevEl, setPrevEl] = useState(null);
+  const [nextEl, setNextEl] = useState(null);
+  const [paginationEl, setPaginationEl] = useState(null);
+
+  useEffect(() => {
+    const swiper = swiperRef.current;
+    if (!swiper) return;
+
+    if (prevEl && nextEl) {
+      swiper.params.navigation.prevEl = prevEl;
+      swiper.params.navigation.nextEl = nextEl;
+      swiper.navigation.destroy();
+      swiper.navigation.init();
+      swiper.navigation.update();
+    }
+
+    if (paginationEl) {
+      swiper.params.pagination.el = paginationEl;
+      swiper.pagination.destroy();
+      swiper.pagination.init();
+      swiper.pagination.render();
+      swiper.pagination.update();
+    }
+  }, [prevEl, nextEl, paginationEl]);
+
+  if (doctorsData.length === 0) {
+    return null;
+  }
+
+  const canLoop = doctorsData.length > 5;
 
   return (
     <section className={`common_section ${bg} ${style.doctorSection}`}>
@@ -45,36 +73,17 @@ export default function DoctorsSlider({ title, text, doctorsData, bg }) {
               speed={800}
               slidesPerView={4.5}
               navigation={{
-                prevEl: prevRef.current,
-                nextEl: nextRef.current,
+                prevEl,
+                nextEl,
               }}
               pagination={{
                 type: "fraction",
-                el: paginationRef.current,
-              }}
-              onBeforeInit={(swiper) => {
-                swiper.params.navigation.prevEl = prevRef.current;
-                swiper.params.navigation.nextEl = nextRef.current;
-                swiper.params.pagination.el = paginationRef.current;
+                el: paginationEl,
               }}
               onSwiper={(swiper) => {
-                if (prevRef.current && nextRef.current) {
-                  swiper.params.navigation.prevEl = prevRef.current;
-                  swiper.params.navigation.nextEl = nextRef.current;
-                  swiper.navigation.destroy();
-                  swiper.navigation.init();
-                  swiper.navigation.update();
-                }
-
-                if (paginationRef.current) {
-                  swiper.params.pagination.el = paginationRef.current;
-                  swiper.pagination.destroy();
-                  swiper.pagination.init();
-                  swiper.pagination.render();
-                  swiper.pagination.update();
-                }
+                swiperRef.current = swiper;
               }}
-              loop={true}
+              loop={canLoop}
               breakpoints={{
                 0: {
                   slidesPerView: 1.2,
@@ -110,10 +119,10 @@ export default function DoctorsSlider({ title, text, doctorsData, bg }) {
               ))}
             </Swiper>
 
-            {doctorsData.length > 5 && (
+            {canLoop && (
               <div className="slider_nav_container center orange">
                 <button
-                  ref={prevRef}
+                  ref={setPrevEl}
                   className="slider_nav"
                   aria-label="Previous slide"
                   type="button"
@@ -127,12 +136,12 @@ export default function DoctorsSlider({ title, text, doctorsData, bg }) {
                 </button>
 
                 <div
-                  ref={paginationRef}
+                  ref={setPaginationEl}
                   className="fraction_pagination doct_fraction_pagination"
                 />
 
                 <button
-                  ref={nextRef}
+                  ref={setNextEl}
                   className="slider_nav"
                   aria-label="Next slide"
                   type="button"

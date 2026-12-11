@@ -1,9 +1,48 @@
 'use client';
 
-export default function Client() {
+import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/DoctorsSlider";
+import HeroSection from "@/app/components/DepartmentComponents/HeroSection/HeroSection";
+import ImageContent from "@/app/components/DepartmentComponents/ImageContent/ImageContent";
+import Specialities from "@/app/components/DepartmentComponents/Specialities/Specialities";
+
+
+ const heroSectionData = {
+        title:"Institute of Intensive Care Unit",
+        content:"At Rela Hospital, the ICU isn’t just a place - it’s a lifeline.",
+        image:"liver-transplant-hero.png",
+        expertLink:""
+    }
+
+    const ImageContentData = {
+        image:"pediatric-overview.png",
+        title:"Department Overview",
+        text:"At Rela Hospital, the ICU isn&rsquo;t just a place &ndash; it&rsquo;s a lifeline. Designed for the most vulnerable moments, our ICU combines cutting-edge technology with an unmatched human touch. Every beep of a monitor and every decision by our expert team of intensivists, nurses, and specialists reflects our commitment to saving lives and restoring hope.<br/><br/>Our holistic approach, which combines medical accuracy with emotional care for patients and their families, makes us unique. We believe in treating the person, not just the illness. Here, every effort makes a difference and every second matters."
+    }
+
+ const SpecialitiesData = {
+  title:"Specialities",
+  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  buttonLink:"",
+  lists: [
+    { icon:"/assets/images/sample-ceo-icon.svg", title:"Liver Anaesthesia and Intensive Care", link:"/department/liver-anaesthesia-and-intensive-care" },
+    { icon:"/assets/images/sample-ceo-icon.svg", title:"Paediatric Intensive Care Unit", link:"/department/institute-of-advanced-paediatrics/paediatric-intensive-care-unit" },
+    { icon:"/assets/images/sample-ceo-icon.svg", title:"Neonatal Intensive Care", link:"/department/institute-of-advanced-paediatrics/neonatology" },
+    { icon:"/assets/images/sample-ceo-icon.svg", title:"Cardiothoracic And Heart & Lung Transplant Intensive Care Unit", link:"/department/cardiothoracic-and-heart-lung-transplant-intensive-care-unit" },
+    { icon:"/assets/images/sample-ceo-icon.svg", title:"Multidisciplinary Intensive Care Unit", link:"/department/multidisciplinary-intensive-care-unit" },
+  ]
+}
+
+export default function Client({doctorsData}) {
   return (
-    <main>
-      <h1>Intensive Care Unit</h1>
-    </main>
+    <>
+      <HeroSection heroSectionData={heroSectionData}/>
+      <ImageContent ImageContentData={ImageContentData}/>
+      <DoctorsSlider
+      bg={`gray_bg`}
+      title="Our Experts"
+      text="Meet and talk to our experts !"
+      doctorsData={doctorsData}/>
+      <Specialities SpecialitiesData={SpecialitiesData}/>
+    </>
   );
 }

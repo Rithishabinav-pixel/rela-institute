@@ -1,9 +1,52 @@
 'use client';
 
-export default function Client() {
+import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/DoctorsSlider";
+import HeroSection from "@/app/components/DepartmentComponents/HeroSection/HeroSection";
+import ImageContent from "@/app/components/DepartmentComponents/ImageContent/ImageContent";
+import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment";
+
+
+ const heroSectionData = {
+        title:"Department Of Neuro Spine",
+        content:"Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries",
+        image:"liver-transplant-hero.png",
+        expertLink:""
+    }
+
+    const ImageContentData = {
+        image:"pediatric-overview.png",
+        title:"Department Overview",
+        text:"Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries. It is driven by a full time fellowship trained spine surgeon &amp; his team with more than 10 year experience in dealing with complex spinal deformity correction, mini invasive fusion and deformity surgeries for accelerated recovery, microscopic disc surgeries, motion preserving disc replacement surgeries and complex fracture reconstructions."
+    }
+
+const treatmentData = [
+    {
+        title: "Treatments and Procedures",
+        list: [
+            { title: "Spinal Intra Dural Tumors", link: "" },
+            { title: "Spinal Intra Medullary Tumors", link: "" },
+            { title: "Spine Bony Tumours", link: "" },
+            { title: "Peadiatric Congenital Spinal Disorders", link: "" },
+            { title: "Cauda Equina Syndrome", link: "" },
+        ]
+    },
+];
+
+export default function Client({doctorsData}) {
   return (
-    <main>
-      <h1>Neuro Spine</h1>
-    </main>
+    <>
+      <HeroSection heroSectionData={heroSectionData}/>
+      <ImageContent ImageContentData={ImageContentData}/>
+      <DoctorsSlider
+      bg={`gray_bg`}
+      title="Our Experts"
+      text="Meet and talk to our experts !"
+      doctorsData={doctorsData}/>
+      <Treatment
+      treatmentType=""
+      title="Treatments and Procedures"
+      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+      treatmentData={treatmentData}/>
+    </>
   );
 }

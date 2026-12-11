@@ -154,6 +154,10 @@
 /* mobile  */
 @media screen and (max-width:767px) {
 
+      .diagnosis_section .container .content .splitList{
+    gap: 16px;
+}
+
         .diagnosis_section .container .content .splitList{
     flex-direction: column;
 }

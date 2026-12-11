@@ -12,6 +12,7 @@
     border-radius: 32px;
     border: solid var(--orange) 1px;
     height: auto;
+    background-color: white;
 }
 
 :global(.swiper-slide) .doctorCard{

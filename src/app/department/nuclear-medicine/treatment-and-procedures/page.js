@@ -3,9 +3,9 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Paediatric Liver Disease & Transplantation - Rela Hospital",
-  description: "Learn about paediatric liver transplantation at Rela Hospital, South Asia's largest programme, covering why children need a transplant, donor options, the surgical process and recovery.",
-  alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/paediatric-liver-transplantation` },
+  title: "Nuclear Medicine Treatments & Procedures - Rela Hospital",
+  description: "Explore nuclear medicine treatments and procedures at Rela Hospital, including PET/CT and SPECT/CT imaging and radionuclide theranostics for oncology, endocrine, renal, cardiac and other conditions.",
+  alternates: { canonical: `${SITE_URL}/department/nuclear-medicine/treatment-and-procedures` },
 }
 
 export default function page() {

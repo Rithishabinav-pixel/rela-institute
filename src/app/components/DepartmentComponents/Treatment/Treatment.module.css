@@ -58,6 +58,10 @@
     background-color: white;
 }
 
+.faq_section .faq .card.gray{
+    background-color: var(--gray);
+}
+
 .faq_section .faq .card .head h3{
     font-size: 20px;
     line-height: 28px;
@@ -91,6 +95,11 @@
     flex-direction: column;
 }
 
+.faq_section .faq .card .body:not(.textFirst){
+    gap: 16px;
+    
+}
+
 .faq_section .faq .card.active .body{
 animation: openFaq 3s forwards;
 }
@@ -113,6 +122,10 @@ max-height: 2500px;
 
 .htmlSection ul:not(:first-child){
 margin-bottom: 16px;
+}
+
+.textFirst{
+    padding-top: 12px;
 }
 
 .textFirst ul{

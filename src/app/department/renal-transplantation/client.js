@@ -1,9 +1,32 @@
 'use client';
 
-export default function Client() {
+import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/DoctorsSlider";
+import HeroSection from "@/app/components/DepartmentComponents/HeroSection/HeroSection";
+import ImageContent from "@/app/components/DepartmentComponents/ImageContent/ImageContent";
+
+ const heroSectionData = {
+        title:"Department of Renal Transplantation",
+        content:"A kidney transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.",
+        image:"liver-transplant-hero.png",
+        expertLink:""
+    }
+
+    const ImageContentData = {
+        image:"pediatric-overview.png",
+        title:"Department Overview",
+        text:"A kidney transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.<br/><br/>When the kidneys lose their ability to filter, harmful levels of fluid and waste accumulate in the body, raising blood pressure and leading to kidney failure (end-stage renal disease). End-stage renal disease occurs when the kidneys have lost approximately 90% of their normal function. End-stage renal disease occurs when the kidneys no longer function."
+    }
+
+export default function Client({doctorsData}) {
   return (
-    <main>
-      <h1>Renal Transplantation</h1>
-    </main>
+    <>
+      <HeroSection heroSectionData={heroSectionData}/>
+      <ImageContent ImageContentData={ImageContentData}/>
+      <DoctorsSlider
+      bg={`gray_bg`}
+      title="Our Experts"
+      text="Meet and talk to our experts !"
+      doctorsData={doctorsData}/>
+    </>
   );
 }

@@ -5,8 +5,8 @@ import style from '../../TreatmentPage.module.css';
 import TreatmentSidebar from '@/app/components/DepartmentComponents/TreatmentSidebar/TreatmentSidebar';
 import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA';
 
-const PAGE_NAME = 'Cardiac Sciences';
-const DEPT_URL = "department/institute-of-cardiac-sciences"
+const PAGE_NAME = 'Cardiology';
+const DEPT_URL = "department/cardiology"
 
 
 export default function Client() {
@@ -24,7 +24,7 @@ export default function Client() {
         />
 
        <div className={style.content}>
-  <BackToDepartmentCTA pageName={PAGE_NAME} link="/department/institute-of-cardiac-sciences" />
+  <BackToDepartmentCTA pageName={PAGE_NAME} link="/department/cardiology" />
 
   <div id="top">
     <h1 className={style.pageHeading}>

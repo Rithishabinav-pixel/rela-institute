@@ -3,6 +3,10 @@
     align-items: flex-start;
 }
 
+:global(.section_container.column).single .top_heading{
+    text-align: left;
+}
+
 .faq_section .container,
 .faq_section .faq .cards,
 .faq_section .container .faq,
