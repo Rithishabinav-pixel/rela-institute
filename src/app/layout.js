@@ -23,7 +23,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={myCustomFont.className} >
+    <html lang="en" className={myCustomFont.className} data-scroll-behavior="smooth" >
 <head>
 <link rel="stylesheet" href="https://use.typekit.net/oat3iao.css"/>
 </head>
