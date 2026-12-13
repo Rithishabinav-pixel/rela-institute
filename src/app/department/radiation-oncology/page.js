@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Radiation Oncology - Rela Hospital",
+  description: "The Department of Radiation Oncology at Rela multispeciality hospital uses next-generation technology, the latest protocols, and the renowned expertise of highly qualified doctors to create some of the most progressive and advanced radiation therapy services.",
+}
+
 const departmentName = "radiation-oncology"
 const MAX_SLIDER_DOCTORS = 7
 

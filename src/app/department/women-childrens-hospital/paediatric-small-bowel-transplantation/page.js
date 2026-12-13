@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Paediatric Small Bowel Transplantation - Rela Hospital",
-  description: "Learn about paediatric small bowel (intestinal) and multivisceral transplantation at the Women & Children's Hospital at Rela Institute, for patients with irreversible intestinal failure.",
+  description: "The small intestine is the most important part of the digestive system, as it breaks down food into smaller particles, which the body absorbs to create",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/paediatric-small-bowel-transplantation` },
 }
 

@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Surgical Operative Services - Rela Hospital",
-  description: "Learn about the surgical operative services offered by the Institute of Reproductive Medicine at Rela Hospital, including Laparoscopy, Hysteroscopy, Myomectomy, and Tubal Cannulation.",
+  description: "Laparoscopy is a minimally invasive procedure that is done through small incisions in order to look at organs in the abdominal region and then diagnose the",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/surgical-operative-services` },
 }
 

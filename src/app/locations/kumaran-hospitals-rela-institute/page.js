@@ -1,6 +1,11 @@
 import Client from './client'
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
 
+export const metadata = {
+  title: "Kumaran Hospitals & Rela Institute - Rela Hospital",
+  description: "Kumaran Hospitals is a 125 bedded super speciality and multi-speciality healthcare center established in the year 1989 by Dr. S. Palaniswamy and Dr. P. Manimekalai to provide a wide spectrum of high quality medical services at affordable costs.",
+}
+
 export default async function page() {
   const [allTestimonialsResult, featuredTestimonialsResult] = await Promise.all([
     listAllTestimonialsPublic({ cursor: 0, limit: 20 }).catch(() => ({ items: [] })),

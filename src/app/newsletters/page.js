@@ -5,7 +5,8 @@ import NewsLetterClient from './NewsLetterClient'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'NewsLetter',
+  title: 'Newsletters - Rela Hospital',
+  description: 'Stay informed with Rela Institute\'s newsletters. Get the latest updates on health, medical advancements, and patient success stories. Subscribe now!',
 }
 
 export default async function Page() {

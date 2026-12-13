@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Department of Nephrology Team',
+  title: 'Best Nephrologist in Chennai | #1 Kidney Specialist Doctor India',
+  description: 'Dr. Rela Hospital has a renowned team of kidney specialist doctors in Chennai. Book an appointment with our best nephrologist in India.',
 }
 
 

@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Frequent Urination - Rela Hospital",
-  description: "Understand the possible causes of frequent urination (frequency and nocturia), the tests urologists use to investigate it, and the general and specific treatment options available.",
+  description: "Frequent urination also called frequency means having an urge to pass urine more often than usual. It can disrupt one's normal routine, interrupt the sleep",
   alternates: { canonical: `${SITE_URL}/department/urology/frequent-urination` },
 }
 

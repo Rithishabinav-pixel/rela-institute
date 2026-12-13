@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Paediatric Endocrinology - Rela Hospital",
+  description: "Paediatric endocrinologists treat patients from infancy to late adolescence and young adulthood.",
+}
+
 const departmentName = "institute-of-advanced-paediatrics/paediatric-endocrinology"
 const MAX_SLIDER_DOCTORS = 7
 

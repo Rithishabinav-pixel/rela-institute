@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Bariatric & Metabolic Surgery: Treatments & Procedures - Rela Hospital",
-  description: "Explore bariatric and metabolic surgery procedures at Dr. Rela Institute and Medical Centre, including gastric banding, sleeve gastrectomy, gastric bypass, duodenal switch, endoscopic weight-loss procedures, and answers to common patient questions.",
+  title: "Treatments and Procedures in Bariatric And Metabolic Surgery | Dr. Rela Hospital, Chennai",
+  description: "The study of bariatrics is a highly advanced and sophisticated discipline of medicine dealing with a wide range of surgical procedures, aimed at losing weight by making necessary changes in the human digestive system.",
   alternates: { canonical: `${SITE_URL}/department/bariatric-metabolic-surgery/treatments-and-procedures` },
 }
 

@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Intracytoplasmic Sperm Injection (ICSI) - Rela Hospital",
-  description: "Learn about Intracytoplasmic Sperm Injection (ICSI), an advanced fertility procedure where a single sperm is injected into an egg, including who needs it, success rates, and PICSI.",
+  description: "Intracytoplasmic sperm injection known as ICSI in its short form is a procedure in which each single sperm is directly injected into the egg, for",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/intracytoplasmic-sperm-injection-icsi` },
 }
 

@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Renal Transplantation - Rela Hospital",
+  description: "A renal transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.",
+}
+
 const departmentName = "renal-transplantation"
 const MAX_SLIDER_DOCTORS = 7
 

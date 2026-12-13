@@ -1,5 +1,30 @@
 import Client from './client';
+import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
+import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
-export default function Page() {
-  return <Client />;
+export const metadata = {
+  title: "Dental Surgery - Rela Hospital",
+  description: "The service here includes hospital dentistry where comprehensive dental care is provided for medically compromised patients integrated with general medicine and other specialities.",
+}
+
+const departmentName = "dental-surgery"
+const MAX_SLIDER_DOCTORS = 7
+
+export default async function Page() {
+  const departmentDoctors = await listDoctorsByDepartmentSlug(departmentName)
+
+  const doctorsData = departmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+    image: doctor.image || '/assets/images/doc-sample-img.png',
+    name: doctor.name,
+    speciality: doctor.speciality?.name || '',
+    position: doctor.position,
+    link: `/doctors/${doctor.slug}`,
+  }))
+
+  return (
+    <>
+      <Client doctorsData={doctorsData} />
+      <DepartmentReleaseSections bg="" departmentSlug={departmentName} />
+    </>
+  );
 }

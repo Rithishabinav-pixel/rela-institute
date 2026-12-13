@@ -3,6 +3,11 @@ import InternationalPatientsClient from './InternationalPatientsClient'
 import { getHomepageDepartmentCards } from '@/lib/departments';
 import { listInternationalTestimonialsPublic, listFeaturedInternationalTestimonialsPublic } from '@/lib/testimonials';
 
+export const metadata = {
+  title: "International Patients - Rela Hospital",
+  description: "People from across the globe are electing to have treatments at Rela Hospital as our surgeons have made a name and place for themselves in the field of transplant and other medical disciplines.",
+}
+
 const FALLBACK_DEPT_DATA = [
   {
     icon:"/assets/images/sample-ceo-icon.svg",

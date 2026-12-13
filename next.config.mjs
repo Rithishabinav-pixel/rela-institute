@@ -17,6 +17,29 @@ const nextConfig = {
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
+  // Static landing pages live at public/lp/<name>/index.html but are served
+  // at the clean URL /lp/<name> (their CSS, script and images use absolute
+  // /lp/<name>/... paths, so they load correctly from that URL). The old
+  // .../index.html address redirects to the clean one, keeping the query
+  // string (UTM tags). Names containing a dot (files such as
+  // /lp/enquiry-form.js) are not matched.
+  async redirects() {
+    return [
+      {
+        source: '/lp/:name([^/.]+)/index.html',
+        destination: '/lp/:name',
+        permanent: false,
+      },
+    ];
+  },
+  async rewrites() {
+    return [
+      {
+        source: '/lp/:name([^/.]+)',
+        destination: '/lp/:name/index.html',
+      },
+    ];
+  },
 };
 
 export default nextConfig;

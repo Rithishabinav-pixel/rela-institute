@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Freezing & Vitrification - Rela Hospital",
-  description: "Learn about freezing and vitrification at Rela Institute, including oocyte and sperm freezing, Frozen Embryo Transfer (FET), and social freezing for couples and individuals who wish to postpone pregnancy.",
+  description: "Under this technique, the women’s mature eggs or oocytes will be preserved by using either a controlled-rate or slow-cooling method known as vitrification.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/freezing-vitrification` },
 }
 

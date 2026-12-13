@@ -26,7 +26,7 @@ export default function Client() {
         />
 
        <div className={style.content}>
-  <BackToDepartmentCTA pageName={PAGE_NAME} link="/institute-of-liver-disease-transplantation" />
+  <BackToDepartmentCTA pageName={PAGE_NAME} link="/department/institute-of-liver-disease-transplantation" />
 
   <div id="top">
     <h1 className={style.pageHeading}>

@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Anterior Cruciate Ligament (ACL) Reconstruction Surgery - Rela Hospital",
-  description: "Learn about ACL surgery, including its types (autograft and allograft), the surgical procedure, risks, recovery, and when to consult a doctor for an anterior cruciate ligament injury.",
+  title: "What Is ACL Surgery? - Rela Hospital",
+  description: "ACL surgery is a procedure involving the reconstruction of the damaged anterior cruciate ligament in the knee joint. The ACL provides stability to the knee,",
   alternates: { canonical: `${SITE_URL}/department/institute-of-orthopaedics/what-is-acl-surgery` },
 }
 

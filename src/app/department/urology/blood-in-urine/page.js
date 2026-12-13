@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Blood in Urine - Rela Hospital",
-  description: "Understand the causes of visible and microscopic blood in urine (haematuria), how urologists investigate it, and why treatment of haematuria depends on the underlying cause.",
+  description: "Patients can present to an urologist because they have noticed blood in the urine(visible haematuria), or after being referred by another doctor because urine",
   alternates: { canonical: `${SITE_URL}/department/urology/blood-in-urine` },
 }
 

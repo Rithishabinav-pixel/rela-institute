@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Teeth Straightening – Orthodontics - Rela Hospital",
-  description: "Learn about teeth straightening treatments at Rela Hospital, including metal and ceramic braces, lingual orthodontics, Invisalign/Carealign, orthognathic surgery and adult orthodontics.",
+  title: "Teeth Straightening Orthodontic Treatment in Chennai | Dr. Rela Institute, India",
+  description: "Teeth Straightening Orthodontic Treatment in Chennai at Dr. Rela Institute offers teeth straightening techniques ranging from the conventional metal braces to the tooth colored ceramic braces.",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/teeth-straightening-orthodontics` },
 }
 

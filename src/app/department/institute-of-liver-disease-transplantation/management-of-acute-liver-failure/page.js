@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Management of Acute Liver Failure - Rela Hospital",
-  description: "Learn how acute liver failure is diagnosed, treated and managed at Rela Hospital, including supportive care, complication management and emergency liver transplant.",
+  title: "Management Guidelines For Acute Liver Failure Rela Hospital",
+  description: "Learn how acute liver failure is diagnosed and treated, including urgent care, complications, transplantation, and emerging future therapies.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/management-of-acute-liver-failure` },
 }
 

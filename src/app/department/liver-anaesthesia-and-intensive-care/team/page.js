@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Liver Anaesthesia and Intensive Care Team',
+  title: 'Best Liver Anaesthesiology Surgeons in Chennai | Dr. Rela Institute, India',
+  description: 'Dr. Rela Hospital has a best team of liver anaesthesia and critical care surgeons who are treating critical care patients. On emergency, meet the top liver anaesthesia and intensive care specialist in Chennai.',
 }
 
 

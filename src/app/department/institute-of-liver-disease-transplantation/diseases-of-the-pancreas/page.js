@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Diseases of the Pancreas - Rela Hospital",
-  description: "Learn about diseases of the pancreas at Rela Hospital, including acute and chronic pancreatitis, pancreatic cancer, autoimmune pancreatitis and other causes, along with liver and pancreatic surgery and recovery.",
+  title: "Pancreatic Diseases Treatment (Acute & Chronic Pancreatitis)",
+  description: "Learn about pancreatic diseases, their causes, symptoms, treatment options, and surgery risks in this detailed, easy-to-understand guide.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/diseases-of-the-pancreas` },
 }
 

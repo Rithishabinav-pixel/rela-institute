@@ -1,6 +1,10 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "General Surgery - Rela Hospital",
+}
+
 const departmentName = "general-surgery"
 const MAX_SLIDER_DOCTORS = 7
 

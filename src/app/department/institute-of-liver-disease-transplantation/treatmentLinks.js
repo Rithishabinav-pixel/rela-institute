@@ -10,6 +10,7 @@ export const treatmentLinks = [
   { name: "Combined Liver and Kidney Transplantation", slug: "combined-liver-and-kidney-transplantation" },
   { name: "Liver Tumours", slug: "liver-tumours" },
   { name: "Bile Duct Tumors", slug: "bile-duct-tumors" },
+  { name: "Choledocholithiasis", slug: "choledocholithiasis" },
   { name: "Diseases of the Pancreas", slug: "diseases-of-the-pancreas" },
   { name: "Non-Alcoholic Fatty Liver Disease", slug: "non-alcoholic-fatty-liver-disease" },
   { name: "Alcoholic Liver Disease", slug: "alcoholic-liver-disease" },

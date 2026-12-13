@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Donor Program - Rela Hospital",
-  description: "Learn about the donor program at Rela Hospital's Institute of Reproductive Medicine, covering donor oocytes and donor sperm for IVF and ICSI, egg donation eligibility, and the egg donation process.",
+  description: "IVF with donor eggs is procedure of collection of eggs from other women instead of collecting from female partner of infertile couple and these eggs will be",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/donor-program` },
 }
 

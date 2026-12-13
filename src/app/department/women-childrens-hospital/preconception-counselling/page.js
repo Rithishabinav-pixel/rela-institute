@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Preconception Counselling - Rela Hospital",
-  description: "Preconception counselling sessions at Rela Hospital for expecting couples, including family and medical history review and risk assessment before pregnancy.",
+  description: "Expecting couples can meet up with our doctors for counselling sessions before planning for a pregnancy. During this visit a thorough family and past medical,",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/preconception-counselling` },
 }
 

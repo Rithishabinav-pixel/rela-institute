@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Ureteroscopy - Rela Hospital",
-  description: "Learn about ureteroscopy, a procedure using a telescope to fragment and remove stones from the ureter or kidney, including the procedure details, side effects and recovery.",
+  description: "You have been advised this operation because of stone in ureter or kidney.",
   alternates: { canonical: `${SITE_URL}/department/urology/ureteroscopy` },
 }
 

@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Domino Liver Transplant - Rela Hospital",
-  description: "Learn about Domino Liver Transplant, a procedure where a liver recipient receives a liver from a donor with familial amyloidosis, and why Rela Hospital is a leading centre for this surgery.",
+  title: "Domino Liver Transplant Treatment in India | Best Liver Surgeon in Chennai Dr. Mohamed Rela",
+  description: "Dr. Mohamed Rela is best liver transplantation surgeon in Chennai, providing treatment for Domino Liver Transplantation in India. Rela Hospital is Foremost Medical Centre for all kinds of Liver treatments and liver transplantation surgeries.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/domino-liver-transplant` },
 }
 

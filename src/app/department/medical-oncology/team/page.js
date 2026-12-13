@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Medical Oncology Team',
+  title: 'Best Oncology Specialists in India | Dr. K. R. Gopi | Dr. V. M. Durai Mavalavan',
+  description: 'Dr. K. R. Gopi and Dr. V. M. Durai Mavalavan at Rela Institute, are one of the best team of experts in Medical Oncology.',
 }
 
 

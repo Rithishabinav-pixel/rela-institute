@@ -6,7 +6,7 @@ import TestimonialClient from './TestimonialClient'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Patient  Experiences',
+  title: 'Patient Experience - Rela Hospital',
 }
 
 export default async function Page() {

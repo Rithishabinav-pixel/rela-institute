@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Laparoscopic Surgeries - Rela Hospital",
-  description: "Learn about laparoscopic gynaecological surgeries at Rela Hospital's Women & Children's Hospital, including procedures for fibroids, ovarian tumours and infertility.",
+  description: "Laparoscopic surgeries can be done for removing the uterus or fallopian tubes or ovaries in case of heavy menstrual bleeding during periods, fibroid uterus,",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/laparoscopic-surgeries` },
 }
 

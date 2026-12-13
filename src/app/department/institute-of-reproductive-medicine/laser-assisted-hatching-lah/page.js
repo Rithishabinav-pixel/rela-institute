@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Laser Assisted Hatching (LAH) - Rela Hospital",
-  description: "Learn about Laser Assisted Hatching (LAH) at Rela Institute, an advanced lab technique using cutting-edge laser technology to improve the efficiency of IVF/ICSI procedures by helping the embryo hatch from the zona pellucida.",
+  description: "The laser assisted hatching is an advanced and sophisticated additional lab technique designed to improve the efficiency of assisted reproductive technology",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/laser-assisted-hatching-lah` },
 }
 

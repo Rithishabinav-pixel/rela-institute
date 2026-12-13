@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Neurosciences Team',
+  title: 'Neuro Sciences Team - Rela Hospital',
+  description: 'Neuro Sciences Team - Rela Hospital',
 }
 
 

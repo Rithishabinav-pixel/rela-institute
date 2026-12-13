@@ -13,43 +13,43 @@ import WomenChildrenMegaMenu, {
 
 
 const coeMenu = [
-  { label: "Liver Disease & Transplantation", link: "/doctors" },
-  { label: "Advanced Paediatrics", link: "/doctors" },
-  { label: "Anaesthesia & Critical Care", link: "/doctors" },
-  { label: "Cardiac Sciences", link: "/doctors" },
+  { label: "Liver Disease & Transplantation", link: "/department/institute-of-liver-disease-transplantation" },
+  { label: "Advanced Paediatrics", link: "/department/institute-of-advanced-paediatrics" },
+  { label: "Anaesthesia & Critical Care", link: "/department/institute-of-anesthesia-and-critical-care" },
+  { label: "Cardiac Sciences", link: "/department/institute-of-cardiac-sciences" },
   { label: "Gastro Sciences", link: "/doctors" },
   { label: "Neuroscience", link: "/doctors" },
   { label: "Cancer Centre", link: "/doctors" },
-  { label: "Orthopaedics", link: "/doctors" },
-  { label: "Renal Sciences", link: "/doctors" },
-  { label: "Trauma Centre and Care", link: "/doctors" },
-  { label: "Reproductive Medicine", link: "/doctors" },
-  { label: "Women’s Health", link: "/doctors" },
-  { label: "Intensive Care Unit", link: "/doctors" },
-  { label: "Intestine Rehabilitation Unit", link: "/doctors" },
+  { label: "Orthopaedics", link: "/department/institute-of-orthopaedics" },
+  { label: "Renal Sciences", link: "/department/institute-of-renal-sciences" },
+  { label: "Trauma Centre and Care", link: "/department/institute-of-trauma-centre-and-care" },
+  { label: "Reproductive Medicine", link: "/department/institute-of-reproductive-medicine" },
+  { label: "Women’s Health", link: "/department/institute-of-womens-health" },
+  { label: "Intensive Care Unit", link: "/department/intensive-care-unit" },
+  { label: "Intestine Rehabilitation Unit", link: "/department/intestine-rehabilitation-unit" },
 ];
 
 const departmentMenu = [
-  { label: "Pulmonary Medicine", link: "/doctors" },
-  { label: "Ear, Nose & Throat", link: "/doctors" },
+  { label: "Pulmonary Medicine", link: "/department/pulmonary-medicine" },
+  { label: "Ear, Nose & Throat", link: "/department/ear-nose-throat" },
   { label: "Ophthalmology", link: "/doctors" },
-  { label: "Bariatric and Metabolic Surgeon", link: "/doctors" },
+  { label: "Bariatric and Metabolic Surgeon", link: "/department/bariatric-metabolic-surgery" },
   { label: "Vascular surgery", link: "/doctors" },
-  { label: "Infectious Disease", link: "/doctors" },
-  { label: "Plastic and Reconstructive Surgery", link: "/doctors" },
+  { label: "Infectious Disease", link: "/department/infectious-disease" },
+  { label: "Plastic and Reconstructive Surgery", link: "/department/plastic-and-reconstructive-surgery" },
   {
     label: "Interventional Radiology and Imaging Services",
-    link: "/doctors",
+    link: "/department/interventional-radiology-and-imaging-services",
   },
-  { label: "Internal Medicine", link: "/doctors" },
-  { label: "Endocrinology and Diabetology", link: "/doctors" },
-  { label: "Dermatology", link: "/doctors" },
-  { label: "Urology", link: "/doctors" },
-  { label: "Dental Surgery", link: "/doctors" },
+  { label: "Internal Medicine", link: "/department/internal-medicine" },
+  { label: "Endocrinology and Diabetology", link: "/department/endocrinology-and-diabetology" },
+  { label: "Dermatology", link: "/department/dermatology" },
+  { label: "Urology", link: "/department/urology" },
+  { label: "Dental Surgery", link: "/department/dental-surgery" },
   { label: "Psychiatry and Psychotherapy", link: "/doctors" },
-  { label: "Clinical Laboratory", link: "/doctors" },
-  { label: "Transfusion Medicine", link: "/doctors" },
-  { label: "Nuclear Medicine", link: "/doctors" },
+  { label: "Clinical Laboratory", link: "/department/clinical-laboratory" },
+  { label: "Transfusion Medicine", link: "/department/transfusion-medicine" },
+  { label: "Nuclear Medicine", link: "/department/nuclear-medicine" },
   { label: "Hearing, communication & swallow sciences", link: "/doctors" },
 ];
 
@@ -58,12 +58,12 @@ const specialitiesFeatureMenu = {
   ceo:{
     image:"/assets/images/megamenu-img.svg",
     label:"Liver Disease & Transplantation",
-    link:"/doctors"
+    link:"/department/institute-of-liver-disease-transplantation"
   },
   department:{
     image:"/assets/images/megamenu-img.svg",
     label:"Liver Disease & Transplantation",
-    link:"/doctors"
+    link:"/department/institute-of-liver-disease-transplantation"
   },
 
 }
@@ -71,11 +71,11 @@ const specialitiesFeatureMenu = {
 
 const womenMenu = {
   "Obstetrics": [
-    { label: "Painless Labour and Delivery", link: "/doctors" },
-    { label: "High Risk Pregnancy", link: "/doctors" },
-    { label: "Vaginal Birth After C Section", link: "/doctors" },
-    { label: "Lactation Counselling", link: "/doctors" },
-    { label: "Antenatal Classes", link: "/doctors" },
+    { label: "Painless Labour and Delivery", link: "/department/women-childrens-hospital/painless-labour-and-delivery" },
+    { label: "High Risk Pregnancy", link: "/department/women-childrens-hospital/high-risk-pregnancy" },
+    { label: "Vaginal Birth After C Section", link: "/department/women-childrens-hospital/vaginal-birth-after-c-section" },
+    { label: "Lactation Counselling", link: "/department/women-childrens-hospital/lactation-counselling" },
+    { label: "Antenatal Classes", link: "/department/women-childrens-hospital/antenatal-classes" },
   ],
   "Cosmetology": [
     { label: "Cosmetology", link: "/doctors" },
@@ -86,26 +86,26 @@ const womenMenu = {
   ],
   "Gynaecology": [
     { label: "Gynaecology", link: "/doctors" },
-    { label: "Robotic Surgeries", link: "/doctors" },
-    { label: "Laparoscopic Surgeries", link: "/doctors" },
-    { label: "Endoscopic Surgeries", link: "/doctors" },
-    { label: "Uro-Gynecology", link: "/doctors" },
-    { label: "Gynae-Oncology", link: "/doctors" },
+    { label: "Robotic Surgeries", link: "/department/women-childrens-hospital/robotic-surgeries" },
+    { label: "Laparoscopic Surgeries", link: "/department/women-childrens-hospital/laparoscopic-surgeries" },
+    { label: "Endoscopic Surgeries", link: "/department/women-childrens-hospital/endoscopic-surgeries" },
+    { label: "Uro-Gynecology", link: "/department/women-childrens-hospital/uro-gynecology" },
+    { label: "Gynae-Oncology", link: "/department/women-childrens-hospital/gynae-oncology" },
   ],
    "Fetal Medicine": [
-    { label: "Fetal Medicine", link: "/doctors" },
+    { label: "Fetal Medicine", link: "/department/fetal-medicine" },
   ],
 
   "Reproductive Medicine": [
-    { label: "Reproductive Medicine", link: "/doctors" },
-    { label: "Ovulation Induction", link: "/doctors" },
-    { label: "In Vitro Fertilization (IVF) Treatment", link: "/doctors" },
-    { label: "Intrauterine Insemination (IUI) Treatment", link: "/doctors" },
-    { label: "Intracytoplasmic Sperm Injection (ICSI)", link: "/doctors" },
-    { label: "Cryopreservation", link: "/doctors" },
-    { label: "Frozen Embryo Transfer", link: "/doctors" },
-    { label: "Preconception Counselling", link: "/doctors" },
-    { label: "Infertility", link: "/doctors" },
+    { label: "Reproductive Medicine", link: "/department/institute-of-reproductive-medicine" },
+    { label: "Ovulation Induction", link: "/department/women-childrens-hospital/ovulation-induction" },
+    { label: "In Vitro Fertilization (IVF) Treatment", link: "/department/institute-of-reproductive-medicine/in-vitro-fertilization-ivf-treatment" },
+    { label: "Intrauterine Insemination (IUI) Treatment", link: "/department/institute-of-reproductive-medicine/intrauterine-insemination-iui-treatment" },
+    { label: "Intracytoplasmic Sperm Injection (ICSI)", link: "/department/institute-of-reproductive-medicine/intracytoplasmic-sperm-injection-icsi" },
+    { label: "Cryopreservation", link: "/department/women-childrens-hospital/cryopreservation" },
+    { label: "Frozen Embryo Transfer", link: "/department/women-childrens-hospital/frozen-embryo-transfer" },
+    { label: "Preconception Counselling", link: "/department/women-childrens-hospital/preconception-counselling" },
+    { label: "Infertility", link: "/department/women-childrens-hospital/infertility" },
   ],
 
  
@@ -115,32 +115,32 @@ const womenMenu = {
 
 const childrenMenu = {
   "Paediatric Specialities": [
-    { label: "Paediatric Gastroenterology & Hepatology", link: "/doctors" },
-    { label: "Paediatric Hematology", link: "/doctors" },
-    { label: "Paediatric Hemato Oncology", link: "/doctors" },
-    { label: "Paediatric Cardiology", link: "/doctors" },
-    { label: "Paediatric Endocrinology", link: "/doctors" },
-    { label: "Paediatric Infectious Disease", link: "/doctors" },
-    { label: "Paediatric Intensive Care Unit", link: "/doctors" },
-    { label: "Paediatric Nephrology", link: "/doctors" },
-    { label: "Paediatric Neurology", link: "/doctors" },
-    { label: "Paediatric Orthopaedics", link: "/doctors" },
-    { label: "Paediatric Trauma", link: "/doctors" },
-    { label: "Pediatric Surgery and Urology", link: "/doctors" },
+    { label: "Paediatric Gastroenterology & Hepatology", link: "/department/institute-of-advanced-paediatrics/paediatric-gastroenterology-hepatology-and-transplantation" },
+    { label: "Paediatric Hematology", link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" },
+    { label: "Paediatric Hemato Oncology", link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" },
+    { label: "Paediatric Cardiology", link: "/department/paediatric-cardiology" },
+    { label: "Paediatric Endocrinology", link: "/department/institute-of-advanced-paediatrics/paediatric-endocrinology" },
+    { label: "Paediatric Infectious Disease", link: "/department/paediatric-infectious-disease" },
+    { label: "Paediatric Intensive Care Unit", link: "/department/institute-of-advanced-paediatrics/paediatric-intensive-care-unit" },
+    { label: "Paediatric Nephrology", link: "/department/paediatric-nephrology" },
+    { label: "Paediatric Neurology", link: "/department/institute-of-advanced-paediatrics/paediatric-neurology" },
+    { label: "Paediatric Orthopaedics", link: "/department/paediatric-orthopaedics-2" },
+    { label: "Paediatric Trauma", link: "/department/paediatric-trauma" },
+    { label: "Pediatric Surgery and Urology", link: "/department/institute-of-advanced-paediatrics/pediatric-surgery-and-urology" },
   ],
 
   "Paediatrics Transplantation": [
     {
       label: "Paediatric Liver Transplant at Rela Hospital: Care, Process & Recovery",
-      link: "/doctors",
+      link: "/department/institute-of-liver-disease-transplantation/paediatric-liver-transplantation",
     },
-    { label: "Paediatric Bone Marrow Transplantation", link: "/doctors" },
-    { label: "Paediatric Kidney Transplantation", link: "/doctors" },
-    { label: "Paediatric Small Bowel Transplantation", link: "/doctors" },
+    { label: "Paediatric Bone Marrow Transplantation", link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" },
+    { label: "Paediatric Kidney Transplantation", link: "/department/renal-transplantation" },
+    { label: "Paediatric Small Bowel Transplantation", link: "/department/women-childrens-hospital/paediatric-small-bowel-transplantation" },
   ],
 
   "Paediatric Faciomaxillary Surgery": [
-    { label: "Paediatric Faciomaxillary Surgery", link: "/doctors" },
+    { label: "Paediatric Faciomaxillary Surgery", link: "/department/women-childrens-hospital/paediatric-faciomaxillary-surgery" },
   ],
     "General Paediatrics": [
     { label: "General Paediatrics", link: "/doctors" },
@@ -396,7 +396,7 @@ useEffect(() => {
                         </a>
                          </li>
                          <li> 
-                        <a href='tel:++919384681770'>
+                        <a href='tel:+919384681770'>
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>

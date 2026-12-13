@@ -5,6 +5,11 @@ import Image from 'next/image'
 import { listJobsPublic } from '@/lib/jobs'
 import CareersTableClient from './CareersTableClient'
 
+export const metadata = {
+  title: "Careers - Rela Hospital",
+  description: "Discover exciting career opportunities at Rela Hospital. Join our team of dedicated healthcare professionals and make a difference in patient care. Apply now!",
+}
+
 
 export const revalidate = 3600
 

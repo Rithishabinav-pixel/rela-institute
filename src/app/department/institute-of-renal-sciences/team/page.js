@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Renal Sciences Team',
+  title: 'Specialists in Renal Science, Chennai | Dr. Rela Hospital, India',
+  description: 'Get the best treatment under Renal Science at Dr. Rela Institute, which is having the expertise team like Dr. Gomathy Narasimhanand, Dr. Jagdish K and others are the HPB surgery specialists and renal transplantation in Chennai.',
 }
 
 

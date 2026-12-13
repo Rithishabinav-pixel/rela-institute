@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Mitral Valve Surgery - Rela Hospital",
-  description: "Learn about mitral valve replacement and repair at Rela Hospital, including conditions treated, the procedure, recovery, advantages, risks, and frequently asked questions.",
+  description: "Mitral valve repair is a surgical procedure performed to address issues with the mitral valve, a valve located between the left atrium and left ventricle of",
   alternates: { canonical: `${SITE_URL}/department/cardiothoracic-and-vascular-surgery/mitral-valve-surgery` },
 }
 

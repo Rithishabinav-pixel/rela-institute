@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Department of Spine Surgery Team',
+  title: 'Spine Surgery Doctors | Orthopedic Surgeon Near Me | Rela',
+  description: 'Best Spine Surgery Doctors in Chennai. Book Doctor\'s Appointment Online, User feedbacks of Dr. Parthasarathy Spine Surgery Specialist, Chennai | Orthopedic Surgeon Near Me',
 }
 
 

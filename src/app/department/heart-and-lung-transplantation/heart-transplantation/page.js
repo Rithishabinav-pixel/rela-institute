@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Heart Transplantation - Rela Hospital",
-  description: "Learn about heart transplantation at Rela Hospital, including candidacy evaluation, the Left Ventricular Assist Device (LVAD), the transplantation procedure, recovery and life after a heart transplant.",
+  title: "Best Heart Transplant Hospital in India (Enquire & Know Cost)",
+  description: "Rela Hospital in Chennai is one of the leading heart transplant hospital in India. Consult an experienced heart transplant surgeon.",
   alternates: { canonical: `${SITE_URL}/department/heart-and-lung-transplantation/heart-transplantation` },
 }
 

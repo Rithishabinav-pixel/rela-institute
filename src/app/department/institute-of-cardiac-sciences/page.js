@@ -3,6 +3,11 @@ import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
 import Client from './client'
 
+export const metadata = {
+  title: "Best Cardiologist Treatment In India | Dr. Rela Institute",
+  description: "Dr. Rela Hospital provides the best cardiac treatment services. Our Cardiologists provides world class heart disease treatment to patients.",
+}
+
 const departmentName = "institute-of-cardiac-sciences"
 const MAX_SLIDER_DOCTORS = 7
 export default async function Page() {

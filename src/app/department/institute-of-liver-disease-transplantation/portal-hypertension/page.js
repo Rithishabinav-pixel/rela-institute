@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Portal Hypertension - Rela Hospital",
-  description: "Learn about portal hypertension at Rela Hospital, including its causes, symptoms, clinical signs, diagnostic tests, prevention, and when to consult a healthcare provider.",
+  title: "Portal Hypertension Treatment: Causes, Signs & Diagnosis",
+  description: "Get the best treatment & management for portal hypertension at Dr. Rela Hospital. Book an appointment with us today.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/portal-hypertension` },
 }
 

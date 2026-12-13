@@ -2,6 +2,11 @@ import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Transfusion Medicine Treatment in Chennai | Immunohematology Specialists in India",
+  description: "Get best treatment for transfusion medicine in Chennai at Rela Hospital, it is equipped with blood donor services and providing Immunohematology and therapeutic apheresis treatment.",
+}
+
 const departmentName = "transfusion-medicine"
 const MAX_SLIDER_DOCTORS = 7
 

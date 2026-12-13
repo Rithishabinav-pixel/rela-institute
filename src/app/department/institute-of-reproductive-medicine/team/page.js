@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Reproductive Medicine Team',
+  title: 'Top Specialists in Obstetrics and Gynecology, Chennai | Dr. Rela Institute, India',
+  description: 'Dr. G. Buvaneswari and Dr. Radhakrishnan are the best doctors in Obstetrics and Gynecology available at Dr. Rela Hospital, Chennai.',
 }
 
 

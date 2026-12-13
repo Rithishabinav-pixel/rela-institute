@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Arthroplasty (Joint Replacement) - Rela Hospital",
+  description: "All contemporary surgical methods in total joint replacement with the most advanced techniques like computer navigation will be offered on an outpatient/ short stay basis using accelerated rehabilitation and pain management protocols.",
+}
+
 const departmentName = "arthroplasty-joint-replacement"
 const MAX_SLIDER_DOCTORS = 7
 

@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Urology Team',
+  title: 'Loin Pain (Causes, Symptoms and Treatment) - Read more',
+  description: 'Get an appointment with the best urologist in Chennai | Dr. Suresh Radhakrishnan | Dr. Vasantharaja Ramasamy | Urologist Near Me',
 }
 
 

@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Having A Trans-Rectal Ultrasound (TRUS) And Prostate Biopsy - Rela Hospital",
-  description: "Learn about having a trans-rectal ultrasound (TRUS) and prostate biopsy, including why it is done, the risks involved, how to prepare and what to expect during and after the procedure.",
+  title: "Trans Rectal Ultrasound (TRUS) Procedure in Chennai | Rela Hospital",
+  description: "Finding for the best cure for urine diseases under prostate biopsy procedures in Chennai, Dr. Rela Institute provides treatment for the patients suffering with urine problems using latest procedures like trans-rectal ultrasound (TRUS).",
   alternates: { canonical: `${SITE_URL}/department/urology/having-a-trans-rectal-ultrasound-trus-and-prostate-biopsy` },
 }
 

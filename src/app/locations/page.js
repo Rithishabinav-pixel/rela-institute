@@ -3,6 +3,11 @@ import style from './locations.module.css'
 import Image from 'next/image';
 import Button from '../components/UI/Button';
 
+export const metadata = {
+  title: "Best Hospitals in India - Rela Hospital",
+  description: "Discover our multiple convenient locations for world-class healthcare services at Rela Institute. Find expert medical care near you. Visit us today!",
+}
+
 const locationData = [
   {
     name: "Dr. Rela Institute & Medical Centre",

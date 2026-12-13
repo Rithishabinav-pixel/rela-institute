@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Obstetrics and Gynaecology Team',
+  title: 'Best Gynaecologist in Chennai | Female Gynaecologist Doctor',
+  description: 'Dr. Rela Hospital has a highly experienced team of good gynaecologist doctors in Chennai, India. Book an appointment with our gynecologist.',
 }
 
 

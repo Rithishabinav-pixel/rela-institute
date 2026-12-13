@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Cardiac Sciences Infrastructure & Technology - Rela Hospital",
-  description: "Learn about the diagnostic infrastructure and technology used by the Institute of Cardiac Sciences at Rela Hospital, including ECG, 3D echocardiography, cardiac CT and MRI, Holter monitoring and nuclear imaging.",
+  title: "Top Cardiac Sciences Hospitals in India | Dr. Rela Institute, Chennai",
+  description: "Rela Institute is one of leading Cardiac Hospital in India. The hospital provides state of the art infrastructure facilities in Chennai, India. Cardiac department consists of Electrocardiography, Treadmill Test, 3D Echocardiography and many more.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-cardiac-sciences/infrastructure-technology` },
 }
 

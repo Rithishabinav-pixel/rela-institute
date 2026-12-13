@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Uterine Transplants (UTx) - Rela Hospital",
-  description: "Learn about uterine transplantation (UTx) at Rela Hospital, a treatment option for women with absolute uterine factor infertility such as MRKH syndrome, including candidacy, the donor and transplant program, and alternatives like adoption and surrogacy.",
+  description: "Uterine Transplantation is a very recent breakthrough in the world of reproductive medicine and organ transplant, a boon for those girls who have not attained",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/uterine-transplants-utx` },
 }
 

@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Embryo Donation And Surrogacy - Rela Hospital",
-  description: "Learn about embryo donation and gestational surrogacy for Indian citizens at Rela Hospital, including eligibility criteria, the ICMR-regulated surrogacy process, and the legal framework governing the Institute of Reproductive Medicine.",
+  description: "It is natural for all couples to have a child of their own but in a very few instances, fertilization attempts may not yield desired results. In such",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/embryo-donation-and-surrogacy` },
 }
 

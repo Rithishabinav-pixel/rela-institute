@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "High Risk Pregnancy - Rela Hospital",
-  description: "Learn about high risk pregnancy care at Rela Institute's Women & Children's Hospital, including monitoring and multidisciplinary management of pregnancy complications.",
+  description: "This involves increased potential complications for the health of the mother, baby or both. Factors contributing to high risk include maternal age, multiple",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/high-risk-pregnancy` },
 }
 

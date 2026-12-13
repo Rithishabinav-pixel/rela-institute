@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Surgical Oncology Team',
+  title: 'Surgical Oncology Specialists in Chennai | Dr. P. Saravanan - Oncologist, India',
+  description: 'Rela Institute has a team of highly specialized surgical oncologists in Chennai. Dr. P. Saravanan is expert in treating cancer patients with well-advanced surgical treatments for various cancer tumors.',
 }
 
 

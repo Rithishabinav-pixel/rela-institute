@@ -5,7 +5,8 @@ import DepartmentListing from './DepartmentListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Find a Department',
+  title: 'Departments - Rela Hospital',
+  description: 'Departments Archive - Rela Hospital',
 }
 
 export default async function Page() {

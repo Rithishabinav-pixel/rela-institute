@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Hepatology & Medical Gastroenterology Team',
+  title: 'Best Hepatologist in Chennai | Top Hepatology Doctor Near Me',
+  description: 'Dr. Rela Hospital has an eminent team of hepatologists in Chennai. Book an appointment with our best hepatology doctors in India.',
 }
 
 

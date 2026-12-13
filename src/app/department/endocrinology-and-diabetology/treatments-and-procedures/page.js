@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Endocrinology and Diabetology: Treatments & Procedures - Rela Hospital",
-  description: "Explore the range of hormonal and metabolic conditions managed by the Endocrinology and Diabetology team at Dr. Rela Institute, including diabetes, thyroid disorders, PCOS, osteoporosis, adrenal gland disorders, and more.",
+  title: "Treatments and Procedures - Rela Hospital",
+  description: "Treatments & Procedures Diabetes and diabetes related complications Inpatient diabetes management Transplant endocrinology and diabetology Metabolic",
   alternates: { canonical: `${SITE_URL}/department/endocrinology-and-diabetology/treatments-and-procedures` },
 }
 

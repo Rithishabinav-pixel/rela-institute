@@ -3,6 +3,10 @@ import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
 import Client from './client'
 
+export const metadata = {
+  title: "Women & Children's Hospital - Rela Hospital",
+}
+
 const WomendepartmentName = "institute-of-womens-health"
 const ChildrendepartmentName = "women-childrens-hospital"
 

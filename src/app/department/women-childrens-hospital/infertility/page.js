@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Infertility - Rela Hospital",
-  description: "Learn about fertility management and infertility treatment at Rela Institute's Women & Children's Hospital, including ovulation induction, IUI, IVF, ICSI and cryopreservation.",
+  description: "Getting pregnant can be difficult for some couples. We at Rela Institute provide complete and compassionate care for fertility management and help couples",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/infertility` },
 }
 

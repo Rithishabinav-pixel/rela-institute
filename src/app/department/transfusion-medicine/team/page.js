@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Transfusion Medicine Team',
+  title: 'Transfusion Medicine Doctors in Chennai | Dr. Deepthi Krishna, Transfusion Medicine Specialist',
+  description: 'Dr. Rela Hospital is home for transfusion medicine specialists and haematology consultants, provides best treatment in Transfusion Medicine.',
 }
 
 

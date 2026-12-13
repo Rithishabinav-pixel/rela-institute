@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Paediatric Orthopaedics Team',
+  title: 'Best Paediatric Orthopedic Surgeons in Chennai | Orthopedic Paediatric Treatment in India',
+  description: 'Dr. Rela Hospital has renowned team of paediatric orthopedics surgeons and specialists who are treating paediatric patients. On emergency, meet the top paediatric orthopedic specialist in Chennai.',
 }
 
 

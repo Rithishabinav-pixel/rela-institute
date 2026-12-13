@@ -20,6 +20,10 @@
    line-height: 50px;
 }
 
+.overviewSection .container .content p a{
+    color: var(--orange);
+}
+
 
 /* responsive  */
 

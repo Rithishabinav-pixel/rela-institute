@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Geriatric Dentistry - Rela Hospital",
-  description: "Learn about geriatric dentistry at Rela Hospital, specialised dental care for older and senior citizens delivered with extra care, caution and a multi-disciplinary approach.",
+  title: "Geriatric Dentistry in Chennai | Dr. Rela Hospital, India.",
+  description: "For Geriatric Dentistry Treatment in Chennai, one can rely on Dr. Rela Hospital.",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/geriatric-dentistry` },
 }
 

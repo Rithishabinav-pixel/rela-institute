@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Cardiology Infrastructure, Technology & Diagnostic Procedures - Rela Hospital",
-  description: "Explore the diagnostic procedures and technology used by the Cardiology department at Rela Hospital, including ECG, echocardiography, cardiac CT, Holter monitoring and PET scans.",
+  title: "Infrastructure and Technology - Rela Hospital",
+  description: "Besides high-end surgical techniques, the department also offers a wide range of diagnostic procedures in order to decide upon the further course of treatment.",
   alternates: { canonical: `${SITE_URL}/department/cardiology/infrastructure-and-technology` },
 }
 

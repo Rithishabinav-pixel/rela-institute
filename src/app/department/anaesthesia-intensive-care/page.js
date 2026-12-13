@@ -1,5 +1,24 @@
 import Client from './client';
+import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
-export default function Page() {
-  return <Client />;
+export const metadata = {
+  title: "Anaesthesia and Intensive Care - Rela Hospital",
+  description: "Anaesthesia is defined as the “loss of sensation.” Anaesthetics are medications that cause anaesthesia. Anesthesia refers to the use of drugs to alleviate pain caused by surgery.",
+}
+
+const departmentName = "anaesthesia-intensive-care"
+const MAX_SLIDER_DOCTORS = 7
+
+export default async function Page() {
+  const departmentDoctors = await listDoctorsByDepartmentSlug(departmentName)
+
+  const doctorsData = departmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+    image: doctor.image || '/assets/images/doc-sample-img.png',
+    name: doctor.name,
+    speciality: doctor.speciality?.name || '',
+    position: doctor.position,
+    link: `/doctors/${doctor.slug}`,
+  }))
+
+  return <Client doctorsData={doctorsData} />;
 }

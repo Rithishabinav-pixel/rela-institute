@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Bile Duct Tumors - Rela Hospital",
-  description: "Learn about bile duct tumors (cholangiocarcinoma), including symptoms, causes, types, risk factors, prevention, diagnosis and treatment options at Rela Hospital.",
+  title: "Bile Duct Tumor Treatment India: Obstruction, Stone Removal",
+  description: "Get treated for common bile duct tumors, blockage, removal of stone, and cancerous symptoms at Dr. Rela Hospital.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/bile-duct-tumors` },
 }
 

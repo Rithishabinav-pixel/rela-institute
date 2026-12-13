@@ -1,6 +1,10 @@
 import Client from './client'
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
 
+export const metadata = {
+  title: "Rela Clinic – Nanganallur - Rela Hospital",
+}
+
 export default async function page() {
   const [allTestimonialsResult, featuredTestimonialsResult] = await Promise.all([
     listAllTestimonialsPublic({ cursor: 0, limit: 20 }).catch(() => ({ items: [] })),

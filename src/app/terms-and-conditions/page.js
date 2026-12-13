@@ -3,6 +3,11 @@ import ContentPageBanner from '../components/UI/ContentPageBanner'
 import "@/app/components/UI/ContentPageBanner.css"
 import Link from 'next/link'
 
+export const metadata = {
+  title: "TERMS AND CONDITIONS - Rela Hospital",
+  description: "Please read these terms and conditions carefully before accessing or using the services of this website.",
+}
+
 export default function page() {
   return (
     <>

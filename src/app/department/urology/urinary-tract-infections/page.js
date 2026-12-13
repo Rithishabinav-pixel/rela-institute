@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Urinary Tract Infections - Rela Hospital",
-  description: "Learn about urinary tract infections (UTIs), including the symptoms of lower and upper tract infections, and the common causes and risk factors behind them.",
+  description: "Urinary tract infection (UTI) is an infection from microbes. These are organisms that are too small to be seen without a microscope. Most UTIs are caused by",
   alternates: { canonical: `${SITE_URL}/department/urology/urinary-tract-infections` },
 }
 

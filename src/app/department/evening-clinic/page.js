@@ -1,6 +1,10 @@
 import React from 'react'
-import Clients from './Clients'
+import Clients from './client'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
+
+export const metadata = {
+  title: "Evening Clinic - Rela Hospital",
+}
 
 
 const departmentName = "evening-clinic"

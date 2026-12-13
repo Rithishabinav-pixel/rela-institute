@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Department of Neurology Team',
+  title: 'Best Neurologist In Chennai | Top Neurology Doctor Near Me',
+  description: 'Dr. Rela Hospital has an expert team of best Neurologist specialists in Chennai. Book an appointment with our neurologist doctor | Neurology Doctor Near Me',
 }
 
 

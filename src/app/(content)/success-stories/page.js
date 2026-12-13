@@ -8,7 +8,8 @@ import SuccessStoriesListing from './SuccessStoriesListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Success Stories',
+  title: 'Success Stories - Rela Hospital',
+  description: 'Discover the inspiring success stories from Rela Hospital introduces the purpose of the page, which is to showcase success stories.',
 }
 
 export default async function Page() {

@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Abdominal Trauma Team',
+  title: 'Best Abdominal Trauma Surgeon in Chennai | Surgical Treatment for Abdominal Trauma in India',
+  description: 'Dr. Rela Hospital has renowned team of abdominal surgeons and specialists who are treating trauma patients. On emergency, meet the top trauma specialist in Chennai. Read More',
 }
 
 

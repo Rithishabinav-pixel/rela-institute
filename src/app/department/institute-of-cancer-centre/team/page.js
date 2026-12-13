@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Cancer Centre Team',
+  title: 'Best cancer doctor in Chennai | Cancer specialist near me | Rela Hospital',
+  description: 'Best cancer doctor near me : Get an appointment with the experts at Rela Hospital | Contact us for the video consultation with the cancer doctor in Chennai',
 }
 
 

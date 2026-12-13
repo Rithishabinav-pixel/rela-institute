@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Clinical Laboratory Infrastructure & Technology - Rela Hospital",
-  description: "Explore the clinical laboratory infrastructure at Rela Hospital, including histopathology, cytopathology, microbiology, serology, haematology and molecular diagnostics equipment used for accurate diagnosis.",
+  title: "Infrastructure and Technology - Rela Hospital",
+  description: "Infrastructure & Technology Clinical labs Histopathology Cytopathology Microbiology Serology Clinical chemistry Haematology Coagulation Clinical Pathology",
   alternates: { canonical: `${SITE_URL}/department/clinical-laboratory/infrastructure-and-technology` },
 }
 

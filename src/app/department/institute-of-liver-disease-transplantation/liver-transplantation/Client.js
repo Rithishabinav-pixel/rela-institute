@@ -46,7 +46,7 @@ export default function Client() {
 
 
 {/* back to main department CTA  */}
-<BackToDepartmentCTA pageName={PAGE_NAME} link="/institute-of-liver-disease-transplantation" />
+<BackToDepartmentCTA pageName={PAGE_NAME} link="/department/institute-of-liver-disease-transplantation" />
 
 
 {/* page heading here  */}

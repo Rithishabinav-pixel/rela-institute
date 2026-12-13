@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Dental Surgery Team',
+  title: 'Dental Surgery Specialists in Chennai | Dr. Rela Hospital, India',
+  description: 'Dental Surgery Specialists at Dr. Rela Hospital, Chennai treats patients with utmost care using the advanced treatment procedures.',
 }
 
 

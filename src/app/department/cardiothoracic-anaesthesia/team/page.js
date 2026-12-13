@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Cardiothoracic Anaesthesia Team',
+  title: 'Best Cardiac anesthesia Doctors in Chennai | Cardiothoracic Anaesthesia Specialist in India',
+  description: 'Dr. Rela Hospital has renowned team of cardiothoracic anaesthesia doctors in chennai who are experts in treating cardiothorasic patients. On emergency, meet the top CT specialists in Chennai.',
 }
 
 

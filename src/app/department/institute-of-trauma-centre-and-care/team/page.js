@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Trauma Centre and Care Team',
+  title: 'Trauma Specialists in Chennai | Dr. Rela Hospital, India',
+  description: 'Get the best treatment for trauma in Chennai at Dr. Rela Institute, which is having the expertise team named, Dr. A. Arul Mozhi Mangai, Dr. Abdul Rahman Hakeem and others are the specialists in abdominal trauma and plastic & reconstructive surgery in Chennai',
 }
 
 

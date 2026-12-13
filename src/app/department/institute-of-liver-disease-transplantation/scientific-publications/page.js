@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Scientific Publications - Rela Hospital",
-  description: "A list of peer-reviewed scientific publications by the Institute of Liver Disease & Transplantation team at Rela Hospital.",
+  description: "1. Rammohan A, Reddy MS, Narasimhan G, Rajalingam R, Kaliamoorthy I, Shanmugam N, Rela M. Auxiliary Partial Orthotopic Liver Transplantation for Selected",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/scientific-publications` },
 }
 

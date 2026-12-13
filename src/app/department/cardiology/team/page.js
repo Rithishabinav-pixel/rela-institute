@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Department of Cardiology Team',
+  title: 'Best Cardiologist in Chennai, India | Top Heart Specialist Doctor',
+  description: 'With over 5000+ cardiac procedures, Rela Hospital equipped with expertise Cardiologist in Chennai. Consult with our cardio specialist now.',
 }
 
 

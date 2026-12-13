@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "ECMO - Rela Hospital",
-  description: "Learn about ECMO (Extracorporeal Membrane Oxygenation) at Rela Hospital, a life support machine that replaces heart and lung function, including its use in COVID-19 care and the procedure involved.",
+  description: "Extracorporeal membrane oxygenation (ECMO) is a life support machine. People who need ECMO have a severe and life-threatening illness that stops their heart",
   alternates: { canonical: `${SITE_URL}/department/institute-of-cardiac-sciences/ecmo` },
 }
 

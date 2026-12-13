@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Liver Tumours - Rela Hospital",
-  description: "Learn about benign and cancerous liver tumours, including hepatocellular carcinoma, cholangiocarcinoma, gallbladder carcinoma and their diagnosis and treatment at Rela Hospital.",
+  title: "Best Liver Tumor Treatment Surgery in India (Tumor Removal)",
+  description: "Get expert insights on liver tumors, types, symptoms, diagnosis, and advanced treatments from Chennai’s top liver cancer hospital, RILDT.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/liver-tumours` },
 }
 

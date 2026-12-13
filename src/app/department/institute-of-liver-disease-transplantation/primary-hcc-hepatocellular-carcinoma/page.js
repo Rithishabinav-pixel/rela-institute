@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Primary HCC - Hepatocellular Carcinoma - Rela Hospital",
-  description: "Understand Primary HCC (Hepatocellular Carcinoma), the liver's primary cancer, including its causes, symptoms, staging, diagnosis and treatment options at Rela Hospital.",
+  title: "Hepatocellular Carcinoma: Causes, Symptoms, and Treatment",
+  description: "Learn about Hepatocellular Carcinoma (liver cancer), its causes, symptoms, diagnosis, treatment options, and prevention tips.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/primary-hcc-hepatocellular-carcinoma` },
 }
 

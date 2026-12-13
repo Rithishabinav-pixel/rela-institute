@@ -7,6 +7,7 @@ import Image from "next/image";
 
 export default function Accordion({
   type,
+  reverse,
   bg,
   positionStyle,
   title,
@@ -73,7 +74,7 @@ export default function Accordion({
        if (type === "image_with_accordion") {
       return (
          <section
-      className={`common_section ${bg || ""}  ${style.faq_section} ${type === "image_with_accordion"?style.image_with_accordion:""}`}
+      className={`common_section ${bg || ""} ${reverse?style.reverse:""}  ${style.faq_section} ${type === "image_with_accordion"?style.image_with_accordion:""}`}
       style={{ padding }}
     >
       <div

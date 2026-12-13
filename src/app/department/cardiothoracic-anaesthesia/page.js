@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Best Cardiac anesthesia Doctors in Chennai Dr. Rela Hospital",
+  description: "Dr Rela Hospital have a renowned team of Cardiothoracic Anaesthesia doctors in Chennai who are experts in treating Cardiothoracic patients.",
+}
+
 const departmentName = "cardiothoracic-anaesthesia"
 const MAX_SLIDER_DOCTORS = 7
 

@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Laparoscopic Nephrectomy Information Leaflet for Patients - Rela Hospital",
-  description: "A patient information leaflet on laparoscopic nephrectomy covering what the procedure involves, preparation, what happens during and after surgery, risks, benefits and alternatives.",
+  title: "Laparoscopic nephrectomy Information leaflet for patients - Rela Hospital",
+  description: "You have been advised to have a nephrectomy by your urologist. This leaflet explains about the procedure and what to expect from the operation. This",
   alternates: { canonical: `${SITE_URL}/department/urology/laparoscopic-nephrectomy-information-leaflet-for-patients` },
 }
 

@@ -1,0 +1,198 @@
+import { NextResponse } from 'next/server'
+import { createWebsiteEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
+import { validateMobileNumber } from '@/lib/phone-validation'
+import { sanitizePageUrl } from '@/lib/request-url'
+import { isAllowedResumeType, saveUploadedResume } from '@/lib/resume-upload'
+import { prisma } from '@/lib/prisma'
+
+// Single submission endpoint for every form that has no dedicated enquiry
+// table: the 11 static landing pages in public/lp and the Academics,
+// International Patients and Second Opinion forms. Each form is whitelisted
+// below with its own required fields; anything not listed is ignored.
+// Saved rows appear under "Website & Landing Page Enquiries" in
+// /admin/enquiries and are pushed to Zoho (see src/lib/zoho.js).
+
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const MAX_TEXT = 2000
+
+const STANDARD_LANDING_PAGE = { requireMessage: true, requireConsent: true }
+
+const FORMS = {
+  'lp-advanced-paediatrics': STANDARD_LANDING_PAGE,
+  'lp-cardiologist-in-chennai': STANDARD_LANDING_PAGE,
+  'lp-heart-specialist-chennai': STANDARD_LANDING_PAGE,
+  'lp-ivf-treatment': STANDARD_LANDING_PAGE,
+  'lp-liver-hospital-rela': STANDARD_LANDING_PAGE,
+  'lp-liver-transplant': STANDARD_LANDING_PAGE,
+  'lp-obstetrics-and-gynaecology': STANDARD_LANDING_PAGE,
+  'lp-orthosurgery': STANDARD_LANDING_PAGE,
+  'lp-rela-hospital': STANDARD_LANDING_PAGE,
+  'lp-specialities-liver-transplation': {
+    requireConsent: true,
+    details: {
+      enquiryType: { options: ['Appointment', 'Second Opinion', 'Video Consultation'] },
+      preferredDateTime: {},
+    },
+  },
+  'lp-neighborhood-community-activity': {
+    splitName: true,
+    requireConsent: true,
+    details: {
+      dateOfBirth: { date: true },
+      gender: { options: ['Female', 'Male', 'Other'] },
+      community: {},
+      address: {},
+    },
+  },
+  academics: { details: { age: { age: true }, location: {} } },
+  'international-patients': { details: { age: { age: true }, location: {} } },
+  'second-opinion': {
+    allowAttachment: true,
+    details: {
+      age: { age: true },
+      location: { options: ['Chennai', 'Other'] },
+      condition: { options: ['Diagnosed', 'Not Diagnosed', 'Other'] },
+      treatment: { options: ['Medication', 'Surgery', 'Other'] },
+      speciality: { options: ['Cardiology', 'Neurology', 'Oncology', 'Other'] },
+    },
+  },
+}
+
+function text(value) {
+  return typeof value === 'string' ? value.trim().slice(0, MAX_TEXT) : ''
+}
+
+async function readBody(request) {
+  const contentType = request.headers.get('content-type') || ''
+
+  if (contentType.includes('multipart/form-data')) {
+    const formData = await request.formData()
+    const fields = {}
+    for (const [key, value] of formData.entries()) {
+      if (typeof value === 'string') fields[key] = value
+    }
+    const file = formData.get('attachment')
+    return { fields, attachment: file && typeof file !== 'string' && file.size > 0 ? file : null }
+  }
+
+  const json = await request.json()
+  if (!json || typeof json !== 'object' || Array.isArray(json)) throw new Error('Invalid body')
+  const { details, ...rest } = json
+  const fields = { ...rest }
+  if (details && typeof details === 'object') {
+    for (const [key, value] of Object.entries(details)) fields[key] = value
+  }
+  return { fields, attachment: null }
+}
+
+export async function POST(request) {
+  let fields
+  let attachment
+  try {
+    ;({ fields, attachment } = await readBody(request))
+  } catch {
+    return NextResponse.json({ error: 'Invalid request body' }, { status: 400 })
+  }
+
+  const formName = text(fields.formName)
+  const form = FORMS[formName]
+  if (!form) {
+    return NextResponse.json({ error: 'Unknown form' }, { status: 400 })
+  }
+
+  const errors = []
+
+  let name
+  const details = {}
+  if (form.splitName) {
+    const firstName = text(fields.firstName)
+    const lastName = text(fields.lastName)
+    if (!firstName) errors.push('First name is required')
+    if (!lastName) errors.push('Last name is required')
+    name = `${firstName} ${lastName}`.trim()
+    details.firstName = firstName
+    details.lastName = lastName
+  } else {
+    name = text(fields.name)
+    if (!name) errors.push('Name is required')
+  }
+
+  const email = text(fields.email)
+  if (email && !EMAIL_REGEX.test(email)) errors.push('Enter a valid email address')
+
+  const phoneResult = validateMobileNumber(text(fields.phone))
+  if (!phoneResult.valid) errors.push(phoneResult.error)
+
+  const message = text(fields.message)
+  if (form.requireMessage && !message) errors.push('Please enter your query')
+
+  if (form.requireConsent) {
+    const consent = fields.consent === true || fields.consent === 'true'
+    if (!consent) errors.push('Please accept the Terms and Conditions and Privacy Policy')
+    else details.consent = 'Agreed to Terms and Conditions and Privacy Policy'
+  }
+
+  for (const [key, rule] of Object.entries(form.details || {})) {
+    const value = text(fields[key])
+    if (!value) continue
+
+    if (rule.options && !rule.options.includes(value)) {
+      errors.push(`Invalid value for ${key}`)
+    } else if (rule.age && !(/^\d{1,3}$/.test(value) && Number(value) >= 1 && Number(value) <= 120)) {
+      errors.push('Enter a valid age')
+    } else if (rule.date) {
+      const date = new Date(`${value}T00:00:00`)
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || Number.isNaN(date.getTime())) errors.push('Enter a valid date of birth')
+      else if (date.getTime() > Date.now()) errors.push('Date of birth cannot be in the future')
+      else details[key] = value
+      continue
+    } else {
+      details[key] = value
+    }
+  }
+
+  if (attachment) {
+    if (!form.allowAttachment) errors.push('Attachments are not accepted for this form')
+    else if (!isAllowedResumeType(attachment.type)) errors.push('Medical reports must be a PDF, DOC, or DOCX file')
+    else if (attachment.size > 5 * 1024 * 1024) errors.push('Medical report exceeds the 5MB limit')
+  }
+
+  if (errors.length > 0) {
+    return NextResponse.json({ error: errors.join('; ') }, { status: 400 })
+  }
+
+  // Repeat of an enquiry this visitor just sent (double click / resubmit):
+  // acknowledge it without saving a second copy or calling Zoho again.
+  const duplicate = await findRecentDuplicateEnquiry(prisma.websiteEnquiry, { phone: phoneResult.e164, formName })
+  if (duplicate) {
+    return NextResponse.json({ ok: true, id: duplicate.id, duplicate: true })
+  }
+
+  let savedAttachment = null
+  if (attachment) {
+    try {
+      savedAttachment = await saveUploadedResume(attachment)
+    } catch (error) {
+      return NextResponse.json({ error: error.message }, { status: 400 })
+    }
+  }
+
+  try {
+    const record = await createWebsiteEnquiry({
+      formName,
+      name,
+      phone: phoneResult.e164,
+      email: email || null,
+      message: message || null,
+      details: Object.keys(details).length > 0 ? details : undefined,
+      attachmentPath: savedAttachment?.storedPath ?? null,
+      attachmentOriginalName: savedAttachment?.originalName ?? null,
+      pageUrl: sanitizePageUrl(text(fields.pageUrl)),
+    })
+
+    return NextResponse.json({ ok: true, id: record.id })
+  } catch (error) {
+    console.error('[enquiry] failed to save enquiry:', error.message)
+    return NextResponse.json({ error: 'Could not submit your enquiry. Please try again.' }, { status: 500 })
+  }
+}

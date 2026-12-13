@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Transurethral Resection of The Prostate (TURP) - Rela Hospital",
-  description: "Learn about Transurethral Resection of The Prostate (TURP), a procedure to remove the obstructing central part of an enlarged prostate, including the procedure, side effects and recovery.",
+  title: "Transurethral Resection of the Prostate (TURP) Procedure in Chennai | Rela Hospital",
+  description: "Finding for the best cure for urine diseases under latest biopsy procedures in Chennai, Dr. Rela Institute provides treatment for the patients suffering with urine problems using latest procedures like transurethral resection of the prostate (TURP).",
   alternates: { canonical: `${SITE_URL}/department/urology/transurethral-resection-of-the-prostate-turp` },
 }
 

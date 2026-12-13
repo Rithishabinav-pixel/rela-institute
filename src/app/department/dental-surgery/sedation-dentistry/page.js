@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Sedation Dentistry - Rela Hospital",
-  description: "Learn about sedation dentistry at Rela Hospital, a technique using controlled sedation to provide anxiety-free, painless dental treatment for patients who fear the dentist.",
+  title: "Sedation Dental Treatment in Chennai | Dr. Rela Institute, India",
+  description: "Sedation Dental Treatment in Chennai at Rela Hospital offers a peaceful and painless dental treatment through sedation. You need not worry about the painful procedure.",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/sedation-dentistry` },
 }
 

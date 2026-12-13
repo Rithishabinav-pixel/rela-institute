@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Loin Pain - Rela Hospital",
-  description: "Explore the urinary tract and other causes of loin pain, how urologists test for and diagnose it including UTI and kidney stones, and answers to common questions about loin pain.",
+  description: "Loin pain is a common reason why patients come to a urologist.",
   alternates: { canonical: `${SITE_URL}/department/urology/loin-pain` },
 }
 

@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Split Liver Transplantation - Rela Hospital",
-  description: "Learn how split liver transplantation divides one deceased-donor liver between a child and an adult recipient, including the surgical process, recovery timeline and post-operative risks.",
+  description: "The liver is a powerful organ in the human body, performing over 500 functions that keep us alive. It has the distinction of being the only organ in the human",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/split-liver-transplantation` },
 }
 

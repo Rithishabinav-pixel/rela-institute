@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Invasive Paediatric Procedures - Rela Hospital",
-  description: "Learn about invasive paediatric cardiac procedures at Rela Hospital, including ASD/VSD/PDA device closures, coil closure of PDA/MAPCAs, balloon valvuloplasty, and balloon dilation and stenting.",
+  title: "Invasive Paediatric Procedures | Best Pediatric Cardiology Hospital in Chennai",
+  description: "Dr. Rela Hospital is one of the top Pediatric Specialist hospital in Chennai, providing the best treatment for the children with heart disease in India.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-cardiac-sciences/invasive-paediatric-procedures` },
 }
 

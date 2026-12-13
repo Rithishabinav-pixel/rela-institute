@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Achievements - Rela Hospital",
-  description: "Key achievements of the Obstetrics and Gynaecology department at Rela Institute, including India's first Geriatric Emergency unit and thousands of lives saved by the team.",
+  description: "Achievements First Geriatric Emergency unit in India As a team we have saved more than 2000 lives in the past two years",
   alternates: { canonical: `${SITE_URL}/department/obstetrics-and-gynaecology/achievements` },
 }
 

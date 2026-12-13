@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Cardiothoracic Anaesthesia Treatments & Procedures - Rela Hospital",
-  description: "Learn about the treatments and procedures offered by the cardiothoracic anaesthesia team at Dr. Rela Institute, including cardiothoracic surgery such as coronary artery bypass grafting and heart valve repair, and interventional cardiology procedures such as coronary angioplasty and pacemaker insertion.",
+  title: "Surgical Oncology Hospital in Chennai | Best Oncology Department in India",
+  description: "Best department of Surgical Oncology at Rela Institute boasts the world-class infrastructure and technology provides best results for patients with cancer.",
   alternates: { canonical: `${SITE_URL}/department/cardiothoracic-anaesthesia/treatments-and-procedures` },
 }
 

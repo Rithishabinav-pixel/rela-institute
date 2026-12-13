@@ -1,3 +1,7 @@
+.reverse .container{
+    flex-direction: row-reverse;
+}
+
 :global(.section_container.column).single{
     flex-direction: row;
     align-items: flex-start;
@@ -7,6 +11,7 @@
     text-align: left;
 }
 
+.faq_section .faq .card .body div,
 .faq_section .container,
 .faq_section .faq .cards,
 .faq_section .container .faq,
@@ -15,6 +20,7 @@
     display: flex;
 }
 
+.faq_section .faq .card .body div,
 .faq_section .faq .card,
 .faq_section .faq .cards{
     flex-direction: column;
@@ -119,6 +125,10 @@ max-height: 2500px;
     }
 }
 
+.faq_section .faq .card.active .body p a{
+    color: var(--orange);
+}
+
 .faq_section .faq .card .body div,
 .faq_section .faq .card .body ul{
     padding-top: 12px;
@@ -142,6 +152,7 @@ max-height: 2500px;
         padding-bottom: 0;
     }
 
+    .reverse .container,
     .faq_section.image_with_accordion .container{
         flex-direction: column-reverse;
     }

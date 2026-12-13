@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Pediatric Surgery and Urology - Rela Hospital",
+  description: "The Pediatric Surgery and Urology department offers comprehensive and complete care from the smallest pre-term neonates to adolescents, with an emphasis on safe surgical practices and the best evidence-based guidelines followed worldwide.",
+}
+
 const departmentName = "institute-of-advanced-paediatrics/pediatric-surgery-and-urology"
 const MAX_SLIDER_DOCTORS = 7
 

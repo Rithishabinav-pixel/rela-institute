@@ -44,6 +44,13 @@
     max-width: 850px;
 }
 
+.faq_section .container .top_heading p a{
+    display: inline-block;
+    color: var(--orange);
+
+}
+
+
 .faq_section .faq .cards{
     width: calc(50% - 15px);
     gap: 16px;
@@ -112,8 +119,20 @@ max-height: 2500px;
 }
 
 .faq_section .faq .card .body div,
-.faq_section .faq .card .body ul{
+.faq_section .faq .card .body *:nth-child(1) {
     padding-top: 12px;
+}
+
+.faq_section .faq .card .body div:has(ul):has(p),
+.faq_section .faq .card .body:has(ul):has(div) {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 0 !important;
+}
+
+.faq_section .faq .card .body div:has(ul):has(p) ul {
+    padding-top: 0 !important;
 }
 
 .faq_section .faq .card .head {

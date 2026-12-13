@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Dental Surgery Infrastructure & Technology - Rela Hospital",
-  description: "Infrastructure and technology used by the Dental Surgery department at Rela Hospital, including chair-side and portable RVG, implant dentistry with zirconia crowns and bridges, BPS dentures, CAD-CAM assisted invisible braces, and other advanced dental equipment.",
+  title: "Infrastructure and Technology - Rela Hospital",
+  description: "Infrastructure & Technology RVG- chair-side Portable RVG Implant dentistry and zirconia crowns & bridges BPS dentures, IVOCLAR teeth MLIS crowns",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/infrastructure-and-technology` },
 }
 

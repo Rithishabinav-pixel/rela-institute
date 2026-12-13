@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Prostate Specific Antigen (PSA) - Rela Hospital",
-  description: "Learn about PSA (Prostate Specific Antigen), what raised levels mean, the tests used to investigate prostate cancer, and treatment options available after diagnosis.",
+  description: "PSA (Prostate Specific Antigen) is a small protein molecule which is released from the prostate gland into the bloodstream. As you get older, your prostate",
   alternates: { canonical: `${SITE_URL}/department/urology/prostate-specific-antigen-psa` },
 }
 

@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Heart Transplantation - Rela Hospital",
-  description: "Learn about heart transplantation at Rela Hospital, including candidacy evaluation, LVAD therapy, the transplantation procedure, recovery and outlook, and life after transplant.",
+  description: "A heart transplant becomes necessary to save a patient’s life when the heart is no longer functioning properly because of chronic cardiovascular disease.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-cardiac-sciences/heart-transplantation` },
 }
 

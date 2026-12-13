@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Lactation Counselling - Rela Hospital",
-  description: "Lactation counselling services at Rela Hospital's Women & Children's Hospital, supporting mothers with breastfeeding guidance before and after delivery.",
+  description: "This is a supportive service provided to mothers to help them with breastfeeding and address any challenges they may encounter. Lactational counsellors -",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/lactation-counselling` },
 }
 

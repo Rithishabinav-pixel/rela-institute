@@ -27,7 +27,7 @@ export default function Client() {
         />
 
        <div className={style.content}>
-  <BackToDepartmentCTA pageName={PAGE_NAME} link="/urology" />
+  <BackToDepartmentCTA pageName={PAGE_NAME} link="/department/urology" />
 
   <div id="top">
     <h1 className={style.pageHeading}>

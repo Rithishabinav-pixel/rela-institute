@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Hepatitis B - Rela Hospital",
-  description: "Learn about Hepatitis B at Rela Hospital, including its causes, symptoms, risk factors, types of hepatitis, diagnosis, treatment, complications and prevention.",
+  title: "Hepatitis B: Symptoms, Causes, and Treatment",
+  description: "Get treated for hepatitis b from the best liver hospital in India. Know the hepatitis b causes, symptoms, and prevention techniques.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/hepatits-b` },
 }
 

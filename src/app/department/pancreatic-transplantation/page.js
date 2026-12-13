@@ -2,6 +2,11 @@ import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Pancreatic Transplantation - Rela Hospital",
+  description: "Pancreas transplantation for treatment of diabetes has evolved significantly since its inception in 1960’s. Most pancreas transplant recipients find the transition for transplantation easier than continued insulin therapy.",
+}
+
 const departmentName = "pancreatic-transplantation"
 const MAX_SLIDER_DOCTORS = 7
 

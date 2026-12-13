@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Advanced Assisted Reproductive Techniques - Rela Hospital",
-  description: "Learn about advanced assisted reproductive techniques at Rela Institute, including Endometrial Receptivity Array (ERA), Ovarian Rejuvenation with Platelet Rich Plasma (PRP), and Stem Cell Therapy (SCT).",
+  description: "Endometrial Receptivity Array is a genetic testing that is done by retrieving a small sample of endometrial lining from a woman’s uterus to determine the",
   alternates: { canonical: `${SITE_URL}/department/institute-of-reproductive-medicine/advanced-assisted-reproductive-techniques` },
 }
 

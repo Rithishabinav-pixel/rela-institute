@@ -8,6 +8,10 @@ import style from './enquiries.module.css'
 function formatValue(value) {
   if (value === null || value === undefined || value === '') return '—'
   if (value instanceof Date) return new Date(value).toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })
+  if (typeof value === 'object') {
+    const entries = Object.entries(value)
+    return entries.length > 0 ? entries.map(([key, entry]) => `${key}: ${entry}`).join(' | ') : '—'
+  }
   return String(value)
 }
 
@@ -35,6 +39,21 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
               {enquiry.resumePath ? (
                 <a href={`/api/admin/career-enquiries/${enquiry.id}/resume`} target="_blank" rel="noopener noreferrer">
                   Download Resume
+                </a>
+              ) : (
+                '—'
+              )}
+            </div>
+          </div>
+        )}
+
+        {typeConfig.hasAttachment && (
+          <div className={style.detailRow}>
+            <div className={style.detailLabel}>Medical Reports</div>
+            <div className={style.detailValue}>
+              {enquiry.attachmentPath ? (
+                <a href={`/api/admin/website-enquiries/${enquiry.id}/attachment`} target="_blank" rel="noopener noreferrer">
+                  {enquiry.attachmentOriginalName || 'Download'}
                 </a>
               ) : (
                 '—'
@@ -141,7 +160,7 @@ export default function EnquiriesPageClient({ initialResults }) {
           <input
             type="text"
             className={adminStyle.searchInput}
-            placeholder="Search by name, email, phone, or country..."
+            placeholder={activeTypeConfig.searchPlaceholder || 'Search by name, email, phone, or country...'}
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />

@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Department of Dermatology Team',
+  title: 'Best Dermatologist in Chennai | Skin Doctor Near Me | Rela',
+  description: 'Book an Appointment with the best dermatologist in Chennai, India. View Doctor\'s List, Timings, Appointment, and more | List of Top Female Skin Doctor Near Me',
 }
 
 

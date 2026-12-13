@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Gynae-Oncology - Rela Hospital",
-  description: "Learn about gynaecological cancer diagnosis and treatment at Rela Institute's Women & Children's Hospital, including cervical, uterine, ovarian, vaginal and vulval cancers.",
+  description: "Gynaecological cancer includes cervical cancer, uterine cancer, ovarian cancer, vaginal cancer, and Vulval cancer. These cancers can be diagnosed and treated",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/gynae-oncology` },
 }
 

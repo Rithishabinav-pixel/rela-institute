@@ -23,7 +23,7 @@ export default function Client() {
 <div className={style.content}>
 
 {/* back to main department CTA  */}
-<BackToDepartmentCTA pageName={PAGE_NAME} link="/institute-of-reproductive-medicine" />
+<BackToDepartmentCTA pageName={PAGE_NAME} link="/department/institute-of-reproductive-medicine" />
 
 
 {/* page heading here  */}

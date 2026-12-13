@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Infectious Disease: Treatments & Procedures - Rela Hospital",
-  description: "Learn how infectious diseases are diagnosed and treated at Dr. Rela Institute and Medical Centre, including laboratory tests, imaging scans, biopsies, antibiotics, antivirals, antifungals, and prevention strategies.",
+  title: "Treatments and Procedures - Rela Hospital",
+  description: "To diagnose infectious diseases the doctors may prescribe the following tests",
   alternates: { canonical: `${SITE_URL}/department/infectious-disease/treatments-and-procedures` },
 }
 

@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Oral & Maxillofacial Surgery - Rela Hospital",
-  description: "Learn about oral and maxillofacial surgery at Rela Hospital, covering maxillofacial trauma, orthognathic surgery, wisdom tooth removal, head and neck cancers and craniomaxillofacial procedures.",
+  title: "Oral & Maxillofacial Surgery | Dr. Rela Hospital in Chennai, India",
+  description: "At Rela Hospital, Oral & Maxillofacial Surgery speciality attends to all dental emergencies like RTA (Road Traffic Accidents) and trauma due to assault, fall and sports injuries.",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/oral-maxillofacial-surgery` },
 }
 

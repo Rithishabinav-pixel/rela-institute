@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Auxiliary Liver Transplantation - Rela Hospital",
-  description: "Learn about Auxiliary Partial Orthotopic Liver Transplantation (A-OLTX), its process, recovery phase, prognosis, possible complications, and self-care at home, at Rela Hospital.",
+  title: "Auxiliary Liver Transplantation Treatment in Chennai | Auxiliary Liver Transplant Surgery in India",
+  description: "Dr. Rela Institute, top Auxiliary Liver Transplant Hospital in Chennai has originated success in so many cases of auxiliary liver transplantations by the best liver transplantation surgeons in India",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/auxiliary-liver-transplant` },
 }
 

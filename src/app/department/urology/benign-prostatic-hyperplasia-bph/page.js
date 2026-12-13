@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Benign Prostatic Hyperplasia (BPH) - Rela Hospital",
-  description: "Learn about Benign Prostatic Hyperplasia (BPH), a non-cancerous enlargement of the prostate, including its symptoms, diagnosis, general measures, medicines and surgical treatment options.",
+  description: "The prostate gland is found only in men. It lies below the bladder. The tube which passes urine from the bladder (the urethra) runs through the middle of the",
   alternates: { canonical: `${SITE_URL}/department/urology/benign-prostatic-hyperplasia-bph` },
 }
 

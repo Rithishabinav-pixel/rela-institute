@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Cryopreservation - Rela Hospital",
-  description: "Learn about egg, sperm and embryo cryopreservation at Rela Institute's Women & Children's Hospital for fertility preservation.",
+  description: "The most reproductive activity for a woman lies in her early twenties. In this era, we find almost half of the women who fall in this reproductive age group",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/cryopreservation` },
 }
 

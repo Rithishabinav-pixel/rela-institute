@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Adolescent Gynaecology - Rela Hospital",
-  description: "Learn about adolescent gynaecology at Rela Hospital, covering common concerns in teenage girls including breast pain, vaginal discharge, menstrual disturbances and polycystic ovaries.",
+  title: "Adolescent Gynaecology Centre | Best Gynaecology Hospital in Chennai",
+  description: "Get best treatment adolescent gynaecology problems like breast pain, vaginal discharge, menstrual issues and polycystic ovaries from specialists at Rela Hospital in Chennai",
   alternates: { canonical: `${SITE_URL}/department/obstetrics-and-gynaecology/adolescent-gynaecology` },
 }
 

@@ -2,6 +2,11 @@ import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Best Surgical Gastroenterology Hospital in Chennai | Rela",
+  description: "Surgical gastroenterology department deals with the management of diseases and issues related to the gastrointestinal tract that require surgical intervention | Rela Hospital",
+}
+
 const departmentName = "surgical-gastroenterology-3"
 const MAX_SLIDER_DOCTORS = 7
 

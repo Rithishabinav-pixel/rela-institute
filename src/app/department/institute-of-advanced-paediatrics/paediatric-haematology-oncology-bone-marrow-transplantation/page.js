@@ -3,6 +3,11 @@ import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
 import Client from './client'
 
+export const metadata = {
+  title: "Paediatric Haematology, Oncology & Bone Marrow Transplantation - Rela Hospital",
+  description: "We, the team of Paediatric Haematology and Oncology specialists, at Rela Hospital, offer holistic care for children, adolescents, and young adults with all types of cancers, blood disorders, and congenital immune problems.",
+}
+
 const departmentName = "institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation"
 const MAX_SLIDER_DOCTORS = 7
 

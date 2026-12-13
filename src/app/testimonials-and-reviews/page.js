@@ -6,7 +6,8 @@ import TestimonialClient from './TestimonialClient'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Testimonials and Reviews',
+  title: 'Testimonials and Reviews - Rela Hospital',
+  description: 'Read heartwarming testimonials and reviews from satisfied patients at Rela Institute. Discover our commitment to excellent healthcare and patient satisfaction.',
 }
 
 export default async function Page() {

@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/sitemap/config"
 import style from "../landing.module.css"
 
 export const metadata = {
-  title: "Specialities Liver Transplation - Rela Hospital",
+  title: "Specialities Liver Transplation",
   description: "Rely on Rela for Liver Disease Management. Rela Institute of Liver Disease & Transplantation offers 30+ years of experience, 6000+ liver transplants and 750+ paediatric liver transplants.",
   alternates: { canonical: `${SITE_URL}/specialities-liver-transplation` },
 }

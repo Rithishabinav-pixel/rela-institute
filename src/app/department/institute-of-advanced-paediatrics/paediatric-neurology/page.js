@@ -1,6 +1,11 @@
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import Client from './client';
 
+export const metadata = {
+  title: "Paediatric Neurology - Rela Hospital",
+  description: "Paediatric neurology refers to a specialized branch of medicine that deals with the diagnosis and management of neurological conditions in neonates, infants, children and adolescents.",
+}
+
 export default  function Page() {
    return (
      <>

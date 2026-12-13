@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Hepatorenal Syndrome - Rela Hospital",
-  description: "Learn about hepatorenal syndrome at Rela Hospital, including its types, causes, symptoms, diagnosis, treatment, prevention, and the pathophysiology behind this liver disease complication.",
+  title: "Hepatorenal Syndrome Treatment: Types, Symptom, Diagnosis",
+  description: "Learn about Hepatorenal Syndrome; its causes, symptoms, diagnosis, and treatment options for managing this serious liver-related kidney disorder.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/hepatorenal-syndrome` },
 }
 

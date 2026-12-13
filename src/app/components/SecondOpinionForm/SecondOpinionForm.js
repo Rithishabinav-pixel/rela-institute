@@ -6,8 +6,16 @@ import style from "../UI/form.module.css";
 import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
+import { validateMobileNumber } from "@/lib/phone-validation";
+
+const FORM_NAME = "second-opinion";
+const DETAIL_FIELDS = ["age", "location", "condition", "treatment", "speciality"];
 
 export default function SecondOpinionForm({bgStyle}) {
+  const router = useRouter();
+  const [submitting, setSubmitting] = useState(false);
+  const [status, setStatus] = useState(null);
   const [phone, setPhone] = useState("");
   const [fileName, setFileName] = useState("");
   const [errors, setErrors] = useState({});
@@ -18,18 +26,83 @@ export default function SecondOpinionForm({bgStyle}) {
     setResume(event.target.files?.[0] ?? null);
   };
 
+  const handleSubmit = async (event) => {
+    event.preventDefault();
+    if (submitting) return;
+
+    const data = new FormData(event.currentTarget);
+    const name = (data.get("name") || "").toString().trim();
+    const email = (data.get("email") || "").toString().trim();
+    const age = (data.get("age") || "").toString().trim();
+    const message = (data.get("additionalInformation") || "").toString().trim();
+
+    const nextErrors = {};
+    if (!name) nextErrors.name = "Name is required";
+    if (age && !(/^\d{1,3}$/.test(age) && Number(age) >= 1 && Number(age) <= 120)) nextErrors.age = "Enter a valid age";
+    const phoneResult = validateMobileNumber(phone);
+    if (!phoneResult.valid) nextErrors.phone = phoneResult.error;
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) nextErrors.email = "Enter a valid email address";
+
+    if (resume) {
+      const allowed = ["application/pdf", "application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"];
+      if (!allowed.includes(resume.type)) nextErrors.resume = "Allowed file types: .pdf, .doc, .docx";
+      else if (resume.size > 5 * 1024 * 1024) nextErrors.resume = "File must be 5MB or smaller";
+    }
+
+    setErrors(nextErrors);
+    if (Object.keys(nextErrors).length > 0) return;
+
+    setSubmitting(true);
+    setStatus(null);
+
+    try {
+      const pageUrl = `${window.location.pathname}${window.location.search}`;
+      const formData = new FormData();
+      formData.append("formName", FORM_NAME);
+      formData.append("name", name);
+      formData.append("phone", phone || "");
+      formData.append("email", email);
+      formData.append("message", message);
+      formData.append("pageUrl", pageUrl);
+      for (const key of DETAIL_FIELDS) formData.append(key, (data.get(key) || "").toString().trim());
+      if (resume) formData.append("attachment", resume);
+      const res = await fetch("/api/enquiry", { method: "POST", body: formData });
+      const result = await res.json();
+
+      if (!res.ok) {
+        setStatus({ type: "error", text: result.error || "Could not submit your enquiry. Please try again." });
+        return;
+      }
+
+      router.push("/contact-us/thank-you");
+      return;
+    } catch {
+      setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
   return (
     <div className={`${style.formContainer} ${style[bgStyle]}`} >
-      <form>
+      <form onSubmit={handleSubmit} noValidate>
         <h2>Make an Enquire</h2>
+
+        {status && (
+          <div className={status.type === "success" ? style.formSuccessMessage : style.formErrorMessage}>
+            {status.text}
+          </div>
+        )}
 
         <div className={style.inputCont}>
           <input type="text" name="name" placeholder="Full Name" />
         </div>
+        {errors.name && <p className={style.fieldError}>{errors.name}</p>}
 
         <div className={style.inputCont}>
           <input type="number" name="age" placeholder="Age" />
         </div>
+        {errors.age && <p className={style.fieldError}>{errors.age}</p>}
 
         <div className={`${style.inputCont} ${style.phoneCont}`}>
           <PhoneInput
@@ -40,6 +113,7 @@ export default function SecondOpinionForm({bgStyle}) {
             placeholder="Mobile No."
           />
         </div>
+        {errors.phone && <p className={style.fieldError}>{errors.phone}</p>}
 
         <div className={style.inputCont}>
           <input
@@ -48,6 +122,7 @@ export default function SecondOpinionForm({bgStyle}) {
             placeholder="Email Address"
           />
         </div>
+        {errors.email && <p className={style.fieldError}>{errors.email}</p>}
 
         <div className={`${style.inputCont} ${style.selectCont}`}>
           <select name="location" defaultValue="">
@@ -103,8 +178,8 @@ export default function SecondOpinionForm({bgStyle}) {
           />
         </div>
 
-        <button className="common_btn orange_btn" type="submit">
-          Submit
+        <button className="common_btn orange_btn" type="submit" disabled={submitting}>
+          {submitting ? "Submitting..." : "Submit"}
           <Image
             src="/assets/images/btn-arrow.svg"
             width={24}

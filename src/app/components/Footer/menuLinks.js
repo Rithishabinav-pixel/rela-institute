@@ -79,15 +79,15 @@ const mainMenuLinks = [
     links: [
       {
         label: "Advanced Pediatrics",
-        link: "/doctors",
+        link: "/department/institute-of-advanced-paediatrics",
       },
       {
         label: "Anaesthesia & Critical Care",
-        link: "/doctors",
+        link: "/department/institute-of-anesthesia-and-critical-care",
       },
       {
         label: "Cardiac Sciences",
-        link: "/doctors",
+        link: "/department/institute-of-cardiac-sciences",
       },
       {
         label: "Gastro Sciences",
@@ -103,7 +103,7 @@ const mainMenuLinks = [
       },
       {
         label: "Orthopaedics",
-        link: "/doctors",
+        link: "/department/institute-of-orthopaedics",
       },
       {
         label: "View All Specialties",
@@ -116,11 +116,11 @@ const mainMenuLinks = [
     links: [
       {
         label: "Pulmonary Medicine",
-        link: "/doctors",
+        link: "/department/pulmonary-medicine",
       },
       {
         label: "Ear, Nose & Throat",
-        link: "/doctors",
+        link: "/department/ear-nose-throat",
       },
       {
         label: "Ophthalmology",
@@ -128,7 +128,7 @@ const mainMenuLinks = [
       },
       {
         label: "Bariatric and Metabolic Surgeon",
-        link: "/doctors",
+        link: "/department/bariatric-metabolic-surgery",
       },
       {
         label: "Vascular surgery",
@@ -136,15 +136,15 @@ const mainMenuLinks = [
       },
       {
         label: "Infectious Disease",
-        link: "/doctors",
+        link: "/department/infectious-disease",
       },
       {
         label: "Plastic and Reconstructive Surgery",
-        link: "/doctors",
+        link: "/department/plastic-and-reconstructive-surgery",
       },
       {
         label: "Interventional Radiology and Imaging Services",
-        link: "/doctors",
+        link: "/department/interventional-radiology-and-imaging-services",
       },
       {
         label: "View All Specialties",
@@ -206,36 +206,36 @@ const otherLinks = [
   {
     heading: "Key Medical Specialities",
     links: [
-      { label: "Liver Disease & Transplantation", link: "/doctors" },
-      { label: "Cardiology", link: "/doctors" },
+      { label: "Liver Disease & Transplantation", link: "/department/institute-of-liver-disease-transplantation" },
+      { label: "Cardiology", link: "/department/cardiology" },
       { label: "Gastroenterology", link: "/doctors" },
-      { label: "Medical Oncology", link: "/doctors" },
-      { label: "Surgical Oncology", link: "/doctors" },
-      { label: "Neurology", link: "/doctors" },
-      { label: "Neurosurgery", link: "/doctors" },
-      { label: "Orthopaedics", link: "/doctors" },
-      { label: "Nephrology", link: "/doctors" },
-      { label: "Pulmonary Medicine", link: "/doctors" },
-      { label: "Urology", link: "/doctors" },
+      { label: "Medical Oncology", link: "/department/medical-oncology" },
+      { label: "Surgical Oncology", link: "/department/surgical-oncology" },
+      { label: "Neurology", link: "/department/neurology" },
+      { label: "Neurosurgery", link: "/department/neurosurgery" },
+      { label: "Orthopaedics", link: "/department/institute-of-orthopaedics" },
+      { label: "Nephrology", link: "/department/nephrology" },
+      { label: "Pulmonary Medicine", link: "/department/pulmonary-medicine" },
+      { label: "Urology", link: "/department/urology" },
       { label: "Obstetrics & Gynaecology", link: "/doctors" },
       { label: "Paediatrics", link: "/doctors" },
-      { label: "Emergency Medicine", link: "/doctors" },
+      { label: "Emergency Medicine", link: "/department/emergency-medicine" },
     ],
   },
   {
     heading: "Advanced Treatments and Services",
     links: [
-      { label: "Liver Transplantation", link: "/doctors" },
-      { label: "Kidney Transplantation", link: "/doctors" },
-      { label: "Heart & Lung Transplantation", link: "/doctors" },
+      { label: "Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/liver-transplantation" },
+      { label: "Kidney Transplantation", link: "/department/renal-transplantation" },
+      { label: "Heart & Lung Transplantation", link: "/department/heart-and-lung-transplantation" },
       { label: "Bone Marrow Transplantation", link: "/doctors" },
       { label: "Robotic Surgery", link: "/robotic-surgery" },
-      { label: "Joint Replacement", link: "/doctors" },
+      { label: "Joint Replacement", link: "/department/arthroplasty-joint-replacement" },
       { label: "Cancer Treatment", link: "/doctors" },
       { label: "Cardiac Care", link: "/doctors" },
       { label: "Critical Care", link: "/doctors" },
       { label: "Fertility Treatment", link: "/doctors" },
-      { label: "Second Medical Opinion", link: "/doctors" },
+      { label: "Second Medical Opinion", link: "/second-opinion" },
       { label: "Video Consultation", link: "/doctors" },
     ],
   },
@@ -268,10 +268,10 @@ const otherLinks = [
     heading: "Rela Hospital Locations",
     links: [
       { label: "Rela Hospital Chromepet", link: "/" },
-      { label: "Rela RIMS Hospital Red Hills", link: "/locations/red-hills" },
-      { label: "Kumaran Hospitals & Rela Institute Kilpauk", link: "/locations/kumaran" },
-      { label: "Rela Clinic Nanganallur", link: "/locations/nanganallur" },
-      { label: "Rela Clinic Adyar", link: "/locations/adyar" },
+      { label: "Rela RIMS Hospital Red Hills", link: "/locations/rela-ms-hospital-red-hills" },
+      { label: "Kumaran Hospitals & Rela Institute Kilpauk", link: "/locations/kumaran-hospitals-rela-institute" },
+      { label: "Rela Clinic Nanganallur", link: "/locations/rela-clinic-nanganallur" },
+      { label: "Rela Clinic Adyar", link: "/locations/rela-clinic-adyar" },
     ],
   },
   {

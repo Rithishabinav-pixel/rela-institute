@@ -3,6 +3,11 @@ import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
 import Client from './client'
 
+export const metadata = {
+  title: "Paediatric Intensive Care Unit - Rela Hospital",
+  description: "Welcome to Our Pediatric Intensive Care Unit (PICU) where we provide specialized care for Critically ill children and adolescents upto 18 years – The little Champs.",
+}
+
 const departmentName = "institute-of-advanced-paediatrics/paediatric-intensive-care-unit"
 const MAX_SLIDER_DOCTORS = 7
 

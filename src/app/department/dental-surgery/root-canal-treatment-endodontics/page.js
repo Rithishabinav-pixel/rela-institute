@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Root Canal Treatment – Endodontics - Rela Hospital",
-  description: "Learn about Root Canal Treatment at Rela Hospital, an elaborate and deep debridement of the tooth and its roots for very painful dental cavities, performed painlessly using modern technology like Apex Locators and Endomotors.",
+  title: "Root Canal Treatment in Chennai | Dr. Rela Hospital, India.",
+  description: "Root Canal Treatment in Chennai at Rela Hospital, is provided by the best Endodontist Specialist who gives the most painless Root Canal Treatment using the advanced treatment technologies",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/root-canal-treatment-endodontics` },
 }
 

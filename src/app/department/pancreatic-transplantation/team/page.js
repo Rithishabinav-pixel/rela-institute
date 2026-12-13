@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Pancreatic Transplantation Team',
+  title: 'Best Pancreas Doctors in Chennai | Pancreatic Transplantation Surgeons in India',
+  description: 'Find the best pancreas doctors in Chennai at Rela Hospital. Prof. Mohamed Rela and Dr. Abdul Rahman Hakeem are best pancreatic transplant surgeons providing high-end treatment for the patient suffering with pancreases disease.',
 }
 
 

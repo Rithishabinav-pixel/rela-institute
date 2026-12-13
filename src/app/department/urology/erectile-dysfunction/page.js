@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Erectile Dysfunction - Rela Hospital",
-  description: "Learn about erectile dysfunction, how erections happen, its hormonal, neurological, vascular and psychological causes, investigations, and treatments including medications, injections, vacuum devices and penile implants.",
+  title: "Erectile Dysfunction | Urology | Rela Hospital",
+  description: "A man needs hormones, blood supply, nerves and a desire if he is to achieve an erection. If one or more of these mechanisms fail then the erection will also fail",
   alternates: { canonical: `${SITE_URL}/department/urology/erectile-dysfunction` },
 }
 

@@ -2,6 +2,11 @@ import DepartmentReleaseSections from '@/app/components/DepartmentComponents/Rel
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Department Of Neuro Spine - Rela Hospital",
+  description: "Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries",
+}
+
 const departmentName = "neuro-spine"
 const MAX_SLIDER_DOCTORS = 7
 

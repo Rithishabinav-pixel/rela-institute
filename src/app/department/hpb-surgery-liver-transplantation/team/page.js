@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'HPB Surgery & Liver Transplantation Team',
+  title: 'Best HPB and Liver Surgeon in Chennai | Liver Transplantation Surgery in India',
+  description: 'Dr. Rela Hospital has renowned team of hpb surgery and liver transplantation specialists who are treating patients with hpb. On emergency, meet the top hpb and liver specialist in Chennai.',
 }
 
 

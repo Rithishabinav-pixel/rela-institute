@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "EBUS Endobronchial Ultrasound / Pulmonary Intervention - Rela Hospital",
-  description: "Learn how Endobronchial Ultrasound (EBUS) works as a minimally invasive diagnostic procedure for evaluating the lungs and lymph nodes, its clinical advantages, and its role in diagnosing and staging lung cancer.",
+  title: "Pulmonary Intervention - Rela Hospital",
+  description: "Endobronchial Ultrasound (EBUS) is a cutting-edge, minimally invasive diagnostic procedure used to evaluate the lungs and surrounding structures, including",
   alternates: { canonical: `${SITE_URL}/department/pulmonary-medicine/pulmonary-intervention` },
 }
 

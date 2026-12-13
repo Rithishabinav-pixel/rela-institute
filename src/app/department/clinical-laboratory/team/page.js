@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Clinical Laboratory Team',
+  title: 'Clinical Laboratory Specialist in Chennai | Best Clinical Laboratory Services in India',
+  description: 'Dr. Rela Hospital has eminent team of clinical laboratory specialists in chennai who are providing best clinical laboratory services. On emergency, meet the top clinical laboratory specialists in india.',
 }
 
 

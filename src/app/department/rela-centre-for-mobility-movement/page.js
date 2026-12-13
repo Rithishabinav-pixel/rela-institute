@@ -1,5 +1,30 @@
 import Client from './client';
+import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
+import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
-export default function Page() {
-  return <Client />;
+export const metadata = {
+  title: "Rela Centre For Mobility & Movement - Rela Hospital",
+  description: "Mobility Impairment & Movement disorders are a global concern of disability. Disorders of movement can arise from alterations in chemicals or injury to the brain regions that control movement, leading to increased, reduced",
+}
+
+const departmentName = "rela-centre-for-mobility-movement"
+const MAX_SLIDER_DOCTORS = 7
+
+export default async function Page() {
+  const departmentDoctors = await listDoctorsByDepartmentSlug(departmentName)
+
+  const doctorsData = departmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+    image: doctor.image || '/assets/images/doc-sample-img.png',
+    name: doctor.name,
+    speciality: doctor.speciality?.name || '',
+    position: doctor.position,
+    link: `/doctors/${doctor.slug}`,
+  }))
+
+  return (
+    <>
+      <Client doctorsData={doctorsData} />
+      <DepartmentReleaseSections bg="" departmentSlug={departmentName} />
+    </>
+  );
 }

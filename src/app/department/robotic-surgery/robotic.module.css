@@ -1,0 +1,710 @@
+
+
+.bannerSection{
+    background-image: url('/assets/images/robotic-surgery-bg.png');
+    background-size: cover;
+    min-height: 500px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    background-position: right center;
+}
+
+.bannerSection::before{
+    position: absolute;
+    inset: 0;
+    content: '';
+background:linear-gradient(to right,rgba(0, 0, 0, 0.8) 40%,transparent 60%);
+}
+
+.bannerSection .container{
+    position: relative;
+    z-index: 2;
+}
+
+.bannerSection .container .top_heading{
+    max-width: 650px;
+}
+
+.bannerSection .container h1{
+    margin-bottom: -18px;
+}
+
+.donar_section .container,
+.robotic_section .container,
+.expertise_section .container {
+    justify-content: space-between;
+}
+
+.expertise_section .container{
+    align-items: center;
+}
+ 
+
+.expertise_section .container .content .top_heading,
+.overview_section .container .content .top_heading{
+    max-width: 100%;
+}
+
+.expertise_section .container  .image{
+    width: 42%;
+}
+
+.behind_section .container .image img,
+.expertise_section .container  .image img{
+    border-radius: 32px;
+}
+
+.overview_section .container .image{
+    transform-origin: top right;
+    transform: scale(1.1);
+}
+
+
+
+.text{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.behind_section .container{
+    justify-content: space-between;
+}
+
+.behind_section .container{
+    align-items: center;
+}
+
+.expertise_section .container .content,
+.overview_section .container .image,
+.overview_section .container .content,
+.robotic_section .container .image,
+.behind_section .container .image{
+    width: 50%;
+}
+
+.text{
+    gap: 20px;
+}
+
+.donar_section .container .image img,
+.expertise_section .container .content .image,
+.overview_section .container .image img,
+.robotic_section .container .image img,
+.expertise_section .container  .image img,
+.behind_section .container .image img{
+width: 100%;
+}
+
+.behind_section .container .content{
+    width: 42%;
+    padding: 80px 0;
+}
+
+.healthCheck_section .cards{
+    display: flex;
+    gap: 30px;
+
+}
+
+.healthCheck_section .cards .card{
+    border-radius: 32px;
+}
+
+
+.healthCheck_section .cards .card{
+    width: calc(25% - 22.5px);
+    padding: 16px 24px;
+    background-color: white;
+}
+
+.healthCheck_section .cards .card .icon{
+    width: 80px;
+}
+
+.healthCheck_section .cards .card h3{
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.donar_section .container .content,
+.robotic_section .container .content{
+    padding: 160px 0;
+}
+
+.robotic_section .container .content{
+    width: 35%;
+}
+
+.robotic_section .container{
+    align-items: flex-end;
+}
+
+.robotic_section .container .image .mainImg{
+    transform: scale(1.2);
+    transform-origin: bottom left;
+}
+
+.robotic_section .container .image{
+    position: relative;
+}
+
+.robotic_section .container .image .card{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    gap: 24px;
+    align-items: center;
+    text-align: center;
+    padding: 24px;
+    border: solid var(--orange) 1px;
+    border-radius: 24px;
+    width: fit-content;
+    min-width: 165px;
+    color: black;
+    background-color: white;
+    max-width: 280px;
+    animation: link 2s infinite linear alternate;
+}
+
+@keyframes link {
+    to{
+        transform: scale(0.97);
+    }
+}
+
+.robotic_section .container .image .card img{
+    width: 40px;
+}
+
+
+.robotic_section .container .image .card.card1{
+    top: -30%;
+}
+
+.robotic_section .container .image .card.card2{
+    bottom: 20%;
+    left: -10%;
+}
+
+.robotic_section .container .image .card.card3{
+    top: -20%;
+    right: 10%;
+}
+
+.robotic_section .container .image .card.card4{
+    bottom: 20%;
+    right: 0%;
+}
+
+
+.donar_section .container .content{
+    width: 40%;
+}
+
+.donar_section .container .image{
+    width: 45%;
+    padding-top: 50px;
+}
+
+
+
+.yourCare_section .container .blurLayer,
+.yourCare_section .statsArea{
+  border-radius: 24px;
+}
+
+.yourCare_section .statsArea{
+background: #23262F;
+padding: 0 60px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 30px;
+position: relative;
+}
+
+.yourCare_section .container .blurLayer{
+  position: absolute;
+  overflow: hidden;
+  inset: 0;
+}
+
+.yourCare_section .container .content{
+  width: 70%;
+  z-index: 2;
+  position: relative;
+}
+
+.yourCare_section .container .stats{
+  width: 30%;
+  display: flex;
+ flex-direction: column;
+ gap: 16px;
+  position: relative;
+  z-index: 3;
+  padding: 40px 0;
+}
+
+
+.yourCare_section .container .blurLayer .center,
+.yourCare_section .container .blurLayer .right{
+position: absolute;
+width: 350px;
+height: auto;
+aspect-ratio: 1 / 1;
+background-color: var(--orange);
+filter: blur(50);
+z-index: 1;
+opacity: 0.2;
+}
+
+.yourCare_section .container .blurLayer .center{
+  top: 50%;
+  left: 50%;
+  transform: translate(-80%,-50%);
+}
+
+.yourCare_section .container .blurLayer .right{
+  right: 0;
+  top: 0;
+  transform: translate(10%,-30%);
+}
+
+.faq_section .container,
+.faq_section .faq .cards,
+.faq_section .container .faq,
+.faq_section .faq .card,
+.faq_section .faq .card .head{
+    display: flex;
+}
+
+.faq_section .faq .card,
+.faq_section .faq .cards{
+    flex-direction: column;
+}
+
+
+
+.faq_section .faq .card .head{
+    gap: 16px;
+}
+
+.faq_section .faq .card .head
+{
+    align-items: center;
+}
+.faq_section .container .faq{
+    width: 100%;
+    gap: 16px 30px;
+}
+
+.faq_section .container,
+.faq_section .faq .card .head{
+    justify-content: space-between;
+}
+
+.faq_section .container .top_heading{
+    max-width: 850px;
+}
+
+.faq_section .faq .cards{
+    width: calc(50% - 15px);
+    gap: 16px;
+}
+
+.faq_section .faq .card{
+    padding: 16px 24px;
+    border-radius: 16px;
+    background-color: white;
+}
+
+.faq_section .faq .card .head h3{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.faq_section .faq .card.active .head h3{
+    color: var(--orange);
+    transition: var(--transition);
+}
+
+.faq_section .faq .card .head button{
+    background: none;
+    border: none;
+    transition: var(--transition);
+}
+
+.faq_section .faq .card.active .head button{
+    transform: rotate(180deg);
+}
+
+.faq_section .faq .card .head button img{
+    width: 32px;
+}
+
+.faq_section .faq .card .body{
+    padding-right: 50px;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.faq_section .faq .card.active .body{
+animation: openFaq 3s forwards;
+}
+
+@keyframes openFaq {
+    to{
+max-height: 2500px;
+
+    }
+}
+
+.faq_section .faq .card .body div{
+    padding-top: 12px;
+}
+
+.faq_section .faq .card .head {
+    cursor: pointer;
+}
+
+
+
+/* resposive  */
+
+
+@media screen and (min-width:1700px) {
+
+.behind_section{
+  position: relative;
+}
+
+.behind_section::before{
+  position: absolute;
+  content: '';
+  width: 50%;
+  height: 100%;
+  top: 0;
+  right: 0;
+  border-radius: 80px 0 0 80px;
+  background-image: url(/assets/images/rela-surgery.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+}
+
+/* laptop  */
+
+@media screen and (max-width:1600px){
+
+    .bannerSection{
+    min-height: 400px;
+}
+
+
+
+}
+
+@media screen and (max-width:1400px) {
+
+ .yourCare_section .container .content{
+  width: 60%;
+}
+
+
+ .yourCare_section .container .stats{
+    width: 35%;
+ }
+
+ .donar_section .container .content{
+    padding: 80px 0;
+ }
+
+}
+
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+
+     .faq_section .container .faq,
+    .faq_section .container{
+            flex-direction: column;
+}
+
+  .faq_section .faq .card{
+    padding: 16px 20px;
+}
+
+ .faq_section .container{
+        gap: 30px;
+    }
+
+     .faq_section .container .title,
+.faq_section .container .faq{
+  width: 100%;
+}
+
+.faq_section .container .title{
+max-width: 500px;
+}
+
+ .donar_section .container .content{
+    padding: 0;
+ }
+    
+.robotic_section .container .image .card.card1{
+    top: 0%;
+}
+
+.robotic_section .container .image .card.card2{
+    left: 0%;
+}
+
+.robotic_section .container .image .card.card3{
+    top: 0%;
+}
+
+.robotic_section .container .image .card.card4{
+    bottom: 5%;
+}
+
+.donar_section .container .image,
+    .robotic_section .container .content{
+    padding: 0;
+}
+
+
+.donar_section .container .content,
+.donar_section .container .image,
+.robotic_section .container .content,
+.robotic_section .container .image{
+    width: 100%;
+}
+
+
+  .behind_section .container,
+.robotic_section .container{
+    flex-direction: column;
+}
+
+
+.robotic_section .container .image .mainImg{
+    transform: scale(1);
+}
+
+    .healthCheck_section .cards{
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+ .yourCare_section .statsArea,
+.healthCheck_section .cards .card{
+    border-radius: 24px;
+  }
+  .healthCheck_section .cards .card{
+    width: calc(50% - 10px);
+}
+
+.healthCheck_section .cards .card{
+    padding:20px;
+}
+
+
+      .bannerSection {
+        background-position: 70% 0;
+         min-height: 400px;
+    padding: 50px 0;
+     }
+
+    .bannerSection .container .top_heading{
+    max-width: 500px;
+}
+
+.bannerSection::before{
+background:linear-gradient(to right,rgba(0, 0, 0, 0.8) 40%,transparent 70%);
+}
+
+
+.expertise_section .container .image,
+.expertise_section .container .content,
+.overview_section .container .image,
+.overview_section .container .content,
+ .behind_section .container .image,
+  .behind_section .container .content{
+width: 100%;
+}
+
+
+
+
+ .donar_section .container,
+.expertise_section .container,
+.overview_section .container{
+    flex-direction: column-reverse;
+}
+
+
+.text{
+    gap: 16px;
+}
+
+ .behind_section .container .content{
+    padding: 0;
+}
+
+.donar_section,
+.robotic_section{
+    padding: 50px 0 0 0;
+}
+
+
+ .behind_section{
+    padding: 50px 0;
+ }
+
+.expertise_section .container  .image img,
+    .behind_section .container .image img{
+    border-radius:24px;
+}
+
+.robotic_section .container .image .card{
+    gap: 16px;
+    padding: 20px;
+    border-radius: 20px;
+    min-width: 135px;
+    max-width: 200px;
+}
+
+ .yourCare_section .container .blurLayer .center{
+  top: unset;
+  bottom: 0;
+  transform: translate(-50%,0%);
+  width: 70%;
+}
+
+.yourCare_section .container .blurLayer .right{
+  display: none;
+}
+
+
+  .yourCare_section .statsArea{
+padding: 50px 0;
+flex-direction: column;
+gap: 20px;
+align-items: center;
+overflow: hidden;
+}
+
+ .yourCare_section .container .stats{
+    align-items: center;
+ }
+
+  .yourCare_section .container .stats,
+.yourCare_section .container .content{
+  text-align: center;
+}
+
+.yourCare_section .container .content,
+.yourCare_section .container .image,
+.yourCare_section .container .stats{
+  width: 100%;
+}
+
+.yourCare_section .container .content,
+.yourCare_section .container .stats{
+  padding: 0 20px;
+}
+
+.yourCare_section .container .image{
+  order: 3;
+}
+
+.yourCare_section .container .stats{
+  order: 2;
+}
+
+.yourCare_section .container .image{
+  transform: scale(1);
+}
+
+}
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+
+    .faq_section .faq .cards{
+        width: 100%;
+    }
+
+     .faq_section .faq .card .head h3{
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.faq_section .faq .card .head button img{
+    width: 24px;
+}
+
+.faq_section .faq .card .body{
+    padding-right: 30px;
+}
+
+
+    .robotic_section .container .image .card.card1{
+    top: 0%;
+}
+
+
+.robotic_section .container .image .card.card3{
+    right: 0px;
+    left: unset;
+}
+
+.robotic_section .container .image .card.card2,
+.robotic_section .container .image .card.card4{
+    bottom: 20px;
+}
+
+    .robotic_section .container .image .card {
+    gap: 8px;
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 100px;
+    max-width: 200px;
+}
+
+.robotic_section .container .image .card p{
+    font-size: 12px;
+    line-height: 20px;
+}
+
+ .yourCare_section .statsArea,
+    .healthCheck_section .cards .card,
+.expertise_section .container  .image img,
+       .behind_section .container .image img{
+    border-radius:16px;
+}
+
+.bannerSection::before{
+background:rgba(0, 0, 0, 0.445);
+}
+
+ .healthCheck_section .cards .card{
+  width: 100%;
+}
+
+.healthCheck_section .cards .card .icon{
+    width: 60px;
+}
+
+}
+

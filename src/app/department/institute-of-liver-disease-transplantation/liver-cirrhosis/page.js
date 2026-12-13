@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Liver Cirrhosis - Rela Hospital",
-  description: "Learn about liver cirrhosis, including its signs and symptoms, causes, types, complications, prevention, diagnosis and treatment options at Rela Hospital.",
+  title: "Liver Cirrhosis Treatment | What is Cirrhosis of the Liver",
+  description: "Comprehensive guide on liver cirrhosis: causes, symptoms, diagnosis, treatment, complications & expert care at Rela Hospital, Chennai.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/liver-cirrhosis` },
 }
 

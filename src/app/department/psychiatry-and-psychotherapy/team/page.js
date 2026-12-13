@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Psychiatry and Psychotherapy Team',
+  title: 'Best Psychiatric Treatment in Chennai | Psychiatric Doctor in India',
+  description: 'Dr. Rela Hospital has renowned team of best psychiatrists and specialist who are treating patients. On emergency, meet the top psychiatrist in Chennai.',
 }
 
 

@@ -12,6 +12,10 @@ import {
   getFeaturedMedia,
 } from './wordpress'
 
+export const metadata = {
+  title: "Articles - Rela Hospital",
+}
+
 async function getArticlePosts() {
   const categoryId = await getArticlesCategoryId()
   if (!categoryId) return []

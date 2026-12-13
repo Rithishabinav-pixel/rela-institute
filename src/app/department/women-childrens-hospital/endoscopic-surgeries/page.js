@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Endoscopic Surgeries - Rela Hospital",
-  description: "Learn about gynaecological endoscopic surgeries, including hysteroscopy, at Rela Institute's Women & Children's Hospital.",
+  description: "Endoscopy procedures in gynaecology include hysteroscopy procedures. Hysteroscopy is done through the vagina for assessing the inner problems of the uterus.",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/endoscopic-surgeries` },
 }
 

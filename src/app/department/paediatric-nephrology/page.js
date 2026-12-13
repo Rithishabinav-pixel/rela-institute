@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Paediatric Nephrology - Rela Hospital",
+  description: "At Rela Hospital’s Department of Paediatric Nephrology, we believe childhood kidney disease is a continuum from prevention, to acute kidney injury (AKI) or disease, to chronic kidney disease (CKD), to dialysis, to transplantation, to rehabilitation.",
+}
+
 const departmentName = "paediatric-nephrology"
 const MAX_SLIDER_DOCTORS = 7
 

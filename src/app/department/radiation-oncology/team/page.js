@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Radiation Oncology Team',
+  title: 'Best Radiation Oncology Doctors in Chennai | Dr. Prahalad Yathiraj, Oncologist, India',
+  description: 'Best Radiation Oncologists in Chennai at Dr. Rela Institute, provides advanced Radiotherapy treatment in India with complete medical care.',
 }
 
 

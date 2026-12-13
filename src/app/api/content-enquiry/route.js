@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
-import { createContentEnquiry } from '@/lib/enquiries'
+import { createContentEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
+import { prisma } from '@/lib/prisma'
 import { validateMobileNumber } from '@/lib/phone-validation'
 import { sanitizePageUrl } from '@/lib/request-url'
 import { isValidCountryState, getCountryName, getStateName } from '@/lib/geo'
@@ -34,6 +35,13 @@ export async function POST(request) {
 
   if (errors.length > 0) {
     return NextResponse.json({ error: errors.join('; ') }, { status: 400 })
+  }
+
+  // Repeat of an enquiry this visitor just sent (double click / resubmit):
+  // acknowledge it without saving a second copy or calling Zoho again.
+  const duplicate = await findRecentDuplicateEnquiry(prisma.contentEnquiry, { phone: phoneResult.e164, email })
+  if (duplicate) {
+    return NextResponse.json({ ok: true, id: duplicate.id, duplicate: true })
   }
 
   try {

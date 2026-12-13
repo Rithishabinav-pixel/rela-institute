@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Heart and Lung Transplantation Team',
+  title: 'Best Heart and Lung Transplant Surgeon in Chennai | Dr. Rela Hospital',
+  description: 'Finding for the Best Heart and Lung Transplant Surgeons in Chennai? Dr. Rela Institute has a dedicated team in heart and lung transplant department, who are providing the best treatment for the patients in Critical Care Units.',
 }
 
 

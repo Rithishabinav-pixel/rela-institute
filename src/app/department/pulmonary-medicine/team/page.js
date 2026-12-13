@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Pulmonary Medicine Team',
+  title: 'Best Pulmonologist in Chennai | Lungs Specialist - Rela Hospital',
+  description: 'The pulmonologists at Rela Hospital are among the best in Chennai, India. For any lung treatment, get in touch with our lungs specialist.',
 }
 
 

@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Interventional Radiology and Imaging Services Team',
+  title: 'Top Doctors for Interventional Radiology and Imaging Services in Chennai | Dr. Rela Institute, India.',
+  description: 'Dr. Deepashree & Dr. Pushparajan Sundarrajan are the top consultants for Interventional Radiology and Imaging Services at Dr. Rela Institute Chennai, India.',
 }
 
 

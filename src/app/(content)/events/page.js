@@ -4,7 +4,8 @@ import ContentListing from '@/app/components/content/ContentListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Events',
+  title: 'Events - Rela Hospital',
+  description: 'Stay updated with the latest events and happenings at Rela Hospital. Explore our dynamic events page for a calendar full of health seminars, community workshops, medical awareness campaigns, and more.',
 }
 
 export default async function Page() {

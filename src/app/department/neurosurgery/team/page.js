@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Neurosurgery Team',
+  title: 'Best Neuro Surgeon In Chennai | Top Neuro Surgeon Near Me',
+  description: 'Dr. Rela Hospital has a highly experienced team of neuro surgeons in Chennai, India. Book an appointment with our neuro physician.',
 }
 
 

@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Hepatoblastoma - Rela Hospital",
-  description: "Learn about hepatoblastoma, a rare childhood liver cancer, including its stages, causes, symptoms, diagnosis, treatment options and possible complications.",
+  title: "Hepatoblastoma Treatment in Chennai | Hepatoblastoma Surgical Doctors in India",
+  description: "Learn about hepatoblastoma, a rare liver cancer in children, including its causes, symptoms, stages, treatment options, and survival rates.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/hepatoblastoma` },
 }
 

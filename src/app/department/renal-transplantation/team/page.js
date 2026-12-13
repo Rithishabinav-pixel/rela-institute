@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Renal Transplantation Team',
+  title: 'Best Renal Transplant Surgeon in Chennai | Renal Transplant Surgery in India',
+  description: 'Dr. Rela Hospital has eminent team of renal transplant surgeons who are treating patients. On emergency, meet the top renal transplantation specialist in Chennai.',
 }
 
 

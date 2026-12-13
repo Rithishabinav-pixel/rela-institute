@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Special Care Dentistry - Rela Hospital",
-  description: "Learn about special care dentistry at Rela Hospital, where patients with liver, kidney, neurological or other medical conditions, hospitalised patients and pregnant women receive dental care coordinated with their physicians.",
+  title: "Pregnancy Oral Care Treatment in India | Dr. Rela Institute, Chennai",
+  description: "At Rela Hospital, our team of dentists take special care in dentistry treatments. They take caution in providing dental treatment to patients with medical disorders, especially for pregnancy oral care treatment",
   alternates: { canonical: `${SITE_URL}/department/dental-surgery/special-care-dentistry` },
 }
 

@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react'
 import style from './FullImageRightContent.module.css'
 import Image from 'next/image';
+import Button from '../../UI/Button';
 
 export default function FullImageRightContent({noPaddingMobile,FullImageRightContentData}) {
 
@@ -44,6 +45,9 @@ export default function FullImageRightContent({noPaddingMobile,FullImageRightCon
                     <li key={i} dangerouslySetInnerHTML={{__html:item}}/>
                 ))}
                 </ul>
+            }
+            {FullImageRightContentData.link && 
+            <Button classname={`orange_btn`} text={`Read More`} link={FullImageRightContentData.link} />
             }
         </div>
     </div>

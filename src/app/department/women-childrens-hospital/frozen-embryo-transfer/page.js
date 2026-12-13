@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Frozen Embryo Transfer - Rela Hospital",
-  description: "Learn about frozen embryo transfer (FET) at Rela Institute's Women & Children's Hospital, a fertility treatment option offering greater control over transfer timing.",
+  description: "After fertilisation, embryos are monitored and allowed to develop for 3 to 5 days, aiming for high-quality embryos. Selected embryos are transferred into the",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/frozen-embryo-transfer` },
 }
 

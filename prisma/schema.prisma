@@ -11,25 +11,25 @@ datasource db {
 }
 
 model Department {
-  id             Int      @id @default(autoincrement())
-  departmentId   Int      @unique
-  name           String
-  nameNormalized String   @unique
-  slug           String?  @unique
-  icon           String?
-  showInHomepage Boolean  @default(false)
-  centerOfExcellence Boolean @default(false)
-  createdAt      DateTime @default(now())
-  updatedAt      DateTime @updatedAt
+  id                 Int      @id @default(autoincrement())
+  departmentId       Int      @unique
+  name               String
+  nameNormalized     String   @unique
+  slug               String?  @unique
+  icon               String?
+  showInHomepage     Boolean  @default(false)
+  centerOfExcellence Boolean  @default(false)
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
 
   doctorLinks       DoctorDepartment[]
-  doctorsSpeciality Doctor[]                 @relation("DoctorSpeciality")
+  doctorsSpeciality Doctor[]                    @relation("DoctorSpeciality")
   symptoms          DepartmentSymptom[]
   mediaArticles     MediaArticleDepartment[]
   successStories    SuccessStoryDepartment[]
   expertTalks       ExpertTalkDepartment[]
   events            EventDepartment[]
-  wellnessNetwork    WellnessNetworkDepartment[]
+  wellnessNetwork   WellnessNetworkDepartment[]
 
   @@map("departments")
 }
@@ -61,15 +61,15 @@ model Doctor {
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
-  speciality     Department           @relation("DoctorSpeciality", fields: [specialityId], references: [id])
-  departments    DoctorDepartment[]
-  tabs           DoctorTab[]
-  mediaArticles  MediaArticleDoctor[]
-  successStories SuccessStoryDoctor[]
-  expertTalks    ExpertTalkDoctor[]
-  events         EventDoctor[]
+  speciality      Department              @relation("DoctorSpeciality", fields: [specialityId], references: [id])
+  departments     DoctorDepartment[]
+  tabs            DoctorTab[]
+  mediaArticles   MediaArticleDoctor[]
+  successStories  SuccessStoryDoctor[]
+  expertTalks     ExpertTalkDoctor[]
+  events          EventDoctor[]
   wellnessNetwork WellnessNetworkDoctor[]
-  articles       DoctorArticle[]
+  articles        DoctorArticle[]
 
   @@map("doctors")
 }
@@ -421,20 +421,20 @@ model EventGalleryImage {
 }
 
 model HeroBanner {
-  id            Int      @id @default(autoincrement())
-  type          String   @default("content")
-  title         String?
-  fancyText     String?
-  description   String?  @db.Text
-  buttonText    String?
-  buttonType    String?  @default("common")
-  buttonLink    String?
-  desktopImage  String?
-  mobileImage   String?
-  bannerLink    String?
-  sortOrder     Int      @default(0)
-  createdAt     DateTime @default(now())
-  updatedAt     DateTime @updatedAt
+  id           Int      @id @default(autoincrement())
+  type         String   @default("content")
+  title        String?
+  fancyText    String?
+  description  String?  @db.Text
+  buttonText   String?
+  buttonType   String?  @default("common")
+  buttonLink   String?
+  desktopImage String?
+  mobileImage  String?
+  bannerLink   String?
+  sortOrder    Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
 
   @@map("hero_banners")
 }
@@ -484,25 +484,29 @@ model Job {
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
-  jobTitle    JobTitle    @relation(fields: [jobTitleId], references: [id], onDelete: Restrict)
-  jobCategory JobCategory @relation(fields: [jobCategoryId], references: [id], onDelete: Restrict)
-  jobLocation JobLocation @relation(fields: [jobLocationId], references: [id], onDelete: Restrict)
+  jobTitle        JobTitle        @relation(fields: [jobTitleId], references: [id], onDelete: Restrict)
+  jobCategory     JobCategory     @relation(fields: [jobCategoryId], references: [id], onDelete: Restrict)
+  jobLocation     JobLocation     @relation(fields: [jobLocationId], references: [id], onDelete: Restrict)
   careerEnquiries CareerEnquiry[]
 
   @@map("jobs")
 }
 
 model ContactEnquiry {
-  id                Int      @id @default(autoincrement())
+  id                Int       @id @default(autoincrement())
   name              String
   email             String
   phone             String
   preferredLocation String?
   lookingFor        String?
-  message           String?  @db.Text
+  message           String?   @db.Text
   pageUrl           String?
-  emailStatus       String   @default("pending")
-  createdAt         DateTime @default(now())
+  emailStatus       String    @default("pending")
+  zohoStatus        String?
+  zohoAttempts      Int       @default(0)
+  zohoError         String?   @db.Text
+  zohoSyncedAt      DateTime?
+  createdAt         DateTime  @default(now())
 
   @@map("contact_enquiries")
 }
@@ -529,40 +533,48 @@ model CareerEnquiry {
 }
 
 model ContentEnquiry {
-  id          Int      @id @default(autoincrement())
-  name        String
-  email       String
-  phone       String
-  country     String?
-  state       String?
-  enquiryType String?
-  message     String?  @db.Text
-  pageUrl     String?
-  emailStatus String   @default("pending")
-  createdAt   DateTime @default(now())
+  id           Int       @id @default(autoincrement())
+  name         String
+  email        String
+  phone        String
+  country      String?
+  state        String?
+  enquiryType  String?
+  message      String?   @db.Text
+  pageUrl      String?
+  emailStatus  String    @default("pending")
+  zohoStatus   String?
+  zohoAttempts Int       @default(0)
+  zohoError    String?   @db.Text
+  zohoSyncedAt DateTime?
+  createdAt    DateTime  @default(now())
 
   @@map("content_enquiries")
 }
 
 model DoctorEnquiry {
-  id          Int      @id @default(autoincrement())
-  name        String
-  email       String
-  phone       String
-  country     String?
-  state       String?
-  enquiryType String?
-  message     String?  @db.Text
-  pageUrl     String?
-  emailStatus String   @default("pending")
-  createdAt   DateTime @default(now())
+  id           Int       @id @default(autoincrement())
+  name         String
+  email        String
+  phone        String
+  country      String?
+  state        String?
+  enquiryType  String?
+  message      String?   @db.Text
+  pageUrl      String?
+  emailStatus  String    @default("pending")
+  zohoStatus   String?
+  zohoAttempts Int       @default(0)
+  zohoError    String?   @db.Text
+  zohoSyncedAt DateTime?
+  createdAt    DateTime  @default(now())
 
   @@map("doctor_enquiries")
 }
 
 model AppointmentEnquiry {
-  id            Int      @id @default(autoincrement())
-  source        String   @default("prof-mohamed-rela")
+  id            Int       @id @default(autoincrement())
+  source        String    @default("prof-mohamed-rela")
   firstName     String
   lastName      String
   gender        String
@@ -570,13 +582,17 @@ model AppointmentEnquiry {
   email         String
   phone         String
   country       String
-  medicalIssue  String   @db.Text
+  medicalIssue  String    @db.Text
   reportMethod  String
   reportUrl     String?
   preferredWeek DateTime
   pageUrl       String?
-  emailStatus   String   @default("pending")
-  createdAt     DateTime @default(now())
+  emailStatus   String    @default("pending")
+  zohoStatus    String?
+  zohoAttempts  Int       @default(0)
+  zohoError     String?   @db.Text
+  zohoSyncedAt  DateTime?
+  createdAt     DateTime  @default(now())
 
   reportFiles AppointmentReportFile[]
 
@@ -650,11 +666,11 @@ model HealthPackageTest {
 }
 
 model HealthPackageFaq {
-  id              Int      @id @default(autoincrement())
+  id              Int    @id @default(autoincrement())
   healthPackageId Int
   heading         String
-  answer          String   @db.Text
-  sortOrder       Int      @default(0)
+  answer          String @db.Text
+  sortOrder       Int    @default(0)
 
   healthPackage HealthPackage @relation(fields: [healthPackageId], references: [id], onDelete: Cascade)
 
@@ -662,22 +678,50 @@ model HealthPackageFaq {
 }
 
 model PackageEnquiry {
-  id                  Int      @id @default(autoincrement())
+  id                  Int       @id @default(autoincrement())
   name                String
   email               String
   phone               String
   preferredLocation   String?
-  message             String?  @db.Text
+  message             String?   @db.Text
   packageId           Int?
   packageNameSnapshot String?
   packageSlugSnapshot String?
   pageUrl             String?
-  emailStatus         String   @default("pending")
-  createdAt           DateTime @default(now())
+  emailStatus         String    @default("pending")
+  zohoStatus          String?
+  zohoAttempts        Int       @default(0)
+  zohoError           String?   @db.Text
+  zohoSyncedAt        DateTime?
+  createdAt           DateTime  @default(now())
 
   package HealthPackage? @relation(fields: [packageId], references: [id], onDelete: SetNull)
 
   @@map("package_enquiries")
+}
+
+// Enquiries from forms that have no dedicated table: the static landing pages
+// under public/lp and the Academics, International Patients and Second
+// Opinion forms. Form-specific fields live in `details`.
+model WebsiteEnquiry {
+  id                     Int       @id @default(autoincrement())
+  formName               String
+  name                   String
+  phone                  String
+  email                  String?
+  message                String?   @db.Text
+  details                Json?
+  attachmentPath         String?
+  attachmentOriginalName String?
+  pageUrl                String?
+  zohoStatus             String?
+  zohoAttempts           Int       @default(0)
+  zohoError              String?   @db.Text
+  zohoSyncedAt           DateTime?
+  createdAt              DateTime  @default(now())
+
+  @@index([phone, formName, createdAt])
+  @@map("website_enquiries")
 }
 
 model Newsletter {

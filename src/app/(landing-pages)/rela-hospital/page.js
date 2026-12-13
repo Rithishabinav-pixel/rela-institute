@@ -6,7 +6,7 @@ import style from "../landing.module.css"
 
 export const metadata = {
   title: "Rela | Multi Speciality Hospital",
-  description: "Dr. Rela Institute & Medical Centre is an international quaternary care hospital in Chromepet, Chennai with 450 beds, 130 critical care beds and 14 operating rooms.",
+  description: "Dr. Rela Institute & Medical Centre, an international medical facility, is a quaternary care hospital. We have access to cutting-edge technology and experienced, caring medical professionals. We’re dedicated to foster and respond to the needs of our patients along with compassion and care. Our hospital has a facility of over 450 beds inclusive of 130 critical care beds, 14 operating rooms, contemporary reference laboratories and radiology services. The hospital is in a sprawling area of 36 acres of land located in Chromepet, Chennai, India.",
   alternates: { canonical: `${SITE_URL}/rela-hospital` },
 }
 

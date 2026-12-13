@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Deceased Donor Liver Transplantation - Rela Hospital",
-  description: "Learn about deceased donor (cadaver) liver transplantation at Rela Hospital, including the waiting list process, donor liver allocation, and what to expect while waiting.",
+  title: "Deceased Donor Liver Transplantation in Chennai | Dr Rela Institute, India",
+  description: "Wait listing process for Deceased Donor Liver Transplantation in Chennai at Dr Rela Institute helps out patients with serious liver disease who do not have a suitable family donor.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/deceased-donor-liver-transplantation` },
 }
 

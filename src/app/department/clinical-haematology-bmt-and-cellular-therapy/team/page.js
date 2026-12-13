@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Department of Clinical Haematology Team',
+  title: 'Blood Cancer Doctors in Chennai | Dr. Rela Institute, India',
+  description: 'Dr. Rela Institute has a multidisciplinary team of doctors in Chennai who treat each cancer patient with utmost care.',
 }
 
 

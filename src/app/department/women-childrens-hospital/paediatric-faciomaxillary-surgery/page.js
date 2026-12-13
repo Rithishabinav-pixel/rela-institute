@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
   title: "Paediatric Faciomaxillary Surgery - Rela Hospital",
-  description: "Learn about the Cleft & Craniofacial Centre at the Women & Children's Hospital at Rela Institute, offering comprehensive paediatric faciomaxillary and craniofacial care from infancy to adulthood.",
+  description: "The Cleft & Craniofacial Centre is located on the 3rd and 4th floor of the administrative building. It's a comprehensive facility for taking care of",
   alternates: { canonical: `${SITE_URL}/department/women-childrens-hospital/paediatric-faciomaxillary-surgery` },
 }
 

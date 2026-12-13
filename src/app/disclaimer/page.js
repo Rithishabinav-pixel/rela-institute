@@ -3,6 +3,11 @@ import ContentPageBanner from '../components/UI/ContentPageBanner'
 import "@/app/components/UI/ContentPageBanner.css"
 import Link from 'next/link'
 
+export const metadata = {
+  title: "DISCLAIMER - Rela Hospital",
+  description: "We at Dr. Rela Hospital offer you the online booking for medical facilities quite in advance to avoid any inconveniences. Kindly provide all the",
+}
+
 export default function page() {
   return (
     <>

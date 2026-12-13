@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Menopausal & Preventive Care - Rela Hospital",
-  description: "Learn about menopausal issues, its stages, diagnosis and treatments, along with related preventive care topics such as urinary incontinence, gynaecological cancers and cosmetic gynaecology.",
+  title: "Menopause Treatment in Chennai | Best Menopause Gynaecologist in India",
+  description: "Find the top menopause gynaecologist in Chennai at Rela Hospital, one of the best gynaecology hospital in India providing treatment for critical menopausal problems.",
   alternates: { canonical: `${SITE_URL}/department/obstetrics-and-gynaecology/menopausal-preventive-care` },
 }
 

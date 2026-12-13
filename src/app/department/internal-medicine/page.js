@@ -2,6 +2,11 @@ import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Internal Medicine - Rela Hospital",
+  description: "Internists at Rela Hospital Department of Internal Medicine in Chennai are primary care doctors who are experts in treating patients with common as well as rare diseases.",
+}
+
 const departmentName = "internal-medicine"
 const MAX_SLIDER_DOCTORS = 7
 

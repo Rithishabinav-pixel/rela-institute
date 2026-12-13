@@ -1,5 +1,24 @@
 import Client from './client';
+import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
-export default function Page() {
-  return <Client />;
+export const metadata = {
+  title: "Arthroscopy: Purpose, Procedure, Recovery",
+  description: "Arthroscopy is a surgical procedure that is performed on joints. It is done to diagnose and treat joint problems. It is a minimally invasive procedure.",
+}
+
+const departmentName = "arthroscopy-sports-medicine"
+const MAX_SLIDER_DOCTORS = 7
+
+export default async function Page() {
+  const departmentDoctors = await listDoctorsByDepartmentSlug(departmentName)
+
+  const doctorsData = departmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+    image: doctor.image || '/assets/images/doc-sample-img.png',
+    name: doctor.name,
+    speciality: doctor.speciality?.name || '',
+    position: doctor.position,
+    link: `/doctors/${doctor.slug}`,
+  }))
+
+  return <Client doctorsData={doctorsData} />;
 }

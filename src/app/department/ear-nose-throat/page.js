@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Ear, Nose & Throat - Rela Hospital",
+  description: "The ENT or the ear nose and throat department in Rela Hospital caters to the diagnosis and treatment of people who are suffering from illnesses and disorders pertaining to the Ear, Nose and Throat.",
+}
+
 const departmentName = "ear-nose-throat"
 const MAX_SLIDER_DOCTORS = 7
 

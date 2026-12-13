@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Budd Chiari Syndrome - Rela Hospital",
-  description: "Learn about Budd-Chiari syndrome (hepatic vein thrombosis), including its causes, symptoms, types, diagnosis, treatment, risk factors and prevention.",
+  title: "Budd Chiari Syndrome Treatment: Symptoms & Causes",
+  description: "Budd-Chiari Syndrome is a rare liver vein disorder causing clots, liver damage, and complications. Learn causes, symptoms, and treatments.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/budd-chiari-syndrome` },
 }
 

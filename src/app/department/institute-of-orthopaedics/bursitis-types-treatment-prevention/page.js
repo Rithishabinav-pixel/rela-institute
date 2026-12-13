@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Bursitis: Types, Treatment & Prevention - Rela Hospital",
-  description: "Understand bursitis, the inflammation of the fluid-filled bursae that cushion joints, including its causes, risk factors, types, symptoms, diagnosis, treatment and prevention.",
+  title: "Bursitis: Types, Treatment & Prevention",
+  description: "Bursitis refers to the inflammation of the bursae, which are small fluid-filled sacs that provide cushioning and reduce friction between bones, tendons, and",
   alternates: { canonical: `${SITE_URL}/department/institute-of-orthopaedics/bursitis-types-treatment-prevention` },
 }
 

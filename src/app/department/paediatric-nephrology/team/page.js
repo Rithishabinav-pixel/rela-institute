@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Paediatric Nephrology Team',
+  title: 'Best Paediatric Nephrology Surgeons in Chennai | Paediatric Nephrology Treatment in India',
+  description: 'Dr. Rela Hospital has renowned team of paediatric nephrology surgeons and specialists who are treating paediatric patients. On emergency, meet the top paediatric nephrology specialist in Chennai.',
 }
 
 

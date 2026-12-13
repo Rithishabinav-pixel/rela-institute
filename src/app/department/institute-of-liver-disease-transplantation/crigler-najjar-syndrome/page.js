@@ -3,8 +3,8 @@ import Client from './Client'
 import { SITE_URL } from '@/lib/sitemap/config'
 
 export const metadata = {
-  title: "Crigler Najjar Syndrome - Rela Hospital",
-  description: "Learn about Crigler-Najjar syndrome, a rare congenital bilirubin disorder in children, including its types, causes, symptoms, diagnosis and treatment options.",
+  title: "Crigler Najjar Syndrome: Symptoms, Diagnosis & Treatment",
+  description: "Learn about Crigler-Najjar Syndrome, its causes, symptoms, treatment options, and expert pediatric liver care at Dr. Rela Hospital.",
   alternates: { canonical: `${SITE_URL}/department/institute-of-liver-disease-transplantation/crigler-najjar-syndrome` },
 }
 

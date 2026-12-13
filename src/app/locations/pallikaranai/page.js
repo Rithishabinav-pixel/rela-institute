@@ -1,6 +1,11 @@
 import Client from './client'
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
 
+export const metadata = {
+  title: "Rela Clinic – Pallikaranai",
+  description: "Located in the heart of Pallikaranai, Rela Clinic brings world-class healthcare closer to everyday life. Designed for convenience and continuity, the clinic offers access to experienced doctors, essential diagnostics, and smooth referral pathways to advanced care—without the need to travel long distances.",
+}
+
 export default async function page() {
   const [allTestimonialsResult, featuredTestimonialsResult] = await Promise.all([
     listAllTestimonialsPublic({ cursor: 0, limit: 20 }).catch(() => ({ items: [] })),

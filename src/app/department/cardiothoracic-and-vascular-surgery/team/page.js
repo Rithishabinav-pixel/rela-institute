@@ -6,7 +6,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Cardiothoracic and Vascular Surgery Team',
+  title: 'Best Cardiologists in Chennai | Top Cardiac Surgeons in India',
+  description: 'Dr. Rela Hospital has best cardio-thoracic surgeons in Chennai who treat all the patients who are suffering from heart related diseases.',
 }
 
 

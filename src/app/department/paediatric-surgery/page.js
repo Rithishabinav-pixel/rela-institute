@@ -1,6 +1,11 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
+export const metadata = {
+  title: "Paediatric Surgery - Rela Hospital",
+  description: "Rela Hospital’s Department of Paediatric Surgery is well-known across the globe for our nonpareil surgeons, who are globally recognized in paediatric surgery and they have a long history of providing advanced and compassionate treatment to their patients.",
+}
+
 const departmentName = "paediatric-surgery"
 const MAX_SLIDER_DOCTORS = 7
 
