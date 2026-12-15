@@ -1,8 +1,9 @@
 import { NextResponse } from 'next/server'
 import { createWebsiteEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
 import { validateMobileNumber } from '@/lib/phone-validation'
-import { sanitizePageUrl } from '@/lib/request-url'
+import { sanitizePageUrl, sanitizeReferrerUrl } from '@/lib/request-url'
 import { isAllowedResumeType, saveUploadedResume } from '@/lib/resume-upload'
+import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 import { prisma } from '@/lib/prisma'
 
 // Single submission endpoint for every form that has no dedicated enquiry
@@ -188,6 +189,9 @@ export async function POST(request) {
       attachmentPath: savedAttachment?.storedPath ?? null,
       attachmentOriginalName: savedAttachment?.originalName ?? null,
       pageUrl: sanitizePageUrl(text(fields.pageUrl)),
+      source: 'website',
+      deviceType: getDeviceTypeFromHeaders(request.headers),
+      referrerUrl: sanitizeReferrerUrl(text(fields.referrerUrl)),
     })
 
     return NextResponse.json({ ok: true, id: record.id })

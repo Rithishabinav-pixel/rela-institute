@@ -42,10 +42,15 @@
     gap: 16px;
 }
 
-.articleDetail .container,
 #sidebar .cards{
     gap: 30px;
 }
+
+.articleDetail .container{
+    gap: 50px;
+    align-items: flex-start;
+}
+
 
 .articleDetail .container .topContent .taxonomies_container>div,
 .articleDetail .container .topContent .share,
@@ -57,11 +62,24 @@
     width: 40px;
 }
 
-.articleDetail .container .topContent .taxonomies_container>div.dept{
+.articleDetail .container .topContent .taxonomies_container>div:not(:last-child){
+    padding-right: 16px;
+    border-right: solid rgba(0, 0, 0, 0.1) 1px;
+}
+
+.articleDetail .container .topContent .taxonomies_container>div.doctor img{
+aspect-ratio: 1 / 1;
+background-color: var(--gray);
+    border: solid rgba(0, 0, 0, 0.075) 1px;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.308);
+border-radius: 100%;
+}
+
+/* .articleDetail .container .topContent .taxonomies_container>div.dept{
     padding: 0 16px;
     border-right: solid black 1px;
     border-left: solid black 1px;
-}
+} */
 
 .articleDetail .container .topContent .taxonomies_container,
 .articlesGrid .containe{
@@ -105,12 +123,21 @@
     gap: 40px;
 }
 
+
+
 .articleDetail .container #sidebar{
     width: 25%;
+     position: sticky;
+    top: 65px;
 }
 
 .articleDetail .container  .topContent{
     gap: 30px;
+}
+
+
+:global(body:has(header[class*="__fixedHeader"])) .articleDetail .container #sidebar {
+  top: 136px;
 }
 
 
@@ -135,6 +162,10 @@ width: 100%;
 #sidebar .cards .card .content p,
 #sidebar .cards .card .content h3{
     color: black;
+    font-family: var(--font-custom), sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
 }
 
 #sidebar .cards .card .content h3{
@@ -150,6 +181,29 @@ width: 100%;
 
 .articleDetail .container  .articleContents>*{
   margin-bottom: 16px;
+}
+
+.articleDetail .container  .articleContents>* a{
+    display: inline;
+    text-decoration: none;
+}
+
+.articleDetail .container  .articleContents>* a,
+.articleDetail .container  .articleContents>* a *{
+    color: var(--orange) !important;
+}
+
+.articleDetail .container  .articleContents table{
+    border-collapse: collapse;
+}
+
+.articleDetail .container  .articleContents table tr td{
+    border: solid black 1px;
+    padding: 6px;
+}
+
+.articleDetail .container  .articleContents b{
+    font-weight: 500;
 }
 
 /* responsive  */
@@ -183,6 +237,11 @@ width: 100%;
 
 /* tablet  */
 @media screen and (max-width:1200px){
+
+     .articleDetail .container #sidebar{
+    position: unset;
+    top: unset;
+}
 
        .articleDetail{
     padding-bottom: 50px;

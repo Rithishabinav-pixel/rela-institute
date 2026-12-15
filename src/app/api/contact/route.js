@@ -2,7 +2,8 @@ import { NextResponse } from 'next/server'
 import { createContactEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
 import { prisma } from '@/lib/prisma'
 import { validateMobileNumber } from '@/lib/phone-validation'
-import { sanitizePageUrl } from '@/lib/request-url'
+import { sanitizePageUrl, sanitizeReferrerUrl } from '@/lib/request-url'
+import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -47,6 +48,9 @@ export async function POST(request) {
       lookingFor: lookingFor || null,
       message: message || null,
       pageUrl: sanitizePageUrl(body.pageUrl),
+      source: 'website',
+      deviceType: getDeviceTypeFromHeaders(request.headers),
+      referrerUrl: sanitizeReferrerUrl(body.referrerUrl),
     })
 
     return NextResponse.json({ ok: true, id: record.id })

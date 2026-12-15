@@ -1,0 +1,24 @@
+import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
+import Client from "./client";
+
+export const metadata = {
+  title: "Neurosciences - Rela Hospital",
+  description: "Neuroscience, also called neural science, is the study of how the nervous system develops, structures and functions.",
+};
+
+const MAX_SLIDER_DOCTORS = 7;
+
+export default async function Page() {
+  const doctors = await listDoctorsByDepartmentSlug('institute-of-neuro-sciences');
+  const doctorsData = doctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
+    image: doctor.image || '/assets/images/doc-sample-img.png',
+    name: doctor.name,
+    speciality: doctor.speciality?.name || '',
+    position: doctor.position,
+    link: `/doctors/${doctor.slug}`,
+  }));
+
+  return (
+    <Client doctorsData={doctorsData} />
+  );
+}

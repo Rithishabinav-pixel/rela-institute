@@ -7,6 +7,7 @@ import Image from "next/image"
 import PhoneInput from "react-phone-number-input"
 import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
+import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
 
 const ENQUIRY_TYPES = ["Appointment", "Second Opinion", "Video Consultation"]
@@ -47,11 +48,11 @@ export default function LiverEnquiryForm() {
     const fullMessage = `Enquiry Type: ${enquiryType}\nPreferred Date / Time: ${preferredDateTime || "-"}\n\n${message}`
 
     try {
-      const pageUrl = typeof window !== "undefined" ? `${window.location.pathname}${window.location.search}` : ""
+      const { pageUrl, referrerUrl } = getSubmissionPageContext()
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, lookingFor: `Liver Disease Management - ${enquiryType}`, message: fullMessage, pageUrl }),
+        body: JSON.stringify({ name, email, phone, lookingFor: `Liver Disease Management - ${enquiryType}`, message: fullMessage, pageUrl, referrerUrl }),
       })
       const data = await res.json()
 

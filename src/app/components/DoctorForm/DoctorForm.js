@@ -7,6 +7,7 @@ import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
+import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 import CountryStateFields from "../UI/CountryStateFields";
 
 const ENQUIRY_TYPES = ["Specialities", "Symptoms", "International Patients", "Appointments", "Health Packages", "Others"];
@@ -43,11 +44,11 @@ export default function DoctorForm() {
     setStatus(null);
 
     try {
-      const pageUrl = typeof window !== "undefined" ? `${window.location.pathname}${window.location.search}` : "";
+      const { pageUrl, referrerUrl } = getSubmissionPageContext();
       const res = await fetch("/api/doctor-enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, country: countryIso, state: stateIso, enquiryType, message, pageUrl }),
+        body: JSON.stringify({ name, email, phone, country: countryIso, state: stateIso, enquiryType, message, pageUrl, referrerUrl }),
       });
       const data = await res.json();
 

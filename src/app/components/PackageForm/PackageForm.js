@@ -7,6 +7,7 @@ import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
+import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
 const PREFERRED_LOCATIONS = ["Chennai", "Kilpauk", "Nanganallur", "Red Hills"];
 
@@ -40,7 +41,7 @@ export default function PackageForm({ package: pkg }) {
     setStatus(null);
 
     try {
-      const pageUrl = typeof window !== "undefined" ? `${window.location.pathname}${window.location.search}` : "";
+      const { pageUrl, referrerUrl } = getSubmissionPageContext();
       const res = await fetch("/api/package-enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -51,6 +52,7 @@ export default function PackageForm({ package: pkg }) {
           preferredLocation,
           message,
           pageUrl,
+          referrerUrl,
           packageId: pkg?.id,
           packageName: pkg?.testName,
           packageSlug: pkg?.slug,

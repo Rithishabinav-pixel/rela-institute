@@ -15,6 +15,39 @@ function formatValue(value) {
   return String(value)
 }
 
+const DEVICE_LABELS = { desktop: 'Desktop', mobile: 'Mobile', tablet: 'Tablet', unknown: 'Unknown' }
+const URL_FIELD_KEYS = new Set(['pageUrl', 'referrerUrl'])
+
+function isSafeLinkHref(value) {
+  if (typeof value !== 'string' || !value) return false
+  if (value.startsWith('/') && !value.startsWith('//')) return true
+  try {
+    const parsed = new URL(value)
+    return parsed.protocol === 'http:' || parsed.protocol === 'https:'
+  } catch {
+    return false
+  }
+}
+
+// Renders device/source/URL tracking fields with their own fallback text and
+// link handling; falls back to formatValue for every other field so existing
+// columns keep their current display.
+function formatFieldValue(key, value) {
+  if (key === 'deviceType') return value ? DEVICE_LABELS[value] || 'Not Available' : 'Not Available'
+  if (key === 'source' || URL_FIELD_KEYS.has(key)) {
+    if (!value) return 'Not Available'
+    if (URL_FIELD_KEYS.has(key) && isSafeLinkHref(value)) {
+      return (
+        <a href={value} target="_blank" rel="noopener noreferrer">
+          {value}
+        </a>
+      )
+    }
+    return String(value)
+  }
+  return formatValue(value)
+}
+
 function DetailModal({ typeConfig, enquiry, onClose }) {
   const dateFields = new Set(['createdAt', ...(typeConfig.dateFields || [])])
 
@@ -27,7 +60,7 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
           <div className={style.detailRow} key={key}>
             <div className={style.detailLabel}>{label}</div>
             <div className={style.detailValue}>
-              {dateFields.has(key) && enquiry[key] ? formatValue(new Date(enquiry[key])) : formatValue(enquiry[key])}
+              {dateFields.has(key) && enquiry[key] ? formatValue(new Date(enquiry[key])) : formatFieldValue(key, enquiry[key])}
             </div>
           </div>
         ))}
@@ -202,7 +235,7 @@ export default function EnquiriesPageClient({ initialResults }) {
               activeResult.items.map((enquiry) => (
                 <tr key={enquiry.id}>
                   {activeTypeConfig.columns.map((col) => (
-                    <td key={col.key}>{col.render ? col.render(enquiry) : formatValue(enquiry[col.key])}</td>
+                    <td key={col.key}>{col.render ? col.render(enquiry) : formatFieldValue(col.key, enquiry[col.key])}</td>
                   ))}
                   <td>{new Date(enquiry.createdAt).toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })}</td>
                   <td>

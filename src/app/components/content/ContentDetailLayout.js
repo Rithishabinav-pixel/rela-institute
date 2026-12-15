@@ -192,6 +192,9 @@ export default async function ContentDetailLayout({ item, relatedItems, basePath
 
           {related.length > 0 && (
             <aside id={style.sidebar}>
+                <div className={style.formArea}>
+                  <ContentForm/>
+              </div>
               <h2>{relatedHeading}</h2>
               <div className={style.cards}>
                 {related.map((relatedItem) => (
@@ -207,9 +210,7 @@ export default async function ContentDetailLayout({ item, relatedItems, basePath
                 ))}
               </div>
 
-              <div className={style.formArea}>
-                  <ContentForm/>
-              </div>
+            
 
             </aside>
           )}

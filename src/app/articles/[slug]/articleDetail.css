@@ -1,5 +1,5 @@
 p.wp-block-paragraph a,
-ul.wp-block-list li a{
+uldiv[class*="articleContents"] ul:not(.ez-toc-list) li a{
     display: contents;
 }
 
@@ -19,14 +19,14 @@ h3.wp-block-heading{
 #ez-toc-container>nav ul,
 .rank-math-list,
 .rank-math-list-item,
-.wp-block-list {
+ div[class*="articleContents"] ul:not(.ez-toc-list):not(.ez-toc-list ul) {
     display: flex;
     flex-direction: column;
 }
 
 .rank-math-list,
 .rank-math-list-item,
-.wp-block-list{
+div[class*="articleContents"] ul:not(.ez-toc-list):not(.ez-toc-list ul){
     gap: 16px;
 }
 
@@ -40,9 +40,18 @@ h3.wp-block-heading{
 }
 
 #ez-toc-container>nav ul li a{
-    color: black;
+    color: black !important;
 }
 
+#ez-toc-container>nav ul li a:hover{
+    color: var(--orange) !important;
+}
+
+
+.wp-block-paragraph:has(script){
+    position: absolute;
+    opacity: 0;
+}
 
 
 .rank-math-list-item h3{
@@ -52,12 +61,12 @@ h3.wp-block-heading{
     font-weight: 600;
 }
 
-.wp-block-list li{
+div[class*="articleContents"] ul:not(.ez-toc-list):not(.ez-toc-list ul) li{
     position: relative;
     padding-left: 32px;
 }
 
-.wp-block-list li::before{
+div[class*="articleContents"] ul:not(.ez-toc-list):not(.ez-toc-list ul) li::before{
     position: absolute;
     content: '';
     width: 24px;
@@ -114,15 +123,24 @@ padding: 16px;
     width: 2px;
     background-color: var(--orange);
     transform-origin: center center;
+    transition: transform 0.3s ease;
+
 }
 
-#ez-toc-container .ez-toc-title-container::after{
+#ez-toc-container .ez-toc-title-container::after {
     transform: translateY(-50%) rotate(-90deg);
+}
 
+#ez-toc-container .ez-toc-title-container:has(+ nav.active)::before {
+    transform: translateY(-50%) rotate(-90deg);
 }
 
 #ez-toc-container .ez-toc-title-toggle{
     display: none;
+}
+
+.wp-block-image img{
+    width: 100%;
 }
 
 /* responsive  */

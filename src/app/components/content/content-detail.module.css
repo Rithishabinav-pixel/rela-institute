@@ -71,12 +71,17 @@
     gap: 16px;
 }
 
-.articleDetail .container,
+
 #sidebar .cards,
 .articleDetail .container .gallery .cards,
 .articleDetail .container .department .cards,
 .articleDetail .container .doctors .cards{
     gap: 30px;
+}
+
+.articleDetail .container{
+    gap: 50px;
+    align-items: flex-start;
 }
 
 .articleDetail .container .topContent .taxonomies_container>div,
@@ -189,12 +194,12 @@ width: 100%;
   margin-bottom: 16px;
 }
 
-#sidebar .formArea{
+#sidebar{
     position: sticky;
     top: 65px;
 }
 
-:global(body:has(header[class*="__fixedHeader"])) #sidebar .formArea {
+:global(body:has(header[class*="__fixedHeader"])) #sidebar {
   top: 136px;
 }
 
@@ -229,7 +234,7 @@ width: 100%;
 /* tablet  */
 @media screen and (max-width:1200px){
 
-    #sidebar .formArea{
+    #sidebar{
     position: unset;
     top: unset;
 }

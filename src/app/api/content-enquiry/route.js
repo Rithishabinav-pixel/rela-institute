@@ -2,8 +2,9 @@ import { NextResponse } from 'next/server'
 import { createContentEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
 import { prisma } from '@/lib/prisma'
 import { validateMobileNumber } from '@/lib/phone-validation'
-import { sanitizePageUrl } from '@/lib/request-url'
+import { sanitizePageUrl, sanitizeReferrerUrl } from '@/lib/request-url'
 import { isValidCountryState, getCountryName, getStateName } from '@/lib/geo'
+import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -54,6 +55,11 @@ export async function POST(request) {
       enquiryType: enquiryType || null,
       message: message || null,
       pageUrl: sanitizePageUrl(body.pageUrl),
+      source: 'website',
+      deviceType: getDeviceTypeFromHeaders(request.headers),
+      referrerUrl: sanitizeReferrerUrl(body.referrerUrl),
+      articleTitle: (body.articleTitle || '').trim().slice(0, 300) || null,
+      articleSlug: (body.articleSlug || '').trim().slice(0, 300) || null,
     })
 
     return NextResponse.json({ ok: true, id: record.id })

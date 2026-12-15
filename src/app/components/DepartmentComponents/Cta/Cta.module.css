@@ -32,6 +32,12 @@ flex-direction: column;
 gap: 16px;
 }
 
+.yourCare_section .container .content,
+.yourCare_section .container .stats{
+  position: relative;
+  z-index: 2;
+}
+
 .yourCare_section .container .image{
   width: 20%;
   transform-origin: bottom center;
@@ -77,6 +83,8 @@ opacity: 0.2;
 
 
 /* responsive  */
+
+
 
 /* laptop  */
 

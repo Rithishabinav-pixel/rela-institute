@@ -6,6 +6,7 @@ import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from 'next/image';
 import { validateMobileNumber } from "@/lib/phone-validation";
+import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const URL_REGEX = /^https?:\/\/[^\s]+$/i
@@ -155,7 +156,7 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
         setFormMessage(null);
 
         try {
-            const pageUrl = typeof window !== "undefined" ? `${window.location.pathname}${window.location.search}` : "";
+            const { pageUrl, referrerUrl } = getSubmissionPageContext();
             const formData = new FormData();
             formData.append("firstName", firstName);
             formData.append("lastName", lastName);
@@ -173,6 +174,7 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
             }
             formData.append("preferredWeek", preferredWeek);
             formData.append("pageUrl", pageUrl);
+            formData.append("referrerUrl", referrerUrl || "");
 
             const res = await fetch("/api/appointment-enquiry", { method: "POST", body: formData });
             const data = await res.json();

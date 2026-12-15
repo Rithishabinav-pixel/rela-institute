@@ -84,7 +84,7 @@ const secondFaq = treatmentData.slice(splitIndex);
     </ul>
   )}
 
-  {item.text && <p>{item.text}</p>}
+  {item.text && <p dangerouslySetInnerHTML={{__html:item.text}}/>}
 
   {item.html && (
     <div dangerouslySetInnerHTML={{ __html: item.html }} />

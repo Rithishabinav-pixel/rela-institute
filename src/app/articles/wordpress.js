@@ -3,6 +3,7 @@ export const FALLBACK_IMAGE = '/assets/images/sample-article-img.png'
 const PER_PAGE = 100
 const ARTICLES_CATEGORY_SLUG = 'articles'
 const DEPARTMENT_FIELD = 'departments'
+const DOCTOR_FIELD = 'doctors'
 
 async function fetchPage(endpoint, params, page, perPage = PER_PAGE) {
   const query = new URLSearchParams({ ...params, per_page: perPage, page })
@@ -77,8 +78,8 @@ export async function getArticlesCategoryId() {
   return category?.id ?? null
 }
 
-export function getDepartmentIds(post) {
-  const value = post.acf?.[DEPARTMENT_FIELD]
+function getAcfIds(post, field) {
+  const value = post.acf?.[field]
   if (!value) return []
 
   return [value]
@@ -87,12 +88,30 @@ export function getDepartmentIds(post) {
     .filter((id) => Number.isInteger(id) && id > 0)
 }
 
+export function getDepartmentIds(post) {
+  return getAcfIds(post, DEPARTMENT_FIELD)
+}
+
+export function getDoctorIds(post) {
+  return getAcfIds(post, DOCTOR_FIELD)
+}
+
 export async function getDepartments(ids) {
   if (ids.length === 0) return []
 
   return fetchAll('department', {
     include: ids.join(','),
     status: 'publish',
-    _fields: 'id,title',
+    _fields: 'id,title,slug,link',
+  })
+}
+
+export async function getWpDoctors(ids) {
+  if (ids.length === 0) return []
+
+  return fetchAll('doctor', {
+    include: ids.join(','),
+    status: 'publish',
+    _fields: 'id,title,slug,link',
   })
 }

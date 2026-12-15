@@ -13,11 +13,12 @@ import {
   formatDate,
   getArticlePath,
   getArticlesCategoryId,
-  getDepartmentIds,
-  getDepartments,
   getFeaturedMedia,
 } from '../wordpress'
+import { getArticleDepartments, getArticleDoctors } from './associations'
 import ArticleContent from './ArticleContent'
+import ArticlesForm from '@/app/components/ArticlesForm/ArticlesForm'
+import GlobalShare from './GlobalShare'
 
 const FEATURE_FALLBACK_IMAGE = '/assets/images/sample-feature-img.png'
 const RELATED_LIMIT = 5
@@ -74,11 +75,6 @@ async function getRelatedArticles(post, categoryId) {
     })
 }
 
-async function getDepartmentName(post) {
-  const departments = await getDepartments(getDepartmentIds(post))
-  return departments.map((department) => decodeEntities(department.title?.rendered)).join(', ')
-}
-
 async function getArticleUrl(slug) {
   const requestHeaders = await headers()
   const host = requestHeaders.get('x-forwarded-host') ?? requestHeaders.get('host')
@@ -95,6 +91,7 @@ function getShareLinks(url, title) {
     facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
     x: `https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`,
     linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
+    copyLink: url,
   }
 }
 
@@ -112,9 +109,10 @@ export default async function page({ params }) {
   if (!article) notFound()
 
   const { post, categoryId } = article
-  const [relatedArticles, departmentName] = await Promise.all([
+  const [relatedArticles, articleDoctors, articleDepartments] = await Promise.all([
     getRelatedArticles(post, categoryId),
-    getDepartmentName(post),
+    getArticleDoctors(post),
+    getArticleDepartments(post),
   ])
 
   const title = decodeEntities(post.title?.rendered)
@@ -138,17 +136,25 @@ export default async function page({ params }) {
 {/* title  */}
      <h1 className='common_heading'>{title}</h1>
 
-    {/* doctor detail  */}
-    <div className={style.doctor}>
-<Image src="/assets/images/sample-doctor.png" width={40} height={40} alt=''/>
-<p className='orange_text'>Dr. (Brig) S. Viswanath</p>
+    {/* doctor details  */}
+    {articleDoctors.map((doctor) => (
+    <div key={doctor.id} className={style.doctor}>
+<Link href={doctor.href} style={{ display: 'contents' }}>
+<Image src={doctor.image} width={40} height={40} alt={doctor.name}/>
+<span className='orange_text'>{doctor.name}</span>
+</Link>
     </div>
+    ))}
 
-    {/* department  */}
-<div className={style.dept}>
-<Image src="/assets/images/dept_icon.svg" width={40} height={40} alt=''/>
-<p className='orange_text'>{departmentName}</p>
+    {/* department details  */}
+    {articleDepartments.map((department) => (
+<div key={department.id} className={style.dept}>
+<Link href={department.href} style={{ display: 'contents' }}>
+<Image src="/assets/images/dept_icon.svg" width={40} height={40} alt={department.name}/>
+<span className='orange_text'>{department.name}</span>
+</Link>
     </div>
+    ))}
 
     {/* date  */}
     <div className={style.date}>
@@ -164,7 +170,7 @@ export default async function page({ params }) {
         <li><a href={shareLinks.whatsapp} target='_blank' rel='noopener noreferrer'> <Image src="/assets/images/whatsapp.svg" width={24} height={24} alt=''/> </a></li>
         <li><a href={shareLinks.facebook} target='_blank' rel='noopener noreferrer'> <Image src="/assets/images/facebook.svg" width={24} height={24} alt=''/> </a></li>
         <li><a href={shareLinks.x} target='_blank' rel='noopener noreferrer'> <Image src="/assets/images/x.svg" width={24} height={24} alt=''/> </a></li>
-        <li><a href='#'> <Image src="/assets/images/insta.svg" width={24} height={24} alt=''/> </a></li>
+         <GlobalShare url={shareLinks.copyLink} />
         <li><a href={shareLinks.linkedin} target='_blank' rel='noopener noreferrer'> <Image src="/assets/images/linkedin.svg" width={24} height={24} alt=''/> </a></li>
     </ul>
 
@@ -196,6 +202,9 @@ export default async function page({ params }) {
 
 {/* sidebar  */}
 <aside id={style.sidebar}>
+  <div className={style.form}>
+  <ArticlesForm articleTitle={title} articleSlug={post.slug}/>
+</div>
 {relatedArticles.length > 0 && (
   <>
 <h2>Related Blog</h2>

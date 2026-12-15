@@ -7,6 +7,7 @@ import Image from "next/image"
 import PhoneInput from "react-phone-number-input"
 import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
+import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
 
 export default function LandingPageForm({ heading = "Book an Appointment", lookingFor }) {
@@ -41,11 +42,11 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
     setStatus(null)
 
     try {
-      const pageUrl = typeof window !== "undefined" ? `${window.location.pathname}${window.location.search}` : ""
+      const { pageUrl, referrerUrl } = getSubmissionPageContext()
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, lookingFor, message, pageUrl }),
+        body: JSON.stringify({ name, email, phone, lookingFor, message, pageUrl, referrerUrl }),
       })
       const data = await res.json()
 

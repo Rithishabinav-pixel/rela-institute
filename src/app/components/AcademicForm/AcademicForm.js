@@ -8,6 +8,7 @@ import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
+import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
 const FORM_NAME = "academics";
 const DETAIL_FIELDS = ["age", "location"];
@@ -50,13 +51,13 @@ export default function AcademicForm({bgStyle}) {
     setStatus(null);
 
     try {
-      const pageUrl = `${window.location.pathname}${window.location.search}`;
+      const { pageUrl, referrerUrl } = getSubmissionPageContext();
       const details = {};
       for (const key of DETAIL_FIELDS) details[key] = (data.get(key) || "").toString().trim();
       const res = await fetch("/api/enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ formName: FORM_NAME, name, phone, email, message, details, pageUrl }),
+        body: JSON.stringify({ formName: FORM_NAME, name, phone, email, message, details, pageUrl, referrerUrl }),
       });
       const result = await res.json();
 

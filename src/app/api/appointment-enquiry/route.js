@@ -1,8 +1,9 @@
 import { NextResponse } from 'next/server'
 import { createAppointmentEnquiry } from '@/lib/enquiries'
 import { validateMobileNumber } from '@/lib/phone-validation'
-import { sanitizePageUrl } from '@/lib/request-url'
+import { sanitizePageUrl, sanitizeReferrerUrl } from '@/lib/request-url'
 import { isAllowedReportType, isAllowedReportFileCount, saveUploadedReport } from '@/lib/appointment-report-upload'
+import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 import { prisma } from '@/lib/prisma'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -30,6 +31,7 @@ export async function POST(request) {
   const reportUrl = (formData.get('reportUrl') || '').toString().trim()
   const preferredWeekRaw = (formData.get('preferredWeek') || '').toString().trim()
   const pageUrl = sanitizePageUrl((formData.get('pageUrl') || '').toString())
+  const referrerUrl = sanitizeReferrerUrl((formData.get('referrerUrl') || '').toString())
   const reportFileEntries = formData.getAll('reportFiles').filter((entry) => typeof entry !== 'string')
 
   const errors = []
@@ -105,6 +107,8 @@ export async function POST(request) {
       reportFiles: savedReportFiles,
       preferredWeek,
       pageUrl,
+      deviceType: getDeviceTypeFromHeaders(request.headers),
+      referrerUrl,
     })
 
     return NextResponse.json({ ok: true, id: record.id })

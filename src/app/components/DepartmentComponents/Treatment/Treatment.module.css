@@ -119,7 +119,7 @@ max-height: 2500px;
 }
 
 .faq_section .faq .card .body div,
-.faq_section .faq .card .body *:nth-child(1) {
+.faq_section .faq .card .body *:nth-child(1):not(ul *) {
     padding-top: 12px;
 }
 

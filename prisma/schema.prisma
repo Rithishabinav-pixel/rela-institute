@@ -501,6 +501,9 @@ model ContactEnquiry {
   lookingFor        String?
   message           String?   @db.Text
   pageUrl           String?
+  source            String?
+  deviceType        String?
+  referrerUrl       String?
   emailStatus       String    @default("pending")
   zohoStatus        String?
   zohoAttempts      Int       @default(0)
@@ -542,6 +545,11 @@ model ContentEnquiry {
   enquiryType  String?
   message      String?   @db.Text
   pageUrl      String?
+  source       String?
+  deviceType   String?
+  referrerUrl  String?
+  articleTitle String?
+  articleSlug  String?
   emailStatus  String    @default("pending")
   zohoStatus   String?
   zohoAttempts Int       @default(0)
@@ -562,6 +570,9 @@ model DoctorEnquiry {
   enquiryType  String?
   message      String?   @db.Text
   pageUrl      String?
+  source       String?
+  deviceType   String?
+  referrerUrl  String?
   emailStatus  String    @default("pending")
   zohoStatus   String?
   zohoAttempts Int       @default(0)
@@ -587,6 +598,8 @@ model AppointmentEnquiry {
   reportUrl     String?
   preferredWeek DateTime
   pageUrl       String?
+  deviceType    String?
+  referrerUrl   String?
   emailStatus   String    @default("pending")
   zohoStatus    String?
   zohoAttempts  Int       @default(0)
@@ -688,6 +701,9 @@ model PackageEnquiry {
   packageNameSnapshot String?
   packageSlugSnapshot String?
   pageUrl             String?
+  source              String?
+  deviceType          String?
+  referrerUrl         String?
   emailStatus         String    @default("pending")
   zohoStatus          String?
   zohoAttempts        Int       @default(0)
@@ -714,6 +730,9 @@ model WebsiteEnquiry {
   attachmentPath         String?
   attachmentOriginalName String?
   pageUrl                String?
+  source                 String?
+  deviceType             String?
+  referrerUrl            String?
   zohoStatus             String?
   zohoAttempts           Int       @default(0)
   zohoError              String?   @db.Text

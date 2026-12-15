@@ -14,6 +14,26 @@
   if (!slugMatch) return;
   var FORM_NAME = "lp-" + slugMatch[1];
 
+  // Mirrors src/lib/referrer-tracking.js's sessionStorage key/logic so the
+  // initial external referrer survives repeated visits within the same tab
+  // session, without this static page importing the Next.js app's module.
+  var REFERRER_STORAGE_KEY = "initialReferrerUrl";
+  function captureInitialReferrer() {
+    try {
+      if (window.sessionStorage.getItem(REFERRER_STORAGE_KEY) !== null) return;
+      var referrer = document.referrer || "";
+      var isInternal = false;
+      if (referrer) {
+        try { isInternal = new URL(referrer).origin === window.location.origin; } catch (e) { isInternal = false; }
+      }
+      window.sessionStorage.setItem(REFERRER_STORAGE_KEY, isInternal ? "" : referrer);
+    } catch (e) { /* sessionStorage unavailable — skip silently */ }
+  }
+  function getInitialReferrer() {
+    try { return window.sessionStorage.getItem(REFERRER_STORAGE_KEY) || ""; } catch (e) { return ""; }
+  }
+  captureInitialReferrer();
+
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   var ERROR_STYLE = "color:#d93025;font-size:13px;line-height:1.4;margin:6px 0 0;text-align:left;";
   var STATUS_STYLE = {
@@ -119,7 +139,7 @@
 
   function payload() {
     var data = { formName: FORM_NAME, phone: normalisePhone(val(fields.phone)), email: val(fields.email), consent: !!(consent && consent.checked),
-      pageUrl: window.location.pathname + window.location.search, details: {} };
+      pageUrl: window.location.pathname + window.location.search, referrerUrl: getInitialReferrer(), details: {} };
 
     if (isWellness) {
       data.firstName = val(fields.firstName);

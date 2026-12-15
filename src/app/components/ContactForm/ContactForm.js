@@ -7,6 +7,7 @@ import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
+import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
 const PREFERRED_LOCATIONS = ["Chennai", "Kilpauk", "Nanganallur", "Red Hills"];
 const LOOKING_FOR_OPTIONS = ["Appointment", "Second Opinion", "Health Package", "General Enquiry"];
@@ -42,11 +43,11 @@ export default function ContactForm() {
     setStatus(null);
 
     try {
-      const pageUrl = typeof window !== "undefined" ? `${window.location.pathname}${window.location.search}` : "";
+      const { pageUrl, referrerUrl } = getSubmissionPageContext();
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, preferredLocation, lookingFor, message, pageUrl }),
+        body: JSON.stringify({ name, email, phone, preferredLocation, lookingFor, message, pageUrl, referrerUrl }),
       });
       const data = await res.json();
 

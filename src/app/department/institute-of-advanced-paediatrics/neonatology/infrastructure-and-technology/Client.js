@@ -30,14 +30,12 @@ export default function Client() {
     <h1 className={style.pageHeading}>
       Infrastructure &amp; Technology
     </h1>
-    <p>
-      Rela&rsquo;s advanced infrastructure and technology allows our neonatologists to be as efficient as
-      possible in treating our patients. Computers in the NICU are linked to computers in the
-      laboratories and radiology. This system enables the results: blood tests, x-rays, ultrasounds, and
-      other imagery to be available to NICU doctors and staff quickly. We are on par with global
-      standards for infrastructure and technology, creating a niche for ourselves in the neonatology
-      field, especially in Chennai.
-    </p>
+    <h2 className={style.subHeading}>Exclusive Facility At RIMC</h2>
+    <ul className="common_list">
+      <li>Family Centered Care</li>
+      <li>Neonatal Liver Transplant</li>
+      <li>Transportation of Sick Babies &ndash; 24 x 7</li>
+    </ul>
   </div>
 </div>
 

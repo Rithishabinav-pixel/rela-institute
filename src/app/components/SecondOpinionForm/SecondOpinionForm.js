@@ -8,6 +8,7 @@ import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
+import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
 const FORM_NAME = "second-opinion";
 const DETAIL_FIELDS = ["age", "location", "condition", "treatment", "speciality"];
@@ -56,7 +57,7 @@ export default function SecondOpinionForm({bgStyle}) {
     setStatus(null);
 
     try {
-      const pageUrl = `${window.location.pathname}${window.location.search}`;
+      const { pageUrl, referrerUrl } = getSubmissionPageContext();
       const formData = new FormData();
       formData.append("formName", FORM_NAME);
       formData.append("name", name);
@@ -64,6 +65,7 @@ export default function SecondOpinionForm({bgStyle}) {
       formData.append("email", email);
       formData.append("message", message);
       formData.append("pageUrl", pageUrl);
+      formData.append("referrerUrl", referrerUrl || "");
       for (const key of DETAIL_FIELDS) formData.append(key, (data.get(key) || "").toString().trim());
       if (resume) formData.append("attachment", resume);
       const res = await fetch("/api/enquiry", { method: "POST", body: formData });

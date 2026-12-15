@@ -5,6 +5,7 @@ import Script from 'next/script'
 import Footer from "./components/Footer/Footer";
 import AOSInit from "./components/AOSInit";
 import LenisInit from "./components/LenisInit";
+import ReferrerInit from "./components/ReferrerInit";
 import FloatingLinks from "./components/FloatingLinks/FloatingLinks";
 
 const myCustomFont = localFont({
@@ -30,6 +31,7 @@ export default function RootLayout({ children }) {
       <body>
         <AOSInit/>
         <LenisInit/>
+        <ReferrerInit/>
 
         <div
           className="gtranslate_wrapper"
