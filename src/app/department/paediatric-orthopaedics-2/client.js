@@ -34,6 +34,8 @@ const ServicesData = {
     ]
 }
 
+const achievementImage = "pu-sos.png";
+
 const achievementData = [
   {
     title: "Paediatric Orthopaedic Urgent Care Clinic",
@@ -83,6 +85,7 @@ export default function Client({doctorsData}) {
       <Accordion
       cardBg={`gray`}
       type="image_with_accordion"
+      image={achievementImage}
       title="Achievements"
       AccordionData={achievementData}/>
       <DoctorsSlider

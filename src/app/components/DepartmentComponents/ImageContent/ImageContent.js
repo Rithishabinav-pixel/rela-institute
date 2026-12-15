@@ -36,8 +36,9 @@ export default function ImageContent({ ImageContentData }) {
         <div className={style.image} data-aos="fade-right">
           <Image
             src={`/assets/images/${ImageContentData.image}`}
-            width={742}
-            height={580}
+            width={792}
+            height={706}
+
             alt=""
           />
         </div>

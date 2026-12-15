@@ -112,6 +112,8 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 ]
 
+const geriatricFaqImage = "pu-sos.png";
+
 export default function Client() {
   return (
    <>
@@ -127,7 +129,7 @@ export default function Client() {
 
 
      <IconBoxGrid IconBoxGridData={IconBoxGridData}  />
-     <Accordion type="image_with_accordion" cardBg="gray" title="Common Gastro & Liver diseases in children" AccordionData={faqData}/>
+     <Accordion type="image_with_accordion" cardBg="gray" image={geriatricFaqImage} title="Common Gastro & Liver diseases in children" AccordionData={faqData}/>
 
    </>
   );

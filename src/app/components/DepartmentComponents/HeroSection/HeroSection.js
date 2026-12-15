@@ -9,7 +9,7 @@ export default function HeroSection({heroSectionData,width}) {
 
   useEffect(()=>{
     const checkDevice = () =>{
-      setDesktop(window.innerWidth>1200);
+    setDesktop(window.innerWidth>1200);
     }
     checkDevice();
     window.addEventListener("resize",checkDevice);
@@ -27,10 +27,7 @@ export default function HeroSection({heroSectionData,width}) {
  {/* hero banner section  */}
     <section className={`${style.heroSection}`}>
         <div className={`${style.container} section_container container`}>
-            <div
-  className={style.content}
-  style={{ width: desktop && width ? `${width}%` : undefined }}
->
+            <div className={style.content} style={{ width: desktop && width ? `${width}%` : undefined }}>
               
                 <h1 className='common_heading' dangerouslySetInnerHTML={{__html:heroSectionData.title}}/>
                 <p>{heroSectionData.content}</p>

@@ -106,6 +106,7 @@ const faqData = [
 
 
 const FullImageRightContentData ={
+  image:"fertility-mobile.png",
   title:"Oncology Imaging",
   text:"Molecular imaging plays a role across the full cancer care pathway:",
   list:[
@@ -226,6 +227,7 @@ const CtaData = {
 
 
 const BgImageFixedSectionData = {
+  image:"transfusion-mobile.png",
   title:"For Referring Physicians",
   text:"The Department of Nuclear Medicine and Theranostics welcomes referrals for diagnostic molecular imaging and theranostic evaluation.",
   boldText:"Consider referral when:",
@@ -275,6 +277,7 @@ const TreatmentCtaData = {
 };
 
    const FullImageContentData={
+      image:"rela-vision.png",
       title:"Diseases and Conditions",
       text:"",
     link:"",

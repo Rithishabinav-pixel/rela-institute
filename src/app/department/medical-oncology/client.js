@@ -19,6 +19,8 @@ const ImageContentData = {
 }
 
 // Items follow the live page order.
+const cancerCareImage = "pu-sos.png";
+
 const cancerCareData = [
   {
     title: "Personalised & Precision Oncology Care",
@@ -60,6 +62,7 @@ export default function Client({doctorsData}) {
       type="image_with_accordion"
       reverse={true}
       bg={`gray_bg`}
+      image={cancerCareImage}
       title="Medical Oncology & Personalised Cancer Care"
       text="Rela Hospital provides comprehensive medical oncology services, combining precision-based cancer treatment, advanced therapies, day-care chemotherapy and holistic supportive care. Our multidisciplinary team focuses on personalised treatment plans, patient comfort, improved outcomes and continuous support throughout every stage of the cancer journey."
       AccordionData={cancerCareData}/>

@@ -37,6 +37,7 @@ const MilestonesData = {
 }
 
 const AchievementsData = {
+    image:"fertility-mobile.png",
     title:"Achievements",
     text:"Our Clinical Laboratory – The Pinnacle of Technology",
     list:[

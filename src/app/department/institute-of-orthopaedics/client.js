@@ -124,6 +124,8 @@ const treatmentData = [
     },
 ];
 
+const diseasesAndConditionsImage = "pu-sos.png";
+
 const diseasesData = [
     {
         title: "Disease",
@@ -202,6 +204,7 @@ export default function Client({doctorsData}) {
       <Accordion
       cardBg="gray"
       type="image_with_accordion"
+      image={diseasesAndConditionsImage}
       title="Diseases and Conditions"
       text="We diagnose and treat myriad orthopaedic conditions and diseases at Rela Hospital’s Institute of Orthopaedics. Here is a dossier of a set of diseases we are adept at treating."
       AccordionData={diseasesData}/>

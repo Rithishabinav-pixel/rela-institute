@@ -24,6 +24,8 @@ const ImageContentData = {
     text:"Rela Hospital has a team comprising the best pancreas and liver specialists in Chennai who perform liver and pancreas operations with both the traditional open method and minimally invasive approaches, including robotic and laparoscopic procedures, the Whipple procedure, Auto Islet surgery, bile duct resections, and liver resections.<br/><br/>The HPB surgeons at Rela Hospital provide consistent and seamless treatment for patients with malignancies and diseases in the pancreas, liver, gall bladder and bile duct. These specialists endeavour to provide expert medical treatment and deeply compassionate care at every stage of your journey.<br/><br/>When it comes to liver surgery, Rela Hospital is one the best hospitals for liver cancer in Chennai and is also one of the top 10 liver transplant hospitals in India. Our doctors are experts in liver surgery and also transplantation."
 }
 
+const reasonsImage = "pu-sos.png";
+
 const reasonsData = [
   {
     title: "Expert care",
@@ -111,6 +113,7 @@ export default function Client({doctorsData}) {
       reverse={true}
       type="image_with_accordion"
       bg={`gray_bg`}
+      image={reasonsImage}
       title="Some of the reasons to opt for Rela Hospital HPB & Liver surgeons:"
       AccordionData={reasonsData}/>
       <ImageSpaceContent ImageSpaceContentData={ConditionsData}/>

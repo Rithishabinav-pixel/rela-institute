@@ -35,6 +35,8 @@ const TreatmentCtaData = {
   mobileImage: "your-care-m.svg"
 }
 
+const diagnosisImage = "pu-sos.png";
+
 const diagnosisData = [
   {
     title: "Ankle Brachial Index",
@@ -81,6 +83,7 @@ export default function Client({ doctorsData }) {
       <Accordion
         type="image_with_accordion"
         bg="gray_bg"
+        image={diagnosisImage}
         title="Diagnosis"
         text="To diagnose a patient’s disease, a vascular surgeon checks medical history and lifestyle. And then based on the patient’s symptoms, the surgeon may carry out some physical tests.<br/><br/>Extra tests done for diagnosing vascular diseases include:"
         AccordionData={diagnosisData} />

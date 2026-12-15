@@ -130,6 +130,7 @@ const ResearchData = {
 }
 
 const CarePhilosophyData = {
+    image:"fertility-mobile.png",
     title:"Our Care Philosophy",
     text:"We believe in advancing beyond the traditional treatment paradigm by emphasizing:",
     list:[
@@ -139,6 +140,9 @@ const CarePhilosophyData = {
         "<b>Patient Empowerment</b> – Equipping patients and families with knowledge and confidence to make informed decisions."
     ]
 }
+
+const diagnosticProceduresImage = "pu-sos.png";
+const diseasesAndConditionsImage = "pu-sos.png";
 
 const diseasesData = [
   {
@@ -223,6 +227,7 @@ export default function Client({doctorsData}) {
       <Accordion
       type="image_with_accordion"
       bg={`gray_bg`}
+      image={diagnosticProceduresImage}
       title="Diagnostic and Therapeutic Procedures"
       text="Our department is equipped with cutting-edge diagnostic platforms ensuring precision, accuracy, and early disease detection:"
       AccordionData={proceduresData}/>
@@ -236,6 +241,7 @@ export default function Client({doctorsData}) {
       <Accordion
       type="image_with_accordion"
       cardBg="gray"
+      image={diseasesAndConditionsImage}
       title="Diseases and Conditions"
       text="<b>Conditions We Treat</b><br/>Our Hepatology and Medical Gastroenterology team provides expert management of a wide range of liver, gastrointestinal, pancreatic, and biliary conditions."
       AccordionData={diseasesData}/>

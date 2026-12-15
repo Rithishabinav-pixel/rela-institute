@@ -111,6 +111,8 @@ const appointmentData = [
 // The accordion has no slot after its items, so the live closing paragraph follows the intro.
 const appointmentText = "Several indicators or symptoms may prompt you to schedule an appointment with a dermatologist. These include:<br/><br/>If you experience any of these symptoms or have concerns about your skin, hair, or nails, scheduling an appointment with a dermatologist can help in obtaining a proper diagnosis, personalised treatment plan, and necessary guidance for"
 
+const appointmentImage = "pu-sos.png";
+
 export default function Client({doctorsData}) {
   return (
     <>
@@ -126,6 +128,7 @@ export default function Client({doctorsData}) {
       <Accordion
       type="image_with_accordion"
       bg={`gray_bg`}
+      image={appointmentImage}
       title="When should you make an appointment with the dermatologist?"
       text={appointmentText}
       AccordionData={appointmentData}/>

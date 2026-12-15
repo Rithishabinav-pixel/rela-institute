@@ -49,7 +49,7 @@ export default function BgImageFixedSection({BgImageFixedSectionData}) {
         </div>
         {mobile && 
         <div className={style.image}>
-            <Image src="/assets/images/transfusion-mobile.png" width={1114} height={800} alt=''/>
+            <Image src={`/assets/images/${BgImageFixedSectionData.image || "transfusion-mobile.png"}`} width={1114} height={800} alt=''/>
         </div>
         }
     </div>

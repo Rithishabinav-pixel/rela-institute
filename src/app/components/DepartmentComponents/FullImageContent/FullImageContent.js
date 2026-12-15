@@ -31,7 +31,7 @@ export default function FullImageContent({bg,FullImageContentData}) {
 
         {laptop && 
 <div className={style.image} data-aos="fade-right">
-    <Image src="/assets/images/rela-vision.png" width={885} height={721} alt=''/>
+    <Image src={`/assets/images/${FullImageContentData.image || "rela-vision.png"}`} width={885} height={721} alt=''/>
 </div>
 }
 

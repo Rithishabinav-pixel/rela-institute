@@ -21,6 +21,8 @@ const ImageContentData = {
     text:"From your winter sniffles to notorious pneumonia, infectious diseases are one of the most common causes of ailments that haunt us. The culprits behind these diseases are microscopic but their size belies their immense potency. Giant strides in medical research have shed light on these pathogens and have paved the way for novel treatments and recovery protocols. A good number of infectious diseases can be mitigated therapeutically and pose a fraction of the threat they did a century back. However, viral diseases such as Ebola (EVD) still prove to be elusive. Moreover, newer strains of microorganisms that could pose a threat to humans are being discovered on a daily basis making the scope of infectious diseases quite vast."
 }
 
+const transmissionImage = "pu-sos.png";
+
 const transmissionData = [
   {
     title: "Direct Contact",
@@ -134,6 +136,7 @@ export default function Client({doctorsData}) {
       type="image_with_accordion"
       reverse={true}
       bg={`gray_bg`}
+      image={transmissionImage}
       title="What are infectious diseases?"
       text="Infectious diseases are diseases that can spread from person to person. Infectious diseases are caused by pathogens like bacteria, viruses, fungi and parasites.<br/><br/>Human-to-human transmission of these pathogens can happen in many ways."
       AccordionData={transmissionData}/>

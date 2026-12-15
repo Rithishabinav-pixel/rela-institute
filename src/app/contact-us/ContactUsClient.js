@@ -11,7 +11,7 @@ const locationData = [
     unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-institute-medical-center.png",
     location: "#7, CLC Works Road, Chromepet, Chennai 600044.",
-    locationLink: "https://www.google.com/maps/search/?api=1&query=Dr+Rela+Institute+Chromepet+Chennai&utm_source=chatgpt.com",
+    locationLink: "https://www.google.com/maps/search/?api=1&query=Dr+Rela+Institute+Chromepet+Chennai",
     contact: ["044 66667777", "044 71111117"],
     mail: "info@relainstitute.com",
     link: "/"
@@ -21,7 +21,7 @@ const locationData = [
     unit: "A Unit of Kumaran Hospital Pvt Ltd.",
     image: "/assets/images/kumaran-hospital.png",
     location: "#214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai 600 010.",
-    locationLink: "https://www.google.com/maps/place/Kumaran+Hospitals/@13.0779486,80.2434399,18z/data=!4m5!3m4!1s0x3a52667774826f89:0x817da7e6bfe04b9e!8m2!3d13.0779486!4d80.2445341?hl=en-US&utm_source=chatgpt.com",
+    locationLink: "https://www.google.com/maps/place/Kumaran+Hospitals/@13.0779486,80.2434399,18z/data=!4m5!3m4!1s0x3a52667774826f89:0x817da7e6bfe04b9e!8m2!3d13.0779486!4d80.2445341?hl=en-US",
     contact: ["+91 98410 04625"],
     mail: "kumaranhospitals@hotmail.com",
     link: "/locations/kumaran-hospitals-rela-institute/"
@@ -31,17 +31,26 @@ const locationData = [
     unit: "A Unit of Harsha Management",
     image: "/assets/images/rims-hospital.png",
     location: "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052.",
-    locationLink: "https://www.google.com/maps?ll=13.201895,80.176599&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=12196324294935677170&utm_source=chatgpt.com",
+    locationLink: "https://www.google.com/maps?ll=13.201895,80.176599&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=12196324294935677170",
     contact: ["044-7111 1111"],
     mail: "info@rimshospitals.com",
     link: "/locations/rela-ms-hospital-red-hills/"
+  },
+    {
+    name: "Rela Hospital – Mirayee",
+    unit: "Center for Transplant Excellence",
+    image: "/assets/images/mirayee-hospital.png",
+    location: "Sopanbaug, Balewadi, Pune – 411045",
+    locationLink: "https://maps.app.goo.gl/WU5BV3FQNTzd7f4Z6",
+    mail: "care@mirayee.in",
+    link: "/locations/rela-hospital-mirayee/"
   },
   {
     name: "Rela Clinics – Nanganallur",
     unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-nanganallur.png",
     location: "Sri Vari Illam, No. 35, 1st Main Road, opposite Bata Showroom, Nanganallur, Chennai, Tamil Nadu 600 061.",
-    locationLink: "https://www.google.com/maps/place/Rela+Clinics/@12.9829285,80.1922545,920m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a525d00423c7577:0x494bb43e123915e3!8m2!3d12.9829285!4d80.1922545!16s%2Fg%2F11mkymqbvf?entry=ttu&utm_source=chatgpt.com",
+    locationLink: "https://www.google.com/maps/place/Rela+Clinics/@12.9829285,80.1922545,920m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a525d00423c7577:0x494bb43e123915e3!8m2!3d12.9829285!4d80.1922545!16s%2Fg%2F11mkymqbvf?entry=ttu",
     contact: ["93846 02207"],
     mail: "nanganallur@relainstitute.com",
     link: "/locations/rela-clinic-nanganallur/"
@@ -51,7 +60,7 @@ const locationData = [
     unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-adyar.png",
     location: "34, 29, Second Main Road, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
-    locationLink: "/locations/google.com/maps/place/Rela+Clinic/data=!4m2!3m1!1s0x0:0x257cc233d5c0dee0?sa=X&ved=1t:2428&ictx=111&utm_source=chatgpt.com",
+    locationLink: "/locations/google.com/maps/place/Rela+Clinic/data=!4m2!3m1!1s0x0:0x257cc233d5c0dee0?sa=X&ved=1t:2428&ictx=111",
     contact: ["93846 02201"],
     mail: "adyar@relainstitute.com",
     link: "/locations/rela-clinic-adyar/"
@@ -226,6 +235,7 @@ export default function page() {
           <div className={style.link}><a href={item.locationLink} target="_blank" rel="noopener noreferrer">{item.location}</a></div>
 
           </li>
+          {item.contact && 
           <li>
             <div className={style.icon}> <Image src="/assets/images/call-pin.svg" width={32} height={32} alt=""/></div>
           <div className={style.link}>
@@ -237,6 +247,7 @@ export default function page() {
 
             </div>
           </li>
+          }
           {item.mail && 
            <li>
            <div className={style.icon}> <Image src="/assets/images/mail-pin.svg" width={32} height={32} alt=""/></div>

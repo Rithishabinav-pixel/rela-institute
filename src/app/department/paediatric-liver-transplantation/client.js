@@ -26,6 +26,7 @@ const WhyChooseData = {
 }
 
 const ProgrammeData = {
+    image:"rela-vision.png",
     title:"Paediatric liver transplant programme @ Rela Hospital",
     text:"We offer liver transplants for various types of liver disease. Some liver diseases are associated with liver cirrhosis, while some of the disorders, particularly metabolic , Where the liver can look normal. Apart from liver transplantation, the team provides hepatobiliary surgery for children."
 }

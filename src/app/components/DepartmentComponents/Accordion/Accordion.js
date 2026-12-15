@@ -15,6 +15,7 @@ export default function Accordion({
   AccordionData = [],
   cardBg,
   padding,
+  image,
 }) {
   const splitIndex = Math.ceil(AccordionData.length / 2);
   const firstFaq = AccordionData.slice(0, splitIndex);
@@ -85,7 +86,7 @@ export default function Accordion({
       >
 
 <div className={style.image}>
-  <Image src="/assets/images/pu-sos.png" width={750} height={668} alt=""/>
+  <Image src={`/assets/images/${image || "pu-sos.png"}`} width={750} height={574} alt=""/>
 </div>
 
 <div className={style.content}>

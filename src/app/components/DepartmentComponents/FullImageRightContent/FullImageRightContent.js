@@ -53,7 +53,7 @@ export default function FullImageRightContent({noPaddingMobile,FullImageRightCon
     </div>
     {mobile && 
     <div className={style.image} data-aos="fade-right">
-        <Image src="/assets/images/fertility-mobile.png" width={978} height={978} alt=''/>
+        <Image src={`/assets/images/${FullImageRightContentData.image || "fertility-mobile.png"}`} width={978} height={798} alt=''/>
     </div>
     }
 </div>

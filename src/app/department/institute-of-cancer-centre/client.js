@@ -51,6 +51,7 @@ const treatmentData = [
 ]
 
 const ServicesData = {
+  image: "fertility-mobile.png",
   title: "Services",
   text: "Rela’s multispeciality hospital offers state-of-the-art preventive, diagnostic, therapeutic, and interventional oncology services. In addition, we are reputed to have the best oncologists in Chennai, Tamil Nadu.<br/><br/><b>Paediatric Oncology</b><br/>The team of Paediatric Cancer specialists offers holistic care for children, adolescents, and young adults with all types of cancers. Cancers in children are unique, and we understand their special needs, providing them with comprehensive, compassionate care from diagnosis through recovery. All children newly diagnosed with cancer are evaluated, discussed in a multidisciplinary tumour board, and chemotherapy is instituted as per international standard protocols. The various childhood cancers treated include:",
   list: [
