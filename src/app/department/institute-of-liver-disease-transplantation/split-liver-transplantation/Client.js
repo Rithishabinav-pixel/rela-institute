@@ -65,7 +65,7 @@ export default function Client() {
 <p>This institute has already successfully undertaken a vast range of <Link href="/department/institute-of-liver-disease-transplantation/liver-diseases"><b>liver diseases</b></Link> and transplants, such as cadaver donor liver transplants and living donor liver transplants. Our Team at Rela Hospital are recognized to be among the first to perform <b>split liver transplant surgery in India</b> and known to have one of the <b>best split liver transplantation success rate</b> among medical centres in India.</p>
 <p>In fact, we are happy to announce that we have had remarkable success with split liver transplantation in adults. Overall, our standard of <b>split liver transplantation in Chennai</b> is not just dependable but outstanding. That&rsquo;s because we are home to specialists who have had honed their skills in renowned medical centres in different parts of the globe.</p>
 <p>Our medical centre in Chrompet, Chennai, is built on a 36-acre estate and has 450 beds, 130 critical care beds, an ultra-modern diagnostic centre and specialists who care for you.</p>
-<p>For an appointment with our specialists or to know more about what we can do for you, call us on +91 9384681770</p>
+<p>For an appointment with our specialists or to know more about what we can do for you, call us on +91 44 6666 7777</p>
 </div>
 
         </div>

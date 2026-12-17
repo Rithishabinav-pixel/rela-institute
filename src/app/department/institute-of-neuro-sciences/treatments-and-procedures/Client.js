@@ -76,7 +76,7 @@ export default function Client() {
           <h2 id="treatments-and-procedures" className={style.subHeading}>Treatments and Procedures</h2>
           <h3>Our key specialities</h3>
 
-          <h4 id="functional-neurosciences">Functional Neurosciences</h4>
+          <h4 id="functional-neurosciences">Functional Neuro Sciences</h4>
           <ul className="common_list">
             <li>Deep Brain Stimulation (DBS) for Parkinson&rsquo;s disease, tremors &amp; dystonia</li>
             <li>Spinal Cord Stimulation (SCS) for chronic neuropathic pain</li>

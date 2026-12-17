@@ -132,7 +132,7 @@ export default function Footer() {
         </div>
 
         <p className='white_text'>
-            Rela Hospital is a multispeciality and quaternary care hospital in Chennai, providing advanced care across liver transplantation, critical care, cardiac sciences, cancer care, neurosciences, orthopaedics, women’s health, paediatrics and other medical specialities.
+            Rela Hospital is a multispeciality and quaternary care hospital in Chennai, providing advanced care across liver transplantation, critical care, cardiac sciences, cancer care, Neuro Sciencess, orthopaedics, women’s health, paediatrics and other medical specialities.
         </p>
 
 

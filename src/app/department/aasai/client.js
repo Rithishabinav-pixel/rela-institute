@@ -43,6 +43,7 @@ const CoreValuesData = {
 
 const LeadConsultantData = {
     image:"fertility-mobile.png",
+    bgImage:"fertility-bg.png",
     title:"A Word from Our Lead Consultant",
     text:"“At AASAI, we don’t just treat medical cases—we listen, we understand, and we care. Every couple’s story is seen as whole and is unique, and so is our individualized treatment protocol. With ethical, evidence-based treatment, transparency, and compassion, we are here to help you start the next chapter of your life—to embark on the journey with positive emotions.”",
     text2:"<em>— Dr. S. Gayathri Devi</em><br/><em>Clinical Director, Institute of Reproductive Medicine</em>"

@@ -34,7 +34,7 @@ export default function DummyForm() {
         <div className={style.inputCont}>
           <PhoneInput
             international
-            defaultCountry="US"
+            defaultCountry="IN"
             value={phone}
             onChange={setPhone}
             placeholder="Enter phone number"

@@ -182,7 +182,7 @@ export default function HealthPackageEditForm({ mode, pkg }) {
         </div>
         <div className={style.field}>
           <label className={style.label}>Actual Price</label>
-          <input className={style.input} placeholder="0.5" value={actualPrice} onChange={(e) => setActualPrice(e.target.value)} required />
+          <input className={style.input} placeholder="0.5" value={actualPrice} onChange={(e) => setActualPrice(e.target.value)} />
         </div>
       </div>
 

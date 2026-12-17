@@ -14,7 +14,7 @@ export const treatmentLinks = [
   {
     name: "Treatments and Procedures", id: "treatments-and-procedures",
     subLinks: [
-      { name: "Functional Neurosciences", id: "functional-neurosciences" },
+      { name: "Functional Neuro Sciences", id: "functional-neurosciences" },
       { name: "Cerebrovascular & Endovascular Neurosurgery", id: "cerebrovascular-endovascular-neurosurgery" },
       { name: "Neuro-Oncology & Skull Base Surgery", id: "neuro-oncology-skull-base-surgery" },
       { name: "Epileptology & Neuromodulation", id: "epileptology-neuromodulation" },

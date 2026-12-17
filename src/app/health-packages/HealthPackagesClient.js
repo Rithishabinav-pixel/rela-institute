@@ -32,17 +32,17 @@ const stats = [
   {
     icon:"/assets/images/ba.svg",
     title:"Book an Appointment",
-    text:"Lorem ipsum dolor sit amet consectetur"
+    text:"Schedule Your Health Check-up With Us Today"
   },
     {
     icon:"/assets/images/tyt.svg",
     title:"Take Your Tests",
-    text:"Lorem ipsum dolor sit amet consectetur"
+    text:"Early Insights Begin With Timely Tests."
   },
     {
     icon:"/assets/images/ri.svg",
     title:"Reports in 24hrs",
-    text:"Lorem ipsum dolor sit amet consectetur"
+    text:"Get Your Test Reports Within 24 Hours."
     }
 ]
 

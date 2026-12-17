@@ -212,7 +212,7 @@ export default function Client() {
 
   <p>
     To know more about this surgery or to meet with our specialists, please make an appointment on{' '}
-    <a href="tel:+919384681770">+91 9384681770</a>
+    <a href="tel:+914466667777">+91 44 6666 7777</a>
   </p>
 </div>
 

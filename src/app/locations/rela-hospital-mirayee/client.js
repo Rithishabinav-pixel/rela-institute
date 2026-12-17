@@ -26,27 +26,27 @@ const stats = [
 
 const coeData = [
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/liver-disease-transplantation.svg",
         title: "Liver Transplant"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/heart-and-lung-transplantation.svg",
         title: "Lung Transplant"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/heart-and-lung-transplantation.svg",
         title: "Heart Transplant"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/renal-transplantation.svg",
         title: "Kidney Transplant"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/pancreatic-transplantation.svg",
         title: "Pancreas Transplant"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/paediatric-haematology-oncology-bone-marrow-transplantation.svg",
         title: "Bone Marrow Transplant"
     }
 ];

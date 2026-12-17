@@ -11,21 +11,23 @@ import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
 const FORM_NAME = "academics";
-const DETAIL_FIELDS = ["age", "location"];
+const DETAIL_FIELDS = ["age", "programme"];
+const PROGRAMME_OPTIONS = [
+  "BIHER Fellowship Program",
+  "National Board of Examinations in Medical Sciences (NBEMS)",
+  "Liver Transplant Society of India (LTSI)",
+  "Intensive Care Fellowship Programme – ISCCM",
+  "Society for Emergency Medicine India (SEMI)",
+  "M.Sc. Physician Associate in Clinical Neuro Sciences",
+];
 
 export default function AcademicForm({bgStyle}) {
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState(null);
   const [phone, setPhone] = useState("");
-  const [fileName, setFileName] = useState("");
   const [errors, setErrors] = useState({});
 
-    const [resume, setResume] = useState(null);
-
-     const handleResumeChange = (event) => {
-    setResume(event.target.files?.[0] ?? null);
-  };
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -117,11 +119,14 @@ export default function AcademicForm({bgStyle}) {
         {errors.email && <p className={style.fieldError}>{errors.email}</p>}
 
          <div className={style.inputCont}>
-          <input
-            type="text"
-            name="location"
-            placeholder="Preferred Location"
-          />
+          <select name="programme" defaultValue="">
+            <option value="">Select programme</option>
+            {PROGRAMME_OPTIONS.map((programme) => (
+              <option key={programme} value={programme}>
+                {programme}
+              </option>
+            ))}
+          </select>
         </div>
 
 

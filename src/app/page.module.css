@@ -291,13 +291,13 @@ opacity: 0.2;
 }
 
 .packageSection{
-  background: linear-gradient(90deg, white 0%, white 40%,var(--gray) 40% );
+  background: linear-gradient(90deg, var(--gray)0%, var(--gray) 40%,white 40% );
 }
 
 .packageSection .content{
   width: 40%;
   padding-top: 80px;
-  background-color: white;
+  background-color:var(--gray);
 position: relative;
 display: flex;
 flex-direction: column;
@@ -314,9 +314,9 @@ justify-content: space-between;
   content: '';
   width: 50px;
   height: 100%;
-  background-color: white;
+  background-color:var(--gray);
   border-radius: 0 100px 100px 0;
-  box-shadow: 10px 0 8px 0 rgba(0, 0, 0, 0.025);
+  box-shadow: 2px 0 2px 0 rgba(0, 0, 0, 0.025);
   top: 0;
   right: -50px;
 
@@ -993,7 +993,7 @@ right: -20%;
 }
 
 .deskSection{
-  padding: 50px 0;
+  padding: 50px 0 0 0;
 }
 
 .deskSection .container{
@@ -1003,12 +1003,14 @@ right: -20%;
 
 .deskSection .container .right{
   padding-bottom: 0;
+  order: 2;
 }
 
     .deskSection .container .center{
   height: auto;
   position: static;
   transform: none;
+  order: 3;
 }
 
     .deskSection .container .center img{
@@ -1056,8 +1058,12 @@ right: -20%;
    }
 
   .packageSection{
-  background: var(--gray);
-  padding:0 0px 50px 0px;
+  padding: 50px 0px;
+}
+
+  .packageSection,
+.packageSection .content{
+  background: white;
 }
 
 .packageSection .container{
@@ -1314,7 +1320,8 @@ padding-top: 50px;
   }
 
     .advancedSection .container .center div{
-      width: 124px;
+      width: 134px;
+      padding: 10px;
     }
 
     .advancedSection .container .center div h3{

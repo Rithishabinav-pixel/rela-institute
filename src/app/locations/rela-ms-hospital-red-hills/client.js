@@ -28,79 +28,79 @@ const stats = [
 
 const coeData = [
     {
-        icon: "/assets/images/sample-l.svg",
-        title: "Liver Transplantation & Gastro care Services"
+        icon: "/assets/department-icons/liver-disease-transplantation.svg",
+        title: "Liver Transplantation & Gastro care Services",
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/trauma-centre-and-care.svg",
         title: "Emergency and Trauma"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/orthopaedics.svg",
         title: "Orthopaedics & Spine Surgery"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/ear-nose-throat.svg",
         title: "ENT"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/general-surgery.svg",
         title: "General Surgery & Minimal Access Surgery"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/internal-medicine.svg",
         title: "General Medicine & Internal Medicine"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/general-surgery.svg",
         title: "Plastic Surgery"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/renal-sciences.svg",
         title: "Nephrology and Urology"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/department-of-dermatology.svg",
         title: "Dermatology"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/vascular-surgery.svg",
         title: "Vascular Surgery"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/intensive-care-unit.svg",
         title: "ICU and Critical Care Services"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/obstetrics-and-gynaecology.svg",
         title: "Obstetrics & Gynaecology"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/psychiatry-and-psychotherapy.svg",
         title: "Psychiatry"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/neurosciences.svg",
         title: "Neurology & Neurosurgery"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/department-of-cardiology.svg",
         title: "Cardiology"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/endocrinology-and-diabetology.svg",
         title: "Diabetology"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/cancer-centre.svg",
         title: "Oncology"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/general-paediatrics.svg",
         title: "Pediatrics"
     },
     {
-        icon: "/assets/images/sample-l.svg",
+        icon: "/assets/department-icons/pulmonary-medicine.svg",
         title: "Pulmonology"
     }
 ];

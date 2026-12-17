@@ -41,6 +41,15 @@ const locationData = [
     mail: "info@rimshospitals.com",
     link: "/locations/rela-ms-hospital-red-hills/"
   },
+   {
+    name: "Rela Hospital – Trichy",
+    unit: "",
+    image: "/assets/images/trichy-hospital.png",
+    location: "P.No. B7, 11th Cross W, Thillai Nagar, Tennur, Tiruchirappalli, Tamil Nadu 620018",
+    locationLink: "",
+    mail: "",
+    link: ""
+  },
     {
     name: "Rela Hospital – Mirayee",
     unit: "Center for Transplant Excellence",
@@ -50,6 +59,7 @@ const locationData = [
     mail: "care@mirayee.in",
     link: "/locations/rela-hospital-mirayee/"
   },
+
   {
     name: "Rela Clinics – Nanganallur",
     unit: "A Unit of JR Super Speciality Ltd.",

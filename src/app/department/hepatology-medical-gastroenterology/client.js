@@ -131,6 +131,7 @@ const ResearchData = {
 
 const CarePhilosophyData = {
     image:"fertility-mobile.png",
+    bgImage:"fertility-bg.png",
     title:"Our Care Philosophy",
     text:"We believe in advancing beyond the traditional treatment paradigm by emphasizing:",
     list:[

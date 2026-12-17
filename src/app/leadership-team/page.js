@@ -99,7 +99,7 @@ export default function page() {
                 <div className={`${style.details} ${style.text}`}>
                     <h2 className='common_heading'>Prof. Mohamed Rela</h2>
                     <p>MS, FRCS, DSc</p>
-                    <p className='orange_text'>Chairman and Managing Director, Dr. Rela Institute & Medical Centre</p>
+                    <p className='orange_text'>Chairman, Dr. Rela Institute & Medical Centre</p>
                 </div>
                 <div className={style.text}>
                     <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009. His contributions include over 400 peer-reviewed publications, founding the annual Master Class in Liver Disease in 2011, and serving as a council member of the ILTS and Past-chair of its Pediatric Committee. His transplant programme performs over 200 liver transplants annually.
@@ -124,7 +124,7 @@ export default function page() {
                 <div className={`${style.details} ${style.text}`}>
                     <h2 className='common_heading'>Prof. Mohamed Rela </h2>
                     <p>MS, FRCS, DSc</p>
-                    <p className='orange_text'>Chairman and Managing Director, Dr. Rela Institute & Medical Centre</p>
+                    <p className='orange_text'>Chairman, Dr. Rela Institute & Medical Centre</p>
                 </div>
                 <div className={style.text}>
                     <p>Lorem ipsum dolor sit amet consectetur. Mauris fermentum consectetur dictum felis dolor imperdiet libero amet. Eget egestas rhoncus nec dignissim at ipsum id nulla. Pellentesque bibendum justo aliquam metus. Pretium gravida lorem morbi viverra pretium dis ultrices. Egestas facilisi potenti ullamcorper feugiat at. Amet habitant et dignissim malesuada mi ut imperdiet arcu dolor.</p>

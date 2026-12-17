@@ -27,6 +27,26 @@ max-width: 750px;
 
 .heroSection .container .image{
     width: 50%;
+    position: relative;
+}
+
+.heroSection .container .image::before,
+.heroSection .container .image::after{
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 200px;
+    top: 0;
+}
+
+.heroSection .container .image::before{
+    left: 0;
+    background:linear-gradient(to right,#F9F9F9 10%, transparent);
+}
+
+.heroSection .container .image::after{
+    right: 0;
+     background:linear-gradient(to left,#F9F9F9 10%, transparent);
 }
 
 .heroSection .container .image img{
@@ -37,6 +57,11 @@ max-width: 750px;
 
 /* tablet  */
 @media screen and (max-width:1200px) {
+
+    .heroSection .container .image::before,
+.heroSection .container .image::after{
+    content: unset;
+}
 
      .heroSection {
         padding-top:50px ;

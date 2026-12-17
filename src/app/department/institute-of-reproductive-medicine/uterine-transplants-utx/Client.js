@@ -50,7 +50,7 @@ export default function Client() {
 </ul>
 <p>This program is a lengthy process and takes at least 4 to six months min from IVF to go for embryo transfer. Women and family are given multiple counselling to understand and always adoption and surrogacy options were discussed.</p>
 <p><b>Uterine transplant</b> is also considered for women who have lost their uterus during delivery due to excessive postpartum bleeding, asherman syndrome where endometrium is scarred, and lost uterus for gynecological emergency or cancer.</p>
-<p>For more information, call us on <a href="tel:+919384681770">+919384681770</a></p>
+<p>For more information, call us on <a href="tel:+914466667777">+919384681770</a></p>
 </div>
 
         </div>

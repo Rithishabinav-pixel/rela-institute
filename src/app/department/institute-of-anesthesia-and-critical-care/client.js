@@ -30,6 +30,7 @@ const WhyAnaesthesiaData = {
 
 const TypesOfAnaesthesiaData = {
     image:"fertility-mobile.png",
+    bgImage:"fertility-bg.png",
     title:"Different types of anaesthesia",
     text:"Anaesthesia is primarily divided into three types:",
     list:[

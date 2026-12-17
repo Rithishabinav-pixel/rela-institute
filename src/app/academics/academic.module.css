@@ -125,7 +125,7 @@ content: '';
 .overview_section::after{
     width: 50%;
     right: -8%;
-    bottom: -30%;
+    bottom: -25%;
 }
 
 
@@ -501,7 +501,13 @@ right: 0%;
 .overview_section::before{
     left: -20%;
     width: 70%;
-    top: -20%;
+    top: -18%;
+}
+
+.overview_section::after {
+    width: 50%;
+    bottom: -15%;
+    right: -8%;
 }
 
 .overview_section .container :global(.top_heading){

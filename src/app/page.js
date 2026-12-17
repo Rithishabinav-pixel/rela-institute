@@ -269,6 +269,8 @@ export default async function Home() {
   const allTestimonials = allTestimonialsResult.items;
   const featuredTestimonials = featuredTestimonialsResult.items;
 
+  console.log(healthPackages)
+
   if (heroBanners[0]?.image) {
     preload(heroBanners[0].image, { as: "image" });
   }

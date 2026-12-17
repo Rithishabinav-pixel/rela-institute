@@ -25,7 +25,10 @@ export default function FullImageRightContent({noPaddingMobile,FullImageRightCon
                },[])
 
   return (
-<section className={`${style.fertility_section} ${noPaddingMobile?style.noPaddingMobile:""} common_section`}>
+<section
+className={`${style.fertility_section} ${noPaddingMobile?style.noPaddingMobile:""} common_section`}
+style={!mobile ? {backgroundImage: `url('/assets/images/${FullImageRightContentData.bgImage || "fertility-bg.png"}')`} : undefined}
+>
 <div className={`container section_container column ${style.container}`}>
     <div className={style.content} data-aos="fade-left">
         <div className='top_heading left'>

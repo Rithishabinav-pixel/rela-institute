@@ -4,45 +4,7 @@ import Image from 'next/image';
 import Button from '../components/UI/Button';
 
 const locationData = [
-  {
-    name: "Dr. Rela Institute & Medical Centre",
-    unit: "A Unit of JR Super Speciality Ltd.",
-    image: "/assets/images/rela-institute-medical-center.png",
-    location: "#7, CLC Works Road, Chromepet, Chennai 600044.",
-    locationLink: "https://www.google.com/maps/search/?api=1&query=Dr+Rela+Institute+Chromepet+Chennai",
-    contact: ["044 66667777", "044 71111117"],
-    mail: "info@relainstitute.com",
-    link: "/"
-  },
-  {
-    name: "Kumaran Hospitals & Rela Institute",
-    unit: "A Unit of Kumaran Hospital Pvt Ltd.",
-    image: "/assets/images/kumaran-hospital.png",
-    location: "#214, E.V.R Periyar Salai, Poonamallee High Road, Kilpauk, Chennai 600 010.",
-    locationLink: "https://www.google.com/maps/place/Kumaran+Hospitals/@13.0779486,80.2434399,18z/data=!4m5!3m4!1s0x3a52667774826f89:0x817da7e6bfe04b9e!8m2!3d13.0779486!4d80.2445341?hl=en-US",
-    contact: ["+91 98410 04625"],
-    mail: "kumaranhospitals@hotmail.com",
-    link: "/locations/kumaran-hospitals-rela-institute/"
-  },
-  {
-    name: "Rela MS Hospital – Red Hills",
-    unit: "A Unit of Harsha Management",
-    image: "/assets/images/rims-hospital.png",
-    location: "4/833, GNT Road, Padiyanallur, Redhills, Chennai 600052.",
-    locationLink: "https://www.google.com/maps?ll=13.201895,80.176599&z=14&t=m&hl=en&gl=IN&mapclient=embed&cid=12196324294935677170",
-    contact: ["044-7111 1111"],
-    mail: "info@rimshospitals.com",
-    link: "/locations/rela-ms-hospital-red-hills/"
-  },
-    {
-    name: "Rela Hospital – Mirayee",
-    unit: "Center for Transplant Excellence",
-    image: "/assets/images/mirayee-hospital.png",
-    location: "Sopanbaug, Balewadi, Pune – 411045",
-    locationLink: "https://maps.app.goo.gl/WU5BV3FQNTzd7f4Z6",
-    mail: "care@mirayee.in",
-    link: "/locations/rela-hospital-mirayee/"
-  },
+
   {
     name: "Rela Clinics – Nanganallur",
     unit: "A Unit of JR Super Speciality Ltd.",

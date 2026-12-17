@@ -22,7 +22,7 @@ export default function LiverLandingBody({ gastroIntro, successStories }) {
         <div className="container section_container">
           <div className={`${style.contentHalf} top_heading left`} data-aos="fade-right">
             <h2 className="common_heading">Prof. Mohamed <span>Rela</span></h2>
-            <h4>MS, FRCS, DSc - Chairman &amp; Director, Dr. Rela Institute &amp; Medical Centre</h4>
+            <h4>MS, FRCS, DSc - Chairman, Dr. Rela Institute &amp; Medical Centre</h4>
             <p>Prof. Mohamed Rela is a pioneer in liver transplantation with over 28 years of experience. He has performed more than 4000 liver transplant surgeries and pioneered the technique of split liver transplantation, where one cadaver liver is split into two and transplanted into two individuals.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">

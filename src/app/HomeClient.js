@@ -247,8 +247,8 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
       <div className={`top_heading ${style.top_heading}`}>
         <h2 className="common_heading">Expert Care for the Conditions That Need It Most</h2>
 
-<p>Our Centres of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
-<Button link="/department" classname="orange_btn" text="Explore Our Centres of Excellence"/>
+<p>Our Center of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
+<Button link="/department" classname="orange_btn" text="Explore Our Center of Excellence"/>
       </div>
     </div>
 
@@ -269,99 +269,39 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
   </div>
 </section>
 
-<section className={`common_section gray_bg ${style.deptSection}`}>
+
+<section className={`gray_bg ${style.deskSection}`}>
 
 <div className={`section_container column ${style.section_container}`}>
  <div className={`container ${style.container}`}>
-      <div className={`top_heading center ${style.top_heading}`} data-aos="fade-up">
-<h2 className="common_heading">Your Health Needs, Our Many Areas of Expertise</h2>
-<p>Explore Rela Hospital's medical departments to find experienced specialists and the care you need. From consultations and diagnosis to advanced treatments, our teams work across specialities to support your health at every stage.</p>
-<Button link="/department" classname="orange_btn" text="Explore All Specialities"/>
+
+  <div className={style.left} data-aos="fade-right">
+      <div className={`top_heading column ${style.top_heading}`}>
+<h2 className="common_heading">A Vision for <br className="desktop_break"/><span>Better Healthcare</span></h2>
+<Button text={"Read more"} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
       </div>
-    </div>
+      </div>
 
-    <div className="padding_left_only" data-aos="fade-up">
-      <div className="sliderContainer">
-        <Swiper
-          modules={[Navigation,Pagination]}
-          spaceBetween={30}
-          speed={800}
-          slidesPerView={4.5}
-          navigation={{
-            prevEl: ".slide_prev",
-            nextEl: ".slide_next",
-          }}
-          pagination={{
-          type: 'fraction',
-          el: '.dept_fraction_pagination',
-        }}
-          className=''
-          loop={true}
-          breakpoints={{
-            0:{
-slidesPerView: 1,
-            spaceBetween: 20,
-            },
-            500:{
-slidesPerView: 1.5,
-            },
-          800: {
-            slidesPerView: 2.5,
-          },
-          1100: {
-            slidesPerView: 3,
-            spaceBetween: 30,
-          },
-           1366: {
-            slidesPerView: 3.5,
-          },
-          1600: {
-            slidesPerView: 4,
-          },
-            1800: {
-            slidesPerView: 4.5,
-          },
+      <div className={style.center} data-aos="fade-up">
+        <Image src="/assets/images/mohd-rela.png" width={560} height={593} alt="Prof. Mohamed Rela"/>
+      </div>
 
-        }}
-        >
-          {deptData.map((slide, i) => (
-            <SwiperSlide key={i}>
-              <div className={`${style.slide}`}>
-             <DepartmentCard dept={slide}/>
-              </div>
-            </SwiperSlide>
-          ))}
-        </Swiper>
-
-<div className="slider_nav_container center orange">
-        <button className="slide_prev slider_nav " aria-label="Previous slide">
-          <Image
-            src="/assets/images/slider-prev-arrow.svg"
-            width={32}
-            height={32}
-            alt=""
-          />
-        </button>
-      <div className="fraction_pagination dept_fraction_pagination"/>
-
-        <button className="slide_next slider_nav" aria-label="Next slide">
-          <Image
-            src="/assets/images/slider-next-arrow.svg"
-            width={32}
-            height={32}
-            alt=""
-          />
-        </button>
-        </div>
-        </div>
+<div className={style.right} data-aos="fade-left">
+  <strong>From the desk of Prof. Mohamed Rela</strong>
+<p>Dear Friends and Colleagues,</p>
+<p>Rela Hospital was established with a vision to provide outstanding clinical care by bringing together highly qualified medical professionals and state-of-the-art infrastructure.</p>
+<p>We remain committed to transforming the health of the people we serve through innovation, high standards of patient care and the dedication of our doctors and employees.</p>
+<p>We believe technology can bridge therapeutic gaps. Above all, we believe that compassion cures.</p>
+<p><strong>Prof. Mohamed Rela</strong><br/>Chairman<br/>Rela Hospital</p>
+</div>
 
 
     </div>
+
 
 
   </div>
 </section>
-
 
 <section className={`common_section ${style.doctorSection}`}>
 
@@ -460,8 +400,58 @@ slidesPerView: 1.8,
   </div>
 </section>
 
+<section className={`common_section gray_bg ${style.advancedSection}`} ref={advancedSectionRef}>
 
-<section className={`gray_bg ${style.packageSection}`}>
+<div className={`section_container column ${style.section_container}`}>
+ <div className={`container ${style.container}`}>
+
+  <div className={style.left} data-aos="fade-right">
+      <div className={`top_heading column ${style.top_heading}`}>
+<h2 className="common_heading">At the Heart of Everything We Do</h2>
+<Button link="/about-us" classname="orange_btn" text="Discover Rela Hospital"/>
+      </div>
+      {!mobile &&
+      <p>Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. With a focus on clinical excellence, innovation and compassionate care, our teams work together to support patients with dedicated attention throughout their care journey. We put patient needs at the centre of care.</p>
+   }
+      </div>
+
+<div className={style.center} data-aos="zoom-in" data-aos-delay="500">
+<div className="" data-aos="zoom-in" data-aos-delay="500">
+<h3 className="white_text"><AnimatedCounter target={99.2} start={countersInView} /><span>%</span></h3>
+<p className="white_text">Patient Survival Rate for Liver Transplants</p>
+</div>
+</div>
+
+<div className={style.right}>
+  <div className={style.counter} data-aos="zoom-in">
+    <h3 className="orange_text"><AnimatedCounter target={200} start={countersInView} /><span>+</span></h3>
+<p className="">Specialist Doctors</p>
+  </div>
+
+   <div className={style.counter} data-aos="zoom-in" >
+    <h3 className="orange_text"><AnimatedCounter target={6000} start={countersInView} /><span>+</span></h3>
+<p className="">Liver Transplants</p>
+  </div>
+
+   <div className={style.counter} data-aos="zoom-in">
+    <h3 className="orange_text"><AnimatedCounter target={98} start={countersInView} /><span>%</span></h3>
+<p className="">Patient Satisfaction</p>
+  </div>
+</div>
+
+
+  {mobile &&
+      <p data-aos="fade-up">Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. With a focus on clinical excellence, innovation and compassionate care, our teams work together to support patients with dedicated attention throughout their care journey. We put patient needs at the centre of care.</p>
+   }
+
+    </div>
+
+
+
+  </div>
+</section>
+
+<section className={` ${style.packageSection}`}>
 <div className={`container ${style.container}`}>
   <div className={style.content}>
     <div className={`top_heading`} data-aos="fade-right">
@@ -519,7 +509,10 @@ slidesPerView: 1.5,
             <SwiperSlide key={i}>
               <div className={style.card} key={i}>
   <div className={style.pricing}>
-    <span className={`${style.offerPrice} orange_text`}>₹ {packageItem.offerPrice}</span> <del className={style.actualprice}>₹ {packageItem.actualPrice}</del>
+    <span className={`${style.offerPrice} orange_text`}>₹ {packageItem.offerPrice}</span> 
+    {packageItem.actualPrice && 
+    <del className={style.actualprice}>₹ {packageItem.actualPrice}</del>
+    }
   </div>
   <h3 className={style.packageName}>{packageItem.packageName}</h3>
   <p className={style.test}>{packageItem.tests}</p>
@@ -563,10 +556,13 @@ slidesPerView: 1.5,
 
 
 
-{ healthPackages.filter((item)=>item.special===false).slice(0,6).map((packageItem,index)=>(
+{ healthPackages.filter((item)=>item.special===false).slice(1,7).map((packageItem,index)=>(
 <div className={style.card} key={index}>
   <div className={style.pricing}>
-    <span className={`${style.offerPrice} orange_text`}>₹ {packageItem.offerPrice}</span> <del className={style.actualprice}>₹ {packageItem.actualPrice}</del>
+    <span className={`${style.offerPrice} orange_text`}>₹ {packageItem.offerPrice}</span> 
+    {packageItem.actualPrice && 
+    <del className={style.actualprice}>₹ {packageItem.actualPrice}</del>
+    }
   </div>
   <h3 className={style.packageName}>{packageItem.packageName}</h3>
   <p className={style.test}>{packageItem.tests}</p>
@@ -575,11 +571,27 @@ slidesPerView: 1.5,
 )
 )}
 
-{healthPackages.filter((item)=>item.special===true).slice(0,1).map((packageItem,index)=>(
+{/* {healthPackages.filter((item)=>item.special===true).slice(0,1).map((packageItem,index)=>(
 <div className={`${style.card} ${style.fullCard}`} key={index}>
   <div className={style.detail}>
   <div className={style.pricing}>
     <span className={`${style.offerPrice} orange_text`}>₹ {packageItem.offerPrice}</span> <del className={style.actualprice}>₹ {packageItem.actualPrice}</del>
+  </div>
+  <h3 className={style.packageName}>{packageItem.packageName}</h3>
+  </div>
+  <Button type="link" classname="orange_btn" text="Book Now" link={packageItem.link}/>
+</div>
+)
+)} */}
+
+{healthPackages.filter((item)=>item.special===false).slice(0,1).map((packageItem,index)=>(
+<div className={`${style.card} ${style.fullCard}`} key={index}>
+  <div className={style.detail}>
+  <div className={style.pricing}>
+    <span className={`${style.offerPrice} orange_text`}>₹ {packageItem.offerPrice}</span> 
+    {packageItem.actualPrice && 
+    <del className={style.actualprice}>₹ {packageItem.actualPrice}</del>
+    }
   </div>
   <h3 className={style.packageName}>{packageItem.packageName}</h3>
   </div>
@@ -593,94 +605,6 @@ slidesPerView: 1.5,
 }
 
 </div>
-</section>
-
-
-
-<section className={`common_section ${style.advancedSection}`} ref={advancedSectionRef}>
-
-<div className={`section_container column ${style.section_container}`}>
- <div className={`container ${style.container}`}>
-
-  <div className={style.left} data-aos="fade-right">
-      <div className={`top_heading column ${style.top_heading}`}>
-<h2 className="common_heading">At the Heart of Everything We Do</h2>
-<Button link="/about-us" classname="orange_btn" text="Discover Rela Hospital"/>
-      </div>
-      {!mobile &&
-      <p>Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. With a focus on clinical excellence, innovation and compassionate care, our teams work together to support patients with dedicated attention throughout their care journey. We put patient needs at the centre of care.</p>
-   }
-      </div>
-
-<div className={style.center} data-aos="zoom-in" data-aos-delay="500">
-<div className="" data-aos="zoom-in" data-aos-delay="500">
-<h3 className="white_text"><AnimatedCounter target={99.2} start={countersInView} /><span>%</span></h3>
-<p className="white_text">Patient Survival Rate for Liver Transplants</p>
-</div>
-</div>
-
-<div className={style.right}>
-  <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={200} start={countersInView} /><span>+</span></h3>
-<p className="">Specialist Doctors</p>
-  </div>
-
-   <div className={style.counter} data-aos="zoom-in" >
-    <h3 className="orange_text"><AnimatedCounter target={6000} start={countersInView} /><span>+</span></h3>
-<p className="">Liver Transplants</p>
-  </div>
-
-   <div className={style.counter} data-aos="zoom-in">
-    <h3 className="orange_text"><AnimatedCounter target={98} start={countersInView} /><span>%</span></h3>
-<p className="">Patient Satisfaction</p>
-  </div>
-</div>
-
-
-  {mobile &&
-      <p data-aos="fade-up">Rela Hospital brings together highly qualified medical professionals, advanced infrastructure and modern technology to provide comprehensive healthcare across more than 50 disciplines. With a focus on clinical excellence, innovation and compassionate care, our teams work together to support patients with dedicated attention throughout their care journey. We put patient needs at the centre of care.</p>
-   }
-
-    </div>
-
-
-
-  </div>
-</section>
-
-
-
-<section className={`gray_bg ${style.deskSection}`}>
-
-<div className={`section_container column ${style.section_container}`}>
- <div className={`container ${style.container}`}>
-
-  <div className={style.left} data-aos="fade-right">
-      <div className={`top_heading column ${style.top_heading}`}>
-<h2 className="common_heading">A Vision for <br className="desktop_break"/><span>Better Healthcare</span></h2>
-<Button text={"Read more"} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
-      </div>
-      </div>
-
-      <div className={style.center} data-aos="fade-up">
-        <Image src="/assets/images/mohd-rela.png" width={560} height={593} alt="Prof. Mohamed Rela"/>
-      </div>
-
-<div className={style.right} data-aos="fade-left">
-  <strong>From the desk of Prof. Mohamed Rela</strong>
-<p>Dear Friends and Colleagues,</p>
-<p>Rela Hospital was established with a vision to provide outstanding clinical care by bringing together highly qualified medical professionals and state-of-the-art infrastructure.</p>
-<p>We remain committed to transforming the health of the people we serve through innovation, high standards of patient care and the dedication of our doctors and employees.</p>
-<p>We believe technology can bridge therapeutic gaps. Above all, we believe that compassion cures.</p>
-<p><strong>Prof. Mohamed Rela</strong><br/>Chairman and Managing Director<br/>Rela Hospital</p>
-</div>
-
-
-    </div>
-
-
-
-  </div>
 </section>
 
 

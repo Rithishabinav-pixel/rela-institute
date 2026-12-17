@@ -13,57 +13,72 @@ import WomenChildrenMegaMenu, {
 
 
 const coeMenu = [
-  { label: "Liver Disease & Transplantation", link: "/department/institute-of-liver-disease-transplantation" },
+  // Column 1
+  { label: "Hepatology & Medical Gastroenterology", link: "/department/hepatology-medical-gastroenterology" },
+  { label: "Cardiac Sciences", link: "/department/institute-of-cardiac-sciences" },
+  { label: "Cancer Centre", link: "/department/institute-of-cancer-centre" },
+  { label: "Renal Sciences", link: "/department/institute-of-renal-sciences" },
+  { label: "Reproductive Medicine", link: "/department/institute-of-reproductive-medicine" },
+  { label: "Intensive Care Unit", link: "/department/intensive-care-unit" },
+  // Column 2
   { label: "Advanced Paediatrics", link: "/department/institute-of-advanced-paediatrics" },
   { label: "Anaesthesia & Critical Care", link: "/department/institute-of-anesthesia-and-critical-care" },
-  { label: "Cardiac Sciences", link: "/department/institute-of-cardiac-sciences" },
-  { label: "Gastro Sciences", link: "/doctors" },
-  { label: "Neuroscience", link: "/doctors" },
-  { label: "Cancer Centre", link: "/doctors" },
+  { label: "Neurosciences", link: "/department/institute-of-neuro-sciences" },
   { label: "Orthopaedics", link: "/department/institute-of-orthopaedics" },
-  { label: "Renal Sciences", link: "/department/institute-of-renal-sciences" },
   { label: "Trauma Centre and Care", link: "/department/institute-of-trauma-centre-and-care" },
-  { label: "Reproductive Medicine", link: "/department/institute-of-reproductive-medicine" },
-  { label: "Women’s Health", link: "/department/institute-of-womens-health" },
-  { label: "Intensive Care Unit", link: "/department/intensive-care-unit" },
+  { label: "Women's Health", link: "/department/institute-of-womens-health" },
   { label: "Intestine Rehabilitation Unit", link: "/department/intestine-rehabilitation-unit" },
 ];
 
 const departmentMenu = [
-  { label: "Pulmonary Medicine", link: "/department/pulmonary-medicine" },
-  { label: "Ear, Nose & Throat", link: "/department/ear-nose-throat" },
-  { label: "Ophthalmology", link: "/doctors" },
-  { label: "Bariatric and Metabolic Surgeon", link: "/department/bariatric-metabolic-surgery" },
-  { label: "Vascular surgery", link: "/doctors" },
-  { label: "Infectious Disease", link: "/department/infectious-disease" },
+  // Column 1
+  {
+    label: "Paediatric Haematology, Oncology & Bone Marrow Transplantation",
+    link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation",
+  },
+  { label: "Department of Dermatology", link: "/department/dermatology" },
+  { label: "Internal Medicine", link: "/department/internal-medicine" },
   { label: "Plastic and Reconstructive Surgery", link: "/department/plastic-and-reconstructive-surgery" },
+  { label: "Nuclear Medicine", link: "/department/nuclear-medicine" },
+  {
+    label: "Department of Physical Medicine & Rehabilitation",
+    link: "/department/department-of-physical-medicine-rehabilitation",
+  },
+  { label: "Urology", link: "/department/urology" },
+  { label: "Clinical Laboratory", link: "/department/clinical-laboratory" },
+  {
+    label: "Hearing, Communication & Swallow Sciences",
+    link: "/department/centre-for-hearing-communication-swallow-sciences",
+  },
+  { label: "Psychiatry and Psychotherapy", link: "/department/psychiatry-and-psychotherapy" },
+  // Column 2
+  { label: "Bariatric & Metabolic Surgery", link: "/department/bariatric-metabolic-surgery" },
+  { label: "Endocrinology and Diabetology", link: "/department/endocrinology-and-diabetology" },
+  { label: "Infectious Disease", link: "/department/infectious-disease" },
+  { label: "Pulmonary Medicine", link: "/department/pulmonary-medicine" },
   {
     label: "Interventional Radiology and Imaging Services",
     link: "/department/interventional-radiology-and-imaging-services",
   },
-  { label: "Internal Medicine", link: "/department/internal-medicine" },
-  { label: "Endocrinology and Diabetology", link: "/department/endocrinology-and-diabetology" },
-  { label: "Dermatology", link: "/department/dermatology" },
-  { label: "Urology", link: "/department/urology" },
-  { label: "Dental Surgery", link: "/department/dental-surgery" },
-  { label: "Psychiatry and Psychotherapy", link: "/doctors" },
-  { label: "Clinical Laboratory", link: "/department/clinical-laboratory" },
+  { label: "Vascular Surgery", link: "/department/vascular-surgery" },
+  { label: "Department of Geriatric Medicine", link: "/department/department-of-geriatric-medicine" },
   { label: "Transfusion Medicine", link: "/department/transfusion-medicine" },
-  { label: "Nuclear Medicine", link: "/department/nuclear-medicine" },
-  { label: "Hearing, communication & swallow sciences", link: "/doctors" },
+  { label: "Ear, Nose & Throat", link: "/department/ear-nose-throat" },
+  { label: "Department of Clinical Nutrition", link: "/department/department-of-clinical-nutrition" },
+  { label: "Department of Ophthalmology", link: "/department/ophthalmology" },
 ];
 
 const specialitiesFeatureMenu = {
 
   ceo:{
     image:"/assets/images/megamenu-img.svg",
-    label:"Liver Disease & Transplantation",
-    link:"/department/institute-of-liver-disease-transplantation"
+    label:"Expert Care Across Specialities",
+    link:"/department"
   },
   department:{
     image:"/assets/images/megamenu-img.svg",
-    label:"Liver Disease & Transplantation",
-    link:"/department/institute-of-liver-disease-transplantation"
+    label:"Expert Care Across Specialities",
+    link:"/department"
   },
 
 }
@@ -152,7 +167,7 @@ const childrenMenu = {
 };
 
 const specialitiesMenuCategories = [
-  { label: "Centres of Excellence", items: coeMenu },
+  { label: "Center of Excellence", items: coeMenu },
   { label: "Departments", items: departmentMenu },
 ];
 
@@ -333,26 +348,29 @@ useEffect(() => {
                                 </div>
                         </a>
                          </li>
-                         <li> 
-                        <a href='tel:+914471111117'>
-                            <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
-                            <div className={style.content}>
-                                <p className={style.label}>Emergency:</p>
-                                <p className={style.text}>+91 44 7111 1117</p>
-                                </div>
-                             
-                        </a>
-                         </li>
-                         <li> 
-                        <a href='tel:+919384681770'>
+
+                           <li> 
+                        <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>
-                                <p className={style.text}>+91 9384681770</p>
+                                <p className={style.text}>+91 44 6666 7777</p>
                                 </div>
                              
                         </a>
                          </li>
+
+                         <li> 
+                        <a href='tel:+914466667788'>
+                            <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
+                            <div className={style.content}>
+                                <p className={style.label}>Emergency:</p>
+                                <p className={style.text}>+91 44 66667788</p>
+                                </div>
+                             
+                        </a>
+                         </li>
+                       
                 </ul>
             </div>
             }
@@ -389,18 +407,18 @@ useEffect(() => {
                         <a href='tel:+914471111117'>
                             <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
-                                <p className={style.label}>Emergency:</p>
-                                <p className={style.text}>+91 44 7111 1117</p>
+                                <p className={style.label}>24/7 Emergency:</p>
+                                <p className={style.text}>+91 44 66667788</p>
                                 </div>
                              
                         </a>
                          </li>
                          <li> 
-                        <a href='tel:+919384681770'>
+                        <a href='tel:+914466667777'>
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>
-                                <p className={style.text}>+91 9384681770</p>
+                                <p className={style.text}>+91 44 6666 7777</p>
                                 </div>
                              
                         </a>
@@ -505,7 +523,6 @@ useEffect(() => {
                 <li className={style.subMenuItem}> <Link href="/department/evening-clinic">Evening Clinic</Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/international-patients">International Patients</Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/patient-care">Patient Care</Link>  </li>
-                <li className={style.subMenuItem}> <Link href="#">Emergency Care</Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/second-opinion">Second Opinion</Link>  </li>
             </ul>
              </li>
@@ -532,8 +549,10 @@ useEffect(() => {
              </li>
         </ul>
         </nav>
+        {!mobile && 
         <Button link="https://appointments.relainstitute.com:8080/" classname={`white_btn`} text="Book an Appointment" type="call"/>
-    </div>
+    }
+        </div>
 </div>
 
 

@@ -31,6 +31,7 @@ const treatmentData = [
 
 const DiseasesData = {
     image:"fertility-mobile.png",
+    bgImage:"fertility-bg.png",
     title:"Diseases and Conditions",
     text:"Healthcare providers will diagnose NETs based on the type of NET they believe you have. Endoscopic ultrasonography, for example, could be used to diagnose neuroendocrine pancreatitis. The following are the most commonly used tests:",
     list:[

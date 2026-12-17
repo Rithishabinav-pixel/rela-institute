@@ -107,6 +107,7 @@ const faqData = [
 
 const FullImageRightContentData ={
   image:"fertility-mobile.png",
+  bgImage:"fertility-bg.png",
   title:"Oncology Imaging",
   text:"Molecular imaging plays a role across the full cancer care pathway:",
   list:[

@@ -85,7 +85,7 @@ export default function Client() {
 
   <p>
     If you would like to know more about it or the fact that we are one of the few hospitals to do
-    <b> Monosegmental liver transplant surgery in India</b>, please call <a href="tel:+919384681770"><b>+91 9384681770</b></a> for
+    <b> Monosegmental liver transplant surgery in India</b>, please call <a href="tel:+914466667777"><b>+91 44 6666 7777</b></a> for
     an appointment
   </p>
 </div>

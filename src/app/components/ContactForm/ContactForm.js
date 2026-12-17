@@ -9,7 +9,7 @@ import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
-const PREFERRED_LOCATIONS = ["Chennai", "Kilpauk", "Nanganallur", "Red Hills"];
+const PREFERRED_LOCATIONS = ["Chrompet", "Kilpauk", "Red Hills","Nanganallur","Trichy", "Pune"];
 const LOOKING_FOR_OPTIONS = ["Appointment", "Second Opinion", "Health Package", "General Enquiry"];
 
 export default function ContactForm() {

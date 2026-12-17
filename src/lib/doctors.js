@@ -95,7 +95,7 @@ function parseDoctorsFromCsv(csvText) {
 
   return rows
     .map((row) => ({
-      name: normalizeWhitespace(row[NAME_COLUMN]),
+      name: normalizeDoctorNamePrefix(normalizeWhitespace(row[NAME_COLUMN])),
       education: normalizeWhitespace(row[1]),
       departmentNames: splitDepartmentNames(row[DEPARTMENT_COLUMN]),
       position: normalizeWhitespace(row[POSITION_COLUMN]),
@@ -230,11 +230,41 @@ const doctorDetailSelect = {
   articles: { select: { articleSlug: true } },
 }
 
+// "Dr", "Dr.", "Dr ." etc. -> "Dr." with a single trailing space. "Prof." and
+// names with no title prefix at all are left untouched.
+const DR_PREFIX_REGEX = /^dr\s*\.?\s*/i
+
+function normalizeDoctorNamePrefix(name) {
+  if (!name) return name
+  return name.replace(DR_PREFIX_REGEX, 'Dr. ')
+}
+
+const TITLE_PREFIX_REGEX = /^(prof|dr)\s*\.?\s*/i
+const PROF_RELA_SORT_KEY = 'mohamed rela'
+
+function doctorNameSortKey(name) {
+  return (name || '').replace(TITLE_PREFIX_REGEX, '').trim().toLowerCase()
+}
+
+// Prof. Mohamed Rela first (when present in the list), then everyone else
+// alphabetically A-Z, case-insensitive, ignoring the Dr./Prof. title prefix.
+function sortDoctorsForDisplay(doctors) {
+  return [...doctors].sort((a, b) => {
+    const aKey = doctorNameSortKey(a.name)
+    const bKey = doctorNameSortKey(b.name)
+    const aIsRela = aKey === PROF_RELA_SORT_KEY
+    const bIsRela = bKey === PROF_RELA_SORT_KEY
+    if (aIsRela && !bIsRela) return -1
+    if (bIsRela && !aIsRela) return 1
+    return aKey.localeCompare(bKey)
+  })
+}
+
 function serializeDoctor(doctor) {
   return {
     id: doctor.id,
     slug: doctor.slug,
-    name: doctor.name,
+    name: normalizeDoctorNamePrefix(doctor.name),
     image: doctor.image,
     position: doctor.position,
     speciality: doctor.speciality,
@@ -258,7 +288,7 @@ async function listDoctorsPublicUncached(search, departmentId) {
     select: doctorCardSelect,
   })
 
-  return doctors.map(serializeDoctor)
+  return sortDoctorsForDisplay(doctors.map(serializeDoctor))
 }
 
 const cachedListDoctorsPublic = unstable_cache(listDoctorsPublicUncached, ['doctors-public-list'], {
@@ -285,7 +315,7 @@ async function listDoctorsByDepartmentSlugUncached(departmentSlug) {
     select: doctorCardSelect,
   })
 
-  return doctors.map(serializeDoctor)
+  return sortDoctorsForDisplay(doctors.map(serializeDoctor))
 }
 
 const cachedListDoctorsByDepartmentSlug = unstable_cache(listDoctorsByDepartmentSlugUncached, ['doctors-public-by-department-slug'], {
@@ -322,7 +352,7 @@ async function getDoctorBySlugPublicUncached(slug) {
   return {
     id: doctor.id,
     slug: doctor.slug,
-    name: doctor.name,
+    name: normalizeDoctorNamePrefix(doctor.name),
     education: doctor.education,
     position: doctor.position,
     mainPosition: doctor.mainPosition,
@@ -350,34 +380,40 @@ export async function listDoctorsAdmin({ search = '', page = 1, pageSize = 20 } 
   const trimmedSearch = search.trim()
   const where = trimmedSearch ? { name: { contains: trimmedSearch, mode: 'insensitive' } } : undefined
 
-  const [total, doctors] = await Promise.all([
-    prisma.doctor.count({ where }),
-    prisma.doctor.findMany({
-      where,
-      orderBy: { sortOrder: 'asc' },
-      skip: (page - 1) * pageSize,
-      take: pageSize,
-      select: {
-        id: true,
-        slug: true,
-        name: true,
-        education: true,
-        image: true,
-        position: true,
-        mainPosition: true,
-        showInHomepage: true,
-        quickSearch: true,
-        speciality: { select: { id: true, departmentId: true, name: true } },
-        departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
-      },
-    }),
-  ])
+  // Sorting (Prof. Rela first, then A-Z ignoring title prefixes) has to be
+  // applied in JS, so every matching row is fetched and sorted before the
+  // page is sliced out - otherwise skip/take would paginate the DB's own
+  // sortOrder instead of the display order.
+  const allMatching = await prisma.doctor.findMany({
+    where,
+    select: {
+      id: true,
+      slug: true,
+      name: true,
+      education: true,
+      image: true,
+      position: true,
+      mainPosition: true,
+      showInHomepage: true,
+      quickSearch: true,
+      speciality: { select: { id: true, departmentId: true, name: true } },
+      departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
+    },
+  })
+
+  const sorted = sortDoctorsForDisplay(
+    allMatching.map((doctor) => ({
+      ...doctor,
+      name: normalizeDoctorNamePrefix(doctor.name),
+      departments: doctor.departments.map((link) => link.department),
+    }))
+  )
+
+  const total = sorted.length
+  const doctors = sorted.slice((page - 1) * pageSize, (page - 1) * pageSize + pageSize)
 
   return {
-    doctors: doctors.map((doctor) => ({
-      ...doctor,
-      departments: doctor.departments.map((link) => link.department),
-    })),
+    doctors,
     total,
     page,
     pageSize,
@@ -487,7 +523,7 @@ export async function createDoctorAdmin(input) {
   const doctor = await prisma.doctor.create({
     data: {
       slug,
-      name: normalizeWhitespace(input.name),
+      name: normalizeDoctorNamePrefix(normalizeWhitespace(input.name)),
       education: normalizeWhitespace(input.education),
       position: normalizeWhitespace(input.position),
       mainPosition: normalizeWhitespace(input.mainPosition),
@@ -554,7 +590,7 @@ export async function updateDoctorAdmin(id, input) {
       where: { id },
       data: {
         ...(slug ? { slug } : {}),
-        name: normalizeWhitespace(input.name),
+        name: normalizeDoctorNamePrefix(normalizeWhitespace(input.name)),
         education: normalizeWhitespace(input.education),
         position: normalizeWhitespace(input.position),
         mainPosition: normalizeWhitespace(input.mainPosition),
@@ -639,13 +675,15 @@ async function getHomepageDoctorCardsUncached() {
     select: { slug: true, name: true, image: true, position: true, speciality: { select: { name: true } } },
   })
 
-  return doctors.map((doctor) => ({
-    image: doctor.image,
-    name: doctor.name,
-    speciality: doctor.speciality?.name ?? '',
-    position: doctor.position,
-    link: `/doctors/${doctor.slug}`,
-  }))
+  return sortDoctorsForDisplay(
+    doctors.map((doctor) => ({
+      image: doctor.image,
+      name: normalizeDoctorNamePrefix(doctor.name),
+      speciality: doctor.speciality?.name ?? '',
+      position: doctor.position,
+      link: `/doctors/${doctor.slug}`,
+    }))
+  )
 }
 
 const cachedGetHomepageDoctorCards = unstable_cache(

@@ -20,7 +20,9 @@ export default function PackageCard({item,duration}) {
                     {/* offer price  */}
                     <h3 className={style.offerPrice}>₹{item.offerPrice}</h3> 
                     {/* actual price  */}
+                    {item.actualPrice && 
                     <del className={style.actualPrice}>₹{item.actualPrice}</del>
+                    }
                 </div>
                 {/* test name  */}
                 <h3 className={style.testName}>{item.testName}</h3>

@@ -472,13 +472,13 @@ slidesPerView: 1.5,
     <div className={style.content}>
       <div className='top_heading'>
         <h2 className='common_heading'>Specialised Care That Brings Patients to Rela</h2>
-        <p>Patients from across the world travel to Rela Hospital for specialised medical care and treatment. Our Centres of Excellence bring together experienced specialists, advanced medical technology and multidisciplinary expertise to address a wide range of healthcare needs. Explore the areas of care where our teams offer focused expertise:</p>
+        <p>Patients from across the world travel to Rela Hospital for specialised medical care and treatment. Our Center of Excellence bring together experienced specialists, advanced medical technology and multidisciplinary expertise to address a wide range of healthcare needs. Explore the areas of care where our teams offer focused expertise:</p>
         <ul className='common_list'>
     <li>Liver Disease & Transplantation</li>
     <li>Advanced Paediatrics</li>
     <li>Cardiac Sciences</li>
     <li>Gastro Sciences</li>
-    <li>Neuroscience</li>
+    <li>Neuro Sciences</li>
     <li>Cancer Care</li>
     <li>Orthopaedics</li>
     <li>Anaesthesia & Critical Care</li>

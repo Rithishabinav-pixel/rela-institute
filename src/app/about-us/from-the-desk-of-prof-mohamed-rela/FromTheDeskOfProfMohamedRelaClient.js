@@ -63,7 +63,7 @@ export default function page() {
 
                 <div className={style.detail}>
                     <h3>Prof. Mohamed Rela </h3>
-                    <p className='orange_text'>Chairman and Managing Director, Rela Hospital</p>
+                    <p className='orange_text'>Chairman, Rela Hospital</p>
                 </div>
             
             </div>

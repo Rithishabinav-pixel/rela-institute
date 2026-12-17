@@ -117,7 +117,7 @@ return(
                     : ""
                 }
               >
-                Centres of Excellence
+                Center of Excellence
               </button>
             </li>
 
@@ -146,7 +146,7 @@ return(
             <div className={style.menuColumn}>
               <span className={style.menuColumnHeading}>
                 {megaMenuTab === "center-of-excellence"
-                  ? "Centres of Excellence"
+                  ? "Center of Excellence"
                   : "Departments"}
               </span>
 
@@ -174,7 +174,7 @@ return(
                 <Button
                   classname="orange_btn"
                   link={megaMenuTab === "center-of-excellence"?specialitiesFeatureMenu.ceo.link:specialitiesFeatureMenu.department.link}
-                  text="Know More"
+                  text="View All Departments"
                 />
               </div>
 

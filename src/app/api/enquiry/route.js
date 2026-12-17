@@ -45,7 +45,21 @@ const FORMS = {
       address: {},
     },
   },
-  academics: { details: { age: { age: true }, location: {} } },
+  academics: {
+    details: {
+      age: { age: true },
+      programme: {
+        options: [
+          'BIHER Fellowship Program',
+          'National Board of Examinations in Medical Sciences (NBEMS)',
+          'Liver Transplant Society of India (LTSI)',
+          'Intensive Care Fellowship Programme – ISCCM',
+          'Society for Emergency Medicine India (SEMI)',
+          'M.Sc. Physician Associate in Clinical Neuro Sciences',
+        ],
+      },
+    },
+  },
   'international-patients': { details: { age: { age: true }, location: {} } },
   'second-opinion': {
     allowAttachment: true,

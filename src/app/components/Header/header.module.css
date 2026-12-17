@@ -165,6 +165,7 @@
     opacity: 0;
     transition: var(--transition);
     visibility: hidden;
+    min-width: 360px;
 }
 
 .navigations .container nav ul li .subMenu.active{
@@ -539,6 +540,10 @@ color: white;
 /* tablet  */
 @media screen and (max-width:1200px) {
 
+    .navigations .container nav ul li ul.subMenu{
+    box-shadow: none;
+}
+
     :global(body):has(.fixedMobileNav){
     padding-top: 64.7px;
 }
@@ -621,6 +626,7 @@ color: white;
     max-height: 0;
     overflow: hidden;
     transition: max-height 0.3s;
+    min-width: unset;
 }
 
 
@@ -801,6 +807,10 @@ color: white;
 
 :global(body):has(.fixedHeader){
     padding-top: 105.7px;
+}
+
+.topbarCta ul li a{
+    gap: 8px;
 }
 
    

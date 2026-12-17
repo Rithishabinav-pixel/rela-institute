@@ -274,7 +274,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
       <div className={style.center}></div>
     </div>
     <div className={style.content} data-aos="fade-right">
-      <h2 className="common_heading white_text">Considering Liver Donation?<br className='desktop_break'/> <span>Start with a Consultation.</span></h2>
+     <h2 className="common_heading white_text">Considering Robotic Surgery?<br className='desktop_break'/> <span>Consult Our Experts.</span></h2>
     </div>
 
     <div className={style.stats} data-aos="fade-left">
@@ -295,7 +295,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
 <div className={`container section_container column ${style.container}`}>
     <div className={`top_heading ${style.top_heading} center`}>
     <div className={style.title}  data-aos="fade-up">
-        <h2 className='common_heading'>Common Questions About Health Packages</h2>
+        <h2 className='common_heading'>Common Questions About Robotic Surgery</h2>
     </div>
     </div>
   <div className={style.faq} data-aos="fade-left">

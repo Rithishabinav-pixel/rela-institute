@@ -420,6 +420,34 @@ background-color: var(--bg-gray);
 /* tablet  */
 @media screen and (max-width:1200px) {
 
+  [data-aos="fade-left"],
+  [data-aos="fade-right"],
+  [data-aos="fade-down"],
+  [data-aos="fade-up-left"],
+  [data-aos="fade-up-right"],
+  [data-aos="fade-down-left"],
+  [data-aos="fade-down-right"],
+  [data-aos="flip-left"],
+  [data-aos="flip-right"],
+  [data-aos="flip-up"],
+  [data-aos="flip-down"] {
+    transform: translate3d(0, 100px, 0) !important;
+  }
+
+  [data-aos="fade-left"].aos-animate,
+  [data-aos="fade-right"].aos-animate,
+  [data-aos="fade-down"].aos-animate,
+  [data-aos="fade-up-left"].aos-animate,
+  [data-aos="fade-up-right"].aos-animate,
+  [data-aos="fade-down-left"].aos-animate,
+  [data-aos="fade-down-right"].aos-animate,
+  [data-aos="flip-left"].aos-animate,
+  [data-aos="flip-right"].aos-animate,
+  [data-aos="flip-up"].aos-animate,
+  [data-aos="flip-down"].aos-animate {
+    transform: translate3d(0, 0, 0) !important;
+  }
+
 .text_center{
   text-align: left;
 }
@@ -520,31 +548,5 @@ align-items: flex-start;
   line-height: 50px;
 }
 
-[data-aos="fade-left"],
-  [data-aos="fade-right"],
-  [data-aos="fade-down"],
-  [data-aos="fade-up-left"],
-  [data-aos="fade-up-right"],
-  [data-aos="fade-down-left"],
-  [data-aos="fade-down-right"],
-  [data-aos="flip-left"],
-  [data-aos="flip-right"],
-  [data-aos="flip-up"],
-  [data-aos="flip-down"] {
-    transform: translate3d(0, 100px, 0) !important;
-  }
 
-  [data-aos="fade-left"].aos-animate,
-  [data-aos="fade-right"].aos-animate,
-  [data-aos="fade-down"].aos-animate,
-  [data-aos="fade-up-left"].aos-animate,
-  [data-aos="fade-up-right"].aos-animate,
-  [data-aos="fade-down-left"].aos-animate,
-  [data-aos="fade-down-right"].aos-animate,
-  [data-aos="flip-left"].aos-animate,
-  [data-aos="flip-right"].aos-animate,
-  [data-aos="flip-up"].aos-animate,
-  [data-aos="flip-down"].aos-animate {
-    transform: translate3d(0, 0, 0) !important;
-  }
 }

@@ -52,7 +52,7 @@ export default async function page() {
                 <p className='white_text'>Work alongside diverse medical teams, applying your expertise to strengthen clinical practice and contribute to better patient outcomes.</p>
                 <div className={style.buttons}>
                     <a href='#explore' className='common_btn orange_btn'>Explore Opportunities <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt=''/></a>
-                    <Button classname="white_btn orange_stroke" text="Submit Your Profile" link=""/>
+                    {/* <Button classname="white_btn orange_stroke" text="Submit Your Profile" link=""/> */}
 
 
 

@@ -45,7 +45,7 @@ const teamGroups = [
   {
     heading: "Chairman",
     members: [
-      { name: "Prof. Mohamed Rela", qualification: "MS, FRCS, DSc", designation: "Chairman & Director, Rela Hospital" },
+      { name: "Prof. Mohamed Rela", qualification: "MS, FRCS, DSc", designation: "Chairman, Rela Hospital" },
     ],
   },
   {

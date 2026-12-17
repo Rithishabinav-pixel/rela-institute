@@ -2,8 +2,8 @@ import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import Client from "./client";
 
 export const metadata = {
-  title: "Neurosciences - Rela Hospital",
-  description: "Neuroscience, also called neural science, is the study of how the nervous system develops, structures and functions.",
+  title: "Neuro Sciencess - Rela Hospital",
+  description: "Neuro Sciences, also called neural science, is the study of how the nervous system develops, structures and functions.",
 };
 
 const MAX_SLIDER_DOCTORS = 7;

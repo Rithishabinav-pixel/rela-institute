@@ -102,7 +102,7 @@ export default function Accordion({
          
 
           {positionStyle !== "single" && (
-            <div className={style.cards} data-aos="fade-left">
+             <div className={style.cards} data-aos={reverse?"fade-right":"fade-left"}>
               {renderFaq(AccordionData,0)}
             </div>
           )}

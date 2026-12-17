@@ -170,7 +170,7 @@ function validateHealthPackageInput(input) {
 
   if (!normalizeWhitespace(input.testName)) errors.push('Test Name is required')
   if (!normalizeWhitespace(input.offerPrice)) errors.push('Offer Price is required')
-  if (!normalizeWhitespace(input.actualPrice)) errors.push('Actual Price is required')
+  // if (!normalizeWhitespace(input.actualPrice)) errors.push('Actual Price is required')
   if (!normalizeWhitespace(input.testCount)) errors.push('Test Count is required')
 
   if (input.gender && !['Men', 'Women', 'Men & Women'].includes(input.gender)) {

@@ -632,7 +632,7 @@ model HealthPackage {
   discount        String?
   discountText    String?
   offerPrice      String
-  actualPrice     String
+  actualPrice     String?
   testCount       String
   disclaimer      String?
   ageGroup        String?

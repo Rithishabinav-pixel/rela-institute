@@ -30,31 +30,31 @@ const stats = [
 
 const coeData = [
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/internal-medicine.svg",
         title:"General Medicine"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/neurosciences.svg",
         title:"Neuro Care"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/pulmonary-medicine.svg",
         title:"Lung Care"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/orthopaedics.svg",
         title:"Orthopaedic Care"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/hepatology-medical-gastroenterology.svg",
         title:"Gastro Care"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/cancer-centre.svg",
         title:"Cancer Care"
     },
     {
-        icon:"/assets/images/sample-l.svg",
+        icon:"/assets/department-icons/vascular-surgery.svg",
         title:"Vascular Care"
     }
 ];

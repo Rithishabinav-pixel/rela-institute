@@ -21,7 +21,7 @@ const leadersData = [
         image:"/assets/images/rela-l.png",
         name:"Prof. Mohamed Rela",
         speciality:"Liver Transplant Surgery",
-        position:"Chairman & Chief Surgeon",
+        position:"Chairman",
         link:"#"
     },
      {

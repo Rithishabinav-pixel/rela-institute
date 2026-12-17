@@ -254,6 +254,7 @@ export default function page() {
 <div className={style.text}>
     <p className='white_text'>Candidates who have completed postgraduate medical degree programmes recognised by the Medical Council of India are eligible to apply for the Post-Doctoral Fellowship Programmes. Eligible qualifications include MD, MS, DM, MCh and DNB in the relevant speciality.</p>
     <p className='white_text'>Medical professionals who have completed their postgraduate medical education outside India may also apply. Candidates holding qualifications such as postgraduate medical degrees, diplomas in clinical disciplines, FRCS, MRCP, MRCS, FRACS, AB or other equivalent speciality qualifications recognised in their respective countries are eligible for admission to the relevant fellowship programmes.</p>
+    <Button type={`link`} text={`Read more`} classname={`orange_btn`} link={`/eligibility-for-admission`}/>
 </div>
     </div>
 
@@ -450,8 +451,8 @@ export default function page() {
         </div>
 
          <div className={`${style.content} top_heading left`}>
-            <h2 className='common_heading'>M.Sc. Physician Associate in Clinical Neuroscience</h2>
-            <p>Dr. Rela Institute & Medical Centre offers the M.Sc. Physician Associate in Clinical Neuroscience programme in affiliation with Bharath Institute of Higher Education & Research (BIHER). The programme combines academic learning with clinical training to prepare candidates for roles in specialised neuroscience care.</p>
+            <h2 className='common_heading'>M.Sc. Physician Associate in Clinical Neuro Sciences</h2>
+            <p>Dr. Rela Institute & Medical Centre offers the M.Sc. Physician Associate in Clinical Neuro Sciences programme in affiliation with Bharath Institute of Higher Education & Research (BIHER). The programme combines academic learning with clinical training to prepare candidates for roles in specialised Neuro Sciences care.</p>
 
             <h3 className='orange_text'>Programme Highlights:</h3>
            <ul className='common_list'>
@@ -476,7 +477,7 @@ export default function page() {
     <li>Eligibility as per institutional and NCAHP norms.</li>
 </ul>
 
-            <Button classname="orange_btn" text="Read More" link="/"/>
+            <Button classname="orange_btn" text="Read More" link="/eligibility-for-admission"/>
 
         </div>
 

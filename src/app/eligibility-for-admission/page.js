@@ -4,7 +4,6 @@ import React, { useEffect, useState } from 'react'
 import style from './eligibility.module.css'
 import Button from '../components/UI/Button'
 import Image from 'next/image';
-import ImageSpaceContent from '../components/DepartmentComponents/ImageSpaceContent/ImageSpaceContent';
 
 
 const medicalData = {

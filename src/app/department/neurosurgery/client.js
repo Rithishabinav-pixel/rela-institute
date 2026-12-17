@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 
  const heroSectionData = {
-        title:"Department of Neuroscience",
+        title:"Department of Neuro Sciences",
         content:"In case if you are diagnosed with a brain or spine condition, Rela Department of Neurosurgery is here for you. We welcome you to contact our Neurosurgical team about your options, what to expect, and how we can help you. We strive to provide appointments within 24 to 48 hours of your call.",
         image:"liver-transplant-hero.png",
         expertLink:""

@@ -105,7 +105,7 @@ export default function Page() {
         <div className="container section_container column">
           <div className="top_heading center" data-aos="fade-up">
             <h2 className="common_heading"><span>Specialities</span></h2>
-            <h4>Rela Hospital has multiple Centres of Excellence and Departments, such as:</h4>
+            <h4>Rela Hospital has multiple Center of Excellence and Departments, such as:</h4>
           </div>
           <ul className={style.chipList} data-aos="fade-up">
             {specialities.map((item) => (

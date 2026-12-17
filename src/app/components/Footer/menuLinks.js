@@ -53,23 +53,15 @@ const mainMenuLinks = [
         link: "/health-packages",
       },
       {
-        label: "Emergency Care",
-        link: "/",
-      },
-      {
         label: "International Patients",
         link: "/international-patients",
       },
       {
-        label: "Search by symptom",
-        link: "/",
-      },
-      {
-        label: "Second opinion",
+        label: "Second Opinion",
         link: "/second-opinion",
       },
       {
-        label: "Video consultation",
+        label: "Video Consultation",
         link: "/",
       },
     ],
@@ -94,12 +86,12 @@ const mainMenuLinks = [
         link: "/doctors",
       },
       {
-        label: "Neuroscience",
-        link: "/doctors",
+        label: "Neuro Sciences",
+        link: "/department/institute-of-neuro-sciences",
       },
       {
         label: "Cancer Centre",
-        link: "/doctors",
+        link: "/department/institute-of-cancer-centre",
       },
       {
         label: "Orthopaedics",
@@ -124,15 +116,15 @@ const mainMenuLinks = [
       },
       {
         label: "Ophthalmology",
-        link: "/doctors",
+        link: "/department/ophthalmology",
       },
       {
         label: "Bariatric and Metabolic Surgeon",
         link: "/department/bariatric-metabolic-surgery",
       },
       {
-        label: "Vascular surgery",
-        link: "/doctors",
+        label: "Vascular Surgery",
+        link: "/department/vascular-surgery",
       },
       {
         label: "Infectious Disease",
@@ -282,7 +274,6 @@ const otherLinks = [
       { label: "Insurance Assistance", link: "/" },
       { label: "Room Facilities", link: "/" },
       { label: "Discharge and Follow-Up", link: "/" },
-      { label: "Emergency Care", link: "/" },
       { label: "Ambulance Service", link: "/" },
       { label: "Frequently Asked Questions", link: "/" },
       { label: "Health Articles", link: "/articles" },

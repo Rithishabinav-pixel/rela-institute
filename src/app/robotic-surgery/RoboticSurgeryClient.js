@@ -274,7 +274,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
       <div className={style.center}></div>
     </div>
     <div className={style.content} data-aos="fade-right">
-      <h2 className="common_heading white_text">Considering Liver Donation?<br className='desktop_break'/> <span>Start with a Consultation.</span></h2>
+     <h2 className="common_heading white_text">Considering Robotic Surgery?<br className='desktop_break'/> <span>Consult Our Experts.</span></h2>
     </div>
 
     <div className={style.stats} data-aos="fade-left">

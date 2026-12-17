@@ -36,6 +36,15 @@ const locationData = [
     mail: "info@rimshospitals.com",
     link: "/locations/rela-ms-hospital-red-hills/"
   },
+   {
+    name: "Rela Hospital – Trichy",
+    unit: "",
+    image: "/assets/images/trichy-hospital.png",
+    location: "P.No. B7, 11th Cross W, Thillai Nagar, Tennur, Tiruchirappalli, Tamil Nadu 620018",
+    locationLink: "",
+    mail: "",
+    link: ""
+  },
     {
     name: "Rela Hospital – Mirayee",
     unit: "Center for Transplant Excellence",
@@ -45,6 +54,7 @@ const locationData = [
     mail: "care@mirayee.in",
     link: "/locations/rela-hospital-mirayee/"
   },
+
   {
     name: "Rela Clinics – Nanganallur",
     unit: "A Unit of JR Super Speciality Ltd.",
@@ -189,11 +199,11 @@ export default function page() {
                         </a>
                          </li>
                          <li data-aos="fade-up" data-aos-delay="200"> 
-                        <a href='tel:+914471111117'>
+                        <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
-                                <p className={style.label}>Emergency:</p>
-                                <p className={style.text}>+91 44 7111 1117</p>
+                                <p className={style.label}>24/7 Emergency:</p>
+                                <p className={style.text}>+91 44 66667788</p>
                                 </div>            
                         </a>
                          </li>
@@ -202,7 +212,7 @@ export default function page() {
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>
-                                <p className={style.text}>+91 9384681770</p>
+                                <p className={style.text}>+91 44 6666 7777</p>
                                 </div>
                         </a>
                          </li>
@@ -309,7 +319,7 @@ export default function page() {
 <section className={`common_section no_padding_top ${style.faq_section}`}>
 <div className={`container ${style.container}`}>
     <div className={style.title}  data-aos="fade-right">
-        <h2 className='common_heading'>Common Questions About Liver Transplantation</h2>
+        <h2 className='common_heading'>Common Questions About Rela Hospital</h2>
     </div>
     <div className={style.faq} data-aos="fade-left">
         {faq.map((item,i)=>(
