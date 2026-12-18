@@ -137,7 +137,7 @@ export default function page() {
   <section className={`common_section ${style.overview_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={style.image} data-aos="fade-right">
-            <Image src="/assets/images/robotic-overview.png" width={826} height={703} alt=''/>
+            <Image src="/assets/images/robotic-overview.png" width={826} height={703} alt='A Thoughtful Approach to Your Liver Donation Journey'/>
         </div>
         <div className={style.content} data-aos="fade-left">
             <div className={`${style.top_heading} top_heading left`}>
@@ -173,7 +173,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
         </div>
         {laptop && 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/rela-surgery.png" width={945} height={748} alt=''/>
+            <Image src="/assets/images/rela-surgery.png" width={945} height={748} alt='What Robotic Surgery Could Mean for You'/>
         </div>
         }
     </div>
@@ -184,7 +184,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
    <section className={`common_section ${style.expertise_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={style.image} data-aos="fade-right">
-            <Image src="/assets/images/robotic-rela.png" width={620} height={726} alt=''/>
+            <Image src="/assets/images/robotic-rela.png" width={620} height={726} alt='Expertise Behind Every Surgical Decision'/>
         </div>
         <div className={style.content} data-aos="fade-left">
             <div className={`${style.top_heading} top_heading left`}>
@@ -230,7 +230,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
         </div>
 
         <div className={style.image}>
-    <Image className={style.mainImg} src="/assets/images/rela-with-robotic.png" width={891} height={537} alt=''/>
+    <Image className={style.mainImg} src="/assets/images/rela-with-robotic.png" width={891} height={537} alt='More Possibilities in Robotic-Assisted Surgery'/>
    {roboticCardData.map((item, i) => {
     const Card = item.link ? Link : "div";
     
@@ -253,7 +253,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
 
 <div className={`container section_container ${style.container}`}>
     <div className={style.image}>
-        <Image src="/assets/images/donar.png" width={678} height={695} alt=''/>
+        <Image src="/assets/images/donar.png" width={678} height={695} alt='Advancing the Possibilities of Living Donor Surgery'/>
     </div>
     <div className={style.content}>
         <div className={`top_heading ${style.top_heading} left`}>

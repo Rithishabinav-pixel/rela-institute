@@ -38,9 +38,9 @@ export default function Cta({bg,CtaData,paddingTop,paddingBottom}) {
       <h2 className="common_heading white_text" dangerouslySetInnerHTML={{__html:CtaData.title}}/>
     </div>
     <div className={style.image}>
-      {mobile?<Image src={`/assets/images/${CtaData.mobileImage}`} width={347} height={299} alt=""/>
+      {mobile?<Image src={`/assets/images/${CtaData.mobileImage}`} width={347} height={299} alt={(CtaData.title || '').replace(/<[^>]*>/g, '')}/>
       :
-      <Image src={`/assets/images/${CtaData.desktopImage}`} width={700} height={679} alt=""/>
+      <Image src={`/assets/images/${CtaData.desktopImage}`} width={700} height={679} alt={(CtaData.title || '').replace(/<[^>]*>/g, '')}/>
       }
     </div>
     <div className={style.stats} data-aos="fade-left">

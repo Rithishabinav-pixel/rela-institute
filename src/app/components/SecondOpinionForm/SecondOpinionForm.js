@@ -76,7 +76,7 @@ export default function SecondOpinionForm({bgStyle}) {
         return;
       }
 
-      router.push("/contact-us/thank-you");
+      router.push("/second-opinion/thank-you");
       return;
     } catch {
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });

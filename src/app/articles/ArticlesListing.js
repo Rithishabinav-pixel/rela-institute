@@ -102,7 +102,7 @@ export default function ArticlesListing({ articles, departments }) {
     if (e.key === 'Enter') applySearch()
   }}
 />
-<button onClick={applySearch}> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt=''/> </button>
+<button onClick={applySearch}> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt='Search'/> </button>
       </div>
 
       <div className={`${style.action_button} ${style.dropdown}`}>

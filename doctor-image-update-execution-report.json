@@ -1,0 +1,452 @@
+{
+  "updated": [
+    {
+      "doctorName": "Dr. A. Asha",
+      "slug": "dr-a-asha",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788698-75d61e37ad36.png",
+      "newImagePath": "/uploads/doctors/1797574788698-75d61e37ad36.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. A. Asha.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Ajanya S S",
+      "slug": "dr-ajanya-s-s",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788734-33df397baa9b.png",
+      "newImagePath": "/uploads/doctors/1797574788734-33df397baa9b.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Ajanya S S.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Ajay Christopher R",
+      "slug": "dr-ajay-christopher",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788750-91e6fc4f5715.png",
+      "newImagePath": "/uploads/doctors/1797574788750-91e6fc4f5715.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Ajay Christopher R.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Anandh Balaji",
+      "slug": "dr-anandh-balaji",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788766-0a71024f58f4.png",
+      "newImagePath": "/uploads/doctors/1797574788766-0a71024f58f4.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Anandh Balaji.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Arun Kumar M",
+      "slug": "dr-arun-kumar-m",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788782-b02b8a18d38e.png",
+      "newImagePath": "/uploads/doctors/1797574788782-b02b8a18d38e.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Arun Kumar M.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Ashok S. Gavaskar",
+      "slug": "dr-ashok-s-gavaskar",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788797-04b69727b8de.png",
+      "newImagePath": "/uploads/doctors/1797574788797-04b69727b8de.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Ashok S. Gavaskar.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Bhuminathan Swamikannu",
+      "slug": "dr-bhuminathan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788823-7858144a5150.png",
+      "newImagePath": "/uploads/doctors/1797574788823-7858144a5150.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Bhuminathan Swamikannu.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. C. Shanmugavelayutham",
+      "slug": "dr-shanmugavelayutham",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788838-89b32d385952.png",
+      "newImagePath": "/uploads/doctors/1797574788838-89b32d385952.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. C. Shanmugavelayutham.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Dhivya C",
+      "slug": "dr-dhivya-c",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788854-f9a7bb4cc5b6.png",
+      "newImagePath": "/uploads/doctors/1797574788854-f9a7bb4cc5b6.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Dhivya C.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. G. Sukanya",
+      "slug": "dr-sukanya",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788870-98165ae81fcd.png",
+      "newImagePath": "/uploads/doctors/1797574788870-98165ae81fcd.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. G. Sukanya.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Gomathy Narasimhan",
+      "slug": "dr-gomathy-narasimhan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788886-ffa435f0952e.png",
+      "newImagePath": "/uploads/doctors/1797574788886-ffa435f0952e.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Gomathy Narasimhan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. J. Jebasingh",
+      "slug": "dr-j-jebasingh",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788902-cdce6fd82018.png",
+      "newImagePath": "/uploads/doctors/1797574788902-cdce6fd82018.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. J. Jebasingh.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Jagadesh Chandra Bose",
+      "slug": "dr-jc-bose",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788918-ac40a1c4e0d0.png",
+      "newImagePath": "/uploads/doctors/1797574788918-ac40a1c4e0d0.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Jagadesh Chandra Bose.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Jagan",
+      "slug": "dr-jagan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788934-4f46ccc8f464.png",
+      "newImagePath": "/uploads/doctors/1797574788934-4f46ccc8f464.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Jagan 1.png",
+      "matchMethod": "trailing-duplicate-suffix-stripped",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Jyotsna Venkatamathi P",
+      "slug": "dr-jyotsna-venkatamathi-p",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788947-ca9a6beba66e.png",
+      "newImagePath": "/uploads/doctors/1797574788947-ca9a6beba66e.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Jyotsna Venkatamathi P.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. M. Yogasalini",
+      "slug": "dr-m-yogasalini",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788963-8bd49e00bab7.png",
+      "newImagePath": "/uploads/doctors/1797574788963-8bd49e00bab7.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. M. Yogasalini.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Melissa Sathyan",
+      "slug": "dr-melissa-sathyan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788971-1dbf2c3bfe20.png",
+      "newImagePath": "/uploads/doctors/1797574788971-1dbf2c3bfe20.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Melissa Sathyan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Mohamed Bilal Azam",
+      "slug": "dr-mohamed-bilal-azam",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574788987-a8c2b0b30694.png",
+      "newImagePath": "/uploads/doctors/1797574788987-a8c2b0b30694.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Mohamed Bilal Azam.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Navin Kumar Marannan",
+      "slug": "dr-navin-kumar-marannan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789003-e7218842e843.png",
+      "newImagePath": "/uploads/doctors/1797574789003-e7218842e843.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Navin Kumar Marannan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Neelakandan Ramasamy",
+      "slug": "dr-neelakandan-ramasamy",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789019-6feb1a121583.png",
+      "newImagePath": "/uploads/doctors/1797574789019-6feb1a121583.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Neelakandan Ramasamy.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. P. Usha",
+      "slug": "dr-p-usha",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789035-92b83cfe3657.png",
+      "newImagePath": "/uploads/doctors/1797574789035-92b83cfe3657.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. P. Usha.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Parthasarathy Srinivasan",
+      "slug": "dr-parthasarathy-srinivasan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789051-b7da6f907c8a.png",
+      "newImagePath": "/uploads/doctors/1797574789051-b7da6f907c8a.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Parthasarathy Srinivasan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Prakash Ayyadurai",
+      "slug": "prakash-ayyadurai",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789066-1f4bc2d2fa2a.png",
+      "newImagePath": "/uploads/doctors/1797574789066-1f4bc2d2fa2a.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Prakash Ayyadurai.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Prithiviraj Nabi",
+      "slug": "dr-prithiviraj-nabi",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789080-58dde923cc96.png",
+      "newImagePath": "/uploads/doctors/1797574789080-58dde923cc96.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Prithiviraj Nabi.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Priya Ramachandran",
+      "slug": "dr-priya-ramachandran",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789088-c43d896fe956.png",
+      "newImagePath": "/uploads/doctors/1797574789088-c43d896fe956.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Priya Ramachandran.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. S. Sagaya Prince",
+      "slug": "dr-s-sagaya-prince",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789114-7138bf2d8e3b.png",
+      "newImagePath": "/uploads/doctors/1797574789114-7138bf2d8e3b.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. S. Sagaya Prince.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Sam Bennihin D L",
+      "slug": "dr-sam-bennihin-d-l",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789130-6ca40363af1b.png",
+      "newImagePath": "/uploads/doctors/1797574789130-6ca40363af1b.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Sam Bennihin D L.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Shanmuga Priya Sithardhan",
+      "slug": "dr-shanmuga-priya-sithardhan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789146-c57b94746069.png",
+      "newImagePath": "/uploads/doctors/1797574789146-c57b94746069.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Shanmuga Priya Sithardhan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Srinath Vijayasekharan",
+      "slug": "dr-srinath-vijayasekharan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789161-abb8a3c4cfa2.png",
+      "newImagePath": "/uploads/doctors/1797574789161-abb8a3c4cfa2.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Srinath Vijayasekharan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Subashini Partheeban",
+      "slug": "dr-subashini-partheeban",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789174-7af6193395a9.png",
+      "newImagePath": "/uploads/doctors/1797574789174-7af6193395a9.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Subashini Partheeban.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Sudha Rathna Prabhu",
+      "slug": "dr-sudha-rathna-prabhu",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789182-aeefba21403d.png",
+      "newImagePath": "/uploads/doctors/1797574789182-aeefba21403d.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Sudha Rathna Prabhu.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Sultan Nawahirsha",
+      "slug": "dr-sultan-nawahirsha",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789197-4184ee9c0fee.png",
+      "newImagePath": "/uploads/doctors/1797574789197-4184ee9c0fee.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Sultan Nawahirsha.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Suresh Anantharaj",
+      "slug": "dr-suresh-anantharaj",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789206-a82e723de2a3.png",
+      "newImagePath": "/uploads/doctors/1797574789206-a82e723de2a3.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Suresh Anantharaj.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. V. Narendra Kumar",
+      "slug": "v-narendra-kumar",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789215-66a0a8b9e2c5.png",
+      "newImagePath": "/uploads/doctors/1797574789215-66a0a8b9e2c5.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. V. Narendra Kumar.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Velmurugan Kannappan",
+      "slug": "dr-velmurugan-kannappan",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789231-99d75b91c16a.png",
+      "newImagePath": "/uploads/doctors/1797574789231-99d75b91c16a.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Velmurugan Kannappan.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr. Yayathee S",
+      "slug": "dr-yayathee-s",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789247-7c6dfe33d1f3.png",
+      "newImagePath": "/uploads/doctors/1797574789247-7c6dfe33d1f3.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr. Yayathee S.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr.Aniruddha Purushottam Rangari",
+      "slug": "dr-aniruddha-purushottam-rangari",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789253-2eabef3225ae.png",
+      "newImagePath": "/uploads/doctors/1797574789253-2eabef3225ae.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr.Aniruddha Purushottam Rangari.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr.S.Socrates",
+      "slug": "dr-s-socrates",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789267-9e4c47684501.png",
+      "newImagePath": "/uploads/doctors/1797574789267-9e4c47684501.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr.S.Socrates.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Dr.Swaramya Chandrasekaran",
+      "slug": "dr-swaramya-chandrasekaran",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789272-233f6c607518.png",
+      "newImagePath": "/uploads/doctors/1797574789272-233f6c607518.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Dr.Swaramya Chandrasekaran.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    },
+    {
+      "doctorName": "Ms. Reshma Aleem",
+      "slug": "ms-reshma-aleem",
+      "previousImagePath": "(none)",
+      "newImageFilename": "1797574789277-63aa69f036cf.png",
+      "newImagePath": "/uploads/doctors/1797574789277-63aa69f036cf.png",
+      "status": "Added (no previous image)",
+      "sourceFile": "Ms. Reshma Aleem.png",
+      "matchMethod": "exact-normalized",
+      "dimensions": "361x423"
+    }
+  ],
+  "ambiguous": [],
+  "unmatched": [
+    {
+      "file": "IMG_20220223_120053 1.png"
+    }
+  ],
+  "validationFailed": [],
+  "multiImageSkipped": []
+}

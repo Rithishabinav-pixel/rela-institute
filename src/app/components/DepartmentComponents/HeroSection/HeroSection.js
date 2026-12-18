@@ -40,7 +40,7 @@ export default function HeroSection({heroSectionData,width}) {
              
             </div>
             <div className={style.image}>
-              <Image src={`/assets/images/${heroSectionData.image}`} width={830} height={500} alt=''/>
+              <Image src={`/assets/images/${heroSectionData.image}`} width={830} height={500} alt={(heroSectionData.title || '').replace(/<[^>]*>/g, '')}/>
             </div>
         </div>
     </section>

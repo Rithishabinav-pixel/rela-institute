@@ -60,7 +60,16 @@ const FORMS = {
       },
     },
   },
-  'international-patients': { details: { age: { age: true }, location: {} } },
+  'international-patients': {
+    requireEmail: true,
+    allowAttachment: true,
+    details: {
+      country: {},
+      speciality: {},
+      visaAssistance: { boolean: true },
+      accommodationAssistance: { boolean: true },
+    },
+  },
   'second-opinion': {
     allowAttachment: true,
     details: {
@@ -133,6 +142,7 @@ export async function POST(request) {
   }
 
   const email = text(fields.email)
+  if (form.requireEmail && !email) errors.push('Email is required')
   if (email && !EMAIL_REGEX.test(email)) errors.push('Enter a valid email address')
 
   const phoneResult = validateMobileNumber(text(fields.phone))
@@ -148,6 +158,11 @@ export async function POST(request) {
   }
 
   for (const [key, rule] of Object.entries(form.details || {})) {
+    if (rule.boolean) {
+      details[key] = fields[key] === 'true' || fields[key] === true ? 'Yes' : 'No'
+      continue
+    }
+
     const value = text(fields[key])
     if (!value) continue
 

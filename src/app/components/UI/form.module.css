@@ -94,6 +94,11 @@ color: var(--orange);
     gap: 8px;
     width: 100%;
     cursor: pointer;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
 }
 
 .formContainer form .note{

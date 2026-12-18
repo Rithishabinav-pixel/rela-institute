@@ -384,7 +384,7 @@ useEffect(() => {
 
             <div className={style.logo}>
             <Link href="/">
-            <Image src="/assets/images/logo.svg" width={117} height={60} alt=''/>
+            <Image src="/assets/images/logo.svg" width={117} height={60} alt='Rela Hospital'/>
             </Link>
             </div>
 

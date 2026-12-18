@@ -581,7 +581,7 @@ export default function Clients({doctorsData}) {
 <div className={style.diagram_container} data-aos="fade-up">
     {!mobile && 
     <div className={style.image}>
-    <Image src="/assets/images/expert-diagram.png" width={823} height={440} alt=''/>
+    <Image src="/assets/images/expert-diagram.png" width={823} height={440} alt='Experts Working Together for You'/>
     </div>
     }
     <div className={style.card}>

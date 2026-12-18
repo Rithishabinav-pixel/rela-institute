@@ -134,7 +134,7 @@ export default function page() {
 <section className={`common_section ${style.transform_section}`}>
     <div className={`container section_container ${style.container} `}>
         <div className={style.image} data-aos="fade-right">
-            <Image src="/assets/images/advance-healthcare.png" width={827} height={714} alt=''/>
+            <Image src="/assets/images/advance-healthcare.png" width={827} height={714} alt='Committed to Better Patient Care'/>
         </div>
         <div className={style.content} data-aos="fade-left">
             <h2 className="common_heading">Committed to Better <br className='desktop_break'/><span>Patient Care.</span></h2>
@@ -209,7 +209,7 @@ export default function page() {
 </div>
 
 <div className={style.boxContainer}>
- {!mobile &&  <Image data-aos="fade-up" data-aos-delay="500" className={style.doctor} src="/assets/images/doctor-women.png" width={443} height={504} alt=''/> }  
+ {!mobile &&  <Image data-aos="fade-up" data-aos-delay="500" className={style.doctor} src="/assets/images/doctor-women.png" width={443} height={504} alt='A Commitment to Your Health, Every Step of the Way'/> }
     <div className={style.left} data-aos="fade-right">
         <div className={style.motto}>
             <div>
@@ -281,7 +281,7 @@ export default function page() {
 
 
 <div className={style.image} data-aos="fade-left">
-    <Image src="/assets/images/mohd-rela-circle.png" width={653} height={718} alt=''/>
+    <Image src="/assets/images/mohd-rela-circle.png" width={653} height={718} alt='Prof. Mohamed Rela'/>
 </div>
 
     </div>
@@ -386,7 +386,7 @@ slidesPerView: 2,
         </div>
         {laptop && 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/behind-mobile.png" width={945} height={829} alt=''/>
+            <Image src="/assets/images/behind-mobile.png" width={945} height={829} alt='A Legacy of Excellence in Transplant Care'/>
         </div>
         }
     </div>

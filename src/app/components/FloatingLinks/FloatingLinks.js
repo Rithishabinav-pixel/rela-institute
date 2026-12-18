@@ -38,7 +38,7 @@ return(()=>window.removeEventListener("resize",checkDevice))
 
     <div className={style.floatingLinksContainer}>
 
-         <a href='#' className={`${style.icon} ${style.whatsapp}`}>
+         <a href={`https://wa.me/919384674900?text=${encodeURIComponent("Hi, I would like to know more.")}`} className={`${style.icon} ${style.whatsapp}`}>
             <Image src={'/assets/images/whatsapp-icon.svg'} width={30} height={30} alt=''/>
         </a>
     </div>

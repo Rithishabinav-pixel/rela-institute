@@ -97,7 +97,7 @@ export default function page() {
     <h3 className="orange_text"><AnimatedCounter target={8} start={countersInView} /><span></span></h3>
 <p className="">Operating Suites</p>
   </div>
-            <Image src="/assets/images/support.png" width={600} height={600} alt=''/>
+            <Image src="/assets/images/support.png" width={600} height={600} alt='The Science And Systems Behind Patient Care'/>
         </div>
     </div>
 </section>
@@ -121,7 +121,7 @@ export default function page() {
     </div>
     {mobile && 
     <div className={style.image} data-aos="fade-right">
-        <Image src="/assets/images/fertility-mobile.png" width={978} height={978} alt=''/>
+        <Image src="/assets/images/fertility-mobile.png" width={978} height={978} alt='Fertility treatment infrastructure at Rela Hospital'/>
     </div>
     }
 </div>
@@ -141,7 +141,7 @@ export default function page() {
 </ul>
         </div>
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/tech.png" width={768} height={579} alt=''/>
+            <Image src="/assets/images/tech.png" width={768} height={579} alt='Specialised Equipment For Complex Medical Needs'/>
         </div>
     </div>
 </section>
@@ -164,7 +164,7 @@ export default function page() {
         </div>
         {mobile && 
         <div className={style.image}>
-            <Image src="/assets/images/transfusion-mobile.png" width={1114} height={800} alt=''/>
+            <Image src="/assets/images/transfusion-mobile.png" width={1114} height={800} alt='Blood Bank And Transfusion Services'/>
         </div>
         }
     </div>
@@ -211,7 +211,7 @@ export default function page() {
         </div>
         {mobile && 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/diagnosis_mobile.png" width={887} height={721} alt=''/>
+            <Image src="/assets/images/diagnosis_mobile.png" width={887} height={721} alt='Continuous Monitoring For Effective Clinical Management'/>
         </div>
         }
     </div>

@@ -68,7 +68,7 @@ export default function AcademicForm({bgStyle}) {
         return;
       }
 
-      router.push("/contact-us/thank-you");
+      router.push("/academics/thank-you");
       return;
     } catch {
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });

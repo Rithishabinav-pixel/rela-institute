@@ -252,7 +252,7 @@ export default function page() {
         </div>
         {mobile && 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/f-apply.png" width={945} height={867} alt=''/>
+            <Image src="/assets/images/f-apply.png" width={945} height={867} alt='Apply for Your Fellowship'/>
         </div>
         }
     </div>

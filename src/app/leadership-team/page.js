@@ -1,6 +1,6 @@
 "use client"
 
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import style from './leader.module.css'
 import Image from 'next/image'
 import Button from '../components/UI/Button'
@@ -36,21 +36,24 @@ const doctorsData = [
         name:"Dr. DC Gauthaman",
         speciality:"MBBS, MS (Ortho), MBA",
         position:"Medical Director",
-        link:"#"
+        link:"#",
+        text:"Lorem ipsum dolor sit amet consectetur. Mauris fermentum consectetur dictum felis dolor imperdiet libero amet. Eget egestas rhoncus nec dignissim at ipsum id nulla. Pellentesque bibendum justo aliquam metus. Pretium gravida lorem morbi viverra pretium dis ultrices. Egestas facilisi potenti ullamcorper feugiat at. Amet habitant et dignissim malesuada mi ut imperdiet arcu dolor."
     },
      {
         image:"/assets/images/gomathy-l.png",
         name:"Dr. Gomathy Narasimhan",
         speciality:"MBBS, MS, ASTS Fellowship (USA), GMHE (IIMB)",
         position:"Chairman, Medical Advisory Board",
-        link:"#"
+        link:"#",
+        text:"Lorem ipsum dolor sit amet consectetur. Mauris fermentum consectetur dictum felis dolor imperdiet libero amet. Eget egestas rhoncus nec dignissim at ipsum id nulla. Pellentesque bibendum justo aliquam metus. Pretium gravida lorem morbi viverra pretium dis ultrices. Egestas facilisi potenti ullamcorper feugiat at. Amet habitant et dignissim malesuada mi ut imperdiet arcu dolor."
     },
      {
         image:"/assets/images/farouk-l.png",
         name:"Mr. Mohammed Farouk",
         speciality:"",
         position:"Chief Operating Officer",
-        link:"#"
+        link:"#",
+        text:"Lorem ipsum dolor sit amet consectetur. Mauris fermentum consectetur dictum felis dolor imperdiet libero amet. Eget egestas rhoncus nec dignissim at ipsum id nulla. Pellentesque bibendum justo aliquam metus. Pretium gravida lorem morbi viverra pretium dis ultrices. Egestas facilisi potenti ullamcorper feugiat at. Amet habitant et dignissim malesuada mi ut imperdiet arcu dolor."
     },
 ]
 
@@ -58,22 +61,51 @@ export default function page() {
 
     const [mobile,setMobile] = useState(false);
      const [activeFaq,setActiveFaq] = useState(0);
-        
+     const [activeProfile,setActiveProfile] = useState(null);
+     const profileTriggerRef = useRef(null);
+
                useEffect(()=>{
-             
+
                  const checkDevice = () =>{
                  setMobile(window.innerWidth<1200);
                  }
-             
+
                  checkDevice();
                  window.addEventListener("resize",checkDevice);
-             
+
                  return(()=>{
                  window.removeEventListener("resize",checkDevice);
                  })
-             
-             
+
+
                },[])
+
+    const openProfile = (index, e) => {
+        profileTriggerRef.current = e.currentTarget;
+        setActiveProfile(index);
+    }
+
+    const closeProfile = () => {
+        setActiveProfile(null);
+        profileTriggerRef.current?.focus();
+    }
+
+    useEffect(()=>{
+        if(activeProfile===null) return;
+
+        const handleKeyDown = (e) => {
+            if(e.key==="Escape") closeProfile();
+        }
+
+        const { overflow } = document.body.style;
+        document.body.style.overflow = "hidden";
+        document.addEventListener("keydown", handleKeyDown);
+
+        return (()=>{
+            document.body.style.overflow = overflow;
+            document.removeEventListener("keydown", handleKeyDown);
+        })
+    },[activeProfile])
 
 
   return (
@@ -93,7 +125,7 @@ export default function page() {
     <div className={`${style.about_section} common_section no_padding_bottom ${style.rela}`}>
         <div className={`container section_container ${style.container}`}>
             <div className={style.image}>
-                <Image src="/assets/images/md-rela.png" width={688} height={749} alt=''/>
+                <Image src="/assets/images/md-rela.png" width={688} height={749} alt='Prof. Mohamed Rela'/>
             </div>
             <div className={`${style.content} top_heading left`}>
                 <div className={`${style.details} ${style.text}`}>
@@ -147,11 +179,34 @@ export default function page() {
     <div className={`container ${style.container}`}>
         <div className={style.doctorsCards}>
             {doctorsData.map((item,i)=>(
-            <DoctorCard key={i} doctor={item} type="popup" cardStyle="doctorGridCard_4"/>
+            <DoctorCard key={i} doctor={item} type="popup" cardStyle="doctorGridCard_4" onClick={(e)=>openProfile(i,e)}/>
             ))}
         </div>
     </div>
    </section>
+
+{activeProfile!==null &&
+<div className={style.profilePopup}>
+    <div className={style.overlay} onClick={closeProfile}></div>
+    <div className={style.container} role="dialog" aria-modal="true" aria-label={`${doctorsData[activeProfile].name}'s profile`}>
+        <button className={style.closeBtn} onClick={closeProfile}> <Image src="/assets/images/close.svg" width={24} height={24} alt="Close" /> </button>
+
+        <div className={style.card}>
+            <div className={style.image}>
+                <Image src={doctorsData[activeProfile].image} width={361} height={423} alt={doctorsData[activeProfile].name || ''}/>
+            </div>
+            <div className={style.content}>
+                <h3 className="notranslate">{doctorsData[activeProfile].name}</h3>
+                {doctorsData[activeProfile].speciality &&
+                <p className={style.speciality}>{doctorsData[activeProfile].speciality}</p>
+                }
+                <p className={style.position}>{doctorsData[activeProfile].position}</p>
+                <p className={style.description}>{doctorsData[activeProfile].text}</p>
+            </div>
+        </div>
+    </div>
+</div>
+}
 
 <section className={`common_section gray_bg  ${style.faq_section}`}>
 <div className={`container ${style.container}`}>

@@ -80,7 +80,7 @@ export default function DepartmentListing({ departments }) {
   value={search}
   onChange={(event) => { setSearch(event.target.value); setVisibleCount(PAGE_SIZE) }}
 />
-<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt=''/> </button>
+<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt='Search'/> </button>
       </div>
 
 

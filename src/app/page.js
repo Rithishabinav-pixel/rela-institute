@@ -125,6 +125,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
   {
@@ -132,6 +133,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
   {
@@ -139,6 +141,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
   {
@@ -146,6 +149,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
   {
@@ -153,6 +157,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
   {
@@ -160,6 +165,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
   {
@@ -167,6 +173,7 @@ const FALLBACK_DOCTORS_DATA = [
     name:"Prof. Mohamed Rela",
     speciality:"Liver Transplant Surgery",
     position:"Chairman & Chief Surgeon",
+    mainPosition:"Chairman & Chief Surgeon",
     link:"/doctors"
   },
 ];

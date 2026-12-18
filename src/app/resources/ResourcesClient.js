@@ -152,7 +152,7 @@ export default function ResourcesClient({ initial, categories }) {
   onChange={(e) => setSearchInput(e.target.value)}
 
 />
-<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt=''/> </button>
+<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt='Search'/> </button>
       </div> */}
 
       <div className={`${style.action_button} ${style.dropdown}`}>

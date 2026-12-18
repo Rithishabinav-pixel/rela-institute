@@ -53,7 +53,7 @@ export default function page() {
         <div className={`container section_container ${style.container}`}>
              <div className={`${style.content} top_heading left`} data-aos="fade-right">
                 <div className={`${style.details} ${style.text}`}>
-                    <h2 className='common_heading'>From the Desk of <br/><span>Prof. Mohamed Rela</span></h2>
+                    <h1 className='common_heading'>From the Desk of <br/><span>Prof. Mohamed Rela</span></h1>
                     <p><strong>A Few Words From Prof. Mohamed Rela</strong></p>
                 </div>
                 <div className={style.text}>
@@ -68,7 +68,7 @@ export default function page() {
             
             </div>
             <div className={style.image} data-aos="fade-left">
-                <Image src="/assets/images/md-rela.png" width={688} height={749} alt=''/>
+                <Image src="/assets/images/md-rela.png" width={688} height={749} alt='Prof. Mohamed Rela'/>
             </div>
            
         </div>
@@ -81,7 +81,7 @@ export default function page() {
 
         {laptop && 
 <div className={style.image} data-aos="fade-right">
-    <Image src="/assets/images/rela-vision.png" width={885} height={721} alt=''/>
+    <Image src="/assets/images/rela-vision.png" width={885} height={721} alt='The Story Behind A Medical Pioneer'/>
 </div>
 }
 
@@ -115,7 +115,7 @@ export default function page() {
         </div>
         {laptop && 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/behind-mobile.png" width={945} height={829} alt=''/>
+            <Image src="/assets/images/behind-mobile.png" width={945} height={829} alt='The Journey That Shaped His Legacy'/>
         </div>
         }
     </div>
@@ -161,7 +161,7 @@ export default function page() {
 
 {!mobile && 
    <div className={style.image} data-aos="fade-up" data-aos-delay="1000">
-<Image src="/assets/images/rela-mis-vis.png" width={403} height={449} alt=''/>
+<Image src="/assets/images/rela-mis-vis.png" width={403} height={449} alt='His Vision'/>
    </div>
 }
 

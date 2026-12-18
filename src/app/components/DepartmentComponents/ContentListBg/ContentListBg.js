@@ -89,7 +89,7 @@ export default function ContentListBg({ data,listWrap }) {
           src={`/assets/images/${image}`}
           width={719}
           height={423}
-          alt=""
+          alt={(title || '').replace(/<[^>]*>/g, '')}
         />
       )}
     </section>

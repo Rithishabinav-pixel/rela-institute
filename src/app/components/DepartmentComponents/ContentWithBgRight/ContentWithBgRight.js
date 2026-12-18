@@ -79,7 +79,7 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
         </div>
         {mobile && 
         <div className={style.image} data-aos="fade-left">
-            <Image src={`/assets/images/${ContentWithBgRightData.mobileImage}`} width={945} height={721} alt=''/>
+            <Image src={`/assets/images/${ContentWithBgRightData.mobileImage}`} width={945} height={721} alt={ContentWithBgRightData.title || ''}/>
         </div>
         }
     </div>

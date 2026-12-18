@@ -60,7 +60,7 @@ export default function page() {
     {awardsDatas.map((item,i)=>(
   <div className={style.card} key={i}>
         <div className={style.image}>
-            <Image src={item.image} width={360} height={423} alt=''/>
+            <Image src={item.image} width={360} height={423} alt={item.title || ''}/>
         </div>
         <div className={style.content}>
             <h3>{item.title}</h3>
@@ -87,7 +87,7 @@ export default function page() {
         <div className={style.card}>
             
             <div className={style.image}>
-                <Image src={awardsDatas[activePopup].image} width={360} height={423} alt=''/>
+                <Image src={awardsDatas[activePopup].image} width={360} height={423} alt={awardsDatas[activePopup].title || ''}/>
             </div>
               <div className={style.content}>
                     <h3>{awardsDatas[activePopup].title}</h3>

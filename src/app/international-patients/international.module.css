@@ -473,9 +473,6 @@ font-weight: 600;
     max-width: 745px;
 }
 
-.form_section .container .formArea :global(.note){
-    margin-left: auto;
-}
 
 .form_section{
     background-image: url(/assets/images/rela_vector.svg);

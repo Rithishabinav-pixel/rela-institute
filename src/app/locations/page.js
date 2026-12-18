@@ -124,7 +124,7 @@ export default function page() {
 
 <div className={`section_container column`}>
   <div className={`top_heading left ${style.top_heading}`} data-aos="fade-up">
-    <h2 className="common_heading">Closer to You. <span>Here When You Need Us.</span> </h2>
+    <h1 className="common_heading">Closer to You. <span>Here When You Need Us.</span> </h1>
     <p>Explore Rela's network of hospitals and clinics to find a location that works for you. Our team is here to assist you.</p>
   </div>
 

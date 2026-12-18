@@ -5,6 +5,7 @@ import style from "@/app/components/UI/form.module.css";
 import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from 'next/image';
+import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
 
@@ -16,6 +17,7 @@ const ALLOWED_REPORT_TYPES = ["application/pdf", "image/jpeg", "image/png"]
 const ERROR_BORDER_STYLE = { borderColor: "#c0392b" }
 
 export default function AppointmentForm({ bgStyle, padding, step, setStep, setMaxStepReached }) {
+    const router = useRouter();
     const [firstName, setFirstName] = useState("");
     const [lastName, setLastName] = useState("");
     const [gender, setGender] = useState("");
@@ -186,6 +188,8 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
 
             setSubmitted(true);
             setFormMessage({ type: "success", text: "Your appointment request has been submitted successfully. We will contact you shortly!" });
+            router.push("/prof-mohamed-rela-appointment-book/thank-you");
+            return;
         } catch {
             setFormMessage({ type: "error", text: "Could not submit your appointment request. Please try again." });
         } finally {
@@ -277,7 +281,6 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
                             <button
                                 type="button"
                                 className={style.upload}
-                                style={reportMethod === "upload" ? { backgroundColor: "var(--orange)" } : undefined}
                                 onClick={() => { setReportMethod("upload"); clearFieldError("reportMethod"); }}
                             >
                                 <Image src="/assets/images/upload.svg" width={24} height={24} alt="" />
@@ -285,7 +288,6 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
                             <button
                                 type="button"
                                 className={style.link}
-                                style={reportMethod === "url" ? { backgroundColor: "var(--orange)" } : undefined}
                                 onClick={() => { setReportMethod("url"); clearFieldError("reportMethod"); }}
                             >
                                 <Image src="/assets/images/url-icon.svg" width={24} height={24} alt="" />

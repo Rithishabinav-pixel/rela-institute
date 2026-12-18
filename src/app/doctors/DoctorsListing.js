@@ -44,9 +44,12 @@ export default function DoctorsListing({ doctors, departments, quickSearchDepart
         name: doctor.name,
         speciality: doctor.speciality?.name ?? '',
         position: doctor.position,
+        mainPosition: doctor.mainPosition,
         link: `/doctors/${doctor.slug}`,
       }))
   }, [doctors, search, department])
+
+
 
   return (
       <>
@@ -90,7 +93,7 @@ export default function DoctorsListing({ doctors, departments, quickSearchDepart
   value={search}
   onChange={(event) => setSearch(event.target.value)}
 />
-<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt=''/> </button>
+<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt='Search'/> </button>
       </div>
 
       <div className={`${style.action_button} ${style.dropdown}`}>

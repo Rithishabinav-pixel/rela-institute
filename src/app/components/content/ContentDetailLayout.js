@@ -56,6 +56,7 @@ function mapDoctorToCard(doctor) {
     name: doctor.name,
     speciality: doctor.speciality?.name ?? '',
     position: doctor.position,
+    mainPosition: doctor.mainPosition,
     link: `/doctors/${doctor.slug}`,
   }
 }
@@ -107,22 +108,22 @@ export default async function ContentDetailLayout({ item, relatedItems, basePath
                 <ul>
                   <li>
                     <a href={shareLinks.whatsapp} target="_blank" rel="noopener noreferrer">
-                      <Image src="/assets/images/whatsapp.svg" width={24} height={24} alt="" />
+                      <Image src="/assets/images/whatsapp.svg" width={24} height={24} alt="Share on WhatsApp" />
                     </a>
                   </li>
                   <li>
                     <a href={shareLinks.facebook} target="_blank" rel="noopener noreferrer">
-                      <Image src="/assets/images/facebook.svg" width={24} height={24} alt="" />
+                      <Image src="/assets/images/facebook.svg" width={24} height={24} alt="Share on Facebook" />
                     </a>
                   </li>
                   <li>
                     <a href={shareLinks.x} target="_blank" rel="noopener noreferrer">
-                      <Image src="/assets/images/x.svg" width={24} height={24} alt="" />
+                      <Image src="/assets/images/x.svg" width={24} height={24} alt="Share on X" />
                     </a>
                   </li>
                   <li>
                     <a href={shareLinks.linkedin} target="_blank" rel="noopener noreferrer">
-                      <Image src="/assets/images/linkedin.svg" width={24} height={24} alt="" />
+                      <Image src="/assets/images/linkedin.svg" width={24} height={24} alt="Share on LinkedIn" />
                     </a>
                   </li>
                 </ul>

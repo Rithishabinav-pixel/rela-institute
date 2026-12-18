@@ -31,7 +31,7 @@ const [mobile,setMobile] = useState(false);
 
 <section className={`common_section ${style.whyChoose_section}`} style={{backgroundImage:!mobile? `url('/assets/images/${ContentWithBgData.bgImage}')`:""}}>
    {mobile && 
-   <Image className={style.mobileImg} data-aos="fade-up" src={`/assets/images/${ContentWithBgData.bgImage}`} width={1920} height={798} alt=''/>
+   <Image className={style.mobileImg} data-aos="fade-up" src={`/assets/images/${ContentWithBgData.bgImage}`} width={1920} height={798} alt={(ContentWithBgData.title || '').replace(/<[^>]*>/g, '')}/>
     }
   <div className={`container ${style.container}`} >
    

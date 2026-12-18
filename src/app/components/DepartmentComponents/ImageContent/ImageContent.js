@@ -39,7 +39,7 @@ export default function ImageContent({ ImageContentData }) {
             width={792}
             height={706}
 
-            alt=""
+            alt={ImageContentData.title || ''}
           />
         </div>
 

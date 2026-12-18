@@ -191,6 +191,7 @@ const doctorCardSelect = {
   name: true,
   image: true,
   position: true,
+  mainPosition: true,
   speciality: { select: { id: true, departmentId: true, name: true } },
   departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
 }
@@ -267,6 +268,7 @@ function serializeDoctor(doctor) {
     name: normalizeDoctorNamePrefix(doctor.name),
     image: doctor.image,
     position: doctor.position,
+    mainPosition: doctor.mainPosition,
     speciality: doctor.speciality,
     departments: doctor.departments.map((link) => link.department),
   }
@@ -672,7 +674,7 @@ async function getHomepageDoctorCardsUncached() {
   const doctors = await prisma.doctor.findMany({
     where: { showInHomepage: true },
     orderBy: { sortOrder: 'asc' },
-    select: { slug: true, name: true, image: true, position: true, speciality: { select: { name: true } } },
+    select: { slug: true, name: true, image: true, position: true, mainPosition: true, speciality: { select: { name: true } } },
   })
 
   return sortDoctorsForDisplay(
@@ -681,6 +683,7 @@ async function getHomepageDoctorCardsUncached() {
       name: normalizeDoctorNamePrefix(doctor.name),
       speciality: doctor.speciality?.name ?? '',
       position: doctor.position,
+      mainPosition: doctor.mainPosition,
       link: `/doctors/${doctor.slug}`,
     }))
   )

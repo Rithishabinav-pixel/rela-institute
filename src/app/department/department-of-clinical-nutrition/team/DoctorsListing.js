@@ -45,6 +45,7 @@ export default function DoctorsListing({ doctors, departments, quickSearchDepart
         name: doctor.name,
         speciality: doctor.speciality?.name ?? '',
         position: doctor.position,
+        mainPosition: doctor.mainPosition,
         link: `/doctors/${doctor.slug}`,
       }))
   }, [doctors, search, department])

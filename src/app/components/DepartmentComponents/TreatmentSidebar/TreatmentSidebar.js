@@ -59,7 +59,7 @@ export default function TreatmentSidebar({
         <div className={style.mobileTitle}>
           <div className={style.title}>{title}</div>
           <button onClick={() => setActiveSidebar(true)}>
-            <Image src="/assets/images/hamburger.svg" width={24} height={24} alt="" />
+            <Image src="/assets/images/hamburger.svg" width={24} height={24} alt="Open treatment menu" />
           </button>
         </div>
       )}

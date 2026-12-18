@@ -158,7 +158,7 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
 <section className={`common_section no_padding_bottom ${style.transform_section}`}>
     <div className={`container section_container ${style.container} `}>
         <div className={style.image} data-aos="fade-right">
-            <Image src="/assets/images/so-about-img.png" width={697} height={689} alt=''/>
+            <Image src="/assets/images/so-about-img.png" width={697} height={689} alt='A Better Understanding of Your Diagnosis and Treatment Options'/>
         </div>
         <div className={`${style.content} top_heading left`} data-aos="fade-left">
             <h2 className="common_heading">A Better Understanding of Your Diagnosis and Treatment Options</h2>
@@ -259,7 +259,7 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
         </div>
         {mobile && 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/so-sec.png" width={887} height={721} alt=''/>
+            <Image src="/assets/images/so-sec.png" width={887} height={721} alt='Getting a Second Opinion Starts with Three Simple Steps'/>
         </div>
         }
     </div>
@@ -307,7 +307,7 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
         </div>
 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/so-2.png" width={750} height={574} alt=''/>
+            <Image src="/assets/images/so-2.png" width={750} height={574} alt='When Should You Seek A Second Opinion?'/>
         </div>
 
     </div>

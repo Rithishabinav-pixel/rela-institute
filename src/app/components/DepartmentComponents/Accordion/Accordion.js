@@ -86,7 +86,7 @@ export default function Accordion({
       >
 
 <div className={style.image}>
-  <Image src={`/assets/images/${image || "pu-sos.png"}`} width={750} height={574} alt=""/>
+  <Image src={`/assets/images/${image || "pu-sos.png"}`} width={750} height={574} alt={title || ''}/>
 </div>
 
 <div className={style.content}>

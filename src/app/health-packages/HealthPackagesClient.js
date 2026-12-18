@@ -158,7 +158,7 @@ export default function HealthPackagesClient({ packages }) {
 <section className={`common_section no_padding_bottom ${style.checkup_section}`}>
     <div className={`container ${style.container}`}>
         <div className={style.image} data-aos="fade-right">
-            <Image src="/assets/images/checkup.png" width={730} height={797} alt=''/>
+            <Image src="/assets/images/checkup.png" width={730} height={797} alt='Everything You Need To Know About Our Packages'/>
         </div>
         <div className={`${style.content} ${style.top_heading} top_heading inner`}  data-aos="fade-left">
             <h2 className='common_heading'>Everything You Need To Know About Our Packages</h2>

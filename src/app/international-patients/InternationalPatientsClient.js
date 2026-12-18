@@ -326,7 +326,7 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
                 </div>
 
 <div className={style.image} data-aos="fade-up" style={{ order: mobile ? 1 : "unset" }}>
-    <Image src="/assets/images/journey_img.png" width={749} height={561} alt=''/>
+    <Image src="/assets/images/journey_img.png" width={749} height={561} alt='Begin Your Care Journey from Wherever You Are'/>
 </div>
 
                    <div className={style.cards} data-aos="fade-left" style={{ order: mobile ? 3 : "unset" }}>
@@ -465,7 +465,7 @@ slidesPerView: 1.5,
 
 <section className={`common_section ${style.whyChoose_section}`}>
    {mobile && 
-   <Image className={style.mobileImg} src="/assets/images/int-why-choose-m.png" width={1030} height={760} alt=''/>
+   <Image className={style.mobileImg} src="/assets/images/int-why-choose-m.png" width={1030} height={760} alt='Specialised Care That Brings Patients to Rela'/>
     }
   <div className={`container ${style.container}`}>
    

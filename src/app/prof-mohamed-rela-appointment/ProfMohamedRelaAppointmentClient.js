@@ -34,7 +34,7 @@ export default function page() {
         <div className={`container section_container ${style.container}`}>
              <div className={`${style.content} top_heading left`} data-aos="fade-right">
                 <div className={`${style.details} ${style.text}`}>
-                    <h2 className='common_heading'>Take Charge Of Your Health With<br className='desktop_break'/> <span>Prof. Mohamed Rela</span></h2>
+                    <h1 className='common_heading'>Take Charge Of Your Health With<br className='desktop_break'/> <span>Prof. Mohamed Rela</span></h1>
                     <p>Make informed decisions about your health with Prof. Mohamed Rela. Discuss your concerns, explore appropriate treatment options and benefit from the experience and guidance of a specialist throughout your healthcare journey. </p>
                 </div>
                                     <h3 className='orange_text'>Guinness World Record Holder for a transplant on a five day old baby</h3>
@@ -59,7 +59,7 @@ export default function page() {
             
             </div>
             <div className={style.image} data-aos="fade-left">
-                <Image src="/assets/images/rela-app.png" width={667} height={777} alt=''/>
+                <Image src="/assets/images/rela-app.png" width={667} height={777} alt='Prof. Mohamed Rela'/>
             </div>
            
         </div>

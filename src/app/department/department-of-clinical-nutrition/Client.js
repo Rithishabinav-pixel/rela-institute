@@ -24,9 +24,10 @@ export default function Client() {
        <div className={style.content}>
 
 
+<h2 className='common_heading'>Department of <span>Clinical Nutrition</span></h2>
 
   <h2 className={style.subHeading}>
-    Department Overview
+    Overview
   </h2>
 
   <p>

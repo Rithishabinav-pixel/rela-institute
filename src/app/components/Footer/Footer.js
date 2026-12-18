@@ -124,7 +124,7 @@ export default function Footer() {
 <div className={style.staticSection}>
     <div className={`container ${style.container}`}>
         <Link href="/" className={style.logo}>
-        <Image src="/assets/images/footer-logo.svg" width={230} height={118} alt=''/>
+        <Image src="/assets/images/footer-logo.svg" width={230} height={118} alt='Rela Hospital'/>
         </Link>
 
         <div className={style.certificate}>
@@ -144,10 +144,10 @@ export default function Footer() {
 <div className={style.bottomBar}>
     <div className={`container ${style.container}`}>
         <ul className={style.socialLinks}>
-            <li> <a href='#'> <Image src="/assets/images/fb-i.svg" width={30} height={30} alt=''/> </a> </li>
-            <li> <a href='#'> <Image src="/assets/images/x-i.svg" width={30} height={30} alt=''/> </a> </li>
-            <li> <a href='#'> <Image src="/assets/images/insta-i.svg" width={30} height={30} alt=''/> </a> </li>
-            <li> <a href='#'> <Image src="/assets/images/linkedin-i.svg" width={30} height={30} alt=''/> </a> </li>
+            <li> <a href='#'> <Image src="/assets/images/fb-i.svg" width={30} height={30} alt='Facebook'/> </a> </li>
+            <li> <a href='#'> <Image src="/assets/images/x-i.svg" width={30} height={30} alt='X (Twitter)'/> </a> </li>
+            <li> <a href='#'> <Image src="/assets/images/insta-i.svg" width={30} height={30} alt='Instagram'/> </a> </li>
+            <li> <a href='#'> <Image src="/assets/images/linkedin-i.svg" width={30} height={30} alt='LinkedIn'/> </a> </li>
         </ul>
         <p className='white_text'>Copyrights © {new Date().getFullYear()} Rela Institute & Medical Centre. All Rights Reserved.</p>
         <ul className={style.bottomLinks}>

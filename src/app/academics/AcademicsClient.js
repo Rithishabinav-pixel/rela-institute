@@ -213,7 +213,7 @@ export default function page() {
    <section className={`common_section ${style.about_section}`}>
     <div className={`container section_container ${style.container}`}>
         <div className={style.image} data-aos="fade-right">
-            <Image src="/assets/images/academic-about.png" width={1920} height={500} alt=''/>
+            <Image src="/assets/images/academic-about.png" width={1920} height={500} alt='Advance Your Practice Through Specialised Medical Training'/>
         </div>
         <div className={`${style.content} top_heading left`} data-aos="fade-left">
 <h2 className='common_heading'>Advance Your Practice Through Specialised Medical Training</h2>
@@ -245,8 +245,8 @@ export default function page() {
 
 <div className={style.image} data-aos="fade-up">
     {mobile?
-    <Image src="/assets/images/academic-overview-bg-m.png" width={393} height={439} alt=''/>:
-    <Image src="/assets/images/academic-overview.png" width={628} height={543} alt=''/>}
+    <Image src="/assets/images/academic-overview-bg-m.png" width={393} height={439} alt='Your Guide to Fellowship Programmes at Rela'/>:
+    <Image src="/assets/images/academic-overview.png" width={628} height={543} alt='Your Guide to Fellowship Programmes at Rela'/>}
 </div>
 
    <div className={`${style.card} ${style.card2} top_heading left`} data-aos="fade-left">
@@ -353,7 +353,7 @@ export default function page() {
             </ul>
         </div>
         <div className={style.image}>
-          <Image className={style.mainImg} src="/assets/images/academic-liver.png" width={604} height={619} alt=''/>
+          <Image className={style.mainImg} src="/assets/images/academic-liver.png" width={604} height={619} alt='Liver Transplant Society of India (LTSI)'/>
 {liverInterLinks.map((item,index)=>(
   <Link href={item.link} key={index}>
     <Image src={item.icon} width={40} height={40} alt=''/>
@@ -369,7 +369,7 @@ export default function page() {
     <div className={`container section_container ${style.container}`}>
        
         <div className={style.image}>
-          <Image className={style.mainImg} src="/assets/images/isccm-img.png" width={452} height={680} alt=''/>
+          <Image className={style.mainImg} src="/assets/images/isccm-img.png" width={452} height={680} alt='Intensive Care Fellowship Programme – ISCCM'/>
 
   <Link href="/">
     <Image className={style.icon} src="/assets/images/sample-ceo-icon.svg" width={40} height={40} alt=''/>
@@ -377,7 +377,7 @@ export default function page() {
   </Link>
 
     <Link href="/">
-    <Image className={style.logo} src="/assets/images/isscm.png" width={260} height={100} alt=''/>
+    <Image className={style.logo} src="/assets/images/isscm.png" width={260} height={100} alt='ISCCM logo'/>
   </Link>
 
         </div>
@@ -421,7 +421,7 @@ export default function page() {
 
         
         <div className={style.image}>
-          <Image className={style.mainImg} src="/assets/images/semi-img.png" width={656} height={597} alt=''/>
+          <Image className={style.mainImg} src="/assets/images/semi-img.png" width={656} height={597} alt='Society for Emergency Medicine India (SEMI)'/>
 
   <Link href="/">
     <Image className={style.icon} src="/assets/images/sample-ceo-icon.svg" width={40} height={40} alt=''/>
@@ -429,7 +429,7 @@ export default function page() {
   </Link>
 
     <Link href="/">
-    <Image className={style.logo} src="/assets/images/semi.png" width={96} height={83} alt=''/>
+    <Image className={style.logo} src="/assets/images/semi.png" width={96} height={83} alt='SEMI logo'/>
   </Link>
 
         </div>
@@ -446,7 +446,7 @@ export default function page() {
         <div className={style.image}>
           
         
-          <Image className={style.mainImg} src="/assets/images/neuroscience-img.png" width={750} height={716} alt=''/>
+          <Image className={style.mainImg} src="/assets/images/neuroscience-img.png" width={750} height={716} alt='M.Sc. Physician Associate in Clinical Neuro Sciences'/>
 
         </div>
 

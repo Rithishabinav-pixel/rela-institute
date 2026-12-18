@@ -146,7 +146,7 @@ export default function NewsLetterClient({ initial }) {
   onChange={(e) => setSearchInput(e.target.value)}
 
 />
-<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt=''/> </button>
+<button type='button'> <Image src="/assets/images/search-normal.svg" width={32} height={32} alt='Search'/> </button>
       </div>
 
  <div className={`${style.action_button} ${style.sort}`}>
@@ -168,7 +168,7 @@ export default function NewsLetterClient({ initial }) {
 
   {items.map((item, index) => (
   <div className={style.card} key={item.id} ref={index === items.length - 1 ? setLastCard : undefined}>
-    <Image className={style.featureImg} src={item.featureImage || '/assets/images/sample-newsletter.png'} width={360} height={202} alt=''/>
+    <Image className={style.featureImg} src={item.featureImage || '/assets/images/sample-newsletter.png'} width={360} height={202} alt={item.title || ''}/>
     <div className={style.content}>
     <p className={style.date}>{formatDate(item.publishedAt)}</p>
     <h2 className={style.title}>{item.title}</h2>

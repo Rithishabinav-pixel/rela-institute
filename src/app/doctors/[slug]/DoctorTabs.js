@@ -89,7 +89,7 @@ export default function DoctorTabs({ sliderTab }) {
             src="/assets/images/slider-prev.svg"
             width={24}
             height={24}
-            alt=""
+            alt="Previous"
           />
         </button>
 
@@ -98,7 +98,7 @@ export default function DoctorTabs({ sliderTab }) {
             src="/assets/images/slider-next.svg"
             width={24}
             height={24}
-            alt=""
+            alt="Next"
           />
         </button>
 

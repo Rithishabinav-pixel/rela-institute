@@ -101,7 +101,7 @@ export default function ContentListing({
                 onChange={(event) => setSearch(event.target.value)}
               />
               <button type="button">
-                <Image src="/assets/images/search-normal.svg" width={32} height={32} alt="" />
+                <Image src="/assets/images/search-normal.svg" width={32} height={32} alt="Search" />
               </button>
             </div>
 

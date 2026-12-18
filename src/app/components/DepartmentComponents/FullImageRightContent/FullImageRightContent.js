@@ -56,7 +56,7 @@ style={!mobile ? {backgroundImage: `url('/assets/images/${FullImageRightContentD
     </div>
     {mobile && 
     <div className={style.image} data-aos="fade-right">
-        <Image src={`/assets/images/${FullImageRightContentData.image || "fertility-mobile.png"}`} width={978} height={798} alt=''/>
+        <Image src={`/assets/images/${FullImageRightContentData.image || "fertility-mobile.png"}`} width={978} height={798} alt={FullImageRightContentData.title || ''}/>
     </div>
     }
 </div>

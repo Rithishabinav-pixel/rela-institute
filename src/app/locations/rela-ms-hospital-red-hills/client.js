@@ -164,7 +164,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
                 <p className={`${style.locationName} white_text`}>Rela MS Hospital, Red Hills</p>
                 <h1 className='white_text common_heading'>Care For Every Age, Through Childhood<br className='desktop_break'/><span> To Adulthood.
 </span></h1>
-                <Image className={style.ratingImg} src="/assets/images/rating-img-adyar.svg" width={231} height={76} alt=''/>
+                <Image className={style.ratingImg} src="/assets/images/rating-img-adyar.svg" width={231} height={76} alt='Patient rating'/>
             </div>
         </div>
     </section>
@@ -192,7 +192,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
         </div>
 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/adyar-feature-img.png" width={750} height={574} alt=''/>
+            <Image src="/assets/images/adyar-feature-img.png" width={750} height={574} alt='Rela MS Hospital, Red Hills'/>
         </div>
 
     </div>

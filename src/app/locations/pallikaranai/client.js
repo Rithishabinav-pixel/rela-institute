@@ -116,7 +116,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
                 <p className={`${style.locationName} white_text`}>Rela Clinic, Pallikaranai</p>
                 <h1 className='white_text common_heading'>Advanced Treartment, Right Around The<br className='desktop_break'/><span>  Corner</span></h1>
-                <Image className={style.ratingImg} src="/assets/images/rating-img-adyar.svg" width={231} height={76} alt=''/>
+                <Image className={style.ratingImg} src="/assets/images/rating-img-adyar.svg" width={231} height={76} alt='Patient rating'/>
             </div>
         </div>
     </section>
@@ -143,7 +143,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
         </div>
 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/adyar-feature-img.png" width={750} height={574} alt=''/>
+            <Image src="/assets/images/adyar-feature-img.png" width={750} height={574} alt='Rela Clinic, Pallikaranai'/>
         </div>
 
     </div>

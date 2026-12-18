@@ -16,7 +16,7 @@ export default function ArticleImage({ src, alt, width = 360, height = 202, fall
       src={failed ? fallback : src}
       width={width}
       height={height}
-      alt=""
+      alt={alt || ''}
       onError={() => setFailed(true)}
     />
   )

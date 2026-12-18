@@ -47,7 +47,7 @@ export default function ContentWithSubCards({reverse,ContentWithSubCardsData}) {
             src={`/assets/images/${ContentWithSubCardsData.image}`}
             width={656}
             height={597}
-            alt=""
+            alt={ContentWithSubCardsData.title || ''}
           />
 
           {ContentWithSubCardsData.departments.map((department, index) => {

@@ -3,7 +3,8 @@ import style from './doctorCard.module.css'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export default function DoctorCard({doctor,cardStyle,type}) {
+export default function DoctorCard({doctor,cardStyle,type,onClick}) {
+   
   return (
     <div className={`${style.doctorCard} ${style[cardStyle]}`} >
 
@@ -18,11 +19,15 @@ export default function DoctorCard({doctor,cardStyle,type}) {
         doctor names like any other text — see src/app/layout.js for the widget setup */}
     <h3 className={`${style.name} notranslate`}>{doctor.name}</h3>
     <p className={style.speciality}>{doctor.speciality}</p>
-    <p className={style.position}>{doctor.position}</p>
+    <p className={style.position}>{doctor.mainPosition ?? doctor.position}</p>
 </div>
 
 {type?
-<button>
+<button
+  type="button"
+  onClick={type === 'popup' ? onClick : undefined}
+  aria-label={doctor.name ? `View ${doctor.name}'s profile` : 'View profile'}
+>
 <Image src="/assets/images/doctor-arrow.svg" width={40} height={40} alt=''/>
 </button>
 :

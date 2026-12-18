@@ -72,8 +72,10 @@ export default async function Page({ params }) {
   const cardDoctor = {
     image: doctor.image,
     name: doctor.name,
-    speciality: doctor.speciality?.name ?? "",
+    // speciality: [...new Set(doctor.departments.map((department) => department.name))].join(", "),
+    speciality:doctor.speciality?.name ?? '',
     position: doctor.position,
+    mainPosition: doctor.mainPosition,
     link: "#",
   };
 
@@ -95,7 +97,7 @@ export default async function Page({ params }) {
               </p>
 
               <p className={`orange_text ${style.doctorPosition}`}>
-                {doctor.mainPosition}
+                {doctor.position}
               </p>
 
               <div className={style.doctorSpecialities}>

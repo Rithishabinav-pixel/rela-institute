@@ -60,7 +60,7 @@ export default function PackageDetailClient({ pkg, explorePackages }) {
 
                     {/* package image  */}
                     <div className={style.packageDetailImage}>
-                        <Image src={pkg.packageImage || "/assets/images/package-detail-img.png"} width={397} height={415} alt=''/>
+                        <Image src={pkg.packageImage || "/assets/images/package-detail-img.png"} width={397} height={415} alt={pkg.testName || ''}/>
                     </div>
                 </div>
 
