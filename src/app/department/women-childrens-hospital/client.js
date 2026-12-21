@@ -20,7 +20,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 
     const WomenSpecialitiesData = {
   title:"Specialities for Women's Health",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Our Women's Health services cover every stage of a woman's healthcare journey, from reproductive health and fertility care to pregnancy, childbirth and specialised gynaecological treatments, with a focus on individual needs.",
   buttonLink:"",  
   lists: [
   {
@@ -133,7 +133,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 
     const ChildSpecialitiesData = {
   title:"Specialities for Children Health",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Our paediatric services bring together specialised medical expertise to support children's health at every stage of development, from newborn care and routine health needs to complex conditions requiring advanced treatment.",
   buttonLink:"",  
  lists: [
   {

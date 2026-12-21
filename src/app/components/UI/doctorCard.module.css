@@ -77,7 +77,7 @@ position: relative;
 .doctorCard .content .detail .name{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .doctorCard .content .detail .speciality{

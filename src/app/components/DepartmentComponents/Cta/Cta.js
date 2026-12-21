@@ -4,6 +4,7 @@ import style from './Cta.module.css'
 import Link from 'next/link';
 import Image from 'next/image';
 import Button from '../../UI/Button';
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions';
 
 
 export default function Cta({bg,CtaData,paddingTop,paddingBottom}) {
@@ -42,6 +43,14 @@ export default function Cta({bg,CtaData,paddingTop,paddingBottom}) {
       :
       <Image src={`/assets/images/${CtaData.desktopImage}`} width={700} height={679} alt={(CtaData.title || '').replace(/<[^>]*>/g, '')}/>
       }
+      {/* Temporary department image dimension label - shown regardless of
+          which image is currently mounted, so both sizes are always visible */}
+      <DepartmentImageDimensions
+        sizes={[
+          { width: 700, height: 679 },
+          { width: 347, height: 299 },
+        ]}
+      />
     </div>
     <div className={style.stats} data-aos="fade-left">
       <p className='white_text' dangerouslySetInnerHTML={{__html:CtaData.content}}/>

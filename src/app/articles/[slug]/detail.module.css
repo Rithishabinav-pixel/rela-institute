@@ -31,7 +31,7 @@
 .articleDetail .container #sidebar h2{
     font-size: 32px;
     line-height: 40px;
-    font-weight: 400;
+    font-weight: 300;
 }
 
 .articleDetail .container .topContent .taxonomies_container,
@@ -164,14 +164,14 @@ width: 100%;
     color: black;
     font-family: var(--font-custom), sans-serif;
     font-size: 16px;
-    font-weight: 400;
+    font-weight: 300;
     line-height: 24px;
 }
 
 #sidebar .cards .card .content h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .articleDetail .container .featureImage img{

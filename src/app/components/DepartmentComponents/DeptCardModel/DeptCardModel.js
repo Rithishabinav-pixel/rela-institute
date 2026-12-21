@@ -2,6 +2,7 @@ import React from 'react'
 import style from './DeptCardModel.module.css'
 import Button from '../../UI/Button'
 import Image from 'next/image'
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 
 export default function DeptCardModel({bg,data}) {
@@ -19,7 +20,7 @@ export default function DeptCardModel({bg,data}) {
 <div className={`${style.deptCard}`} key={i}>
         <div className={style.wrapper}>
             <div className={style.top}>
-        <div className={style.icon}> <Image src={item.icon} width={80} height={80} alt=''/> </div>
+        <div className={style.icon}> <span style={{ position: 'relative', display: 'inline-block' }}><Image src={item.icon} width={80} height={80} alt=''/> {/* Temporary department image dimension label */} <DepartmentImageDimensions sizes={[{ width: 80, height: 80 }]} /></span> </div>
         <div className={style.content}>
             <h3>{item.name}</h3>
            <p>{item.content}</p>

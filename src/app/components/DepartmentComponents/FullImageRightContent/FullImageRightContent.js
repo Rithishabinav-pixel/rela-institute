@@ -3,6 +3,7 @@ import React, { useEffect, useState } from 'react'
 import style from './FullImageRightContent.module.css'
 import Image from 'next/image';
 import Button from '../../UI/Button';
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions';
 
 export default function FullImageRightContent({noPaddingMobile,FullImageRightContentData}) {
 
@@ -29,6 +30,9 @@ export default function FullImageRightContent({noPaddingMobile,FullImageRightCon
 className={`${style.fertility_section} ${noPaddingMobile?style.noPaddingMobile:""} common_section`}
 style={!mobile ? {backgroundImage: `url('/assets/images/${FullImageRightContentData.bgImage || "fertility-bg.png"}')`} : undefined}
 >
+{/* Temporary department image dimension label - desktop background uses
+    background-size:auto 100% (native aspect ratio preserved, no fixed
+    width), so no indicator is shown for it, see final summary */}
 <div className={`container section_container column ${style.container}`}>
     <div className={style.content} data-aos="fade-left">
         <div className='top_heading left'>
@@ -57,6 +61,8 @@ style={!mobile ? {backgroundImage: `url('/assets/images/${FullImageRightContentD
     {mobile && 
     <div className={style.image} data-aos="fade-right">
         <Image src={`/assets/images/${FullImageRightContentData.image || "fertility-mobile.png"}`} width={978} height={798} alt={FullImageRightContentData.title || ''}/>
+        {/* Temporary department image dimension label */}
+        <DepartmentImageDimensions sizes={[{ width: 978, height: 798 }]} />
     </div>
     }
 </div>

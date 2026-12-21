@@ -45,7 +45,7 @@ export default function Client({doctorsData}) {
       <Treatment
       treatmentType=""
       title="Treatments and Procedures"
-      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+      text="Our Neuro Spine team provides specialised surgical care for complex spinal conditions, including spinal tumours, congenital spinal disorders and neurological emergencies, with a focus on precision and patient safety."
       treatmentData={treatmentData}/>
     </>
   );

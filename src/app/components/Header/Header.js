@@ -284,6 +284,20 @@ useEffect(() => {
 }, []);
 
 
+useEffect(()=>{
+setActiveMenu("")
+},[router])
+
+
+const closeMenusOnNavClick = (e) => {
+  const anchor = e.target.closest('a')
+  if (!anchor) return
+  const href = anchor.getAttribute('href')
+  if (!href || href === '#') return
+  setActiveMenu("")
+  setSubMenu("")
+  setSubMenuCategory("")
+}
 
 
     useEffect(()=>{
@@ -470,7 +484,7 @@ useEffect(() => {
         {mobile && <button className={style.menuClose} onClick={()=>setShowMenu(!showMenu)} aria-label='Close menu'> <Image src="/assets/images/menu-close.svg" width={24} height={24} alt='' /> </button>}
     <div className={`container ${style.container}`}>
         <nav>
-        <ul className={style.mainMenu}>
+        <ul className={style.mainMenu} onClickCapture={closeMenusOnNavClick}>
 
             <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu(subMenu === "specialities" ? "" : "specialities"); } }} onMouseEnter={()=>{setActiveMenu("specialities"); setMegaMenuTab("center-of-excellence")}} onMouseLeave={()=>setActiveMenu("")}> <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu} >Specialities</Link>
             {mobile && <button></button>}

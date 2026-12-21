@@ -12,7 +12,7 @@
   background: #fff;
   color: #1c1f26;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
 }
 
@@ -45,7 +45,7 @@
 
 .modalTitle {
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 500;
   color: #1c1f26;
   margin-bottom: 16px;
 }
@@ -61,7 +61,7 @@
   width: 160px;
   flex-shrink: 0;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 500;
   text-transform: uppercase;
   color: #8a8a8a;
 }
@@ -80,6 +80,6 @@
   background: #fff;
   color: #1c1f26;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
 }

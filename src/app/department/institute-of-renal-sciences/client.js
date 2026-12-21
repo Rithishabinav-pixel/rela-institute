@@ -157,6 +157,7 @@ const treatmentData = [
 ];
 
 const DiseasesData = {
+    bgImage:"rela-vision-bg.png",
     image:"rela-vision.png",
     title:"Diseases and Conditions",
     text:"Nephrology is the study of the normal functioning of the kidneys as well as their disorders. The following illnesses are under the purview of nephrology:",

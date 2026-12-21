@@ -39,6 +39,7 @@ const mentalHealthData = {
 }
 
 const FullImageContentData = {
+  bgImage: "rela-vision-bg.png",
   image: "rela-vision.png",
   title: "Diseases and Conditions",
   list: [

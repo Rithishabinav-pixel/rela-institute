@@ -5,6 +5,7 @@ import style from './FullImageContent.module.css'
 import Image from 'next/image';
 import Button from '../../UI/Button';
 import commonStyle from "@/app/department/detail.module.css";
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions';
 
 export default function FullImageContent({bg,FullImageContentData}) {
 
@@ -26,12 +27,19 @@ export default function FullImageContent({bg,FullImageContentData}) {
           
 
   return (
-     <section className={`common_section ${bg} ${style.vision_section}`}>
+     <section
+       className={`common_section ${bg} ${style.vision_section}`}
+       style={{ "--bg-image": `url(/assets/images/${FullImageContentData.bgImage || "rela-vision-bg.png"})` }}
+     >
     <div className={`container section_container ${style.container}`}>
 
-        {laptop && 
+        {laptop &&
 <div className={style.image} data-aos="fade-right">
     <Image src={`/assets/images/${FullImageContentData.image || "rela-vision.png"}`} width={885} height={721} alt={FullImageContentData.title || ''}/>
+    {/* Temporary department image dimension label - the >=1501px ::before
+        background has no fixed height (section height is content-driven),
+        so no indicator is shown above that breakpoint, see final summary */}
+    <DepartmentImageDimensions sizes={[{ width: 885, height: 721 }]} />
 </div>
 }
 

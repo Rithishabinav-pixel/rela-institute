@@ -19,7 +19,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
  const heroSectionData = {
         title:"Paediatric Gastroenterology, Hepatology and Transplantation",
-        content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+        content:"Our department provides specialised care for digestive, liver and nutritional conditions in children, including complex disorders that may require advanced treatment or organ transplantation.",
         image:"liver-transplant-hero.png",
         expertLink:"/department/institute-of-advanced-paediatrics/team"
     }
@@ -41,10 +41,11 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
      const whyChooseData = {
         image:"pu-sos.png",
         title:"Why choose Rela Hospital For Paediatric liver transplantation",
-        text:"Children are not little adults; their anatomy, Physiology and requirements vary significantly. With this in mind, the visionary founder and chairman, Prof Mohamed Rela, set up an exclusive multidisciplinary  team of Paediatric hepatologists, a paediatric intensivists and anaesthetists who can deal with children’s liver problems. Prof Mohamed Rela is well known for his expertise in Paediatric liver transplantation, with over 1000 Paediatric transplants performed by him. He has devised new surgical techniques to overcome the practical problems that happen during Paediatric liver transplantation. Due to this, liver transplantation is possible even in very small infants ( # Sivansh from Nepal). "
+        text:"Children are not little adults; their anatomy, Physiology and requirements vary significantly. With this in mind, the visionary founder and chairman, Prof Mohamed Rela, set up an exclusive multidisciplinary  team of Paediatric hepatologists, a paediatric intensivists and anaesthetists who can deal with children’s liver problems. Prof Mohamed Rela is well known for his expertise in Paediatric liver transplantation, with over 1000 Paediatric transplants performed by him. He has devised new surgical techniques to overcome the practical problems that happen during Paediatric liver transplantation. Due to this, liver transplantation is possible even in very small infants. "
     }
 
     const FullImageContentData={
+      bgImage:"rela-vision-bg.png",
       title:"Paediatric hepatology",
       text:"This speciality deals with liver disorders in children. In contrast to the popular belief that liver disease is not common in children, liver disease can affect children, even newborn babies. Jaundice is a common manifestation of liver disease in children. Jaundice due to viral hepatitis is a self-limiting condition which gets better within a few days. Progressive jaundice persistent for more than 5 days should be investigated as sometimes it is associated with serious disease. We have world-class paediatric liver specialists in rela hospital who can diagnose the underline problem and provide treatment solutions.<br/><br/>Liver disease can be of sudden onset called “acute liver failure”, where the child requires emergency intensive care treatment and sometimes liver transplantation, without which the child might not survive. Most of the time, liver disease is slowly progressive, called “ Chronic liver disease”, which requires investigation and special treatment. We have world-class Paediatric liver specialists at Rela hospital who can diagnose the underline problem and provide treatment solutions.",
     link:"/",
@@ -99,7 +100,7 @@ const ContentWithSubCardsData = {
 
 
 const FullImageRightContentData ={
-  title:"Lorem ipsum dolor sit amet consectetur.",
+  title:"A Closer Look at Paediatric Liver Transplantation",
   text:"<b>Types of liver transplant offered</b>",
   list:[
     "Live donor liver transplantation",

@@ -22,7 +22,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
     const SpecialitiesData = {
   title:"Services",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Explore a range of fertility treatments and assisted reproductive techniques designed to address different reproductive needs. Our specialists guide individuals and couples through available options, from fertility evaluation to advanced treatment.",
   buttonLink:"/",  
   lists: [
   {

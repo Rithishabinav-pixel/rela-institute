@@ -37,7 +37,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
       const achievementsData = {
         image:"pu-sos.png",
         title:"Achievements",
-        text:"Every hospital has a steady list of achievements. Our biggest achievement is congregating the best doctors, urologists and urological cancer specialists under one single roof. Our other achievements include:",
+        text:"Every hospital has a steady list of achievements. Our biggest achievement is congregating the best doctors, urologists and urological cancer specialists under one single roof.",
        
     }
 
@@ -53,7 +53,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
  const SpecialitiesData = {
   title:"Services",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Our Department of Urology offers advanced diagnostic and treatment facilities for a wide range of urological conditions, including cancers, prostate diseases and urinary disorders.",
   buttonLink:"/",  
   lists: [
   {

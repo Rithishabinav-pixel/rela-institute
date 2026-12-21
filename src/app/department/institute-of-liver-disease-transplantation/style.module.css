@@ -34,7 +34,7 @@
     font-size: 120px;
     line-height: 120px;
     margin-bottom: -40px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .journeySection .cards .column .card h4{
@@ -266,7 +266,7 @@
 .internationalSection .container .right .userMarqueeWrapper .card .detail .name{
   font-size: 20px;
   line-height: 28px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .internationalSection .container .right .userMarqueeWrapper .card .detail p{
@@ -306,7 +306,7 @@ gap: 16px;
   color: var(--orange);
   font-size: 24px;
   line-height: 32px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 

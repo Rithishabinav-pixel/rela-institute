@@ -4,7 +4,7 @@
 
 
 .transfusion_section{
-    background-image: url(/assets/images/transfusion-bg.png);
+    background-image: var(--bg-image);
     background-size: cover;
     background-position: center bottom;
     position: relative;

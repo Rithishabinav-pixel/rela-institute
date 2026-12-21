@@ -10,12 +10,7 @@ export const metadata = {
 }
 
 export default async function Page() {
-  const cards = await getDepartmentListingCards()
-
-  const departments = cards.map((card) => ({
-    ...card,
-    doctorLink: "/",
-  }))
+  const departments = await getDepartmentListingCards()
 
   return (
     <DepartmentListing departments={departments}/>

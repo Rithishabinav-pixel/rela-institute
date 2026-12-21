@@ -20,7 +20,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 
  const SpecialitiesData = {
   title:"Specialities",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+  text:"Our Advanced Paediatrics services bring together specialised expertise across childhood health, from newborn care and routine medical needs to complex conditions requiring multidisciplinary treatment and advanced paediatric interventions.",
   buttonLink:"",
   lists: [
     { icon:"/assets/images/sample-ceo-icon.svg", title:"General Paediatrics", link:"/department/institute-of-advanced-paediatrics/general-paediatrics" },

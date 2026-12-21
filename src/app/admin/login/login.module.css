@@ -19,7 +19,7 @@
 
 .title {
   font-size: 22px;
-  font-weight: 700;
+  font-weight: 500;
   color: #1c1f26;
   margin-bottom: 4px;
 }
@@ -39,7 +39,7 @@
 
 .label {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   color: #444;
 }
 
@@ -72,7 +72,7 @@
   background: var(--orange);
   color: #fff;
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
   transition: opacity 0.2s ease-in-out;
 }

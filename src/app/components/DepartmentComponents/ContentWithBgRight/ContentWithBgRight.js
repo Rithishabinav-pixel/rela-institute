@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react'
 import style from './ContentWithBgRight.module.css'
 import Image from 'next/image';
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions';
 
 export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
 
@@ -34,6 +35,15 @@ export default function ContentWithBgRight({bg,ContentWithBgRightData}) {
       : "none"
   }}
 >
+    {/* Temporary department image dimension label - desktop size derived from
+        the ::before container (50% width x 100% of min-height:75vh, at a
+        1920x1080 desktop reference = 960x810); mobile is the real <Image> size */}
+    <DepartmentImageDimensions
+      sizes={[
+        { width: 960, height: 810 },
+        { width: 945, height: 721 },
+      ]}
+    />
     <div className={`container section_container column ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
             <div className={`top_heading ${style.top_heading} left`}>

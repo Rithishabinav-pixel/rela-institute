@@ -23,7 +23,7 @@
   align-items: center;
   gap: 10px;
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .headerBrand span {
@@ -67,7 +67,7 @@
 
 .sidebarTitle {
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #9a9a9a;

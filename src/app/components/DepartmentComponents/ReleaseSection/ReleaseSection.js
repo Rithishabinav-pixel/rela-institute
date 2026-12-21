@@ -2,6 +2,7 @@ import React from 'react'
 import style from './ReleaseSection.module.css'
 import Button from '../../UI/Button'
 import Image from 'next/image'
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 // items: [{ id, image, title, link }]. seeAllLink is optional — when the category's
 // own listing page doesn't exist yet, omit it to hide the "See All" button rather
@@ -28,6 +29,8 @@ export default function ReleaseSection({ title, bg, items, seeAllLink }) {
     <div className={style.top}>
         {/* feature image  */}
         <Image className={style.featureImg} src={item.image} width={360} height={202} alt={item.title}/>
+        {/* Temporary department image dimension label */}
+        <DepartmentImageDimensions sizes={[{ width: 360, height: 202 }]} />
         {/* title  */}
 <h3>{item.title}</h3>
     </div>

@@ -1,3 +1,7 @@
+.vision_section{
+    position: relative; /* Temporary department image dimension label */
+}
+
 .vision_section .container .image img{
     width: 100%;
 }
@@ -9,6 +13,7 @@
 
    .vision_section .container .image{
         width: 50%;
+        position: relative;
       }
 
        .vision_section .container .image img{
@@ -30,7 +35,7 @@
         width: 50%;
         background-size: cover;
         background-position: center center;
-    background-image: url(/assets/images/rela-vision-bg.png);
+    background-image: var(--bg-image);
     background-repeat: no-repeat;
 top: 0;
 border-radius: 0 80px 80px 0;

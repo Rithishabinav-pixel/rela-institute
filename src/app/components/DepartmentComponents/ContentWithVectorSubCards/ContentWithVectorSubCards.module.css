@@ -1,3 +1,7 @@
+.isccm_section{
+    position: relative; /* Temporary department image dimension label */
+}
+
 .isccm_section .container .image .card{
     display: flex;
 }
@@ -62,7 +66,7 @@
 }
 
 .isccm_section .container .image .card h3{
-    font-weight: 600;
+    font-weight: 500;
     font-size: 16px;
     line-height: 24px;
 }

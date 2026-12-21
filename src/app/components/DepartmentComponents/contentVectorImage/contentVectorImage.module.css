@@ -1,4 +1,4 @@
-.transform_section{padding-bottom: 0;}
+.transform_section{padding-bottom: 0; position: relative; /* Temporary department image dimension label */}
 
 .transform_section .container .image img{
     width: 100%;
@@ -16,6 +16,7 @@
 .transform_section .container .image{
     display: grid;
     place-items: center;
+    position: relative; /* Temporary department image dimension label */
 }
 
 

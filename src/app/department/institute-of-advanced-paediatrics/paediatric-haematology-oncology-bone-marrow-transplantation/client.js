@@ -10,7 +10,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 const heroSectionData = {
   title: "Paediatric Haematology, Oncology & Bone<br/><span> Marrow Transplantation</span>",
-  content: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+  content: "We provide specialised care for children with blood disorders and cancers, including advanced treatment options and bone marrow transplantation.",
   image: "liver-transplant-hero.png",
   expertLink: "/",
 };
@@ -136,7 +136,7 @@ const awardData = [
   const ImageSpaceContentData = {
       image:"raising.png",
       title:"Why should you choose us?",
-      text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      text:"Our dedicated team provides specialised bone marrow transplant care, combining clinical expertise, advanced treatment approaches and support throughout the patient journey.",
       list:[
         "One of the very few centres in India which does both T cell deplete and T cell replete types of haploidentical Bone Marrow Transplants.",
         "Survival rates are on par with international standards.",
@@ -155,7 +155,7 @@ export default function Client({doctorsData}) {
    <DoctorsSlider
       bg={`gray_bg`}
       title="Meet Our Heart Specialists"
-      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      text="Meet our experienced team of pediatric heart specialists, dedicated to providing expert guidance and comprehensive care across a wide range of cardiac conditions."
       doctorsData={doctorsData}/>
        <ContentWithBg ContentWithBgData={ContentWithBgData}/>
 

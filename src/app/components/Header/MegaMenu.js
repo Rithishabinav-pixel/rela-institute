@@ -5,6 +5,13 @@ import Link from 'next/link'
 import Button from '../UI/Button'
 
 export default function WomenChildrenMegaMenu({activeMenu,setActiveMenu,megaMenuTab,womenMenu,setMegaMenuTab,childrenMenu  }) {
+  // Closes the mega menu as soon as a real link inside it is clicked
+  // (including a link to the current page, since this reacts to the click
+  // itself rather than to a route change).
+  const closeOnNavClick = (e) => {
+    if (e.target.closest('a')) setActiveMenu("")
+  }
+
 return (
     <>
     {activeMenu === "women-children" && (
@@ -12,6 +19,7 @@ return (
     className={`${style.megaMenu_wrapper} ${style.show}`}
     onMouseEnter={() => setActiveMenu("women-children")}
     onMouseLeave={() => setActiveMenu("")}
+    onClick={closeOnNavClick}
   >
    
 <div className={style.megaMenu}>
@@ -85,6 +93,13 @@ return (
 
 
 export function SpecialitiesMegaMenu({activeMenu,setActiveMenu,megaMenuTab,setMegaMenuTab,coeMenu,departmentMenu,specialitiesFeatureMenu }){
+  // Closes the mega menu as soon as a real link inside it is clicked
+  // (including a link to the current page, since this reacts to the click
+  // itself rather than to a route change).
+  const closeOnNavClick = (e) => {
+    if (e.target.closest('a')) setActiveMenu("")
+  }
+
 return(
     <>
     {activeMenu === "specialities" && (
@@ -92,6 +107,7 @@ return(
     className={`${style.megaMenu_wrapper} ${style.show}`}
     onMouseEnter={() => setActiveMenu("specialities")}
     onMouseLeave={() => setActiveMenu("")}
+    onClick={closeOnNavClick}
   >
     <div className={style.megaMenu}>
       <div className={`container ${style.container}`}>

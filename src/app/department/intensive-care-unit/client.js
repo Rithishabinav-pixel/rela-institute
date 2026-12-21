@@ -21,7 +21,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 
  const SpecialitiesData = {
   title:"Specialities",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Our intensive care teams provide specialised, round-the-clock care for critically ill patients, supported by experienced specialists, advanced monitoring and a multidisciplinary approach.",
   buttonLink:"",
   lists: [
     { icon:"/assets/images/sample-ceo-icon.svg", title:"Liver Anaesthesia and Intensive Care", link:"/department/liver-anaesthesia-and-intensive-care" },

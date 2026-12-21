@@ -1,0 +1,22 @@
+/* Temporary department image dimension label */
+.dimensionLabel {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 6px 10px;
+    border-radius: 4px;
+    pointer-events: none;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.dimensionLine {
+    white-space: nowrap;
+}

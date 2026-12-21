@@ -3,6 +3,7 @@ import React from 'react'
 import style from './ContentWithSubCards.module.css'
 import Image from 'next/image'
 import Link from 'next/link'
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 
 
@@ -49,17 +50,23 @@ export default function ContentWithSubCards({reverse,ContentWithSubCardsData}) {
             height={597}
             alt={ContentWithSubCardsData.title || ''}
           />
+          {/* Temporary department image dimension label */}
+          <DepartmentImageDimensions sizes={[{ width: 656, height: 597 }]} />
 
           {ContentWithSubCardsData.departments.map((department, index) => {
             const content = (
               <>
-                <Image
-                  className={style.icon}
-                  src={`/assets/images/${department.icon}`}
-                  width={80}
-                  height={80}
-                  alt=""
-                />
+                <span style={{ position: 'relative', display: 'inline-block' }}>
+                  <Image
+                    className={style.icon}
+                    src={`/assets/images/${department.icon}`}
+                    width={80}
+                    height={80}
+                    alt=""
+                  />
+                  {/* Temporary department image dimension label */}
+                  <DepartmentImageDimensions sizes={[{ width: 80, height: 80 }]} />
+                </span>
                 <h3>{department.name}</h3>
               </>
             )

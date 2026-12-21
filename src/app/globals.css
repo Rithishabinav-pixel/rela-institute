@@ -34,7 +34,7 @@ section{
 
 body,input,button,::placeholder,select,textarea{
     font-family: var(--font-custom), sans-serif !important;
-   font-weight: 400 !important;
+   font-weight: 300 !important;
      font-size: 16px !important;
   line-height: 24px !important;
 }
@@ -230,7 +230,7 @@ border: solid 1px;
 .common_heading{
   font-size: 56px;
   line-height: 64px;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 html[lang=ta] .common_heading{
@@ -464,6 +464,10 @@ background-color: var(--bg-gray);
  margin: unset;
 }
 
+.top_heading:not(.split) .common_heading{
+  max-width: 500px;
+}
+
   .desktop_break{
     display: none;
   }
@@ -475,7 +479,7 @@ align-items: flex-start;
 
 
 .sliderContainer:has(.slider_nav_container) {
-    padding-bottom: 62px;
+    padding-bottom: 56px;
 }
 
   .padding_left_only{

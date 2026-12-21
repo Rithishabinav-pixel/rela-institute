@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import style from './HeroSection.module.css'
 import Button from '../../UI/Button'
 import Image from 'next/image'
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 export default function HeroSection({heroSectionData,width}) {
 
@@ -41,6 +42,8 @@ export default function HeroSection({heroSectionData,width}) {
             </div>
             <div className={style.image}>
               <Image src={`/assets/images/${heroSectionData.image}`} width={830} height={500} alt={(heroSectionData.title || '').replace(/<[^>]*>/g, '')}/>
+              {/* Temporary department image dimension label */}
+              <DepartmentImageDimensions sizes={[{ width: 830, height: 500 }]} />
             </div>
         </div>
     </section>

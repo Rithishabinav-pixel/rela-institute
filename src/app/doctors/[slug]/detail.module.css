@@ -168,14 +168,14 @@ max-width: 90px;
 }
 
 .tabContainer .slide.active{
-    font-weight: 600;
+    font-weight: 500;
     opacity: 1;
 }
 
 .tabContainer .tabContent .tabDetail h2{
 font-size: 32px;
 line-height: 40px;
-font-weight: 400;
+font-weight: 300;
 }
 
 .tabContainer .tabContent .tabDetail a{
@@ -218,7 +218,7 @@ width: 100%;
 .contentCards .card .content h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
    display: -webkit-box;
     -webkit-line-clamp: 2;
     line-clamp: 2;

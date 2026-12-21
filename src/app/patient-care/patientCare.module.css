@@ -146,7 +146,7 @@ width: 90px;
 }
 
 .tabContainer .slide.active{
-    font-weight: 600;
+    font-weight: 500;
     opacity: 1;
 }
 
@@ -154,7 +154,7 @@ width: 90px;
     font-size: 20px;
     line-height: 28px;
     color: var(--orange);
-    font-weight: 600;
+    font-weight: 500;
 }
 
 

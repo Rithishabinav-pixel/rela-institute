@@ -142,7 +142,7 @@
 .featureCard h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .featureCard p{
@@ -190,7 +190,7 @@
 .linkCard h3{
     font-size: 16px;
     line-height: 24px;
-    font-weight: 400;
+    font-weight: 300;
     flex: 1;
 }
 
@@ -293,7 +293,7 @@
 
 .testimonialCard .author{
     margin-top: 16px;
-    font-weight: 600;
+    font-weight: 500;
     color: black;
 }
 
@@ -352,7 +352,7 @@
 .floatCard h3{
     font-size: 15px;
     line-height: 22px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .floatCard.topRight{

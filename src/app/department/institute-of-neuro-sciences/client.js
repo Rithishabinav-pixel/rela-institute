@@ -59,7 +59,7 @@ const InfraCtaData = {
 
 const SpecialitiesData = {
   title: "Specialities",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  text: "Explore specialised neurological and neurosurgical care for conditions affecting the brain, spine, nerves and movement, with dedicated services for adults and children.",
   buttonLink: "",
   lists: [
     { icon: "/assets/images/sample-ceo-icon.svg", title: "Neurology", link: "/department/neurology" },

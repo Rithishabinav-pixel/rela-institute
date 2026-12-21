@@ -55,7 +55,7 @@
 .faq_section .faq .card .head h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .faq_section .faq .card.active .head h3{
@@ -365,7 +365,7 @@ opacity: 0.2;
 .expertise_section .cards .card h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .journey_section .journeyContainer{
@@ -407,7 +407,7 @@ opacity: 0.2;
 }
 
 .journey_section .journeyContainer .cards .title{
-font-weight: 600;
+font-weight: 500;
 }
 
 .care_section{

@@ -95,7 +95,7 @@ background: rgba(0, 0, 0, 0.3);
     font-size: 20px;
     line-height: 28px;
     margin-top: 8px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 
@@ -256,7 +256,7 @@ opacity: 0.2;
 .faq_section .faq .card .head h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .faq_section .faq .card.active .head h3{

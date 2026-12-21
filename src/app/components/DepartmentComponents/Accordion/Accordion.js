@@ -4,6 +4,7 @@
 import React, { useEffect, useState } from "react";
 import style from "./Accordion.module.css";
 import Image from "next/image";
+import DepartmentImageDimensions from "../DepartmentImageDimensions/DepartmentImageDimensions";
 
 export default function Accordion({
   type,
@@ -87,6 +88,8 @@ export default function Accordion({
 
 <div className={style.image}>
   <Image src={`/assets/images/${image || "pu-sos.png"}`} width={750} height={574} alt={title || ''}/>
+  {/* Temporary department image dimension label */}
+  <DepartmentImageDimensions sizes={[{ width: 750, height: 574 }]} />
 </div>
 
 <div className={style.content}>

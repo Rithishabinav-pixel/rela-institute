@@ -3,6 +3,7 @@ import style from './Specialities.module.css'
 import Button from '../../UI/Button'
 import Link from 'next/link'
 import Image from 'next/image'
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 
 
@@ -37,6 +38,8 @@ export default function Specialities({bg,SpecialitiesData}) {
           height={40}
           alt=""
         />
+        {/* Temporary department image dimension label */}
+        <DepartmentImageDimensions sizes={[{ width: 40, height: 40 }]} />
       </div>
 
       <h3 className={style.title}>{item.title}</h3>

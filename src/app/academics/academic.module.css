@@ -140,7 +140,7 @@ gap: 20px;
 .overview_section .container .cards .card h3{
     font-size: 32px;
     line-height: 40px;
-    font-weight: 400;
+    font-weight: 300;
 }
 
 
@@ -208,7 +208,7 @@ gap: 20px;
 .excellenceSection .container .right .card h3{
   font-size: 16px;
   line-height: 24px;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 .excellenceSection .container .right .card button{
@@ -301,7 +301,7 @@ margin: auto 5% 0 0;
 .semi_section .container .image a h3,
 .liver_section .container .image a h3,
 .isccm_section .container .image a h3{
-    font-weight: 600;
+    font-weight: 500;
     font-size: 16px;
     line-height: 24px;
 }

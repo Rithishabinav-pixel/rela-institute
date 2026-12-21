@@ -270,6 +270,7 @@ export default async function Home() {
 
 
   const coeData = coeDataResult.length > 0 ? coeDataResult : FALLBACK_COE_DATA;
+  console.log(coeData)
   const deptData = deptDataResult.length > 0 ? deptDataResult : FALLBACK_DEPT_DATA;
   const doctorsData = doctorsDataResult.length > 0 ? doctorsDataResult : FALLBACK_DOCTORS_DATA;
   const healthPackages = healthPackagesResult.length > 0 ? healthPackagesResult : FALLBACK_HEALTH_PACKAGES_DATA;

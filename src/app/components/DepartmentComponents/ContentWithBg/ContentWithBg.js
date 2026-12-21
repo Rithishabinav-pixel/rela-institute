@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react'
 import style from './ContentWithBg.module.css'
 import Button from '../../UI/Button';
 import Image from 'next/image';
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions';
 
 export default function ContentWithBg({ContentWithBgData}) {
 
@@ -30,7 +31,11 @@ const [mobile,setMobile] = useState(false);
     
 
 <section className={`common_section ${style.whyChoose_section}`} style={{backgroundImage:!mobile? `url('/assets/images/${ContentWithBgData.bgImage}')`:""}}>
-   {mobile && 
+   {/* Temporary department image dimension label - same source file is used
+       for the desktop background and the mobile <Image>, so only one size
+       is shown */}
+   <DepartmentImageDimensions sizes={[{ width: 1920, height: 798 }]} />
+   {mobile &&
    <Image className={style.mobileImg} data-aos="fade-up" src={`/assets/images/${ContentWithBgData.bgImage}`} width={1920} height={798} alt={(ContentWithBgData.title || '').replace(/<[^>]*>/g, '')}/>
     }
   <div className={`container ${style.container}`} >

@@ -47,6 +47,7 @@ const TreatmentCtaData = {
 }
 
 const DiagnosisData = {
+  bgImage: "rela-vision-bg.png",
   image: "rela-vision.png",
   title: "Diagnosis",
   text: "It is not practical to diagnose a liver disease on the basis of symptoms alone as they overlap with numerous other conditions. There are specific screening techniques that can be utilised to detect liver disease.<br/><br/>These include:",

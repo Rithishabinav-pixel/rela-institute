@@ -28,7 +28,7 @@
 }
 
 .blockInputHeading {
-  font-weight: 700;
+  font-weight: 500;
   font-size: 17px;
 }
 
@@ -46,7 +46,7 @@
   background: #fff;
   color: #444;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 500;
   cursor: pointer;
   line-height: 1;
 }
@@ -81,6 +81,6 @@
   background: #fff;
   color: #1c1f26;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
 }

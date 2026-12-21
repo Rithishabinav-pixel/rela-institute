@@ -3,6 +3,7 @@ import React, { useEffect, useState } from 'react'
 import style from './BgImageFixedSection.module.css'
 import Button from '../../UI/Button'
 import Image from 'next/image';
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions';
 
 export default function BgImageFixedSection({BgImageFixedSectionData}) {
 
@@ -26,7 +27,19 @@ export default function BgImageFixedSection({BgImageFixedSectionData}) {
 
 
   return (
-    <section className={`common_section ${style.transfusion_section}`}>
+    <section
+      className={`common_section ${style.transfusion_section}`}
+      style={{ "--bg-image": `url(/assets/images/${BgImageFixedSectionData.bgImage || "transfusion-bg.png"})` }}
+    >
+    {/* Temporary department image dimension label - desktop size derived from
+        the full-bleed min-height:100vh cover container at a 1920x1080 desktop
+        reference; mobile is the real <Image> size */}
+    <DepartmentImageDimensions
+      sizes={[
+        { width: 1920, height: 1080 },
+        { width: 1114, height: 800 },
+      ]}
+    />
     <div className={`container section_container column ${style.container}`}>
         <div className={style.content} data-aos="fade-right">
 <div className={`top_heading left`}>

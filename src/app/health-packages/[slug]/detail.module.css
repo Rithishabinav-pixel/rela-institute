@@ -119,7 +119,7 @@ width: 50%;
     font-size: 48px;
     line-height: 56px;
     color: var(--orange);
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .packageDetail_section .container .content .detail .price  .actualPrice{
@@ -141,7 +141,7 @@ width: 50%;
 .packageDetail_section .container .content .detail .cards .card h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .faq .card .head{
@@ -179,7 +179,7 @@ width: 50%;
 .faq .card .head h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .faq .card.active .head h3{

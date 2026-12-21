@@ -50,7 +50,7 @@ align-items: center;
   font-size: 80px;
   line-height: 80px;
   color: white;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 :global(html[lang=ta]) .heroSection .slide .container .content .title h1,
@@ -264,7 +264,7 @@ opacity: 0.2;
 .excellenceSection .container .right .card h3{
   font-size: 16px;
   line-height: 24px;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 .excellenceSection .container .right .card button{
@@ -290,14 +290,13 @@ opacity: 0.2;
   padding: 5px 0;
 }
 
-.packageSection{
+/* .packageSection{
   background: linear-gradient(90deg, var(--gray)0%, var(--gray) 40%,white 40% );
-}
+} */
 
 .packageSection .content{
   width: 40%;
   padding-top: 80px;
-  background-color:var(--gray);
 position: relative;
 display: flex;
 flex-direction: column;
@@ -310,15 +309,15 @@ justify-content: space-between;
 }
 
 .packageSection .content::before{
-  position: absolute;
-  content: '';
-  width: 50px;
-  height: 100%;
-  background-color:var(--gray);
-  border-radius: 0 100px 100px 0;
-  box-shadow: 2px 0 2px 0 rgba(0, 0, 0, 0.025);
-  top: 0;
-  right: -50px;
+content: "";
+    background-color: #ffffff;
+    border-radius: 0 100px 100px 0;
+    width: 50px;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: -50px;
+    box-shadow: 23px 0 24px #0000001a;
 
 }
 
@@ -332,6 +331,8 @@ justify-content: space-between;
   display: flex;
   overflow: visible;
   background-repeat: no-repeat;
+      transform-origin: bottom center;
+    transform: scale(1.15);
 }
 
 .packageSection .content .image img{
@@ -436,7 +437,7 @@ display: flex;
 .packageSection .container .packages .card .packageName{
   font-size: 20px;
   line-height: 28px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .packageSection .container .packages .card .pricing{
@@ -448,7 +449,7 @@ display: flex;
 .packageSection .container .packages .card .pricing .offerPrice{
   font-size: 32px;
   line-height: 40px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .packageSection .container .packages .card .pricing .actualprice,
@@ -724,7 +725,7 @@ color: #6B7280;
 .internationalSection .container .right .userMarqueeWrapper .card .detail .name{
   font-size: 20px;
   line-height: 28px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .internationalSection .container .right .userMarqueeWrapper .card .detail p{
@@ -764,7 +765,7 @@ gap: 16px;
   color: var(--orange);
   font-size: 24px;
   line-height: 32px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 
@@ -877,6 +878,12 @@ right: -20%;
 /* tablet  */
 
 @media screen and (max-width:1200px) {
+
+
+  .packageSection .container .packages .card .packageName{
+  font-size: 18px;
+  line-height: 26px;
+}
 
   .heroSection .slide .container .content .title {
   margin-bottom: -20px;
@@ -1080,6 +1087,7 @@ right: -20%;
 
 .packageSection .container .content .image{
   margin: auto;
+    transform: scale(1);
 }
 
 .packageSection .container .content,
@@ -1296,7 +1304,8 @@ padding-top: 50px;
 
 
      .advancedSection{
-      background-size: 75% auto;
+      background-size: 87% auto;
+      background-position: center 40%;
      }
 
    .advancedSection .container .right .counter:nth-child(odd){

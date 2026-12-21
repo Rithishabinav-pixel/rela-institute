@@ -108,7 +108,7 @@ background:linear-gradient(to right,rgba(0, 0, 0, 0.9) 0,transparent 100%);
 .about_section .container .stats .card h2{
     font-size: 40px;
     line-height: 48px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .about_section .container .image{
@@ -178,7 +178,7 @@ background:linear-gradient(to right,rgba(0, 0, 0, 0.9) 0,transparent 100%);
 .excellenceSection .container .right .card h3{
   font-size: 16px;
   line-height: 24px;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 .excellenceSection .container .right .card button{
@@ -218,7 +218,7 @@ background:linear-gradient(to right,rgba(0, 0, 0, 0.9) 0,transparent 100%);
   .map_section .container .content strong{
         font-size: 20px;
         line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
     }
 
 .why_section .container .cards .card h3{

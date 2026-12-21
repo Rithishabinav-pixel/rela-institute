@@ -26,7 +26,7 @@
   background: #fdeee0;
   color: #b85c00;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 500;
   padding: 4px 8px;
   border-radius: 6px;
 }
@@ -87,7 +87,7 @@
 }
 
 .optionSelected {
-  font-weight: 600;
+  font-weight: 500;
   color: var(--orange);
 }
 

@@ -1,0 +1,556 @@
+
+.bannerSection{
+    background-image: url('/assets/images/punjab-banner.png');
+    background-size: cover;
+    min-height: 500px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    background-position: right center;
+}
+
+.bannerSection::before{
+    position: absolute;
+    inset: 0;
+    content: '';
+background:linear-gradient(to right,#242424,transparent);
+}
+
+.bannerSection .container{
+    position: relative;
+    z-index: 2;
+}
+
+.bannerSection .container .top_heading{
+    max-width: 620px;
+}
+
+.bannerSection .container h1{
+    margin-bottom: -24px;
+}
+
+
+.yourCare_section .container .blurLayer,
+.yourCare_section .statsArea{
+  border-radius: 24px;
+}
+
+.yourCare_section .statsArea{
+background: #23262F;
+padding: 0 60px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 30px;
+position: relative;
+}
+
+.yourCare_section .container .blurLayer{
+  position: absolute;
+  overflow: hidden;
+  inset: 0;
+}
+
+.yourCare_section .container .content{
+  width: 30%;
+}
+
+.yourCare_section .container .stats{
+  width: 50%;
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 3;
+}
+
+.yourCare_section .container .image{
+  width: 20%;
+  transform-origin: bottom center;
+  position: relative;
+  z-index: 2;
+  transform: scale(1.145);
+margin-top: auto;
+}
+
+.yourCare_section .container .blurLayer .center,
+.yourCare_section .container .blurLayer .right{
+position: absolute;
+width: 350px;
+height: auto;
+aspect-ratio: 1 / 1;
+background-color: var(--orange);
+filter: blur(50);
+z-index: 1;
+opacity: 0.2;
+}
+
+.yourCare_section .container .blurLayer .center{
+  top: 50%;
+  left: 50%;
+  transform: translate(-80%,-50%);
+}
+
+.yourCare_section .container .blurLayer .right{
+  right: 0;
+  top: 0;
+  transform: translate(10%,-30%);
+}
+
+.yourCare_section .container .image img{
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.yourCare_section .container .stats .card{
+  display: flex;
+  flex-direction: column;
+  width: 33.33%;
+  padding: 16px;
+  gap: 16px;
+  text-align: center;
+  align-items: center;
+  position: relative;
+  justify-content: flex-end;
+}
+
+.yourCare_section .container .stats .card,
+.yourCare_section .container .stats .card p{
+  transition: var(--transition);
+}
+
+.yourCare_section .container .stats .card:hover img{
+  transform: scaleX(-1) scale(0.9);
+}
+
+.yourCare_section .container .stats .card img{
+  width: 40px;
+  transition: var(--transition);
+}
+
+.yourCare_section .container .stats .card:hover p{
+  color: var(--orange);
+}
+
+.yourCare_section .container .stats .card:nth-child(-n+3){
+  border-bottom: solid rgba(255, 255, 255, 0.2) 1px;
+}
+
+.yourCare_section .container .stats .card::before{
+  position: absolute;
+  content: '';
+  width: 1px;
+  height: 75%;
+  background-color: rgba(255, 255, 255, 0.2);
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+}
+
+.yourCare_section .container .stats .card:nth-child(3n)::before{
+  opacity: 0;
+}
+
+
+.excellenceSection .container .section_container{
+  display: flex;
+  justify-content: space-between;
+}
+
+.excellenceSection .container .left{
+  width: 35%;
+}
+.excellenceSection .container .right{
+  width: 55%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 30px;
+}
+
+.excellenceSection .container .left p{
+  width: 80%;
+}
+
+
+.excellenceSection .container .right .card{
+  width: calc(50% - 15px);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: solid rgba(0, 0, 0, 0.2) 1px;
+  color: black;
+  transition: var(--transition);
+}
+
+.excellenceSection .container .right .card:nth-child(1),
+.excellenceSection .container .right .card:nth-child(2){
+    padding-top: 0;
+    border-top: none;
+}
+
+
+.excellenceSection .container .right .card:hover{
+  transform: translateX(5px);
+}
+
+.excellenceSection .container .right .card .icon{
+  width: 40px;
+  min-width: 40px;
+}
+
+.excellenceSection .container .right .card .icon img{
+  width: 100%;
+}
+
+.excellenceSection .container .right .card h3{
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 300;
+}
+
+.excellenceSection .container .right .card button{
+  margin-left: auto;
+  background: none;
+  border: none;
+}
+
+.excellenceSection .container .right .card button{
+  width: 16px;
+}
+
+.support_section .container,
+.support_section .container .image{
+    display: flex;
+}
+
+.support_section .container .image,
+.support_section .container{
+    align-items: center;
+}
+
+.support_section .container .image{
+    justify-content: center;
+}
+
+.support_section .container{
+    justify-content: space-between;
+}
+
+.support_section{
+    background-image: url(/assets/images/rela-vector-fill_bg.svg);
+    background-size: auto 100%;
+    background-position: 112% 0;
+    background-repeat: no-repeat;
+}
+
+.support_section .container .content{
+    width: 40%;
+}
+
+.support_section .container .image{
+    width: 50%;
+    margin-right: 0%;
+    padding: 50px 0;
+    position: relative;
+}
+
+.support_section .container .image img{
+    width: 90%;
+    border-radius: 100%;
+}
+
+.support_section .container .content p{
+    margin-bottom: 24px;
+}
+
+.support_section .image .counter{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 192px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border: solid var(--orange) 1px;
+  border-radius: 100%;
+  gap: 24px;
+  background-color: white;
+  position: absolute;
+    padding: 10px;
+}
+
+.support_section .image .counter:nth-child(1){
+    top: 50px;
+    left: 0px;
+    transform: scale(0.9);
+}
+
+.support_section .image .counter:nth-child(2){
+    top: 0px;
+    right: 80px;
+}
+
+.support_section .image .counter:nth-child(3){
+    bottom: 90px;
+    left: 0px;
+}
+
+.support_section .image .counter:nth-child(4){
+    bottom: 90px;
+    right: 60px;
+    transform: scale(0.95);
+}
+
+ .support_section .image .counter h3{
+    font-size: 80px;
+  line-height: 80px;
+    font-family:"shelby";
+    margin-bottom: -40px;
+}
+
+
+/* responsive  */
+
+/* laptop  */
+
+
+/* laptop  */
+
+@media screen and (max-width:1600px){
+
+    .bannerSection{
+    min-height: 400px;
+}
+
+  .yourCare_section .container .content{
+  width: 25%;
+}
+
+}
+
+@media screen and (max-width:1400px){
+
+  .yourCare_section .container .image{
+  transform: scale(1.21);
+}
+
+}
+
+ 
+
+/* tablet  */
+
+@media screen and (max-width:1200px){
+
+     .excellenceSection{
+    padding-top: 0;
+  }
+
+   .support_section .container,
+  .excellenceSection .section_container{
+ flex-direction: column;
+}
+
+.excellenceSection .section_container .right{
+  gap: 20px 30px;
+}
+
+.excellenceSection .section_container .right .card{
+  padding-top: 20px;
+}
+
+.support_section .container .image,
+.support_section .container .content
+.excellenceSection .container .right,
+.excellenceSection .container .left,
+  .excellenceSection .container .left p{
+  width: 100%;
+}
+
+     .yourCare_section .container .stats .card{
+      justify-content: flex-start;
+    }
+
+    .yourCare_section .statsArea{
+    border-radius: 24px;
+  }
+
+   .yourCare_section .container .blurLayer .center{
+  top: unset;
+  bottom: 0;
+  transform: translate(-50%,0%);
+  width: 70%;
+}
+
+.yourCare_section .container .blurLayer .right{
+  display: none;
+}
+
+
+  .yourCare_section .statsArea{
+padding: 50px 0 0 0px;
+flex-direction: column;
+gap: 20px;
+align-items: center;
+overflow: hidden;
+}
+
+.yourCare_section .container .content{
+  text-align: center;
+}
+
+.yourCare_section .container .content,
+.yourCare_section .container .image,
+.yourCare_section .container .stats{
+  width: 100%;
+}
+
+.yourCare_section .container .content,
+.yourCare_section .container .stats{
+  padding: 0 20px;
+}
+
+.yourCare_section .container .image{
+  order: 3;
+}
+
+.yourCare_section .container .stats{
+  order: 2;
+}
+
+.yourCare_section .container .image{
+  transform: scale(1);
+}
+
+        .bannerSection {
+        background-position: 70% 0;
+          min-height: 400px;
+    padding: 50px 0;
+     }
+
+    .bannerSection .container .top_heading{
+    max-width: 500px;
+}
+
+.support_section .container .content p{
+    margin-bottom: 20px;
+}
+
+.support_section .container .image{
+    padding:0;
+    margin-top: 50px;
+}
+
+.support_section{
+    background: none;
+}
+
+.support_section .image .counter h3{
+    font-size: 60px;
+  line-height: 60px;
+  margin-bottom: -30px;
+}
+
+}
+
+/* mobile  */
+
+@media screen and (max-width:767px) {
+
+     .support_section .container .image{
+    margin-top:30px;
+}
+
+.support_section .image .counter:nth-child(1){
+    top: 30px;
+}
+
+    
+.support_section .image .counter:nth-child(2){
+    right: 30px;
+}
+
+.support_section .image .counter:nth-child(3){
+    bottom: 10px;
+    left: 0px;
+}
+
+.support_section .image .counter:nth-child(4){
+    bottom: 60px;
+    right: 20px;
+}
+
+.support_section .container .content p{
+    margin: 16px 0;
+}
+
+.support_section .image .counter {
+      width: 100px;
+    }
+.support_section .image .counter h3{
+    font-size: 32px;
+  line-height: 32px;
+    margin-bottom: -30px;
+}
+
+.support_section .image .counter p{
+      font-size: 12px;
+      line-height: 16px;
+     }
+
+     .support_section .image .counter p{
+     width: 100%;
+}
+
+
+     .excellenceSection .section_container .right .card{
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+ .excellenceSection .section_container .right .card .icon{
+  width: 100%;
+ }
+
+  .excellenceSection .section_container .right .card .icon img{
+    width: 60px;
+  }
+
+    .excellenceSection .section_container .right .card .title{
+      width: calc(100% - 40px);
+      margin-top: auto;
+    }
+
+    .excellenceSection .section_container .right .card button{
+      margin-top: auto;
+    }
+
+     .yourCare_section .statsArea{
+    border-radius: 16px;
+  }
+
+      .yourCare_section .container .stats .card p{
+    font-size: 14px;
+    line-height: 16px;
+  }
+}
+
+@media screen and (max-width:400px) {
+  .yourCare_section .container .stats .card{
+ width: calc(50%);
+}
+.yourCare_section .container .stats .card:nth-child(3n)::before{
+  opacity: 1;
+}
+
+.yourCare_section .container .stats .card:nth-child(even)::before{
+  opacity: 0;
+}
+
+.yourCare_section .container .stats .card:not(:nth-last-child(-n+2)) {
+  border-bottom: solid rgba(255, 255, 255, 0.2) 1px;
+}
+
+}

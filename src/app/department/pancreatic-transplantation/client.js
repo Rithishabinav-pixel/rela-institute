@@ -43,7 +43,7 @@ export default function Client({doctorsData}) {
       <Treatment
       treatmentType=""
       title="Treatments and Procedures"
-      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+      text="Explore specialised surgical procedures for pancreatic and kidney conditions, including organ transplantation and vascular access solutions for dialysis."
       treatmentData={treatmentData}/>
     </>
   );

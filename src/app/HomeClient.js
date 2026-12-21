@@ -407,7 +407,7 @@ slidesPerView: 1.8,
 
   <div className={style.left} data-aos="fade-right">
       <div className={`top_heading column ${style.top_heading}`}>
-<h2 className="common_heading">At the Heart of Everything We Do</h2>
+<h2 className="common_heading">At the Heart<br className="desktop_break" />of Everything We Do</h2>
 <Button link="/about-us" classname="orange_btn" text="Discover Rela Hospital"/>
       </div>
       {!mobile &&
@@ -456,7 +456,7 @@ slidesPerView: 1.8,
   <div className={style.content}>
     <div className={`top_heading`} data-aos="fade-right">
       <h2 className="common_heading">
-        A Healthier Tomorrow Starts <span>Today</span>
+        A Healthier Tomorrow <span>Starts Today</span>
       </h2>
       <p>Take a proactive approach to your health with preventive screening packages designed to help you stay informed.</p>
       <Button classname="orange_btn" link="/health-packages" text="Book a Health Check"/>

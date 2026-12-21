@@ -117,7 +117,7 @@ AccordionData={achievementData}/>
 treatmentType=""
 bg=""
 title="Treatments and Procedures"
-text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+text="Our neurosurgical team provides specialised care for conditions affecting the brain, spine and nervous system, supported by advanced surgical techniques and a multidisciplinary approach to treatment."
 treatmentData={treatmentData}/>
 
 

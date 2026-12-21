@@ -8,8 +8,8 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 
 // Banner uses placeholder copy by request.
 const heroSectionData = {
-    title:"Lorem ipsum dolor sit amet",
-    content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+    title:"Expert Care That Fits Your Schedule",
+    content:"Consult experienced specialists across multiple departments from Monday to Saturday, 5:30 PM to 8:30 PM, with reduced waiting times and convenient access under one roof.",
     image:"liver-transplant-hero.png",
     expertLink:""
 }

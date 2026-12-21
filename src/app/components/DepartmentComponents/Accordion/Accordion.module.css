@@ -28,6 +28,7 @@
 
 .faq_section .container .image{
     width: 50%;
+    position: relative; /* Temporary department image dimension label */
 }
 
 .faq_section .container .image img{
@@ -86,7 +87,7 @@
 .faq_section .faq .card .head h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .faq_section .faq .card.active .head h3{

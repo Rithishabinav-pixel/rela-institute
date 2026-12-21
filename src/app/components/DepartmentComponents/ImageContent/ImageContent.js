@@ -4,6 +4,7 @@
 import React, { useEffect, useState } from 'react'
 import style from './ImageContent.module.css'
 import Image from 'next/image'
+import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 export default function ImageContent({ ImageContentData }) {
   const [expanded, setExpanded] = useState(false)
@@ -34,13 +35,19 @@ export default function ImageContent({ ImageContentData }) {
     <section className={style.overviewSection}>
       <div className={`container section_container ${style.container}`}>
         <div className={style.image} data-aos="fade-right">
-          <Image
-            src={`/assets/images/${ImageContentData.image}`}
-            width={792}
-            height={706}
+          {/* Temporary department image dimension label: inline wrapper
+              keeps the label anchored to the image itself, not the
+              surrounding .image div (which has its own top padding). */}
+          <span style={{ position: 'relative', display: 'block' }}>
+            <Image
+              src={`/assets/images/${ImageContentData.image}`}
+              width={742}
+              height={580}
 
-            alt={ImageContentData.title || ''}
-          />
+              alt={ImageContentData.title || ''}
+            />
+            <DepartmentImageDimensions sizes={[{ width: 742, height: 580 }]} />
+          </span>
         </div>
 
         <div className={style.content}  data-aos="fade-left">

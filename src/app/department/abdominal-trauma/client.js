@@ -22,7 +22,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
       const ContentWithBgData = {
         bgImage:"cardiac_legacy.png",
-        title:"Lorem ipsum dolor sit amet consectetur.",
+        title:"Understanding The Types Of Abdominal Trauma",
         text:"Types of Abdominal trauma",
         list1Title:"By damaged structure",
         list:[
@@ -52,7 +52,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
 
      const ContentWithBgRightData = {
-        title:"Lorem ipsum dolor sit amet consectetur.",
+        title:"Causes And Diagnosis Of Abdominal Trauma",
         image:"lt-care.png",
         mobileImage:"lt-care-m.png",
         splitList:[

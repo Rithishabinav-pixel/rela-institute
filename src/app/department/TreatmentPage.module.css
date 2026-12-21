@@ -24,7 +24,7 @@
 .treatmentPage .container .sidebar .heading{
     font-size: 24px;
     line-height: 32px;
-    font-weight: 600;
+    font-weight: 500;
     color: var(--orange);
 }
 
@@ -52,7 +52,7 @@
 }
 
 .treatmentPage .container .sidebar ul li a.active{
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .treatmentPage .container .sidebar ul li a.active::before{
@@ -72,14 +72,14 @@
 .treatmentPage .container .content .pageHeading{
     font-size: 40px;
     line-height: 48px;
-    font-weight: 700;
+    font-weight: 500;
     margin-bottom: 32px;
 }
 
 .treatmentPage .container .content .subHeading{
 font-size: 32px;
 line-height: 40px;
-font-weight: 700;
+font-weight: 500;
 }
 
 .treatmentPage .container .content>h3{
@@ -87,7 +87,7 @@ font-weight: 700;
     font-size: 20px;
     line-height: 28px;
     color: var(--orange);
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .treatmentPage .container .content h2,
@@ -225,7 +225,7 @@ line-height: 34px;
     .mobileTitle .title{
         font-size: 20px;
         line-height: 28px;
-        font-weight: 600;
+        font-weight: 500;
     }
 
      .treatmentPage .container {

@@ -44,6 +44,7 @@
 .excellenceSection .container .right .card .icon{
   width: 40px;
   min-width: 40px;
+  position: relative; /* Temporary department image dimension label */
 }
 
 .excellenceSection .container .right .card .icon img{
@@ -53,7 +54,7 @@
 .excellenceSection .container .right .card h3{
   font-size: 16px;
   line-height: 24px;
-  font-weight: 400;
+  font-weight: 300;
 }
 
 .excellenceSection .container .right .card button{

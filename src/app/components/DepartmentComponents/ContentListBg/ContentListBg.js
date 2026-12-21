@@ -6,6 +6,7 @@ import style from "./ContentListBg.module.css";
 import Image from "next/image";
 import Button from "../../UI/Button";
 import commonStyle from "@/app/department/detail.module.css";
+import DepartmentImageDimensions from "../DepartmentImageDimensions/DepartmentImageDimensions";
 
 export default function ContentListBg({ data,listWrap }) {
   const {
@@ -39,6 +40,15 @@ export default function ContentListBg({ data,listWrap }) {
         backgroundImage: `url(/assets/images/${bgImage})`,
       }}
     >
+      {/* Temporary department image dimension label - background size derived
+          from the locked CSS aspect-ratio (1920:711); family image overlay
+          (shown only >=1400px) stacked below it */}
+      <DepartmentImageDimensions
+        sizes={[
+          { width: 1920, height: 711 },
+          { width: 719, height: 423 },
+        ]}
+      />
       <div className={`container section_container ${style.container}`}>
         <div className={style.content}>
           <div className="top_heading left" data-aos="fade-right">

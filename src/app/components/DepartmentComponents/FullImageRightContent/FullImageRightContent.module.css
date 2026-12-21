@@ -1,3 +1,7 @@
+.fertility_section .image{
+    position: relative;
+}
+
 .fertility_section .image img{
     width: 100%;
 }

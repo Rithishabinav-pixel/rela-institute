@@ -35,7 +35,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
  const SpecialitiesData = {
   title:"Specialities",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus volutpat metus eget justo euismod, a consequat est tincidunt. Cras non ultrices leo.",
+  text:"Explore our specialised cardiac services, delivered by experienced teams using advanced technology and a comprehensive approach to heart care.",
   buttonLink:"",  
   lists: [{
     icon:"/assets/images/sample-ceo-icon.svg",
@@ -105,7 +105,7 @@ export default function Client() {
     treatmentType=""
     bg="gray_bg"
     title="Treatments and Procedures"
-    text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+    text="Our cardiac team offers a comprehensive range of diagnostic and interventional procedures, combining specialised expertise and advanced technologies to address a wide range of heart conditions."
     treatmentData={treatmentData}/>
   <ContentVectorImage ContentVectorImageData={ContentVectorImageData}/>
 

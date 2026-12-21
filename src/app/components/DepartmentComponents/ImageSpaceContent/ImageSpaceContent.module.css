@@ -13,6 +13,10 @@
     width: 50%;
 }
 
+.container .image{
+    position: relative; /* Temporary department image dimension label */
+}
+
 .container .content.right{
     width: 43%;
 }

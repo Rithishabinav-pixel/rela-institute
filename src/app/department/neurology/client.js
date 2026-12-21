@@ -153,6 +153,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 
  const FullImageContentData={
+      bgImage:"rela-vision-bg.png",
       image:"rela-vision.png",
       title:"Diseases and Conditions",
       text:"Neurological conditions, be it genetic or otherwise, usually exhibit symptoms much later than its onset. Therefore, diagnosis and mitigation of the problem is often delayed owing to this. The main aspect for proper recovery from neurological diseases is to seek right care at the right time. Early intervention is the key. In order to achieve this, the subtle signs of neurological disorders need to be familiarized and a medical professional should be consulted promptly on discovery. The effects of neurological disorders can manifest both physically and emotionally. A person afflicted with a neurological disease will exhibit one or more of the following symptoms:",

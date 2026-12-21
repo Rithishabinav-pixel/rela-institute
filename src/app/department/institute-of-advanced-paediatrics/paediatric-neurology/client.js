@@ -23,7 +23,7 @@ const ImageContentData = {
 const ContentWithBgData = {
   bgImage: "when_lt.png",
   title: "Services Offered",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  text: "Our Paediatric Neurology team offers specialised assessments and diagnostic tests to evaluate neurological conditions, understand each child's needs and guide appropriate care.",
   list: [
     "Neurodevelopmental assessment",
     "Routine EEG (awake and sleep EEG)",
@@ -37,7 +37,7 @@ const ContentWithBgData = {
 
 const SpecialitiesData = {
   title: "Common Problems in Children",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  text: "Children may experience a range of neurological and developmental conditions that affect their health, behaviour, learning and everyday activities. Early evaluation helps guide appropriate care and support.",
   buttonLink: "",
   lists: [
     { icon: "/assets/images/sample-ceo-icon.svg", title: "Seizures and epilepsy" },

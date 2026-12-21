@@ -53,7 +53,7 @@ const InfraCtaData = {
 
 const SpecialitiesData = {
   title: "Specialities",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus volutpat metus eget justo euismod, a consequat est tincidunt. Cras non ultrices leo.",
+  text: "Explore specialised haematology services, from blood banking and laboratory investigations to apheresis, day care, infection management and critical care support.",
   buttonLink: "",
   lists: [
     { icon: "/assets/images/sample-ceo-icon.svg", title: "Blood Bank", link: "" },

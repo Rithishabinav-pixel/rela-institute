@@ -11,7 +11,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
  const heroSectionData = {
         title:"Department of Paediatric and Adolescent Endocrinology",
-        content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam",
+        content:"Our Department of Paediatric and Adolescent Endocrinology provides specialised care for children and teenagers with hormonal, growth and metabolic conditions. From diagnosis and evaluation to ongoing management, our team supports their health and development at every stage.",
         image:"liver-transplant-hero.png",
         expertLink:""
     }
@@ -37,6 +37,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
 
     const FullImageContentData={
+      bgImage:"rela-vision-bg.png",
       title:"Type 1 Diabetes",
       text:"Pancreas is an organ that produces insulin. In type 1 Diabetes mellitus, insulin producing part of the pancreas is destroyed due to antibodies attacking those cells. It is an autoimmune process meaning due to some provoking factor body produces antibodies that attack its own cells.<br/><br/>Symptoms of Type 1 diabetes include:",
     
@@ -51,7 +52,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
 
     const ContentWithVectorSubCardsData = {
-  title:"Lorem ipsum dolor sit amet consectetur.",
+  title:"Understanding Your Child's Endocrine Health",
   image:"isccm-img.png",
   services:[
 {

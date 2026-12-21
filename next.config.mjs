@@ -2,6 +2,16 @@
 const nextConfig = {
   /* config options here */
   reactCompiler: true,
+  experimental: {
+    // Caps how many static-generation workers/pages run concurrently during
+    // `next build`. With ~550 routes the default spawns dozens of workers,
+    // each opening its own Prisma connection pool - that collectively
+    // exceeds the local Postgres max_connections (100) and fails the build
+    // with "sorry, too many clients already". Keeping concurrency low here
+    // trades some build time for staying under that connection ceiling.
+    staticGenerationMinPagesPerWorker: 150,
+    staticGenerationMaxConcurrency: 4,
+  },
   images: {
     remotePatterns: [
       new URL('https://www.relainstitute.com/wp-content/uploads/**'),

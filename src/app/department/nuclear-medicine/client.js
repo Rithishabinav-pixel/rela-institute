@@ -228,6 +228,7 @@ const CtaData = {
 
 
 const BgImageFixedSectionData = {
+  bgImage:"transfusion-bg.png",
   image:"transfusion-mobile.png",
   title:"For Referring Physicians",
   text:"The Department of Nuclear Medicine and Theranostics welcomes referrals for diagnostic molecular imaging and theranostic evaluation.",
@@ -278,6 +279,7 @@ const TreatmentCtaData = {
 };
 
    const FullImageContentData={
+      bgImage:"rela-vision-bg.png",
       image:"rela-vision.png",
       title:"Diseases and Conditions",
       text:"",

@@ -22,7 +22,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 const SpecialitiesData = {
   title:"Specialities",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Our Orthopaedics department offers specialised care for bone, joint and musculoskeletal conditions, with expertise in joint replacement, sports injuries, spine care and orthopaedic trauma.",
   buttonLink:"",
   lists: [
     { icon:"/assets/images/sample-ceo-icon.svg", title:"Arthroplasty (Joint Replacement)", link:"/department/arthroplasty-joint-replacement" },

@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
  const heroSectionData = {
         title:"Geriatric Medicine",
-        content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+        content:"Our Geriatric Medicine team provides specialised care for older adults, focusing on age-related health concerns, managing chronic conditions and supporting healthy ageing through personalised medical care.",
         image:"liver-transplant-hero.png",
     }
 
@@ -124,7 +124,7 @@ export default function Client() {
      treatmentType="with_links"
      bg="gray_bg"
      title="Specialized Clinical Services"
-     text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum."
+     text="Our specialised geriatric services focus on assessing age-related health needs, managing complex conditions and supporting cognitive health, mobility and independence through comprehensive, personalised care."
      treatmentData={treatmentData}/>
 
 

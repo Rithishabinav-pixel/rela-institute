@@ -85,7 +85,7 @@ const whyRelaData = {
 
 const SpecialitiesData = {
   title: "Specialities",
-  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus volutpat metus eget justo euismod, a consequat est tincidunt. Cras non ultrices leo.",
+  text: "Our cancer care services bring together medical, surgical and radiation oncology, along with specialised expertise across different cancer types and treatment needs.",
   buttonLink: "",
   lists: [
     { icon: "/assets/images/sample-ceo-icon.svg", title: "Clinical Haemato Oncology", link: "/department/clinical-haematology-bmt-and-cellular-therapy" },
@@ -137,7 +137,7 @@ export default function Client({ doctorsData }) {
         treatmentType="with_links"
         bg="gray_bg"
         title="Treatments and Procedures"
-        text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus."
+        text="Explore a range of cancer treatment options, including medical, surgical and radiation oncology, alongside advanced therapies tailored to different cancer types and patient needs."
         treatmentData={treatmentData} />
       <Cta bg={`gray_bg`} paddingTop={0} CtaData={InfraData} />
 

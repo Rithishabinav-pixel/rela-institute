@@ -7,7 +7,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
  const heroSectionData = {
         title:"Physical Medicine Rehabilitation",
-        content:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+        content:"Our Physical Medicine and Rehabilitation team focuses on improving mobility, restoring physical function and supporting recovery through personalised rehabilitation programmes and specialised care.",
         image:"liver-transplant-hero.png",
     }
 
@@ -73,7 +73,7 @@ export default function Client() {
     treatmentType="with_links"
     bg="gray_bg"
     title="Comprehensive Rehabilitation Services"
-    text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum."
+    text="Our rehabilitation services bring together specialised therapies and personalised care to help patients regain mobility, improve physical function and build greater independence through every stage of recovery."
     treatmentData={treatmentData}/>
    
    </>

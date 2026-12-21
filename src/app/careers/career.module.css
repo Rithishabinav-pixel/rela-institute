@@ -73,7 +73,7 @@ background: rgba(0, 0, 0, 0.3);
 .careerAbout_section .cards .card h3{
     font-size: 20px;
     line-height: 28px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .careerTable th,
@@ -94,7 +94,7 @@ background: rgba(0, 0, 0, 0.3);
 .careerTable th{
     align-items: center;
     gap: 8px;
-    font-weight: 400;
+    font-weight: 300;
     color: white;
 }
 
@@ -194,7 +194,7 @@ background: rgba(0, 0, 0, 0.3);
 }
 
 .mobileCardTitle{
-    font-weight: 600;
+    font-weight: 500;
     margin-bottom: 2px;
 }
 

@@ -12,7 +12,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
 
 const heroSectionData = {
   title: "Right Care for Paediatric Intensive <br/><span>Care Unit</span>",
-  content: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+  content: "Our Paediatric Intensive Care Unit provides specialised monitoring and critical care for children with serious illnesses, injuries or complex medical needs.",
   image: "liver-transplant-hero.png",
   expertLink: "/",
 };
@@ -26,7 +26,7 @@ const ImageContentData = {
   const ContentWithBgData = {
         bgImage:"when_lt.png",
         title:"Scope of service",
-        text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        text:"Our Paediatric Intensive Care Unit provides specialised critical care, close monitoring and dedicated support for children with complex medical needs.",
         list: [
   "General Paediatric ICU",
   "Paediatric Solid organ ICU",
@@ -129,7 +129,7 @@ export default function Client({doctorsData}) {
    <DoctorsSlider
    bg={`gray_bg`}
    title="Meet Our Heart Specialists"
-   text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+   text="Meet our experienced cardiology team, dedicated to providing specialised care for a wide range of heart conditions."
    doctorsData={doctorsData}/>
    <ContentWithBg ContentWithBgData={ContentWithBgData}/>
    <IconCardWithDoctor cardStyle="threeCard" IconCardWithDoctorData={IconCardWithDoctorData} />

@@ -408,7 +408,7 @@ async function getCenterOfExcellenceCardsUncached() {
     icon: department.icon || '/assets/images/sample-ceo-icon.svg',
     title: department.name,
     // No standalone department detail page exists in this app.
-    link: '/doctors',
+    link: `/department/${department.slug}`
   }))
 }
 
@@ -433,6 +433,16 @@ function departmentFrontendRouteExists(slug) {
   return fs.existsSync(path.join(dir, 'page.js')) || fs.existsSync(path.join(dir, 'page.jsx'))
 }
 
+// Mirrors departmentFrontendRouteExists, but for the department's own
+// '<slug>/team' route specifically - used to decide whether the "Find a
+// Doctor" link on the department listing can point straight at that
+// department's team page, or must fall back to the generic /doctors page.
+function departmentTeamRouteExists(slug) {
+  if (!slug) return false
+  const dir = path.join(process.cwd(), 'src', 'app', 'department', ...slug.split('/'), 'team')
+  return fs.existsSync(path.join(dir, 'page.js')) || fs.existsSync(path.join(dir, 'page.jsx'))
+}
+
 async function getDepartmentListingCardsUncached() {
   const departments = await prisma.department.findMany({
     orderBy: { name: 'asc' },
@@ -449,6 +459,7 @@ async function getDepartmentListingCardsUncached() {
     icon: department.icon || '/assets/images/sample-ceo-icon.svg',
     specialities: department.symptoms.map((symptom) => symptom.name),
     departmentLink: departmentFrontendRouteExists(department.slug) ? `/department/${department.slug}/` : null,
+    doctorLink: departmentTeamRouteExists(department.slug) ? `/department/${department.slug}/team` : '/doctors',
   }))
 }
 
