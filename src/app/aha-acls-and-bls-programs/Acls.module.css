@@ -1,0 +1,56 @@
+
+.bannerSection{
+    background-image: url('/assets/images/infra-banner.png');
+    background-size: cover;
+    min-height: 500px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    background-position: right center;
+}
+
+.bannerSection::before{
+    position: absolute;
+    inset: 0;
+    content: '';
+background:linear-gradient(to right,#242424,transparent);
+}
+
+.bannerSection .container{
+    position: relative;
+    z-index: 2;
+}
+
+.bannerSection .container .top_heading{
+    max-width: 620px;
+}
+
+.bannerSection .container h1{
+    margin-bottom: -24px;
+}
+
+/* rsposive  */
+
+/* laptop  */
+
+@media screen and (max-width:1600px){
+
+    .bannerSection{
+    min-height: 400px;
+}
+
+}
+
+/* tablet  */
+
+@media screen and (max-width:1200px) {
+     .bannerSection {
+        background-position: 70% 0;
+          min-height: 400px;
+    padding: 50px 0;
+     }
+
+    .bannerSection .container .top_heading{
+    max-width: 500px;
+}
+}

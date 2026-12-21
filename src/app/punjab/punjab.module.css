@@ -310,6 +310,157 @@ opacity: 0.2;
     margin-bottom: -40px;
 }
 
+.healthCheck_section .cards{
+    display: flex;
+}
+.healthCheck_section .cards{
+    gap: 30px;
+}
+
+
+.healthCheck_section .cards .card{
+    border-radius: 32px;
+}
+
+
+.healthCheck_section .cards .card{
+    width: calc(25% - 22.5px);
+    padding: 16px 24px;
+    background-color: white;
+}
+
+.healthCheck_section .cards .card .icon{
+    width: 80px;
+}
+
+.healthCheck_section .cards .card h3{
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+.why_section .container,
+.why_section .faq,
+.why_section .faq .card,
+.why_section .faq .card .head,
+.text,
+.why_section .faq.wrap .column{
+    display: flex;
+}
+
+.why_section .faq.wrap .column,
+.why_section .faq:not(.wrap),
+.why_section .faq .card,
+.text{
+    flex-direction: column;
+}
+
+.why_section .faq.wrap{
+    flex-wrap: wrap;
+}
+
+.why_section .faq.wrap .column,
+.why_section .faq:not(.wrap),
+.why_section .faq .card .head,
+.text{
+    gap: 16px;
+}
+
+.why_section .faq.wrap{
+    gap: 16px 30px;
+}
+
+.why_section .faq .card .head{
+    align-items: center;
+}
+
+
+.why_section .container,
+.why_section .faq .card .head{
+    justify-content: space-between;
+}
+
+.why_section .container .title{
+    width: 40%;
+}
+
+
+
+.why_section .faq .card{
+    padding: 16px 24px;
+    border-radius: 16px;
+    background-color: white;
+}
+
+.why_section.faq_section .faq .card{
+    background-color: white;
+}
+
+.why_section .faq.wrap .column{
+    width: calc(50% - 15px);
+}
+
+
+
+.why_section .faq .card.active .head h3{
+    color: var(--orange);
+    transition: var(--transition);
+}
+
+.why_section .faq .card .head button{
+    background: none;
+    border: none;
+    transition: var(--transition);
+}
+
+.why_section .faq .card.active .head button{
+    transform: rotate(180deg);
+}
+
+.why_section .faq .card .head button img{
+    width: 32px;
+}
+
+.why_section .faq .card .body{
+    padding-right: 50px;
+    max-height: 0;
+    overflow: hidden;
+}
+
+.why_section .faq .card.active .body{
+animation: openFaq 3s forwards;
+}
+
+@keyframes openFaq {
+    to{
+max-height: 2500px;
+
+    }
+}
+
+.why_section .faq .card .body div{
+    padding-top: 12px;
+}
+
+.why_section .faq .card .head {
+    cursor: pointer;
+}
+
+.why_section .faq .card .head h3{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+}
+
+.why_section .container .faq:not(.wrap){
+    width: 50%;
+}
+
+
+.faq_section .container .content{
+    width: 40%;
+}
 
 /* responsive  */
 
@@ -344,6 +495,11 @@ opacity: 0.2;
 
 @media screen and (max-width:1200px){
 
+  .healthCheck_section .cards{
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
      .excellenceSection{
     padding-top: 0;
   }
@@ -361,6 +517,12 @@ opacity: 0.2;
   padding-top: 20px;
 }
 
+
+.why_section .container .title,
+.why_section .container .faq,
+ .why_section .faq.wrap .column,
+.why_section .container .faq:not(.wrap),
+ .faq_section .container .content,
 .support_section .container .image,
 .support_section .container .content
 .excellenceSection .container .right,
@@ -373,6 +535,7 @@ opacity: 0.2;
       justify-content: flex-start;
     }
 
+    .healthCheck_section .cards .card,
     .yourCare_section .statsArea{
     border-radius: 24px;
   }
@@ -453,11 +616,58 @@ overflow: hidden;
   margin-bottom: -30px;
 }
 
+.healthCheck_section .cards .card{
+    width: calc(50% - 10px);
+}
+
+.healthCheck_section .cards .card{
+    padding:20px;
+}
+ .healthCheck_section .cards .card{
+  width: 100%;
+}
+
+.healthCheck_section .cards .card .icon{
+    width: 60px;
+}
+
+ .why_section .container{
+   flex-direction: column;
+}
+
+.why_section .faq .card{
+    padding: 16px 20px;
+}
+
+ .why_section .container{
+        gap: 30px;
+    }
+
+
+.why_section .container .title{
+max-width: 500px;
+}
+
 }
 
 /* mobile  */
 
 @media screen and (max-width:767px) {
+
+  .why_section .faq .card .body{
+    padding-right: 30px;
+}
+
+
+  .why_section .faq .card .head h3{
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.why_section .faq .card .head button img{
+    width: 24px;
+}
+
 
      .support_section .container .image{
     margin-top:30px;
@@ -527,6 +737,7 @@ overflow: hidden;
       margin-top: auto;
     }
 
+    .healthCheck_section .cards .card,
      .yourCare_section .statsArea{
     border-radius: 16px;
   }

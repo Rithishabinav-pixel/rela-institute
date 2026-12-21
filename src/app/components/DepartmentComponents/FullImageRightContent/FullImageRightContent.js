@@ -62,10 +62,18 @@ style={!mobile ? {backgroundImage: `url('/assets/images/${FullImageRightContentD
     <div className={style.image} data-aos="fade-right">
         <Image src={`/assets/images/${FullImageRightContentData.image || "fertility-mobile.png"}`} width={978} height={798} alt={FullImageRightContentData.title || ''}/>
         {/* Temporary department image dimension label */}
-        <DepartmentImageDimensions sizes={[{ width: 978, height: 798 }]} />
+       
     </div>
     }
 </div>
+
+  <DepartmentImageDimensions
+       sizes={[
+        { width: 1942, height: 798 },
+         { width: 978, height: 798 },
+       ]}
+     />
+
 </section>
   )
 }
