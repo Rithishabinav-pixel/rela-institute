@@ -39,9 +39,14 @@ export default function FullImageContent({bg,FullImageContentData}) {
     {/* Temporary department image dimension label - the >=1501px ::before
         background has no fixed height (section height is content-driven),
         so no indicator is shown above that breakpoint, see final summary */}
-    <DepartmentImageDimensions sizes={[{ width: 885, height: 721 }]} />
+    
 </div>
 }
+
+<DepartmentImageDimensions sizes={[
+  { width: 885, height: 721 },
+  { width: 761, height: 721 }
+]} />
 
 <div className={`${style.content} top_heading left`} data-aos="fade-left">
 <h2 className='common_heading'>{FullImageContentData.title}</h2>

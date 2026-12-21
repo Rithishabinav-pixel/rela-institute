@@ -1,6 +1,6 @@
 
 .bannerSection{
-    background-image: url('/assets/images/infra-banner.png');
+    background-image: url('/assets/images/aha-bg.png');
     background-size: cover;
     min-height: 500px;
     display: grid;
@@ -22,11 +22,15 @@ background:linear-gradient(to right,#242424,transparent);
 }
 
 .bannerSection .container .top_heading{
-    max-width: 620px;
+    max-width: 750px;
 }
 
 .bannerSection .container h1{
     margin-bottom: -24px;
+}
+
+.bannerSection .container .top_heading p{
+    max-width: 600px;
 }
 
 /* rsposive  */
