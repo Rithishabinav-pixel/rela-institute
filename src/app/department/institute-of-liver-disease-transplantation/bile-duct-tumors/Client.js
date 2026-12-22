@@ -5,6 +5,7 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
 import { treatmentLinks } from '../treatmentLinks'
 import TreatmentSidebar from '@/app/components/DepartmentComponents/TreatmentSidebar/TreatmentSidebar'
 import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA'
+import Image from 'next/image'
 
 const CURRENT_SLUG = 'bile-duct-tumors'
 const PAGE_NAME = 'Institute of Liver Disease & Transplantation'
@@ -48,6 +49,8 @@ export default function Client() {
 {/* page contents here  */}
 <p>Cholangiocarcinoma refers to a tumor involving the <b>bile duct</b>. Patients with this disease present with <b>jaundice</b>, <b>itching</b>, and <b>pale coloured stools</b>. Early diagnosis of this tumor is the key to a good outcome, as complete surgical removal of this tumor gives the best long-term outcomes.</p>
 <p>Until recently, most of these tumors were managed by <Link href="/articles/endoscopy-types-procedure-uses-risks/">endoscopy</Link> and stenting; liver surgery was considered too risky for these patients. However, there is strong evidence now that surgical removal of the tumor along with part of the liver is the <Link href="/department/institute-of-liver-disease-transplantation/treatments-and-procedures">best way of treating this disease</Link>. Early and aggressive treatment of these <b>tumors</b> provides good survival.</p>
+
+<Image src="/assets/images/bile-duct-tumors/bile-duct-tumours.webp" width={600} height={499} alt=''/>
 
 <h3>Symptoms</h3>
 <p>Cholangiocarcinoma symptoms normally appear when the cancer advances and blocks a bile duct. Symptoms of bile duct cancer include:</p>

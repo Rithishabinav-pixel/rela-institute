@@ -1,3 +1,4 @@
+import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 
@@ -18,8 +19,13 @@ export default async function Page() {
     speciality: doctor.speciality?.name || '',
     position: doctor.position,
     mainPosition: doctor.mainPosition,
-    link: `/doctors/${doctor.slug}`,
+    link: `/doctor/${doctor.slug}`,
   }))
 
-  return <Client doctorsData={doctorsData} />;
+  return(
+    <>
+<Client doctorsData={doctorsData} />
+<DepartmentReleaseSections bg="" departmentSlug="cardiothoracic-anaesthesia" />
+</>
+  ) 
 }

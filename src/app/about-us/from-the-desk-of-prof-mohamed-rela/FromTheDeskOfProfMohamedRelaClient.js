@@ -92,7 +92,7 @@ export default function page() {
     <p>A distinguished student, he secured the first rank in Tamil Nadu’s first state-level postgraduate entrance examination and pursued his Master’s in Surgery at Stanley Medical College. Driven to deepen his surgical expertise, he moved to the United Kingdom, where he completed his FRCS from the Royal College of Surgeons.</p>
 </div>
  <div className={style.buttons}>
-                    <Button classname="orange_btn" link="/doctors/prof-dr-mohamed-rela" text={`View Profile`}/>
+                    <Button classname="orange_btn" link="/doctor/prof-dr-mohamed-rela" text={`View Profile`}/>
                     <Button classname="white_btn orange_stroke" link="/prof-mohamed-rela-appointment" text={`Book an Appointment`}/>
 
                 </div>

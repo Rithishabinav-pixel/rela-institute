@@ -19,13 +19,13 @@ export default async function Page() {
     speciality: doctor.speciality?.name || '',
     position: doctor.position,
     mainPosition: doctor.mainPosition,
-    link: `/doctors/${doctor.slug}`,
+    link: `/doctor/${doctor.slug}`,
   }))
 
   return (
     <>
       <Client doctorsData={doctorsData} />
-      <DepartmentReleaseSections bg="" departmentSlug={departmentName} />
+      <DepartmentReleaseSections bg="" departmentSlug="bariatric-metabolic-surgery" />
     </>
   );
 }

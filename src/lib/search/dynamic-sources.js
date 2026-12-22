@@ -52,7 +52,7 @@ async function getDoctorSearchEntriesUncached() {
     const matchText = [row.name, description, row.education, row.position, row.mainPosition, ...departmentNames]
       .filter(Boolean)
       .join(' ')
-    return { title: row.name, content: description, matchText, link: `/doctors/${row.slug}` }
+    return { title: row.name, content: description, matchText, link: `/doctor/${row.slug}` }
   })
 }
 

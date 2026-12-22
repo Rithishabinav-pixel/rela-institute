@@ -12,6 +12,13 @@
 
 .treatmentPage .container .content{
     width: 75%;
+    display: flex;
+    flex-direction: column;
+}
+
+.treatmentPage .container .content>img{
+    height: auto;
+    max-width: 100%;
 }
 
 .treatmentPage .container .sidebar,

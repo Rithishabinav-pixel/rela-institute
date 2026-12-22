@@ -33,6 +33,8 @@ export async function GET(request, { params }) {
 
   const page = Number(request.nextUrl.searchParams.get('page')) || 1
   const search = request.nextUrl.searchParams.get('search') || ''
-  const result = await listFn(page, search)
+  const dateFrom = request.nextUrl.searchParams.get('dateFrom') || ''
+  const dateTo = request.nextUrl.searchParams.get('dateTo') || ''
+  const result = await listFn({ page, search, dateFrom, dateTo })
   return NextResponse.json(result)
 }

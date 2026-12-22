@@ -76,7 +76,7 @@ export default function Client() {
     even intensive care admissions. The aim of treatment is always to treat the complication and
     stabilize his/her condition so that transplant can proceed when the organ becomes available. If the
     patient gets admitted in a local hospital for any medical problem, this should be informed to our
-    <b> <Link href="/doctors/prof-dr-mohamed-rela">transplant team</Link></b>. This will help us in
+    <b> <Link href="/doctor/prof-dr-mohamed-rela">transplant team</Link></b>. This will help us in
     communicating with your local doctor regarding the best treatment for the illness.
   </p>
 

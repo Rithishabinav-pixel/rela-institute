@@ -40,6 +40,15 @@ const nextConfig = {
         destination: '/lp/:name',
         permanent: false,
       },
+      // Doctor detail pages moved from the plural /doctors/[slug] to the
+      // singular /doctor/[slug] (the listing stays at /doctors). Excludes
+      // "thank-you", which is a real static page under /doctors and must
+      // keep resolving there, not redirect into the nonexistent /doctor/thank-you.
+      {
+        source: '/doctors/:slug((?!thank-you$)[^/.]+)',
+        destination: '/doctor/:slug',
+        permanent: true,
+      },
     ];
   },
   async rewrites() {

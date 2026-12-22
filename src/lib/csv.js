@@ -112,3 +112,24 @@ export function parseCsvSafe(text) {
 
   return { header, rows: filteredRows }
 }
+
+// RFC4180-style CSV field escaping: only quotes a field when it actually
+// needs it (contains a comma, quote, or line break), doubling any inner
+// quotes - used by the admin CSV export endpoints.
+function toCsvField(value) {
+  const text = value === null || value === undefined ? '' : String(value)
+  if (/[",\r\n]/.test(text)) {
+    return `"${text.replace(/"/g, '""')}"`
+  }
+  return text
+}
+
+export function stringifyCsv(header, rows) {
+  const lines = [header.map(toCsvField).join(',')]
+  for (const row of rows) {
+    lines.push(row.map(toCsvField).join(','))
+  }
+  // Leading BOM so Excel opens the file as UTF-8 instead of guessing the
+  // system codepage and mangling non-ASCII names/content.
+  return '\uFEFF' + lines.join('\r\n') + '\r\n'
+}

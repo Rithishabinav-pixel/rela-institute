@@ -1,5 +1,6 @@
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import Client from "./client";
+import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
 
 export const metadata = {
   title: "Neuro Sciencess - Rela Hospital",
@@ -16,10 +17,13 @@ export default async function Page() {
     speciality: doctor.speciality?.name || '',
     position: doctor.position,
     mainPosition: doctor.mainPosition,
-    link: `/doctors/${doctor.slug}`,
+    link: `/doctor/${doctor.slug}`,
   }));
 
   return (
+    <>
     <Client doctorsData={doctorsData} />
+    <DepartmentReleaseSections bg="reverse" departmentSlug="institute-of-neuro-sciences" />
+    </>
   );
 }

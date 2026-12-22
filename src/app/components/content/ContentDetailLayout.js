@@ -44,7 +44,7 @@ function mapDepartmentToCard(department, doctors) {
     name: department.name,
     icon: department.icon || '/assets/images/dept-sample-icon.svg',
     specialities: department.symptoms?.map((symptom) => symptom.name) ?? [],
-    doctorLink: matchedDoctor ? `/doctors/${matchedDoctor.slug}` : '/doctors',
+    doctorLink: matchedDoctor ? `/doctor/${matchedDoctor.slug}` : '/doctors',
     // No standalone department detail page exists in this app.
     departmentLink: '/doctors',
   }
@@ -57,7 +57,7 @@ function mapDoctorToCard(doctor) {
     speciality: doctor.speciality?.name ?? '',
     position: doctor.position,
     mainPosition: doctor.mainPosition,
-    link: `/doctors/${doctor.slug}`,
+    link: `/doctor/${doctor.slug}`,
   }
 }
 

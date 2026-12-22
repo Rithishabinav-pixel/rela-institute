@@ -100,7 +100,7 @@ const healthCheckData = [
     {
         icon:"/assets/images/ami-punjab.svg",
         title:"Advanced Medical Infrastructure",
-        text:"Lorem ipsum dolor sit amet consectetur. Ultricies commodo laoreet nec donec volutpat lobortis vel non non."
+        text:"Advanced facilities and technology for quality patient care."
     }
 ];
 

@@ -186,8 +186,12 @@ color: black;
 .articlesGrid .form{
     width:calc(26% - 15px);
     position: sticky;
-    top: 0;
+    top: 65px;
 }
+:global(body:has(header[class*="__fixedHeader"])) .articlesGrid .form {
+    top: 136px;
+}
+
 
 
   .topSection .container .quickSearch_container h2{

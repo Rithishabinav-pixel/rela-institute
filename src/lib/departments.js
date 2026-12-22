@@ -381,7 +381,7 @@ async function getHomepageDepartmentCardsUncached() {
     // used by doctorLink below.
     departmentLink: '/doctors',
     doctorLink: doctorSlugBySpeciality.has(department.id)
-      ? `/doctors/${doctorSlugBySpeciality.get(department.id)}`
+      ? `/doctor/${doctorSlugBySpeciality.get(department.id)}`
       : '/doctors',
   }))
 }

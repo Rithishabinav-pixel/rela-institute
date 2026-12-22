@@ -21,7 +21,7 @@ export default async function Page() {
           speciality: doctor.speciality?.name || '',
           position: doctor.position,
           mainPosition: doctor.mainPosition,
-          link: `/doctors/${doctor.slug}`,
+          link: `/doctor/${doctor.slug}`,
         }))
     
 

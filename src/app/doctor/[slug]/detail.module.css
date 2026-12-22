@@ -44,6 +44,15 @@
     max-width: 1000px;
 }
 
+.tabContainer .tabContent .tabDetail>div a{
+    color: var(--orange);
+}
+
+.tabContainer .tabContent .tabDetail>div>p,
+.tabContainer .tabContent .tabDetail>div>p>a{
+    display: inline;
+}
+
 .tabContainer .tabContent .tabDetail>div ul{
     list-style:none;
 }

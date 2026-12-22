@@ -1,3 +1,4 @@
+import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import Client from './client';
 
 export const metadata = {
@@ -6,5 +7,11 @@ export const metadata = {
 }
 
 export default function Page() {
-  return <Client />;
+  return (
+<>
+<Client />
+  <DepartmentReleaseSections bg="reverse" departmentSlug="abdominal-trauma" />
+</>
+  )
+  
 }

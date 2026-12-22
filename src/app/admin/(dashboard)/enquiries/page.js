@@ -16,13 +16,13 @@ export const metadata = {
 
 export default async function EnquiriesPage() {
   const [contact, career, content, doctor, pkg, appointment, website] = await Promise.all([
-    listContactEnquiriesAdmin(1),
-    listCareerEnquiriesAdmin(1),
-    listContentEnquiriesAdmin(1),
-    listDoctorEnquiriesAdmin(1),
-    listPackageEnquiriesAdmin(1),
-    listAppointmentEnquiriesAdmin(1),
-    listWebsiteEnquiriesAdmin(1),
+    listContactEnquiriesAdmin({ page: 1 }),
+    listCareerEnquiriesAdmin({ page: 1 }),
+    listContentEnquiriesAdmin({ page: 1 }),
+    listDoctorEnquiriesAdmin({ page: 1 }),
+    listPackageEnquiriesAdmin({ page: 1 }),
+    listAppointmentEnquiriesAdmin({ page: 1 }),
+    listWebsiteEnquiriesAdmin({ page: 1 }),
   ])
 
   return (

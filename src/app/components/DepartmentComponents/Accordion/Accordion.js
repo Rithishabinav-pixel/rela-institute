@@ -56,6 +56,7 @@ export default function Accordion({
 
           <div className={style.body}>
             {item.content && <div>{item.content}</div>}
+            {item.text && <div className={style.customHtml} dangerouslySetInnerHTML={{__html:item.text}}/>}
 
             {item.list &&
             <ul className="common_list">

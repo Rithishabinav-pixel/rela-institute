@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import { createWebsiteEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
 import { validateMobileNumber } from '@/lib/phone-validation'
 import { sanitizePageUrl, sanitizeReferrerUrl } from '@/lib/request-url'
-import { isAllowedResumeType, saveUploadedResume } from '@/lib/resume-upload'
+import { isAllowedResumeType, saveUploadedResume, deleteStoredResume } from '@/lib/resume-upload'
 import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 import { prisma } from '@/lib/prisma'
 
@@ -78,6 +78,30 @@ const FORMS = {
       condition: { options: ['Diagnosed', 'Not Diagnosed', 'Other'] },
       treatment: { options: ['Medication', 'Surgery', 'Other'] },
       speciality: { options: ['Cardiology', 'Neurology', 'Oncology', 'Other'] },
+    },
+  },
+  'aha-acls-and-bls-programs': {
+    requireEmail: true,
+    allowAttachment: true,
+    requireAttachment: true,
+    attachmentLabel: 'UPI Payment Screenshot',
+    attachmentTypes: 'PNG or JPEG image',
+    // Stored separately from the shared resumes/attachments directory used
+    // by career-apply, international-patients and second-opinion.
+    attachmentSubdir: 'aha-acls-and-bls-programs-uploads',
+    details: {
+      gender: { options: ['Male', 'Female'], required: true, label: 'Gender' },
+      nationality: { required: true, label: 'Nationality' },
+      dateOfBirth: { date: true, required: true, label: 'Date of birth' },
+      educationalQualification: { required: true, label: 'Educational Qualification' },
+      profession: { required: true, label: 'Profession' },
+      courseApplied: { options: ['BLS', 'ACLS', 'Both'], required: true, label: 'Courses applied for' },
+      addressLine1: { required: true, label: 'Address Line 1' },
+      addressLine2: { required: true, label: 'Address Line 2' },
+      city: { required: true, label: 'City' },
+      state: { required: true, label: 'State' },
+      zipCode: { required: true, label: 'Zip Code' },
+      country: { required: true, label: 'Country' },
     },
   },
 }
@@ -164,7 +188,10 @@ export async function POST(request) {
     }
 
     const value = text(fields[key])
-    if (!value) continue
+    if (!value) {
+      if (rule.required) errors.push(`${rule.label || key} is required`)
+      continue
+    }
 
     if (rule.options && !rule.options.includes(value)) {
       errors.push(`Invalid value for ${key}`)
@@ -181,10 +208,13 @@ export async function POST(request) {
     }
   }
 
-  if (attachment) {
+  const attachmentLabel = form.attachmentLabel || 'Medical reports'
+  if (!attachment && form.requireAttachment) {
+    errors.push(`${attachmentLabel} is required`)
+  } else if (attachment) {
     if (!form.allowAttachment) errors.push('Attachments are not accepted for this form')
-    else if (!isAllowedResumeType(attachment.type)) errors.push('Medical reports must be a PDF, DOC, or DOCX file')
-    else if (attachment.size > 5 * 1024 * 1024) errors.push('Medical report exceeds the 5MB limit')
+    else if (!isAllowedResumeType(attachment.type)) errors.push(`${attachmentLabel} must be a ${form.attachmentTypes || 'PDF, DOC, or DOCX'} file`)
+    else if (attachment.size > 5 * 1024 * 1024) errors.push(`${form.attachmentLabel ? attachmentLabel : 'Medical report'} exceeds the 5MB limit`)
   }
 
   if (errors.length > 0) {
@@ -198,10 +228,11 @@ export async function POST(request) {
     return NextResponse.json({ ok: true, id: duplicate.id, duplicate: true })
   }
 
+  const attachmentSubdir = form.attachmentSubdir
   let savedAttachment = null
   if (attachment) {
     try {
-      savedAttachment = await saveUploadedResume(attachment)
+      savedAttachment = await saveUploadedResume(attachment, attachmentSubdir ? { subdir: attachmentSubdir } : undefined)
     } catch (error) {
       return NextResponse.json({ error: error.message }, { status: 400 })
     }
@@ -226,6 +257,11 @@ export async function POST(request) {
     return NextResponse.json({ ok: true, id: record.id })
   } catch (error) {
     console.error('[enquiry] failed to save enquiry:', error.message)
+    // The enquiry row never got created, so the file we just wrote has no
+    // record pointing at it - remove it rather than leaving it orphaned.
+    if (savedAttachment) {
+      await deleteStoredResume(savedAttachment.storedPath, attachmentSubdir ? { subdir: attachmentSubdir } : undefined)
+    }
     return NextResponse.json({ error: 'Could not submit your enquiry. Please try again.' }, { status: 500 })
   }
 }

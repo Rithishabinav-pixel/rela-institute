@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ENQUIRY_TYPES } from './enquiryTypes'
 import adminStyle from '../../content/content-admin.module.css'
 import style from './enquiries.module.css'
@@ -128,6 +128,17 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
 
 const SEARCH_DEBOUNCE_MS = 250
 
+function triggerFileDownload(blob, filename) {
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = filename
+  document.body.appendChild(link)
+  link.click()
+  link.remove()
+  URL.revokeObjectURL(url)
+}
+
 export default function EnquiriesPageClient({ initialResults }) {
   const [activeType, setActiveType] = useState(ENQUIRY_TYPES[0].key)
   const [results, setResults] = useState(initialResults)
@@ -135,17 +146,27 @@ export default function EnquiriesPageClient({ initialResults }) {
   const [error, setError] = useState('')
   const [detailEnquiry, setDetailEnquiry] = useState(null)
   const [search, setSearch] = useState('')
+  const [dateFrom, setDateFrom] = useState('')
+  const [dateTo, setDateTo] = useState('')
+  const [exporting, setExporting] = useState(false)
+  const [reportDateFrom, setReportDateFrom] = useState('')
+  const [reportDateTo, setReportDateTo] = useState('')
+  const [reportLoading, setReportLoading] = useState(false)
+  const [reportError, setReportError] = useState('')
 
   const activeTypeConfig = ENQUIRY_TYPES.find((t) => t.key === activeType)
   const activeResult = results[activeType]
+  const hasActiveFilters = Boolean(search || dateFrom || dateTo)
 
-  const loadPage = async (type, page, searchTerm = '') => {
+  const loadPage = async (type, page, filters = {}) => {
     setLoading(true)
     setError('')
 
     try {
       const params = new URLSearchParams({ page: String(page) })
-      if (searchTerm) params.set('search', searchTerm)
+      if (filters.search) params.set('search', filters.search)
+      if (filters.dateFrom) params.set('dateFrom', filters.dateFrom)
+      if (filters.dateTo) params.set('dateTo', filters.dateTo)
       const res = await fetch(`/api/admin/enquiries/${type}?${params.toString()}`)
       if (!res.ok) throw new Error('Could not load enquiries')
       const data = await res.json()
@@ -160,21 +181,100 @@ export default function EnquiriesPageClient({ initialResults }) {
   const handleTypeChange = (type) => {
     setActiveType(type)
     setSearch('')
+    setDateFrom('')
+    setDateTo('')
   }
 
+  const handleClearFilters = () => {
+    setSearch('')
+    setDateFrom('')
+    setDateTo('')
+  }
+
+  const isFirstRender = useRef(true)
   useEffect(() => {
-    if (!activeTypeConfig.hasSearch) return
+    if (isFirstRender.current) {
+      isFirstRender.current = false
+      return
+    }
 
     const timer = setTimeout(() => {
-      loadPage(activeType, 1, search)
+      loadPage(activeType, 1, { search, dateFrom, dateTo })
     }, SEARCH_DEBOUNCE_MS)
 
     return () => clearTimeout(timer)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [search])
+  }, [activeType, search, dateFrom, dateTo])
+
+  const handleExportCsv = async () => {
+    setExporting(true)
+    setError('')
+    try {
+      const params = new URLSearchParams()
+      if (search) params.set('search', search)
+      if (dateFrom) params.set('dateFrom', dateFrom)
+      if (dateTo) params.set('dateTo', dateTo)
+      const res = await fetch(`/api/admin/enquiries/${activeType}/export?${params.toString()}`)
+      if (!res.ok) throw new Error('Export failed')
+      const blob = await res.blob()
+      const disposition = res.headers.get('Content-Disposition') || ''
+      const match = disposition.match(/filename="([^"]+)"/)
+      triggerFileDownload(blob, match ? match[1] : `${activeType}-enquiries.csv`)
+    } catch {
+      setError('Could not export CSV. Please try again.')
+    } finally {
+      setExporting(false)
+    }
+  }
+
+  const handleDownloadReport = async () => {
+    setReportLoading(true)
+    setReportError('')
+    try {
+      const params = new URLSearchParams()
+      if (reportDateFrom) params.set('dateFrom', reportDateFrom)
+      if (reportDateTo) params.set('dateTo', reportDateTo)
+      const res = await fetch(`/api/admin/enquiries/report?${params.toString()}`)
+      if (!res.ok) throw new Error('Report generation failed')
+      const blob = await res.blob()
+      const disposition = res.headers.get('Content-Disposition') || ''
+      const match = disposition.match(/filename="([^"]+)"/)
+      triggerFileDownload(blob, match ? match[1] : 'enquiry-overview-report.pdf')
+    } catch {
+      setReportError('Could not generate the report. Please try again.')
+    } finally {
+      setReportLoading(false)
+    }
+  }
 
   return (
     <>
+      <div className={style.reportBar}>
+        <div className={style.filterField}>
+          <span className={style.filterLabel}>Report From</span>
+          <input type="date" className={adminStyle.input} value={reportDateFrom} onChange={(e) => setReportDateFrom(e.target.value)} />
+        </div>
+        <div className={style.filterField}>
+          <span className={style.filterLabel}>Report To</span>
+          <input type="date" className={adminStyle.input} value={reportDateTo} onChange={(e) => setReportDateTo(e.target.value)} />
+        </div>
+        <button type="button" className={adminStyle.primaryButton} onClick={handleDownloadReport} disabled={reportLoading}>
+          {reportLoading ? 'Generating…' : 'Download Report'}
+        </button>
+        {(reportDateFrom || reportDateTo) && (
+          <button
+            type="button"
+            className={adminStyle.secondaryButton}
+            onClick={() => {
+              setReportDateFrom('')
+              setReportDateTo('')
+            }}
+          >
+            Clear Dates
+          </button>
+        )}
+        {reportError && <span className={style.filterError}>{reportError}</span>}
+      </div>
+
       <div className={style.tabs}>
         {ENQUIRY_TYPES.map((type) => (
           <button
@@ -188,8 +288,9 @@ export default function EnquiriesPageClient({ initialResults }) {
         ))}
       </div>
 
-      {activeTypeConfig.hasSearch && (
-        <div className={adminStyle.pageHeader}>
+      <div className={style.filterBar}>
+        <div className={style.filterField}>
+          <span className={style.filterLabel}>Search</span>
           <input
             type="text"
             className={adminStyle.searchInput}
@@ -198,7 +299,23 @@ export default function EnquiriesPageClient({ initialResults }) {
             onChange={(e) => setSearch(e.target.value)}
           />
         </div>
-      )}
+        <div className={style.filterField}>
+          <span className={style.filterLabel}>From</span>
+          <input type="date" className={adminStyle.input} value={dateFrom} onChange={(e) => setDateFrom(e.target.value)} />
+        </div>
+        <div className={style.filterField}>
+          <span className={style.filterLabel}>To</span>
+          <input type="date" className={adminStyle.input} value={dateTo} onChange={(e) => setDateTo(e.target.value)} />
+        </div>
+        {hasActiveFilters && (
+          <button type="button" className={adminStyle.secondaryButton} onClick={handleClearFilters}>
+            Clear Search
+          </button>
+        )}
+        <button type="button" className={adminStyle.primaryButton} onClick={handleExportCsv} disabled={exporting}>
+          {exporting ? 'Exporting…' : 'Export CSV'}
+        </button>
+      </div>
 
       <div className={adminStyle.card}>
         <table className={adminStyle.table}>
@@ -253,7 +370,7 @@ export default function EnquiriesPageClient({ initialResults }) {
             <button
               type="button"
               disabled={activeResult.page <= 1}
-              onClick={() => loadPage(activeType, activeResult.page - 1, search)}
+              onClick={() => loadPage(activeType, activeResult.page - 1, { search, dateFrom, dateTo })}
             >
               Prev
             </button>
@@ -263,7 +380,7 @@ export default function EnquiriesPageClient({ initialResults }) {
             <button
               type="button"
               disabled={activeResult.page >= activeResult.totalPages}
-              onClick={() => loadPage(activeType, activeResult.page + 1, search)}
+              onClick={() => loadPage(activeType, activeResult.page + 1, { search, dateFrom, dateTo })}
             >
               Next
             </button>

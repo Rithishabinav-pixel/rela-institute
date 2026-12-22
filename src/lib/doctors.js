@@ -43,7 +43,7 @@ function revalidateDoctorPaths(slugs) {
   revalidatePath('/doctors')
   revalidatePath('/') // homepage reads showInHomepage
   for (const slug of new Set(slugs.filter(Boolean))) {
-    revalidatePath(`/doctors/${slug}`)
+    revalidatePath(`/doctor/${slug}`)
   }
 }
 
@@ -684,7 +684,7 @@ async function getHomepageDoctorCardsUncached() {
       speciality: doctor.speciality?.name ?? '',
       position: doctor.position,
       mainPosition: doctor.mainPosition,
-      link: `/doctors/${doctor.slug}`,
+      link: `/doctor/${doctor.slug}`,
     }))
   )
 }

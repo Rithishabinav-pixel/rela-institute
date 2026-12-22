@@ -64,7 +64,7 @@ export async function getArticleDoctors(post) {
       id: match.slug,
       name: match.name,
       image: match.image || '/assets/images/doc-sample-img.png',
-      href: `/doctors/${match.slug}`,
+      href: `/doctor/${match.slug}`,
     })
   }
 

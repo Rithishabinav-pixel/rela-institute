@@ -7,6 +7,8 @@ const CONTENT_TYPES = {
   pdf: 'application/pdf',
   doc: 'application/msword',
   docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  png: 'image/png',
+  jpg: 'image/jpeg',
 }
 
 export async function GET(request, { params }) {
@@ -20,7 +22,14 @@ export async function GET(request, { params }) {
     return NextResponse.json({ error: 'File not found' }, { status: 404 })
   }
 
-  const buffer = await readStoredResume(enquiry.attachmentPath)
+  // AHA payment screenshots now save to their own directory, but older rows
+  // were saved under the shared resumes dir before that change - check
+  // there too so those existing uploads stay downloadable.
+  const isAhaForm = enquiry.formName === 'aha-acls-and-bls-programs'
+  const buffer = isAhaForm
+    ? (await readStoredResume(enquiry.attachmentPath, { subdir: 'aha-acls-and-bls-programs-uploads' })) ??
+      (await readStoredResume(enquiry.attachmentPath))
+    : await readStoredResume(enquiry.attachmentPath)
   if (!buffer) {
     return NextResponse.json({ error: 'File not found' }, { status: 404 })
   }

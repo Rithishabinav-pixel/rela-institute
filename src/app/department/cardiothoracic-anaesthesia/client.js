@@ -45,7 +45,7 @@ export default function Client({doctorsData}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
+      <Cta paddingTop={0} CtaData={InfraData}/>
     </>
   );
 }

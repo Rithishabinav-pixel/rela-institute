@@ -220,7 +220,7 @@ const FullImageRightContentData ={
 const CtaData = {
     title: "Explore Our<br/><span> Infrastructure</span>",
     content: "Discover our advanced nuclear medicine facilities, state-of-the-art imaging systems and specialised treatment technologies designed to support accurate diagnosis and personalised patient care.",
-    link: "/",
+    link: "/department/nuclear-medicine/infrastructure-and-technology",
     linkText: "View Infrastructure",
     desktopImage: "your-care.svg",
     mobileImage: "your-care-m.svg"
@@ -272,7 +272,7 @@ const ContentWithSubCardsData = {
 const TreatmentCtaData = {
     title: "Explore Advanced<br/><span>Treatment Options</span>",
     content: "Discover our specialised nuclear medicine treatments, offering targeted radionuclide therapies and personalised treatment approaches guided by advanced imaging and expert clinical care.",
-    link: "/",
+    link: "/department/nuclear-medicine/treatment-and-procedures",
     linkText: "View Treatments",
     desktopImage: "your-care.svg",
     mobileImage: "your-care-m.svg"

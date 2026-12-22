@@ -2,7 +2,7 @@ import { SITE_URL } from './config'
 import { buildUrlsetXml, xmlResponse } from './xml'
 
 // Factory for a dynamic child sitemap's GET handler.
-// basePath: the route's URL prefix, e.g. '/doctors' for '/doctors/[slug]'.
+// basePath: the route's URL prefix, e.g. '/doctor' for '/doctor/[slug]'.
 // getEntries: async () => [{ slug, lastmod }]
 export function createDynamicSitemapHandler({ basePath, getEntries }) {
   return async function GET() {

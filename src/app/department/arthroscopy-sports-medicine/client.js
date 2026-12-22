@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const DEPT_URL = "/department/arthroscopy-sports-medicine"
 
 const heroSectionData = {
-    title:"ARTHOSCOPY & SPORTS MEDICINE",
+    title:"Arthoscopy & Sports Medicine",
     content:"Arthroscopy is a surgical procedure that is performed on joints. It is done to diagnose and treat joint problems. It is a minimally invasive procedure.",
     image:"liver-transplant-hero.png",
     expertLink:`${DEPT_URL}/team`

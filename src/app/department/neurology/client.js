@@ -217,22 +217,91 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const faqData = [
   {
     title: "Why should you consult a neurologist?",
-    content: "If you have symptoms or medical concerns related to the nervous system, you should consult a neurologist. These may include headaches, seizures, memory problems, or conditions such as Parkinson's disease, multiple sclerosis, or neuropathies. Neurologists specialise in diagnosing and treating these disorders. Consulting a neurologist is important for proper evaluation, diagnosis, and management of neurological conditions."
+    text: "If you have symptoms or medical concerns related to the nervous system, you should consult a neurologist. These may include headaches, seizures, memory problems, or conditions such as Parkinson's disease, multiple sclerosis, or neuropathies. Neurologists specialise in diagnosing and treating these disorders. Consulting a neurologist is important for proper evaluation, diagnosis, and management of neurological conditions."
   },
   {
     title: "What are the primary symptoms of neurological disorders?",
-    content: "The primary symptoms of neurological disorders can vary depending on the specific condition. Common symptoms include headaches, seizures, weakness or numbness, memory problems, dizziness or loss of balance, vision problems, muscle tremors or spasms, changes in coordination, difficulty with speech or swallowing, and sensations such as tingling or pain. Since neurological disorders cover a wide range of conditions, symptoms may differ considerably. Consult a neurologist if you experience unusual neurological symptoms that persist or do not improve."
+    text: "The primary symptoms of neurological disorders can vary depending on the specific condition. Common symptoms include headaches, seizures, weakness or numbness, memory problems, dizziness or loss of balance, vision problems, muscle tremors or spasms, changes in coordination, difficulty with speech or swallowing, and sensations such as tingling or pain. Since neurological disorders cover a wide range of conditions, symptoms may differ considerably. Consult a neurologist if you experience unusual neurological symptoms that persist or do not improve."
   },
   {
     title: "How common are autoimmune neurological disorders?",
-    content: "The prevalence of autoimmune neurological disorders depends on the specific disease. Some conditions, such as multiple sclerosis (MS) and myasthenia gravis, are relatively more common, while others, including neuromyelitis optica and stiff person syndrome, are considered rare. The prevalence and risk factors can vary based on geographical region and population demographics. Consulting a neurologist can help establish an accurate diagnosis, understand individual risk factors, and determine appropriate treatment."
+    text: "The prevalence of autoimmune neurological disorders depends on the specific disease. Some conditions, such as multiple sclerosis (MS) and myasthenia gravis, are relatively more common, while others, including neuromyelitis optica and stiff person syndrome, are considered rare. The prevalence and risk factors can vary based on geographical region and population demographics. Consulting a neurologist can help establish an accurate diagnosis, understand individual risk factors, and determine appropriate treatment."
   },
   {
     title: "What does a neurologist do?",
-    content: "A neurologist is a medical specialist who diagnoses and manages diseases affecting the nervous system, including the brain, spinal cord, and peripheral nerves. They treat conditions such as epilepsy, stroke, multiple sclerosis, Alzheimer's disease, and migraine. Neurologists develop individualised treatment plans that may include medications, rehabilitation, other therapies, or referral for surgical intervention when required. They also monitor patients to manage symptoms and improve their quality of life."
+    text: "A neurologist is a medical specialist who diagnoses and manages diseases affecting the nervous system, including the brain, spinal cord, and peripheral nerves. They treat conditions such as epilepsy, stroke, multiple sclerosis, Alzheimer's disease, and migraine. Neurologists develop individualised treatment plans that may include medications, rehabilitation, other therapies, or referral for surgical intervention when required. They also monitor patients to manage symptoms and improve their quality of life."
+  },
+  {
+    title: "What are neurologist problems?",
+    text: "Neurologists are medical specialists who diagnose and treat disorders related to the nervous system, which includes the brain, spinal cord, nerves, and muscles. Neurologist problems refer to the various neurological disorders and conditions that they diagnose and treat."
+  },
+  {
+    title: "What are the top 10 neurological diseases?",
+    text: "The top 10 neurological diseases include Alzheimer’s disease, Parkinson’s disease, multiple sclerosis, epilepsy, stroke, migraines, ALS, Huntington’s disease, peripheral neuropathy, and traumatic brain injury."
+  },
+  {
+    title: "Can neurological problems be cured?",
+    text: "The treatment and prognosis of neurological problems vary depending on the specific disorder. While some neurological conditions can be managed and controlled with medications and therapies, others may have no cure but can be treated to improve symptoms and quality of life."
+  },
+  {
+    title: "Can neurological problems cause death?",
+    text: "Some neurological problems, especially those affecting vital functions like breathing and heart rate, can be life-threatening. Conditions like severe strokes, traumatic brain injuries, and certain brain infections can lead to death if not treated promptly."
+  },
+  {
+    title: "At what age are neurological conditions most common?",
+    text: "Neurological conditions can occur at any age, but some may have age-specific prevalence. For instance, neurodegenerative disorders like Alzheimer’s and Parkinson’s disease are more common in older adults, while conditions like pediatric epilepsy or certain congenital neurological disorders are more prevalent in children."
+  },
+  {
+    title: "Is neurological damage brain damage?",
+    text: "Neurological damage refers to any impairment or injury to the nervous system, which includes the brain, spinal cord, and nerves. Brain damage is a type of neurological damage specifically affecting the brain."
+  },
+  {
+    title: "What are the signs of brain damage?",
+    text: "Signs of brain damage can include cognitive impairment, memory problems, difficulty speaking or understanding speech, changes in behaviour or personality, headaches, seizures, and motor function issues, depending on the severity and location of the brain damage."
+  },
+  {
+    title: "Can the brain recover from damage?",
+    text: "The brain has some capacity to recover from certain types of damage. This process is known as neuroplasticity, where the brain rewires and reorganises itself to compensate for the damaged areas. The extent of recovery depends on various factors, such as the cause of the damage, the individual’s overall health, and the specific brain regions affected. Rehabilitation, therapy, and treatments can also aid in the recovery process. However, the brain’s ability to recover is not infinite, and some damage may be permanent."
+  },
+  {
+    title: "What are some common symptoms of neurological disorders?",
+    text: `
+      <p>Common symptoms of neurological disorders:</p>
+      <ul class="common_list">
+        <li>Headaches</li>
+        <li>Seizures</li>
+        <li>Dizziness or balance problems</li>
+        <li>Numbness or tingling in the limbs</li>
+        <li>Muscle weakness or paralysis</li>
+        <li>Memory problems or cognitive impairment</li>
+        <li>Difficulty speaking or understanding speech</li>
+        <li>Vision problems</li>
+        <li>Tremors or involuntary movements</li>
+        <li>Changes in coordination or gait</li>
+        <li>Changes in behaviour or mood</li>
+        <li>Sleep disturbances</li>
+      </ul>
+    `
+  },
+  {
+    title: "How to diagnose neurological disorders?",
+    text: `
+      <p>Diagnosing neurological disorders involves a comprehensive evaluation by a qualified medical professional, typically a <b>neurologist.</b> The process may include:</p>
+      <ul class="common_list">
+        <li>Medical history: Gathering information about the patient’s symptoms, family history, and past medical conditions.</li>
+        <li>Physical examination: Assessing the patient’s neurological function, reflexes, coordination, and sensory responses.</li>
+        <li>Neurological tests: Conducting specific tests to evaluate the nervous system’s function, such as MRI, CT scans, EEG, nerve conduction studies, and lumbar puncture.</li>
+        <li>Blood tests: Checking for certain markers or abnormalities that may indicate neurological issues.</li>
+        <li>Cognitive assessments: Testing memory, cognitive abilities, and mental function to assess any cognitive impairment.</li>
+        <li>Electromyography (EMG): Measuring electrical activity in muscles to diagnose neuromuscular disorders.</li>
+      </ul>
+    `
+  },
+  {
+    title: "When should you consult a neurologist? What are some common neurological disorders?",
+    text: "You should consider consulting a neurologist if you experience any persistent or concerning neurological symptoms, such as chronic headaches, unexplained seizures, weakness, numbness, or difficulties with movement or coordination. Additionally, if you have a family history of neurological disorders or have been referred by another healthcare professional, it’s advisable to seek a neurological evaluation."
   }
 ];
-
 
 export default function Client() {
   return (

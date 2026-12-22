@@ -146,8 +146,12 @@ gap: 16px;
 .articlesGrid .form{
     width:calc(22.483% - 15px);
     position: sticky;
-    top: 0;
+    top: 65px;
 }
+:global(body:has(header[class*="__fixedHeader"])) .articlesGrid .form {
+    top: 136px;
+}
+
 
 
 
@@ -163,7 +167,7 @@ gap: 16px;
 .articlesGrid .form{
     width:calc(26% - 15px);
     position: sticky;
-    top: 0;
+    top: 65px;
 }
 
 

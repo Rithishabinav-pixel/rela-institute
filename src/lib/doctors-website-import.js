@@ -63,7 +63,7 @@ const INTERNAL_LINK_REWRITES = [
   [/https?:\/\/(?:www\.)?relainstitute\.com\/expert-talk\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/expert-talks/$1'],
   [/https?:\/\/(?:www\.)?relainstitute\.com\/media\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/media/$1'],
   [/https?:\/\/(?:www\.)?relainstitute\.com\/success-story\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/success-stories/$1'],
-  [/https?:\/\/(?:www\.)?relainstitute\.com\/doctor\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/doctors/$1'],
+  [/https?:\/\/(?:www\.)?relainstitute\.com\/doctor\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/doctor/$1'],
 ]
 
 function rewriteInternalLinks(html) {
@@ -246,7 +246,7 @@ async function createNewDoctorFromProfile(slug, { name, education, position, spe
   return { tabsCreated: tabsToCreate.length }
 }
 
-export async function importDoctorsFromWebsite({ concurrency = 6, onlySlugs = null } = {}) {
+export async function importDoctorsFromWebsite({ concurrency = 6, onlySlugs = null, overrides = null } = {}) {
   const report = {
     totalOnSite: 0,
     created: 0,
@@ -288,12 +288,20 @@ export async function importDoctorsFromWebsite({ concurrency = 6, onlySlugs = nu
       const parsed = parseDoctorProfileHtml(html)
       parsed.unknownSectionIds.forEach((id) => report.unknownProfileSections.add(id))
 
-      const { matched, unmatched } = await resolveDepartmentsByName(parsed.departmentNames)
+      // An explicit override (by slug) takes priority over whatever the live
+      // profile page says for that field - used when the live site has no
+      // usable position, or its department label doesn't resolve to an
+      // existing Department record.
+      const override = overrides?.[item.slug] ?? null
+      const departmentNames = override?.departmentNames ?? parsed.departmentNames
+      const position = override?.position ?? parsed.position
+
+      const { matched, unmatched } = await resolveDepartmentsByName(departmentNames)
       unmatched.forEach((name) => report.unmatchedDepartments.add(name))
 
       let specialityId = null
       if (matched.length > 0) {
-        const specialityNormalized = parsed.departmentNames[0]?.toLowerCase()
+        const specialityNormalized = departmentNames[0]?.toLowerCase()
         const speciality = matched.find((d) => d.nameNormalized === specialityNormalized) ?? matched[0]
         specialityId = speciality.id
       }
@@ -306,7 +314,7 @@ export async function importDoctorsFromWebsite({ concurrency = 6, onlySlugs = nu
         const outcome = await updateExistingDoctorFromProfile(existingId, {
           name,
           education: parsed.education,
-          position: parsed.position,
+          position,
           specialityId,
           departmentIds,
           sections: parsed.sections,
@@ -323,7 +331,7 @@ export async function importDoctorsFromWebsite({ concurrency = 6, onlySlugs = nu
         const outcome = await createNewDoctorFromProfile(item.slug, {
           name,
           education: parsed.education,
-          position: parsed.position,
+          position,
           specialityId,
           departmentIds,
           sections: parsed.sections,

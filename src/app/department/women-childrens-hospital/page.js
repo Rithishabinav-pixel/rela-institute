@@ -26,7 +26,7 @@ export default async function Page() {
       speciality: doctor.speciality?.name || '',
       position: doctor.position,
       mainPosition: doctor.mainPosition,
-      link: `/doctors/${doctor.slug}`,
+      link: `/doctor/${doctor.slug}`,
     }))
 
     const ChildrendoctorsData = ChildrendepartmentDoctors.slice(0, MAX_SLIDER_DOCTORS).map((doctor) => ({
@@ -35,7 +35,7 @@ export default async function Page() {
       speciality: doctor.speciality?.name || '',
       position: doctor.position,
       mainPosition: doctor.mainPosition,
-      link: `/doctors/${doctor.slug}`,
+      link: `/doctor/${doctor.slug}`,
     }))
 
   return <Client womenExperts={WomendoctorsData} childrenExpert={ChildrendoctorsData} />;
