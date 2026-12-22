@@ -1,5 +1,4 @@
-
-name: Deploy Rela to Production
+name: Deploy Rela to Production and Staging
 
 on:
   push:
@@ -16,9 +15,19 @@ permissions:
 
 jobs:
   deploy:
-    name: Deploy Rela
+    name: Deploy Rela to ${{ matrix.target }}
     runs-on: ubuntu-latest
-    environment: production
+
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - production
+          - staging
+
+    environment:
+      name: ${{ matrix.target }}
+
     steps:
       - name: Deploy over verified SSH
         env:
@@ -27,11 +36,16 @@ jobs:
           SERVER_PORT: ${{ secrets.SERVER_PORT }}
           SERVER_SSH_KEY: ${{ secrets.SERVER_SSH_KEY }}
           SERVER_KNOWN_HOSTS: ${{ secrets.SERVER_KNOWN_HOSTS }}
+
         run: |
           set -eu
+          umask 077
+
           install -m 700 -d "$HOME/.ssh"
+
           printf '%s\n' "$SERVER_SSH_KEY" > "$HOME/.ssh/id_ed25519"
           chmod 600 "$HOME/.ssh/id_ed25519"
+
           printf '%s\n' "$SERVER_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
           chmod 600 "$HOME/.ssh/known_hosts"
 
