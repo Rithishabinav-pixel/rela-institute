@@ -26,6 +26,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={myCustomFont.className} data-scroll-behavior="smooth" >
 <head>
+<link rel="preconnect" href="https://use.typekit.net"/>
+<link rel="preconnect" href="https://p.typekit.net" crossOrigin="anonymous"/>
 <link rel="stylesheet" href="https://use.typekit.net/oat3iao.css"/>
 </head>
       <body>

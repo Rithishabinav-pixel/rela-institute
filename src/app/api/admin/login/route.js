@@ -1,7 +1,18 @@
 import { NextResponse } from 'next/server'
 import { verifyCredentials, createSession } from '@/lib/admin-session'
+import { checkRateLimit, recordFailedAttempt, clearAttempts, getClientIp } from '@/lib/admin-login-rate-limit'
 
 export async function POST(request) {
+  const ip = getClientIp(request)
+
+  const rateLimit = checkRateLimit(ip)
+  if (!rateLimit.allowed) {
+    return NextResponse.json(
+      { error: 'Too many login attempts. Please try again later.' },
+      { status: 429, headers: { 'Retry-After': String(rateLimit.retryAfterSeconds) } },
+    )
+  }
+
   let body
 
   try {
@@ -17,9 +28,11 @@ export async function POST(request) {
   }
 
   if (!verifyCredentials(username, password)) {
+    recordFailedAttempt(ip)
     return NextResponse.json({ error: 'Invalid username or password' }, { status: 401 })
   }
 
+  clearAttempts(ip)
   await createSession(username)
   return NextResponse.json({ ok: true })
 }
