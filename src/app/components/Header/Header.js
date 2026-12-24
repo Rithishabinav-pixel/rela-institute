@@ -510,7 +510,7 @@ const closeMenusOnNavClick = (e) => {
 
 
 
-            <li className={style.menuItem}> <Link href="/robotic-surgery">Robotic Surgery</Link></li>
+            <li className={style.menuItem}> <Link href="/department/c-surgery">Robotic Surgery</Link></li>
             <li className={style.menuItem}> <Link href="/doctors">Find a Doctor</Link> </li>
             <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu(subMenu === "women-children" ? "" : "women-children"); } }} onMouseEnter={()=>{setActiveMenu("women-children");setMegaMenuTab("women")}} onMouseLeave={()=>setActiveMenu("")}> <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu}>Women & Children’s Hospital</Link> {mobile && <button></button>}
             {mobile && 
