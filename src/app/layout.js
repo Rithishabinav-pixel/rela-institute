@@ -21,6 +21,9 @@ export const metadata = {
   title: "Rela Hospital - Best Multispecialty Hospital in Chennai",
   description: "Rela Institute is the best multispecialty hospital in Chennai. We deliver high quality medical treatment with expert doctors. Your path to a healthier life starts here.",
   robots: { index: false, follow: false },
+   verification: {
+    google: 'ewMPBPka4bTrlTphhLlagAPaut6C5kgK-9i88FqO5cM',
+  },
 };
 
 export default function RootLayout({ children }) {
