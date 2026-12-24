@@ -4,6 +4,7 @@ import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/D
 import HeroSection from "@/app/components/DepartmentComponents/HeroSection/HeroSection";
 import ImageContent from "@/app/components/DepartmentComponents/ImageContent/ImageContent";
 import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceContent/ImageSpaceContent";
+import { trackURLDataAccessed } from "next/dist/server/dynamic-rendering-utils";
 
 const heroSectionData = {
     title:"Department of Paediatric HPB Surgery & Liver Transplantation",
@@ -36,7 +37,7 @@ export default function Client({doctorsData}) {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <ImageSpaceContent bg={`gray_bg`} reverse={tru} ImageSpaceContentData={OtherServicesData}/>
+      <ImageSpaceContent bg={`gray_bg`} reverse={trackURLDataAccessed} ImageSpaceContentData={OtherServicesData}/>
       <DoctorsSlider
       title="Our Experts"
       text="Meet and talk to our experts !"
