@@ -11,18 +11,18 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 const heroSectionData = {
     title:"Welcome to the Centre of Excellence for Intestinal Rehabilitation and Nutrition Support (IRNS)",
     content:"Transforming Lives with Comprehensive Care for Intestinal Failure and Related Conditions",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/intestine-rehabilitation-unit/welcome-to-the-centre-of-excellence-for-intestinal-rehabilitation-and-nutrition-support-(irns).png",
     expertLink:"/department/intestine-rehabilitation-unit/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/intestine-rehabilitation-unit/department-overview.png",
     title:"Department Overview",
     text:"The Centre of Excellence for Intestinal Rehabilitation and Nutrition Support (IRNS) proudly announces its launch at Rela Hospital in Chennai, India. As the first such facility in India, our dedicated centre offers comprehensive care for infants, children, and adolescents with intestinal failure and related complex gastrointestinal conditions. With advanced medical technology, multidisciplinary expertise, and a compassionate approach, we address the unique challenges faced by our patients, aiming to become a beacon of hope for families across India and neighbouring countries."
 }
 
 const VisionData = {
-    bgImage:"cardiac_legacy.png",
+    bgImage:"../department-images/intestine-rehabilitation-unit/vision-of-the-centre.png",
     title:"Vision of the Centre",
     text:"Our mission at the IRNS is to improve outcomes and enhance the quality of life for children affected by severe intestinal disorders. By integrating surgical, nutritional, and medical expertise, we strive to:",
     list:[
@@ -35,7 +35,7 @@ const VisionData = {
 }
 
 const IntegratedCareData = {
-    image:"pu-sos.png",
+    image:"../department-images/intestine-rehabilitation-unit/our-integrated-care-approach.png",
     title:"Our Integrated Care Approach",
     text:"At the IRNS, we adopt a comprehensive and multidisciplinary care model to address the unique needs of patients with intestinal failure. Our approach includes:",
     list:[
@@ -49,8 +49,8 @@ const IntegratedCareData = {
 const ConditionsData = {
     title:"Conditions Treated",
     text:"Our Centre of Excellence specializes in treating a range of complex gastrointestinal conditions, including:",
-    image:"lt-care.png",
-    mobileImage:"lt-care-m.png",
+    image:"../department-images/intestine-rehabilitation-unit/conditions-treated.png",
+    mobileImage:"../department-images/intestine-rehabilitation-unit/conditions-treated-1.png",
     splitList:[
         {
             list:[
@@ -66,7 +66,7 @@ const ConditionsData = {
 }
 
 const ServicesData = {
-    image:"pu-sos.png",
+    image:"../department-images/intestine-rehabilitation-unit/our-services.png",
     title:"Our Services",
     text:"Explore our specialized services at the IRNS:",
     list:[

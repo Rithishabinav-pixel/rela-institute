@@ -10,18 +10,18 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 const heroSectionData = {
     title:"Expert Care That Fits Your Schedule",
     content:"Consult experienced specialists across multiple departments from Monday to Saturday, 5:30 PM to 8:30 PM, with reduced waiting times and convenient access under one roof.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/evening-clinic/expert-care-that-fits-your-schedule.png",
     expertLink:""
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/evening-clinic/department-overview.png",
     title:"Department Overview",
     text:"At Rela Hospital, we know that life doesn’t pause for health concerns, and getting care during regular hours isn’t always possible.<br/><br/><strong>Maalai Maruthuvam</strong>, our Evening Clinics initiative, offers a flexible and accessible solution. Operating from <strong>Monday to Saturday, 5:30 PM to 8:30 PM</strong>, the clinic brings together a team of experienced specialists across multiple departments—all under one roof, in a patient-friendly environment.<br/><br/>Whether it’s a routine consultation, follow-up, or first-time evaluation, our evening clinics are designed to ensure you receive timely, expert care without disrupting your day."
 }
 
 const WhyChooseData = {
-    image:"pu-sos.png",
+    image:"../department-images/evening-clinic/why-choose-evening-clinics-at-rela.png",
     title:"Why choose Evening Clinics at Rela?",
     list:[
         "Reduced waiting times",

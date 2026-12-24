@@ -14,18 +14,18 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Rela Hospital Institute <br/><span>Of Cardiac Sciences</span>",
         content:"Rela Institute of Cardiac Sciences brings together expert teams, advanced technology and coordinated care at every stage of cardiac problems, from diagnosis and interventional cardiology to complex heart surgery and heart and lung transplantation.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/institute-of-cardiac-sciences/rela-hospital-institute-of-cardiac-sciences.png",
         expertLink:"/"
     }
 
     const ImageContentData = {
-        image:"cardiac-overview.png",
+        image:"../department-images/institute-of-cardiac-sciences/advancing-the-possibilities-of-heart-care.png",
         title:"Advancing The Possibilities Of Heart Care",
         text:"At the Institute of Cardiac Sciences at Rela Hospital, Chennai, expert cardiac care comes together across cardiology, cardiac surgery, cardiac anaesthesia, intensive care, paediatric cardiology, and heart and lung transplantation. From early detection to advanced procedures, surgery and emergency care, our multidisciplinary teams bring together specialised expertise, advanced technology and evidence-based treatments to deliver comprehensive care for every heartbeat."
     }
 
       const ContentWithBgData = {
-        bgImage:"cardiac_legacy.png",
+        bgImage:"../department-images/institute-of-cardiac-sciences/a-legacy-of-cardiac-excellence.png",
         title:"A Legacy of Cardiac Excellence",
         text:"Every number represents a patient we've supported and a procedure performed with dedicated expertise. These milestones reflect our team's experience, commitment and continued efforts to help patients receive the right treatment.",
         stats:[
@@ -45,7 +45,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
     }
 
     const ImageSpaceContentData = {
-      image:"raising.png",
+      image:"../department-images/institute-of-cardiac-sciences/raising-the-standard-across-cardiac-care.png",
       title:"Raising the Standard Across Cardiac Care",
       text:"Discover the range of specialised services available at the Institute of Cardiac Sciences.",
       list:[

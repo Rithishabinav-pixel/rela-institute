@@ -9,12 +9,12 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
  const heroSectionData = {
         title:"Institute of Intensive Care Unit",
         content:"At Rela Hospital, the ICU isn’t just a place - it’s a lifeline.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/intensive-care-unit/institute-of-intensive-care-unit.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/intensive-care-unit/department-overview.png",
         title:"Department Overview",
         text:"At Rela Hospital, the ICU isn&rsquo;t just a place &ndash; it&rsquo;s a lifeline. Designed for the most vulnerable moments, our ICU combines cutting-edge technology with an unmatched human touch. Every beep of a monitor and every decision by our expert team of intensivists, nurses, and specialists reflects our commitment to saving lives and restoring hope.<br/><br/>Our holistic approach, which combines medical accuracy with emotional care for patients and their families, makes us unique. We believe in treating the person, not just the illness. Here, every effort makes a difference and every second matters."
     }

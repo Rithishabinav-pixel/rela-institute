@@ -15,18 +15,18 @@ const URO_URL = "/department/urology"
 const heroSectionData = {
     title:"Institute of Renal Sciences",
     content:"Renal medicine is an intriguing and necessary discipline in the present day, given the rising frequency of metabolic syndrome and diabetes. It is critical to recognise renal illness early to treat or postpone the course of the disease.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/institute-of-renal-sciences/institute-of-renal-sciences.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"liver-transplant-overview.png",
+    image:"../department-images/institute-of-renal-sciences/department-overview.png",
     title:"Department Overview",
     text:"Renal medicine is an intriguing and necessary discipline in the present day, given the rising frequency of metabolic syndrome and diabetes. It is critical to recognise renal illness early to treat or postpone the course of the disease. Acute kidney damage may be recovered if detected early and the underlying causes are treated. In addition, we sometimes need to assist failing kidneys with renal replacement medicines.<br/><br/>Renal replacement treatment is required for people with chronic renal failure. Hemodialysis (blood purification using an extracorporeal machine), peritoneal dialysis (dialysis utilising the patient’s abdominal cavity), and renal transplant (implanting a new kidney into the patient’s body from a living or deceased donor) are all options. However, renal transplant is the most effective kind of renal replacement treatment.<br/><br/>Ultrasound abdomen, CT KUB with and without contrast, MRI abdomen, conventional renal angiograms, micturating cystourethrogram, intravenous urogram, and renal biopsy are all diagnostic options. In addition, renal biopsies are performed under ultrasound guidance, and angioembolisation of renal arteries is required in the event of excessive bleeding."
 }
 
 const KidneyFunctionData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-renal-sciences/what-is-the-primary-function-of-kidneys_.png",
     title:"What is the primary function of Kidneys?",
     text:"The kidneys are essential for life because of their sophisticated system of tubes and tubules that filter the blood of waste materials and excess water. In addition, the kidneys regulate fluid, electrolyte, and acid-base balance, which are affected by various medical states, medications, and poisons."
 }

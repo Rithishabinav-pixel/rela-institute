@@ -11,18 +11,18 @@ const DEPT_URL = "/department/cardiothoracic-and-heart-lung-transplant-intensive
 const heroSectionData = {
     title:"Cardiothoracic And Heart & Lung Transplant Intensive Care Unit",
     content:"The Cardiothoracic and Heart & Lung Transplant Intensive Care Unit at Rela Institute & Medical Center specializes in advanced care planning for cardiothoracic patients.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/cardiothoracic-and-heart-lung-transplant-intensive-care-unit/cardiothoracic-and-heart-&-lung-transplant-intensive-care-unit.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"cardiac-overview.png",
+    image:"../department-images/cardiothoracic-and-heart-lung-transplant-intensive-care-unit/department-overview.png",
     title:"Department Overview",
     text:"The Cardiothoracic and Heart & Lung Transplant Intensive Care Unit at Rela Institute & Medical Center specializes in advanced care planning for cardiothoracic patients. We provide perioperative management for patients undergoing corrective cardiac surgeries, revascularization procedures, valvular procedures, and thoracic & vascular surgeries.<br/><br/>Our expertise extends to preoperative evaluation and stabilization of heart and lung failure patients awaiting organ transplantation, ensuring they are optimized until a suitable donor organ becomes available. We also provide comprehensive postoperative care for transplant recipients."
 }
 
 const CriticalCareData = {
-    image:"pu-sos.png",
+    image:"../department-images/cardiothoracic-and-heart-lung-transplant-intensive-care-unit/multidisciplinary-critical-care-&-advanced-life-support.png",
     title:"Multidisciplinary Critical Care & Advanced Life Support",
     text:"Our multidisciplinary ICU team includes cardiac surgeons, cardiac anesthesiologists and intensivists, cardiologists, pulmonologists, infectious disease specialists, highly skilled nursing staff, perfusionists, technicians, physician assistants, physiotherapists, nutritionists, and clinical pharmacists. Together, we ensure holistic and specialized care for our patients.<br/><br/>With in-depth expertise in heart and lung anatomy and advanced monitoring techniques, our team delivers high critical care standards.<br/><br/>We are proficient in managing mechanical circulatory support (MCS) devices, including:",
     list:[

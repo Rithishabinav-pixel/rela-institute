@@ -10,18 +10,18 @@ import Accordion from "@/app/components/DepartmentComponents/Accordion/Accordion
 const heroSectionData = {
   title: "Vascular Surgery",
   content: "The world runs on a supply chain that brings us essential goods. The human body is no different and its supply chain is the vascular system.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/vascular-surgery/vascular-surgery.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/vascular-surgery/department-overview.png",
   title: "Department Overview",
   text: "The world runs on a supply chain that brings us essential goods. The human body is no different and its supply chain is the vascular system. A collection of blood vessels of varying sizes, this integrated network circulates essential nutrients and oxygen to the cells of the body for energy generation. They also remove waste compounds and regulate body temperature.<br/><br/>Also known as the circulatory system, it is a vital component of the human body as every functional system depends on the vascular system. Naturally, keeping it healthy is a top priority. Vascular surgery is an effective procedure employed to achieve this."
 }
 
 const whatIsVascularSurgeryData = {
-  image: "pu-sos.png",
+  image: "../department-images/vascular-surgery/what-is-vascular-surgery_.png",
   title: "What is Vascular Surgery?",
   text: "The circulatory system or vascular system is made up of arteries and veins. They do a very important job of transporting blood across the body. Sometimes, a blood clot develops or there is a buildup of plaque restricting blood flow. This blockage can lead to severe complications if left untreated.<br/><br/>Vascular surgery is a surgical sub-speciality that treats such problems in the vascular system."
 }

@@ -14,18 +14,18 @@ const DEPT_URL = "/department/institute-of-trauma-centre-and-care"
 const heroSectionData = {
     title:"Institute of Trauma Centre & Care",
     content:"Rela Hospital is well equipped to treat and provide services to the most high-risk and extreme of injuries. We retain a team of highly trained and experienced surgeons and paramedical staff who work round the clock to handle a variety of conditions.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/institute-of-trauma-centre-and-care/institute-of-trauma-centre-&-care.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/institute-of-trauma-centre-and-care/department-overview.png",
     title:"Department Overview",
     text:"Rela Hospital is well equipped to treat and provide services to the most high-risk and extreme of injuries. We retain a team of highly trained and experienced surgeons and paramedical staff who work round the clock to handle a variety of conditions.<br/><br/>To ensure our patients get the swiftest response, we have an advanced BLS/ACLS /trauma ambulance network with a fleet of world class ambulances catering to a radius of more than 50 kms in and around Chennai. Our highlight is that we have senior emergency specialist on-call round-the-clock who know exactly how best to handle any kind of emergencies. But above all of these, we make critical decisions accurately within seconds because no one knows better about emergencies, saving time, and saves lives. We are honored to be considered having the <strong>best emergency medicine doctors in Chennai</strong>. With specialized advance equipments and infrastructure our team works to optimize the capacity and efficiency to deliver quality care to our patients."
 }
 
 const AchievementsData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-trauma-centre-and-care/achievements.png",
     title:"Achievements",
     list:[
         "First Geriatric Emergency Unit unit in INDIA",

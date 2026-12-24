@@ -20,6 +20,7 @@ const myCustomFont = localFont({
 export const metadata = {
   title: "Rela Hospital - Best Multispecialty Hospital in Chennai",
   description: "Rela Institute is the best multispecialty hospital in Chennai. We deliver high quality medical treatment with expert doctors. Your path to a healthier life starts here.",
+  robots: { index: false, follow: false },
 };
 
 export default function RootLayout({ children }) {
@@ -60,7 +61,9 @@ export default function RootLayout({ children }) {
 
 
         <Header/>
+        <main>
         {children}
+        </main>
         <FloatingLinks/>
 
       

@@ -11,18 +11,18 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Urology",
         content:"The Department of Urology at Rela Hospital is equipped with state-of-the-art facility to diagnose and treat all varieties of urological diseases under one roof.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/urology/department-of-urology.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/urology/department-overview.png",
         title:"Department Overview",
         text:"The Department of Urology at Rela Hospital is equipped with state-of-the-art facility to diagnose and treat all varieties of urological diseases under one roof. Internationally trained urology doctors at our hospital offer minimally invasive treatments for urological cancers, prostate diseases and stone disease and offer latest treatments for erectile dysfunction and urinary incontinence."
     }
 
       const betterData = {
-        image:"pu-sos.png",
+        image:"../department-images/urology/how-they-are-better-than-others.png",
         title:"How they are better than others",
         text:"",
         list:[
@@ -35,7 +35,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
     }
     
       const achievementsData = {
-        image:"pu-sos.png",
+        image:"../department-images/urology/achievements.png",
         title:"Achievements",
         text:"Every hospital has a steady list of achievements. Our biggest achievement is congregating the best doctors, urologists and urological cancer specialists under one single roof.",
        

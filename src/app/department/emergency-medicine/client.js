@@ -9,18 +9,18 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Emergency Medicine",
         content:"In an emergency, every decision matters but the first step stands most crucial. We ensure that our first step covers it all!",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/emergency-medicine/department-of-emergency-medicine.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/emergency-medicine/department-overview.png",
         title:"Department Overview",
         text:"Dr. Rela Hospital is well equipped to treat and provide services to the most high-risk and extreme of injuries. We retain a team of highly trained and experienced surgeons and paramedical staff who work round the clock to handle various conditions.<br/><br/>To ensure our patients get the swiftest response, we have an advanced BLS/ACLS /trauma ambulance network with a fleet of world-class ambulances catering to a more than 50 km radius in and around Chennai. Our highlight is that we have senior emergency specialists on call around the clock who know how best to handle emergencies. But above all of these, we make critical decisions accurately within seconds because no one knows better about emergencies, saving time, and saving lives. We are honoured to be considered the best emergency medicine doctors in Chennai. With specialised advanced equipment and infrastructure, our team works to optimise the capacity and efficiency to deliver quality care to our patients."
     }
 
 const ImageSpaceContentData = {
-    image:"pu-sos.png",
+    image:"../department-images/emergency-medicine/achievements.png",
     title:"Achievements",
     text:"Over 500 paediatric liver transplants have been performed successfully at our emergency care facility, saving the lives of many children.",
     list: [

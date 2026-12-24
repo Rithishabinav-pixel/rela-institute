@@ -9,18 +9,18 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 const heroSectionData = {
     title:"Multidisciplinary Intensive Care Unit",
     content:"The Multidisciplinary Intensive Care Unit (MDICU) at RIMC is a highly specialized critical care facility that manages patients with life-threatening conditions and multi-organ dysfunction.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/multidisciplinary-intensive-care-unit/multidisciplinary-intensive-care-unit.png",
     expertLink:"/department/multidisciplinary-intensive-care-unit/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/multidisciplinary-intensive-care-unit/department-overview.png",
     title:"Department Overview",
     text:"The Multidisciplinary Intensive Care Unit (MDICU) at RIMC is a highly specialized critical care facility that manages patients with life-threatening conditions and multi-organ dysfunction. Equipped with cutting-edge technology and staffed by an expert team, the MDICU ensures the highest level of intensive care, tailored to the unique needs of each patient."
 }
 
 const KeyFeaturesData = {
-    image:"pu-sos.png",
+    image:"../department-images/multidisciplinary-intensive-care-unit/key-features.png",
     title:"Key Features:",
     list:[
         "<strong>Advanced Life Support:</strong> Mechanical ventilation, hemodialysis, and inotropic therapy for vital organ support.",
@@ -35,8 +35,8 @@ const KeyFeaturesData = {
 const DiseasesData = {
     title:"Diseases and Conditions",
     text:"<b>Conditions we treat (Not All Inclusive)</b>",
-    image:"lt-care.png",
-    mobileImage:"lt-care-m.png",
+    image:"../department-images/multidisciplinary-intensive-care-unit/diseases-and-conditions-1.png",
+    mobileImage:"../department-images/multidisciplinary-intensive-care-unit/diseases-and-conditions.png",
     splitList:[
         {
             list:[

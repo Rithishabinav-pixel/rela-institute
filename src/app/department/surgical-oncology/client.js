@@ -10,18 +10,18 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 const heroSectionData = {
     title:"Department of Surgical Oncology",
     content:"Surgical Oncology in Chennai | Advanced Cancer Surgery at Rela Hospital",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/surgical-oncology/department-of-surgical-oncology.png",
     expertLink:"/department/surgical-oncology/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/surgical-oncology/department-overview.png",
     title:"Department Overview",
     text:"Rela Hospital offers advanced Surgical Oncology services in Chennai, delivering comprehensive cancer surgery supported by a robust multidisciplinary care model. Our expert surgical oncologists combine clinical excellence, cutting-edge technology, and compassionate care to ensure safe, evidence-based cancer treatment with a strong focus on outcomes, faster recovery, and long-term quality of life."
 }
 
 const MultidisciplinaryCareData = {
-    image:"pu-sos.png",
+    image:"../department-images/surgical-oncology/multidisciplinary-cancer-care.png",
     title:"Multidisciplinary Cancer Care",
     text:"Every patient benefits from a collaborative treatment approach, where surgical oncologists work closely with:",
     list:[
@@ -43,12 +43,12 @@ const AdvancedTechniquesData = {
         "Cytoreductive Surgery (CRS) with HIPEC for peritoneal surface malignancies",
         "Video-Assisted Thoracoscopic Surgery (VATS) for thoracic cancers"
     ],
-    image:"semi-img.png",
+    image:"../department-images/surgical-oncology/advanced-surgical-oncology-techniques.png",
     departments:[]
 }
 
 const SpecialisedSurgeriesData = {
-    bgImage:"cardiac_legacy.png",
+    bgImage:"../department-images/surgical-oncology/specialised-cancer-surgeries.png",
     title:"Specialised Cancer Surgeries",
     text:"Our Surgical Oncology team manages complex and high-risk cancers, including:",
     list:[
@@ -64,7 +64,7 @@ const SpecialisedSurgeriesData = {
 
 
 const BeyondSurgeryData = {
-    image:"pu-sos.png",
+    image:"../department-images/surgical-oncology/beyond-surgery.png",
     title:"Beyond surgery",
     text:"Patients receive comprehensive supportive oncology care, including:",
 list:[

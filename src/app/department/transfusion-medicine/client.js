@@ -9,18 +9,18 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
        title:"Department of Transfusion Medicine",
        content:"Department of Transfusion Medicine at Rela Hospital provides round the clock facility with complete solutions to patients in need of blood component therapy, therapeutic apheresis, and immunohaematology laboratory diagnostics.",
-       image:"liver-transplant-hero.png",
+       image:"../department-images/transfusion-medicine/department-of-transfusion-medicine.png",
        expertLink:""
    }
 
    const ImageContentData = {
-       image:"pediatric-overview.png",
+       image:"../department-images/transfusion-medicine/department-overview.png",
        title:"Department Overview",
        text:"Department of Transfusion Medicine at Rela Hospital provides round the clock facility with complete solutions to patients in need of blood component therapy, therapeutic apheresis, and immunohaematology laboratory diagnostics. We provide high-quality patient care and hospital services in support of clinical research programs, to pursue research that contributes to our knowledge and practice of transfusion medicine and related technologies, and to provide advanced training in transfusion medicine in India. In the history and development of transfusion medicine, we will be a name that will be mentioned in prominent letters."
    }
 
 const ImageSpaceContentData = {
-    image:"pu-sos.png",
+    image:"../department-images/transfusion-medicine/achievements.png",
     title:"Achievements",
     list:[
         "100% component separation with universal leucodepletion.",

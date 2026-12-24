@@ -11,17 +11,17 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 const heroSectionData = {
     title:"Department of Infectious Disease",
     content:"From your winter sniffles to notorious pneumonia, infectious diseases are one of the most common causes of ailments that haunt us.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/infectious-disease/department-of-infectious-disease.png",
     expertLink:"/department/infectious-disease/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/infectious-disease/department-overview.png",
     title:"Department Overview",
     text:"From your winter sniffles to notorious pneumonia, infectious diseases are one of the most common causes of ailments that haunt us. The culprits behind these diseases are microscopic but their size belies their immense potency. Giant strides in medical research have shed light on these pathogens and have paved the way for novel treatments and recovery protocols. A good number of infectious diseases can be mitigated therapeutically and pose a fraction of the threat they did a century back. However, viral diseases such as Ebola (EVD) still prove to be elusive. Moreover, newer strains of microorganisms that could pose a threat to humans are being discovered on a daily basis making the scope of infectious diseases quite vast."
 }
 
-const transmissionImage = "pu-sos.png";
+const transmissionImage = "../department-images/infectious-disease/what-are-infectious-diseases_.png";
 
 const transmissionData = [
   {
@@ -61,7 +61,7 @@ const transmissionData = [
 ];
 
 const SymptomsData = {
-    image:"pu-sos.png",
+    image:"../department-images/infectious-disease/symptoms-of-infectious-diseases.png",
     title:"Symptoms of Infectious Diseases",
     text:"The symptoms of infectious diseases vary based on the disease. But some common symptoms you can keep an eye out for are:",
     list:[

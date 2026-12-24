@@ -9,12 +9,12 @@ import DoctorsSlider from "@/app/components/DepartmentComponents/DoctorsSlider/D
 const heroSectionData = {
   title: "Ophthalmology",
   content: "The eyes have been crowned as “windows to the soul” but that epithet does not do these sensory organs justice.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/ophthalmology/ophthalmology.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/ophthalmology/department-overview.png",
   title: "Department Overview",
   text: "The eyes have been crowned as “windows to the soul” but that epithet does not do these sensory organs justice. From watching our favorite shows to paying attention to a presentation at work, our eyes are indispensable. The quality of vision should never be compromised and at Rela Hospital, we strive to ensure just that. State-of-the-art equipment and an excellent track-record of our team are the pillars of DRela Hospital’s ophthalmology department.<br/><br/><b>What is ophthalmology?</b><br/>Ophthalmology is the field of medical study which pertains to the conditions of the eye. Ophthalmologists specialize in the treatment and diagnosis of such ailments and also perform corrective surgeries like laser therapy."
 }
@@ -29,7 +29,7 @@ const CtaData = {
 }
 
 const whyRelaData = {
-  image: "pu-sos.png",
+  image: "../department-images/ophthalmology/why-rela.png",
   title: "Why Rela",
   text: "<b>Rela Hospital’s Ophthalmology Department</b><br/>Rela Hospital’s ophthalmology department offers the very best expertise available in ophthalmology.",
   list: [

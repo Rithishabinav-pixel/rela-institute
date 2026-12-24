@@ -7,12 +7,12 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
 const heroSectionData = {
     title:"Department of Anaesthesia and Intensive Care",
     content:"Anesthesia refers to the use of drugs to alleviate pain caused by surgery.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/anaesthesia-intensive-care/department-of-anaesthesia-and-intensive-care.png",
     expertLink:"/department/anaesthesia-intensive-care/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/anaesthesia-intensive-care/department-overview.png",
     title:"Department Overview",
     text:"Anaesthesia is defined as the “loss of sensation.” Anaesthetics are medications that cause anaesthesia. Anesthesia refers to the use of drugs to alleviate pain caused by surgery. These medications are known as anaesthetics. They can be administered through injection, inhalation, topical lotion, spray, eye drops, etc."
 }

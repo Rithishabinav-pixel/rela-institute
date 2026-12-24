@@ -11,12 +11,12 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
  const heroSectionData = {
         title:"Department Of Ear, Nose & Throat",
         content:"The ENT or the ear nose and throat department in Rela Hospital caters to the diagnosis and treatment of people who are suffering from illnesses and disorders pertaining to the Ear, Nose and Throat.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/ear-nose-throat/department-of-ear,-nose-&-throat.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/ear-nose-throat/department-overview.png",
         title:"Department Overview",
         text:"ENT, which stands for Ear, Nose, and Throat, is a specialised medical field that focuses on the diagnosis, treatment, and management of disorders and conditions affecting the ears, nose, throat, and related structures of the head and neck. Also known as otolaryngology, ENT encompasses a broad range of medical issues, from common ailments such as ear infections and allergies to more complex conditions like hearing loss, sinusitis, and throat cancer."
     }
@@ -51,8 +51,8 @@ const faqData = [
  const ContentWithBgRightData = {
         title:"Our Experts at Rela Hospital",
             text:"ENT doctors, also called otolaryngologists or ENT specialists at Rela Hospital, are highly trained medical professionals who provide comprehensive care for patients of all ages, from infants to the elderly. They play a vital role in managing various ear-related issues such as hearing loss, ear infections, balance disorders, and tinnitus. In the realm of nose and sinus health, ENT doctors diagnose and treat conditions like chronic sinusitis, nasal congestion, allergies, and nasal polyps. Additionally, they address throat-related problems, including tonsillitis, voice disorders, swallowing difficulties, and even head and neck cancers.<br/><br/>ENT doctors employ a variety of diagnostic techniques, including physical examinations, imaging tests, and specialised procedures to accurately identify the underlying causes of patients&rsquo; symptoms. Once a diagnosis is made, they develop personalised treatment plans that may involve medication, therapies, or surgical interventions. From minimally invasive procedures like endoscopic sinus surgery and balloon sinuplasty to more complex surgeries such as tonsillectomies and cochlear implants, ENT doctors are trained to perform a wide range of procedures to help their patients find relief and improve their quality of life.",
-        image:"lt-care.png",
-        mobileImage:"lt-care-m.png",
+        image:"../department-images/ear-nose-throat/our-experts-at-rela-hospital.png",
+        mobileImage:"../department-images/ear-nose-throat/our-experts-at-rela-hospital-1.png",
     }
 
 export default function Client({doctorsData}) {
@@ -65,8 +65,8 @@ export default function Client({doctorsData}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
-      <Accordion cardBg={`gray`} positionStyle="single" title="Frequently Asked Questions" AccordionData={faqData}/>
+      <Cta paddingTop={0} CtaData={InfraData}/>
+      <Accordion bg={`gray_bg`} cardBg={``} positionStyle="single" title="Frequently Asked Questions" AccordionData={faqData}/>
     </>
   );
 }

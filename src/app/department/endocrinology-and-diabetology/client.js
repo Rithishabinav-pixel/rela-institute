@@ -13,18 +13,18 @@ const DEPT_URL = "/department/endocrinology-and-diabetology"
 const heroSectionData = {
     title:"Department of Endocrinology and Diabetology",
     content:"The Department of Endocrinology & Diabetology tenders expert care for hormone-related conditions. These hormones are controlled by the pituitary, thyroid and other glands of the endocrine system.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/endocrinology-and-diabetology/department-of-endocrinology-and-diabetology.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/endocrinology-and-diabetology/department-overview.png",
     title:"Department Overview",
     text:"The Department of Endocrinology & Diabetology tenders expert care for hormone-related conditions. These hormones are controlled by the pituitary, thyroid and other glands of the endocrine system. Hormones regulate our body cells, organs, and their functioning. The risk factors, causes and treatment of conditions related to endocrinology and diabetology are elaborated below."
 }
 
 const ContentWithBgData = {
-    bgImage:"cardiac_legacy.png",
+    bgImage:"../department-images/endocrinology-and-diabetology/who-is-an-endocrinologist-and-a-diabetologist_.png",
     title:"Who is an endocrinologist and a diabetologist?",
     list1Title:"Endocrinologist",
     list:[

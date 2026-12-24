@@ -8,12 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
     title:"Rela Centre For Mobility & Movement",
     content:"Mobility Impairment & Movement disorders are a global concern of disability.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/rela-centre-for-mobility-movement/rela-centre-for-mobility-&-movement.png",
     expertLink:"/department/rela-centre-for-mobility-movement/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/rela-centre-for-mobility-movement/department-overview.png",
     title:"Department Overview",
     text:"Mobility Impairment & Movement disorders are a global concern of disability.<br/><br/>Disorders of movement can arise from alterations in chemicals or injury to the brain regions that control movement, leading to increased, reduced, or restricted movements. This affects the delivery of signals needed in initiating or completing a simple movement, such as picking a coffee cup, to a more complex movement, such as walking.<br/><br/>Mobility impairments are a broad range of disabilities that limit the functions of moving limbs. This can occur after an insult to the brain due to a stroke or spinal cord injury.<br/><br/>29th of November is observed as Movement Disorders Day for the first time in the world. Rela Hospital launches Rela Centre for Mobility & Movement to provide the best solution to people suffering from mobility impairments & movement disorders.<br/><br/>This unique & comprehensive centre provides expert solutions concentrated on delivering advanced treatments that help an individual gain independence & full functionalities."
 }

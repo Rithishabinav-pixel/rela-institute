@@ -8,12 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Plastic and Reconstructive Surgery",
         content:"Rela Hospital’s Department of Plastic and Reconstructive Surgery is able to maintain best practice healthcare and patient care outcomes by implementing the latest proven technologies and advanced models of patient care",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/plastic-and-reconstructive-surgery/plastic-and-reconstructive-surgery.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/plastic-and-reconstructive-surgery/department-overview.png",
         title:"Department Overview",
         text:"Rela Hospital&rsquo;s Department of Plastic and Reconstructive Surgery is able to maintain best practice healthcare and patient care outcomes by implementing the latest proven technologies and advanced models of patient care. Our infrastructure and technology are the best in the field and we are intent on helping every patient who gets admitted into our facility.<br/><br/>The reconstructive facial surgery and the types of reconstructive surgery performed at Rela Hospital&rsquo;s Department of Plastic &amp; Reconstructive Surgery are designed with the individual in mind. As experts in treating the various challenges posed by the face, our surgeons are committed to creating individual result for each patient.<br/><br/>We offer advanced surgical procedures and the latest technologies, along with a wealth of specializations. We use a multidisciplinary approach to give patients the very best of care.<br/><br/>Our best plastic surgeons in Chennai are highly skilled in concentrated areas, providing patients with a wide range of expertise including breast reconstruction, cosmetic facial procedures, complete body contouring and advanced wound care.<br/><br/>Using the latest advancements in plastic surgery, we offer compassionate and comprehensive care from the initial consultation with the surgeon to recovery and follow-up."
     }

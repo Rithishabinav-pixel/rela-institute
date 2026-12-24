@@ -11,17 +11,17 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 const heroSectionData = {
   title: "Liver Anaesthesia and Intensive Care",
   content: "Busy schedules and bustling lives tend to push our health down in our priority list. The liver bears the brunt of such a lifestyle and the rising instances of liver-related ailments are a testament to this phenomenon.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/liver-anaesthesia-and-intensive-care/liver-anaesthesia-and-intensive-care.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/liver-anaesthesia-and-intensive-care/department-overview.png",
   title: "Department Overview",
   text: "Busy schedules and bustling lives tend to push our health down in our priority list. The liver bears the brunt of such a lifestyle and the rising instances of liver-related ailments are a testament to this phenomenon. Liver health is pivotal to lead a contented life making liver care and the treatment of liver-related illnesses an important aspect of medical care. Dr Rela’s Dr. Julia Wendon Liver Intensive Care Unit is one of the top hepatology divisions in the country and is equipped with state-of-the-art medical technology to provide care on par with international standards. Named after Prof. Julia Wendon, a pioneer in the field of liver critical care and our mentor; we seek to emulate her principles."
 }
 
-const liverFunctionImage = "pu-sos.png";
+const liverFunctionImage = "../department-images/liver-anaesthesia-and-intensive-care/what-does-the-liver-do_.png";
 
 const liverFunctionData = [
   { title: "Haemoglobin processing", content: "It is a processing centre for haemoglobin as the liver stores iron." },

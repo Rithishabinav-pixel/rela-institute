@@ -10,13 +10,13 @@ const DEPT_URL = "/department/interventional-radiology-and-imaging-services"
 const heroSectionData = {
     title:"Department of Interventional Radiology and Imaging Services",
     content:"Interventional radiology (IR) is a radiological subdiscipline providing minimally invasive treatments performed under image guidance.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/interventional-radiology-and-imaging-services/department-of-interventional-radiology-and-imaging-services.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 // The conference page has no route in this project, so "Read more" keeps the live URL.
 const ImageContentData = {
-    image:"cardiac-overview.png",
+    image:"../department-images/interventional-radiology-and-imaging-services/department-overview.png",
     title:"Department Overview",
     text:"Interventional radiology (IR) is a radiological subdiscipline providing minimally invasive treatments performed under image guidance. As technology advances and high-quality imaging equipment becomes more widely available, IR is able to offer patients and referral physicians a growing number of new treatment options.<br/><br/><strong>2nd Annual National Conference of the Society of Transplant Imaging & Interventions</strong><br/><br/><a href=\"https://www.relainstitute.com/radiology-conference-2023/\" target=\"_blank\" rel=\"noopener noreferrer\">Read more</a>"
 }

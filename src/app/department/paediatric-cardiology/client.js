@@ -11,12 +11,12 @@ const DEPT_URL = "/department/paediatric-cardiology"
 const heroSectionData = {
     title:"Department of Paediatric Cardiology",
     content:"The Department of Paediatric Cardiology at Rela Hospital offers a team-based specialized approach that provides the best care for tender hearts to children.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/paediatric-cardiology/department-of-paediatric-cardiology.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"cardiac-overview.png",
+    image:"../department-images/paediatric-cardiology/department-overview.png",
     title:"Department Overview",
     text:"The Department of Paediatric Cardiology at Rela Hospital offers a team-based specialized approach that provides the best care for tender hearts to children. Our team includes multidisciplinary professionals like Paediatric cardiologists, Interventional cardiologists, Critical care specialist, Cardiothoracic surgeon, other super specialists trained in their respective fields. Paediatric heart care at Rela Hospital is both an art and science where tender hearts are nurtured back to health."
 }

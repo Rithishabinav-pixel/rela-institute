@@ -9,13 +9,13 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
     title:"Department Of Neuroendocrine Tumour",
     content:"Neuroendocrine Tumours are cancers that begin in specialised cells called Neuroendocrine cells. Neuroendocrine cells have traits similar to those of nerve cells and hormone-producing cells.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/neuroendocrine-tumour/department-of-neuroendocrine-tumour.png",
     expertLink:""
 }
 
 const ImageContentData = {
-  image: "liver-transplant-overview.png",
-  title: "Department Of Neuroendocrine Tumour",
+  image: "../department-images/neuroendocrine-tumour/department-overview.png",
+  title: "Department Overview",
   text: "Neuroendocrine Tumours are cancers that begin in specialised cells called Neuroendocrine cells. Neuroendocrine cells have traits similar to those of nerve cells and hormone-producing cells. A Neuroendocrine tumour can start in almost any organ throughout the body. However, it most commonly occurs in the gastrointestinal or GI tract, the lungs, pancreas, appendix, small intestine, and rectum.<br/><br/>Diagnosis and treatment of Neuroendocrine Tumours depend on the type of tumour, its location, whether it produces excess hormones, how aggressive it is, and whether it has spread to other body parts. The centre of excellence will have experts from oncology, pathology, radiology, nuclear medicine, endocrinology, surgery, gastroenterology, and nursing to enhance patient care.<br/><br/>On September 19th, 2022, Rela Hospital, a Multi-Speciality Quaternary Care Hospital at Chrompet, Chennai, launched the “Centre of Excellence for Neuroendocrine Tumours” to provide the highest standard of care and expertise to patients with neuroendocrine tumours in India. The centre was inaugurated by Noble Laureate Prof Ada E.Yonath, who won the Nobel Prize in Chemistry in 2009 for her pioneering discoveries on the structure and function of ribosomes.<br/><br/>Dr. Ilankumaran Kaliamoorthy, CEO of Rela Hospital, said, “We are delighted and honoured to have launched this centre by Prof. Ada. We at Rela Hospital are developing this new speciality or centre of excellence to address this rare tumour.”<br/><br/>Dr. C.S Mani, Senior Consultant- Surgical Oncology, Rela Hospital, said, “Neuroendocrine is a special group of cells scattered all over the body from head to foot. Recently, there has been an increase in the recognition of tumours. A few renowned celebrities like Steve Jobs, Irfan Khan, and Aretha Franklin were affected by this tumour. It is also increasing in incidence worldwide compared to last 10 to 15 years”.<br/><br/>Prof. Ada. E Yonath mentioned, “I am delighted to be here to launch this Neuroendocrine Tumour Centre at Rela Hospital. With the expertise and knowledge of the team of oncologists here, I am confident that patients with this life-threatening cancer will get the best treatment”.",
 };
 
@@ -30,8 +30,8 @@ const treatmentData = [
 ];
 
 const DiseasesData = {
-    image:"fertility-mobile.png",
-    bgImage:"fertility-bg.png",
+    image:"../department-images/neuroendocrine-tumour/diseases-and-conditions-(2).png",
+    bgImage:"../department-images/neuroendocrine-tumour/diseases-and-conditions.png",
     title:"Diseases and Conditions",
     text:"Healthcare providers will diagnose NETs based on the type of NET they believe you have. Endoscopic ultrasonography, for example, could be used to diagnose neuroendocrine pancreatitis. The following are the most commonly used tests:",
     list:[
@@ -87,7 +87,7 @@ export default function Client() {
       title="Treatment"
       text="The most common treatment for NET is surgery. Other treatments may be considered if your tumours are massive or have spread."
       treatmentData={treatmentData}/>
-      <FullImageRightContent noPaddingMobile FullImageRightContentData={DiseasesData}/>
+      <FullImageRightContent  FullImageRightContentData={DiseasesData}/>
       <Accordion positionStyle={`single`} bg="gray_bg" title="Frequently Asked Questions" AccordionData={faqData}/>
     </>
   );

@@ -7,12 +7,12 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
  const heroSectionData = {
         title:"Department of Renal Transplantation",
         content:"A kidney transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/renal-transplantation/department-of-renal-transplantation.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/renal-transplantation/department-overview.png",
         title:"Department Overview",
         text:"A kidney transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.<br/><br/>When the kidneys lose their ability to filter, harmful levels of fluid and waste accumulate in the body, raising blood pressure and leading to kidney failure (end-stage renal disease). End-stage renal disease occurs when the kidneys have lost approximately 90% of their normal function. End-stage renal disease occurs when the kidneys no longer function."
     }

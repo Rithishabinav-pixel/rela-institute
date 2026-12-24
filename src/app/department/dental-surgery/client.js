@@ -11,12 +11,12 @@ const DEPT_URL = "/department/dental-surgery"
 const heroSectionData = {
     title:"Department of Dental Surgery",
     content:"The service here includes hospital dentistry where comprehensive dental care is provided for medically compromised patients integrated with general medicine and other specialities.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/dental-surgery/department-of-dental-surgery.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/dental-surgery/department-overview.png",
     title:"Department Overview",
     text:"The Department of Dental Surgery at Rela Hospital is situated in second floor alongside the several other out patient departments. Our team consists of experienced dentists and visiting consultants. We offer a wide range of services utilizing the recent advancements and technology. The service here includes hospital dentistry where comprehensive dental care is provided for medically compromised patients integrated with general medicine and other specialities. A complete dental check up is a part of several health packages available at the hospital."
 }

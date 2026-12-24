@@ -14,18 +14,18 @@ const IRM_URL = "/department/institute-of-reproductive-medicine"
 const heroSectionData = {
     title:"Institute of Women's Health",
     content:"Women’s Health is a “Comprehensive Perinatal Centre” – a relatively new concept which deals in totality from pre-pregnancy to post-delivery including newborn care under one roof",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/institute-of-womens-health/institute-of-women's-health.png",
     expertLink:"/department/institute-of-womens-health/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/institute-of-womens-health/department-overview.png",
     title:"Department Overview",
     text:"Women’s Health is a “Comprehensive Perinatal Centre” – a relatively new concept that deals in totality from pre-pregnancy to post-delivery, including newborn care under one roof. Although the perinatal period usually covers Pregnancy & delivery, we go a step ahead & provide pre-pregnancy counselling and fertility services.<br/><br/>The Women’s Health Department offers a range of healthcare services designed explicitly for the unique needs of women. These services may include, but are not limited to:<br/><br/>Gynaecological exams and screenings<br/>Obstetrical care, including prenatal and postpartum care<br/>Contraception counselling and management<br/>Menopause management<br/>Treatment for conditions such as endometriosis, pelvic pain, and fibroids<br/>Breast health services, including mammograms and biopsies<br/><br/>Our team of highly trained and compassionate doctors is committed to providing women with personalised, evidence-based care in a welcoming and supportive environment. We strive to empower women to take control of their health and wellness and to support them through every stage of their lives."
 }
 
 const DiagnosticToolsData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-womens-health/diagnostic-tools.png",
     title:"Diagnostic Tools",
     list:[
         "High-Risk Scan",
@@ -37,7 +37,7 @@ const DiagnosticToolsData = {
 }
 
 const FertilityCareData = {
-    image:"fertility-mobile.png",
+    image:"../department-images/institute-of-womens-health/fertility-care.png",
     title:"Fertility Care",
     text:"Rela Institute has set up a state-of-the-art Institute of Reproductive Medicine that provides exceptional Fertility care. We have teamed up with GBR Fertility who has 15 years of experience to provide service at Institute of Reproductive Medicine. Our Reproductive Medicine department provides advanced treatments like PGD, PGS, ERA etc., for our patients who come in advanced age and stage with multiple complications. Expectant mothers who have conceived through assisted reproductive techniques like IVF & ICSI treatment and having other health issues like previous multiple miscarriages, genetic issues, high blood pressure, diabetes, bleeding disorders, thalassemia, etc. needs comprehensive care (link – Department of Reproductive Medicine)<br/><br/><b>Services:</b>",
     list:[
@@ -61,7 +61,7 @@ const FertilityCareData = {
 }
 
 const FetalCareData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-womens-health/fetal-care.png",
     title:"Fetal Care",
     text:"Once pregnancy is confirmed every parent is concerned about well being of the feotus. For expert care we have collaborated with Mediscan Systems who are pioneers in Fetal Medicine with 37 yrs. of experience in Ultrasound and fetal medicine. We provide fetal health Check up scans, growth scans, anamoly scan, etc. So that best care is available at every stages of pregnancy & to treat the unique conditions.<br/><br/><b>Services:</b>",
     list:[
@@ -76,7 +76,7 @@ const FetalCareData = {
 }
 
 const PregnancyCareData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-womens-health/pregnancy-care-&-delivery.png",
     title:"Pregnancy Care & Delivery",
     text:"To treat pregnant mothers with we have an elaborate team of Obstretics & Gyneacology, who will provide the best antenatal care 24×7. We also have experts in allied fields like Medicine, diabetes, etc and any pregnancy related issues like Diabetes Mellitus, Hyoertension, etc are also addressed. (link – Department of Obstretics & Gynaecology)<br/><br/><b>Services:</b>",
     list:[
@@ -94,7 +94,7 @@ const PregnancyCareData = {
 }
 
 const NewbornCareData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-womens-health/new-born-care.png",
     title:"New born Care",
     text:"Neonatal Intensive care (NICU) is the “First home” for many pre-term and sick newborns.Utmost care was taken while designing our neonatal ICU. The best experts in the field are steering their care of babies for the best outcome.<br/><br/>“Neonatal Golden hour” is very important for sick and asphyxiated newborns (babies who do not cry). For accuracy, all diagnostic tools at RELA Institute are the most advanced and at the NICU, we use only equipments that are specially designed for newborns. Every effort is made to ease the discomfort of babies and get them well faster<br/><br/><b>Services :</b>",
     list:[

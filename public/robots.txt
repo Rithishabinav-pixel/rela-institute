@@ -1,5 +1,2 @@
 User-agent: *
-Disallow: /admin
-Disallow: /api/
-
-Sitemap: https://www.relainstitute.com/sitemap.xml
+Disallow: /

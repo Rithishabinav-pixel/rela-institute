@@ -12,18 +12,18 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
     title:"Hepatology & Medical Gastroenterology",
     content:"Dr. Rela Institute & Medical Centre, Chennai",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/hepatology-medical-gastroenterology/hepatology-&-medical-gastroenterology.png",
     expertLink:"/department/hepatology-medical-gastroenterology/team"
 }
 
 const ImageContentData = {
-    image:"liver-transplant-overview.png",
+    image:"../department-images/hepatology-medical-gastroenterology/excellence-in-liver-&-digestive-health-care.png",
     title:"Excellence in Liver & Digestive Health Care",
     text:"At Dr. Rela Institute & Medical Centre, the Institute of Liver Disease & Transplantation integrates world-renowned expertise in Hepatology and Gastroenterology to deliver state-of-the-art, compassionate, and patient-centric care."
 }
 
 const MultidisciplinaryTeamData = {
-    image:"pu-sos.png",
+    image:"../department-images/hepatology-medical-gastroenterology/our-multidisciplinary-team-comprises_.png",
     title:"Our Multidisciplinary Team Comprises:",
     list:[
         "Hepatologists",

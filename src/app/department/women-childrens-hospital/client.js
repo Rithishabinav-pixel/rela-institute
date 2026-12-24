@@ -9,11 +9,11 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
  const heroSectionData = {
         title:"Women Children Hospital",
         content:"Where compassionate care meets expertise.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/women-childrens-hospital/women-children-hospital.png",
     }
 
       const ImageContentData = {
-        image:"liver-transplant-overview.png",
+        image:"../department-images/women-childrens-hospital/department-overview.png",
         title:"Department Overview",
         text:"Welcome to the Women & Children’s Wing at Rela Hospital, where specialised care meets compassion and excellence. Our dedicated wing is designed to cater to the unique healthcare needs of women and children, offering a comprehensive range of services and treatments across various specialties.<br/><br/>At Rela Hospital, we are committed to delivering the highest standard of care for women and children, combining expertise, compassion, and innovation to promote health, healing, and happiness. Your journey to wellness begins here, where every patient is treated with dignity, respect, and personalised attention"
     }

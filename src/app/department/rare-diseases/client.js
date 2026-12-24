@@ -9,37 +9,37 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
     title:"Where Rare Diseases Meet Rare Expertise",
     content:"At Rela Hospital’s Centre of Excellence for Rare Diseases, we believe rare conditions deserve extraordinary care delivered with empathy, precision, and multidisciplinary strength.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/rare-diseases/where-rare-diseases-meet-rare-expertise.png",
     expertLink:""
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/rare-diseases/where-rare-is-not-overlooked.-it’s-understood..png",
     title:"Where Rare is Not Overlooked. It’s Understood.",
     text:"Rare disorders in children can be complex, fast-progressing, and emotionally overwhelming for families. At Rela Hospital, we bring together one of India’s most experienced paediatric teams to diagnose and treat rare conditions, including prolonged jaundice in newborns, rare liver diseases, and inherited metabolic disorders.<br/><br/>We are one of the few centres in India offering combined liver-kidney transplants for complex disorders like Primary Hyperoxaluria, and have earned national recognition for our work in paediatric hepatology, neonatology, and genetic disease care."
 }
 
 const diseasesData = [
   {
-    title: "1. Metabolic Disorders in Children",
+    title: "Metabolic Disorders in Children",
     html: "<p>These disorders occur when a missing or defective enzyme disrupts the body’s ability to process nutrients.</p><p>Common conditions we treat include:</p><ul class=\"common_list\"><li>Galactosemia</li><li>Tyrosinemia</li><li>Methylmalonic Acidemia</li></ul><p>These illnesses may cause toxic build-up and damage to the liver, kidneys, or brain.</p><p>Treatment at Rela includes:</p><ul class=\"common_list\"><li>Metabolic screening</li><li>Enzyme replacement therapy</li><li>Diet and drug-based management</li><li>Transplant where needed</li></ul>"
   },
   {
-    title: "2. Alagille Syndrome",
+    title: "Alagille Syndrome",
     html: "<p>A genetic disorder affecting the bile ducts, heart, and other organs.</p><p>Symptoms include:</p><ul class=\"common_list\"><li>Persistent jaundice</li><li>Heart murmur</li><li>Distinct facial features</li><li>Poor growth</li></ul><p>Our care team provides:</p><ul class=\"common_list\"><li>Genetic testing</li><li>Monitoring of liver, cardiac, and renal function</li><li>Surgical or transplant support if needed</li></ul>"
   },
   {
-    title: "3. Caroli’s Disease",
+    title: "Caroli’s Disease",
     html: "<p>This congenital liver disease causes enlarged bile ducts and can lead to recurrent infections.</p><p>Symptoms include:</p><ul class=\"common_list\"><li>Abdominal pain</li><li>Cholangitis</li><li>Liver cysts</li></ul><p>Treatment at Rela includes:</p><ul class=\"common_list\"><li>Infection management</li><li>Imaging-guided diagnosis</li><li>Surgery or transplant in severe cases</li></ul>"
   },
   {
-    title: "4. PFIC (Progressive Familial Intrahepatic Cholestasis)",
+    title: "PFIC (Progressive Familial Intrahepatic Cholestasis)",
     html: "<p>A group of inherited liver disorders that prevent bile from flowing properly, leading to progressive liver damage.</p><p>Symptoms include:</p><ul class=\"common_list\"><li>Severe itching</li><li>Chronic jaundice</li><li>Growth delay</li></ul><p>Treatment at Rela includes:</p><ul class=\"common_list\"><li>Genetic confirmation</li><li>Medical management</li><li>Timely liver transplantation when necessary</li></ul>"
   }
 ];
 
 const WhyChooseData = {
-    image:"pu-sos.png",
+    image:"../department-images/rare-diseases/why-choose-rela_.png",
     title:"Why Choose Rela?",
     list:[
         "One of India’s few centres with proven success in combined liver-kidney transplants",

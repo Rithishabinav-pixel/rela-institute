@@ -8,12 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
   title: "Centre for Hearing, Communication &amp; Swallow Sciences",
   content: "Centre for Hearing, communication & swallow sciences is one of the advanced centres to offer comprehensive acute and long-term care to people across age groups, from newborns to geriatrics, with hearing, speaking, swallowing and cognition issues which are important for the development of an individual.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/centre-for-hearing-communication-swallow-sciences/centre-for-hearing,-communication-&-swallow-sciences.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/centre-for-hearing-communication-swallow-sciences/department-overview.png",
   title: "Department Overview",
   text: "Centre for Hearing, communication &amp; swallow sciences is one of the advanced centres to offer comprehensive acute and long-term care to people across age groups, from newborns to geriatrics, with hearing, speaking, swallowing and cognition issues which are important for the development of an individual.<br/><br/>This centre works as a core multidisciplinary team consisting of Speech-Language Pathologists and Audiologists to provide inter-professional collaborative care to patients.<br/><br/>Speech Language Pathologists are highly specialised experts involved in identifying, evaluating and treating people with all types of speech, language, social communication, cognitive-communication and swallow disorders.<br/><br/>Audiologists are experts involved in the diagnosis &amp; management of hearing and balance disorders of various origins.<br/><br/>Our experts work closely with Neurologists, Neurosurgeons, Surgical, Radiation, Medical Oncologists, Gastroenterologists, Otorhinolaryngologists, Cardio Thoracic, Critical Care, Internal Medicine, Paediatricians, Nuclear Medicine, Spine &amp; Orthopaedic Specialities."
 }
@@ -58,7 +58,7 @@ const servicesData = [
 ]
 
 const whyRelaData = {
-  image: "pu-sos.png",
+  image: "../department-images/centre-for-hearing-communication-swallow-sciences/why-rela.png",
   title: "Why Rela",
   text: "Centre for Hearing, Communication &amp; Swallow Sciences at Rela Hospital serves as a holistic unit caring for people across age groups from birth to senescence multidimensionally, including Hearing, Speech, Swallow, Cognition, Development, and Communication making it one of its kind."
 }

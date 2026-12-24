@@ -10,12 +10,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Institute of Reproductive Medicine",
         content:"Infertility or inability to procreate, is unfortunately a major issue that is being confronted by millions of couples across the globe. Reproductive system is quite a complex structure in the human body, where physical, mental, hormonal, emotional factors should align for the reproductive health to be fully functional.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/institute-of-reproductive-medicine/institute-of-reproductive-medicine.png",
     }
 
 
         const ImageContentData = {
-        image:"liver-transplant-overview.png",
+        image:"../department-images/institute-of-reproductive-medicine/department-overview.png",
         title:"Department Overview",
         text:"Rela Institute has set up a state-of-the-art Institute of Reproductive Medicine that provides exceptional Fertility care. We have teamed up with GBR Fertility who has 15 years of experience to provide service at Institute of Reproductive Medicine. Our Reproductive Medicine department provides advanced treatments like PGD, PGS, ERA etc., for our patients who come in advanced age and stage with multiple complications. Expectant mothers who have conceived through assisted reproductive techniques like IVF & ICSI treatment and having other health issues like previous multiple miscarriages, genetic issues, high blood pressure, diabetes, bleeding disorders, thalassemia, etc. needs comprehensive care."
     }

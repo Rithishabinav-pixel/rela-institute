@@ -11,18 +11,18 @@ const DEPT_URL = "/department/endocrine-surgery"
 const heroSectionData = {
     title:"Endocrine Surgery",
     content:"Endocrine Surgery is a relatively modern and quite an advanced medical speciality that has garnered pace in the last two decades for treating various anomalies and health conditions related to endocrine glands.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/endocrine-surgery/endocrine-surgery.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/endocrine-surgery/department-overview.png",
     title:"Department Overview",
     text:"Endocrine Surgery is a relatively modern and quite an advanced medical speciality that has garnered pace in the last two decades for treating various anomalies and health conditions related to endocrine glands.<br/><br/>We all know that hormones play a crucial role in both our physical and mental wellbeing and they are produced by many parts in the human body. However, the group of major glands that form the endocrine system include – thyroid, parathyroid, adrenal, pituitary, hypothalamus and some neuroendocrine glands that secrete hormones for triggering a specific response in other cells of the body. Hormones are like chemical messengers that get secreted directly into blood for aiding in countless number of bodily processes and functions like appetite regulation, growth, fluid balance, weight control et al and any amount of discrepancies in these can play a havoc with the health.<br/><br/>The most common endocrine disorders that are being vastly reported these days belong to the malfunctioning of thyroid, parathyroid, adrenal, thymus, pancreatic and breast. Contrary to the belief, not all endocrine disorders would need a surgical intervention, as many can be managed with the help of medications.<br/><br/>However, in severe cases an expert endocrine surgeon is required to restore the proper functioning of the gland and to regulate the hormonal disorders. The Department of Endocrine Surgery at Dr Rela Hospital caters to the patients suffering from endocrine related medical conditions and aids them in finding a solace from many chronic ailments."
 }
 
 const WhoNeedsData = {
-    image:"pu-sos.png",
+    image:"../department-images/endocrine-surgery/who-needs-to-visit-an-endocrine-surgeon_.png",
     title:"Who Needs To Visit An Endocrine Surgeon?",
     text:"The speciality of endocrine system is super vast and patients dealing with severe hormonal disorders may need the care of an endocrine surgeon. The following are the few conditions in which an endocrine surgeon needs to step in. However, we recommend visiting the specialist in person to understand if a surgical intervention is actually required.",
     list:[

@@ -43,7 +43,6 @@ export default function ImageContent({ ImageContentData }) {
               src={`/assets/images/${ImageContentData.image}`}
               width={742}
               height={580}
-
               alt={ImageContentData.title || ''}
             />
             <DepartmentImageDimensions sizes={[{ width: 742, height: 580 }]} />

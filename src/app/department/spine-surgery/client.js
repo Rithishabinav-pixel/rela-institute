@@ -13,17 +13,15 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Spine Surgery",
         content:"Spine surgery is a medical procedure that involves surgical interventions performed on the spine to address various conditions affecting the vertebral column.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/spine-surgery/department-of-spine-surgery.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/spine-surgery/department-overview.png",
         title:"Department Overview",
         text:"Spine surgery is a medical procedure that involves surgical interventions performed on the spine to address various conditions affecting the vertebral column. It aims to alleviate pain, restore functionality, and improve the overall quality of life for individuals experiencing spine-related issues. Spine surgery can range from minimally invasive to more complex surgeries, depending on the specific condition and severity."
     }
-
-const achievementImage = "pu-sos.png";
 
 const achievementData = [
   {
@@ -129,13 +127,13 @@ const treatmentsData = [
 
 
  const whyChooseData = {
-        image:"pu-sos.png",
+        image:"../department-images/spine-surgery/who-needs-spine-surgery_.png",
         title:"Who Needs Spine Surgery?",
         text:"Spine surgery may be recommended for individuals who experience persistent back or neck pain that significantly affects their daily activities and quality of life. Conservative treatments, such as medication, physical therapy, or injections, are typically tried first. However, if these methods fail to provide sufficient relief, surgery may be considered. Common conditions that may require spine surgery include herniated discs, spinal deformities (e.g., scoliosis), spinal tumors, spinal stenosis, and spinal fractures.",
     }
 
      const risksData = {
-        image:"pu-sos.png",
+        image:"../department-images/spine-surgery/risks-of-spine-surgery.png",
         title:"Risks of Spine Surgery",
         text:"Like any surgical procedure, spine surgery carries certain risks. These risks can include infection, bleeding, blood clots, nerve damage, spinal fluid leaks, adverse reactions to anaesthesia, and the potential need for additional surgeries. However, it is important to note that serious complications are relatively rare, and the benefits of surgery often outweigh the risks. Patients should discuss the potential risks and benefits with their healthcare provider before making a decision.",
     }
@@ -162,15 +160,15 @@ const BenefitsData = [
 
 
 const FullImageRightContentData ={
-  image:"fertility-mobile.png",
-  bgImage:"fertility-bg.png",
+  image:"../department-images/spine-surgery/recovery-of-spine-surgery-2.png",
+  bgImage:"../department-images/spine-surgery/recovery-of-spine-surgery-1.png",
   title:"Recovery of Spine Surgery",
   text:"The recovery process following spine surgery varies depending on the type and complexity of the procedure, as well as individual factors. It typically involves post-operative pain management, physical therapy, and gradually returning to normal activities. The recovery duration can range from several weeks to several months, and patients are closely monitored during this time. Regular follow-up visits with the surgeon are scheduled to monitor progress, address any concerns, and adjust the recovery plan as needed.",
 
 }
 
    const whenData = {
-        image:"pu-sos.png",
+        image:"../department-images/spine-surgery/who-to-see-and-when-to-see_.png",
         title:"Who to See and When to See?",
         text:"If you are experiencing persistent back or neck pain that affects your daily life, it is advisable to consult a healthcare professional specialising in spine-related conditions. Start by visiting a neurosurgeon and orthopaedic surgeons who can evaluate your symptoms and recommend further assessment or refer you to a spine surgeon if necessary. The healthcare professional will assess your condition, review your medical history, conduct physical examinations, and order diagnostic tests to determine the appropriate course of treatment, including the possibility of spine surgery.",
     }
@@ -187,7 +185,7 @@ export default function Client() {
 type="image_with_accordion"
 bg={`gray_bg`}
 reverse={true}
-image={achievementImage}
+image={"../department-images/spine-surgery/achievements.png"}
 title="Achievements"
 text="We are a team of experts in the Management of Complex Road Traffic Accidents, Head Injuries and Polytrauma. We have been successfully rendering Neurosurgical services inclusive of developmental malformations, brain tumours, spine disorders and intracranial vascular pathologies across any age, antenatal, newborn, adults and even geriatric patients in their 9th decade."
 AccordionData={achievementData}/>
@@ -206,7 +204,7 @@ AccordionData={achievementData}/>
 type="image_with_accordion"
 bg={`gray_bg`}
 reverse={true}
-image={achievementImage}
+image={"../department-images/spine-surgery/benefits-of-spine-surgery.png"}
 title="Benefits of Spine Surgery"
 text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus porta justo est, imperdiet consequat sapien gravida in. Praesent porta vitae nisi eu imperdiet. "
 AccordionData={BenefitsData}/>

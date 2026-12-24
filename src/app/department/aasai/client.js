@@ -11,24 +11,24 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
     title:"AASAI – Rela’s Fertility Unit.",
     content:"Where compassionate care meets advanced reproductive science, right here in Chennai.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/aasai/aasai-–-rela’s-fertility-unit..png",
     expertLink:""
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/aasai/department-overview.png",
     title:"Department Overview",
     text:"<strong>Where Hope Finds a Way Forward</strong><br/><br/>AASAI, which means “hope” or “desire” in Tamil, stands for more than just treatment—it embodies the aspirations, courage, and emotional journey every couple carries. At Rela Hospital, we believe fertility care should address not only the biological but also the emotional and personal dimensions of parenthood.<br/><br/>Born out of a deep commitment to making fertility care more accessible, compassionate, and science-backed, AASAI offers a full spectrum of services—from affordable minimal interventions to advanced, proven pathways like IVF and ICSI.<br/><br/>We don’t just help you conceive. We walk with you—every question, every test, every heartbeat of hope."
 }
 
 const VisionMissionData = {
-    bgImage:"cardiac_legacy.png",
+    bgImage:"../department-images/aasai/our-vision-and-our-mission.png",
     title:"Our Vision and Our Mission",
     text:"<b>Our Vision</b><br/>AASAI was carved from a vision to make fertility care a journey of hope, affordability, and pride, whether through early interventions or scientifically advanced treatments. We aim to support every couple in embracing parenthood confidently, holding their bundle of joy with trust and pride.<br/><br/><b>Our Mission</b><br/>To create widespread awareness that early fertility intervention matters. At AASAI, we encourage couples who have been married for a year and are unable to conceive to seek timely support, because early diagnosis and treatment can dramatically improve outcomes and reduce the number of cycles needed."
 }
 
 const CoreValuesData = {
-    image:"pu-sos.png",
+    image:"../department-images/aasai/our-core-values.png",
     title:"Our Core Values",
     text:"AASAI is built on the foundation of values that guide every couple’s path to parenthood:",
     list:[
@@ -42,8 +42,8 @@ const CoreValuesData = {
 }
 
 const LeadConsultantData = {
-    image:"fertility-mobile.png",
-    bgImage:"fertility-bg.png",
+    image:"../department-images/aasai/a-word-from-our-lead-consultant-1.png",
+    bgImage:"../department-images/aasai/a-word-from-our-lead-consultant.png",
     title:"A Word from Our Lead Consultant",
     text:"“At AASAI, we don’t just treat medical cases—we listen, we understand, and we care. Every couple’s story is seen as whole and is unique, and so is our individualized treatment protocol. With ethical, evidence-based treatment, transparency, and compassion, we are here to help you start the next chapter of your life—to embark on the journey with positive emotions.”",
     text2:"<em>— Dr. S. Gayathri Devi</em><br/><em>Clinical Director, Institute of Reproductive Medicine</em>"
@@ -76,7 +76,7 @@ const whyChooseData = [
   }
 ];
 
-const whyChooseImage = "pu-sos.png";
+const whyChooseImage = "../department-images/aasai/why-choose-aasai-–-rela-fertility-unit.png";
 
 const treatmentText = (
   <>

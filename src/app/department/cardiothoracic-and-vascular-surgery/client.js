@@ -16,13 +16,13 @@ const heroSectionData = {
 }
 
 const ImageContentData = {
-    image:"cardiac-overview.png",
+    image:"../department-images/cardiothoracic-and-vascular-surgery/department-overview.png",
     title:"Department Overview",
     text:"The heart is an incredible muscular organ and the lifeline of human body. Our mere existence depends on its functioning and how it aids other vital organs in the absorption of nutrients, flushing out wastes, even as it pumps us with oxygen.<br/><br/>But do you know that a lot happens between the contractions and relaxations of heart? It plays a pivotal role in the physiology of the human existence.<br/><br/>In these days and times of hectic and unhealthy lifestyle and poor habits, we are putting the heart under tremendous stress, pressure. Cardiovascular diseases among the youth have become quite common, with medical fraternity across the globe voicing its strong concerns over growing instances of untimely deaths.<br/><br/>Unfortunately, cardiovascular diseases are the most common cause of deaths across the world, often caused due to stroke and coronary artery disease. And to effectively treat these conditions like coronary artery disease, leaking heart valves, blockages in the heart valve the patients would require the expertise of Cardiothoracic surgeons, Cardiac Anesthetists, Cardiac Intensivists, besides extensively trained paramedical staff including nurses, dieticians, rehabilitationists and more.<br/><br/>Besides issues related to the heart, Cardiothoracic surgeons offer various invasive or surgical procedures involving lungs, mediastinum, thymus etc. based on their specialty.<br/><br/>The Cardiothoracic and Vascular Surgery (CTVS) at Dr Rela Hospital, Chennai offers outstanding care and treatment facilities to various conditions related to heart and lung. Our exceptionally trained doctors deal with complex cardiac cases like advanced heart failure, which would require surgical intervention.<br/><br/>The team of dedicated and compassionate Cardiovascular and Thoracic specialists backed by several years of hands-on experience work-in-tandem with other specialty departments including pulmonary medicine, cardiology, endocrinologists and Intensivists, providing complete heart and lung care.<br/><br/>We at Dr Rela Hospital, Chennai strongly believe that preventive health-checkups, right diagnosis and advanced medical care are the key to avert or treat the worst health conditions.<br/><br/>To know more about our services, treatments and procedures, please read on…"
 }
 
 const AchievementsData = {
-    image:"pu-sos.png",
+    image:"../department-images/cardiothoracic-and-vascular-surgery/achievements.png",
     title:"Achievements",
     list:[
         "Performed more than 5,000 cardiac procedures over the last ten years.",

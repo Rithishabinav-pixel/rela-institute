@@ -8,12 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Pancreatic Transplantation",
         content:"Pancreas transplantation for treatment of diabetes has evolved significantly since its inception in 1960’s. Most pancreas transplant recipients find the transition for transplantation easier than continued insulin therapy.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/pancreatic-transplantation/pancreatic-transplantation.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/pancreatic-transplantation/department-overview.png",
         title:"Department Overview",
         text:"<b>Overview of Pancreatic Transplantation</b><br/><br/>Pancreas transplantation for treatment of diabetes has evolved significantly since its inception in 1960&rsquo;s. Most pancreas transplant recipients find the transition for transplantation easier than continued insulin therapy.There is enough compelling evidence that pancreas transplant is not only acutely life-enhancing, but also life-saving. Although other complementary therapies are currently actively being investigated for the treatment of diabetes such as implantable insulin pumps, gene therapy and artificial pancreas, there is currently none proven to be more beneficial than a pancreas transplant. It goes without saying that pancreas transplant offers the &lsquo;best medical therapy&rsquo; for type 1 diabetes and selected type 2 diabetes patients."
     }

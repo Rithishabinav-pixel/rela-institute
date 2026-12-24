@@ -12,18 +12,18 @@ const DEPT_URL = "/department/nephrology"
 const heroSectionData = {
     title:"Department of Nephrology",
     content:"Renal medicine is an exciting field in modern era and essential one considering the growing prevalence of diabetes and metabolic syndrome. It is important to diagnose renal disease at an early stage as it helps to treat or delay the progression of renal disease",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/nephrology/department-of-nephrology.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"liver-transplant-overview.png",
+    image:"../department-images/nephrology/department-overview.png",
     title:"Department Overview",
     text:"Renal medicine is an exciting field in modern era and essential one considering the growing prevalence of diabetes and metabolic syndrome. It is important to diagnose renal disease at an early stage as it helps to treat or delay the progression of renal disease. Acute kidney injury may be fully recoverable, if diagnosed early and provided the inciting factors are duly addressed. At times, we need to support kidneys if they are failing, with renal replacement therapies (Intermittent hemodialysis for hemodynamically stable patients and slow low efficiency dialysis and continuous renal replacement therapy for hemodynamically unstable patients).<br/><br/>For patients with long standing renal failure, renal replacement therapy is necessary. Options include hemodialysis (blood purification with extracorporeal machine), peritoneal dialysis (dialysis using patients own abdominal cavity), renal transplant (implanting new kidney into the patient’s body from a voluntary live donor or from a deceased donor). The best form of renal replacement therapy is renal transplant.<br/><br/>Diagnostic field includes ultrasound abdomen, CT KUB with and without contrast, MRI abdomen, conventional renal angiograms, micturating cystourethrogram, intravenous urogramand renal biopsy. Renal biopsies are done under ultrasound guidance and needs angioembolization of renal arteries in the scenario of undue bleeding.<br/><br/>We, at Rela’s institute, offer state of art preventive, diagnostic, therapeutic and interventional nephrology services. We are reputed to have best nephrologist in Chennai, Tamil Nadu. In simpler terms, we have the top kidney specialist in Chennai."
 }
 
 const AchievementsData = {
-    image:"pu-sos.png",
+    image:"../department-images/nephrology/achievements.png",
     title:"Achievements",
     list:[
         "Performed combined liver and kidney transplant; sequential liver and kidney transplant with very good outcomes.",

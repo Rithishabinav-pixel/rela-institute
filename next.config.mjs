@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   /* config options here */
+    images: {
+    qualities: [50, 75, 90, 100],
+  },
   reactCompiler: true,
   poweredByHeader: false,
   experimental: {
@@ -88,15 +91,8 @@ const nextConfig = {
           },
           { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
           { key: 'Content-Security-Policy-Report-Only', value: csp },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
         ],
-      },
-      {
-        source: '/admin/:path*',
-        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
-      },
-      {
-        source: '/api/:path*',
-        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
       },
     ];
   },
