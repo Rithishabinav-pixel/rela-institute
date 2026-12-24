@@ -12,25 +12,25 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
     title:"Institute of Anaesthesia & Critical Care",
     content:"Anaesthesia is defined as the \"loss of sensation.\" Anaesthetics are medications that cause anaesthesia. Anesthesia refers to the use of drugs to alleviate pain caused by surgery. These medications are known as anaesthetics.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/institute-of-anesthesia-and-critical-care/institute-of-anaesthesia-and-critical-care.png",
     expertLink:"/department/institute-of-anesthesia-and-critical-care/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/institute-of-anesthesia-and-critical-care/department-overview.png",
     title:"Department Overview",
     text:"Anaesthesia is defined as the “loss of sensation.” Anaesthetics are medications that cause anaesthesia. Anesthesia refers to the use of drugs to alleviate pain caused by surgery. These medications are known as anaesthetics. They can be administered through injection, inhalation, topical lotion, spray, eye drops, etc."
 }
 
 const WhyAnaesthesiaData = {
-    image:"pu-sos.png",
+    image:"../department-images/institute-of-anesthesia-and-critical-care/why-is-anaesthesia-used_.png",
     title:"Why is anaesthesia used?",
     text:"Minor procedures, such as tooth filling, may require anaesthesia. It might be used through childbirth or other procedures like colonoscopies. An anaesthetic may be administered by a dentist, nurse, or doctor in some cases."
 }
 
 const TypesOfAnaesthesiaData = {
-    image:"fertility-mobile.png",
-    bgImage:"fertility-bg.png",
+    image:"../department-images/institute-of-anesthesia-and-critical-care/different-types-of-anaesthesia-2.png",
+    bgImage:"../department-images/institute-of-anesthesia-and-critical-care/different-types-of-anaesthesia.png",
     title:"Different types of anaesthesia",
     text:"Anaesthesia is primarily divided into three types:",
     list:[

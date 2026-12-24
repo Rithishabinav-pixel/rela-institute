@@ -55,11 +55,11 @@ export default function ImageContent({ ImageContentData }) {
               {ImageContentData.title}
             </h2>
 
-            <p
-              dangerouslySetInnerHTML={{
-                __html: desktop ? displayText : text
-              }}
-            />
+            <div
+  dangerouslySetInnerHTML={{
+    __html: desktop ? displayText : text
+  }}
+/>
             
 
             {isLongText && desktop && (

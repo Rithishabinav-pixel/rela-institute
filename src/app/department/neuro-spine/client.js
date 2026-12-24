@@ -9,12 +9,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department Of Neuro Spine",
         content:"Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/neuro-spine/department-of-neuro-spine.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/neuro-spine/department-overview.png",
         title:"Department Overview",
         text:"Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries. It is driven by a full time fellowship trained spine surgeon &amp; his team with more than 10 year experience in dealing with complex spinal deformity correction, mini invasive fusion and deformity surgeries for accelerated recovery, microscopic disc surgeries, motion preserving disc replacement surgeries and complex fracture reconstructions."
     }

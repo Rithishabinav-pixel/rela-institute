@@ -9,25 +9,25 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 const heroSectionData = {
     title:"Department of Paediatric Liver Transplantation",
     content:"Paediatric liver transplant programme at Rela Hospital, is one of the world's largest children liver transplant programs. With more than 100 Paediatric liver transplants per year in 2022, it has evolved as the largest Paediatric liver transplant programme.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/paediatric-liver-transplantation/department-of-paediatric-liver-transplantation.png",
     expertLink:""
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/paediatric-liver-transplantation/department-overview.png",
     title:"Department Overview",
     text:"Paediatric liver transplant programme at Rela Hospital, is one of the world’s largest children liver transplant programs. With more than 100 Paediatric liver transplants per year in 2022, it has evolved as the largest Paediatric liver transplant programme."
 }
 
 const WhyChooseData = {
-    image:"pu-sos.png",
+    image:"../department-images/paediatric-liver-transplantation/why-choose-rela-hospital-for-paediatric-liver-transplantation.png",
     title:"Why choose Rela Hospital For Paediatric liver transplantation",
     text:"Children are not little adults; their anatomy, Physiology and requirements vary significantly. With this in mind, the visionary founder and chairman, Prof Mohamed Rela, set up an exclusive multidisciplinary team of Paediatric hepatologists, a paediatric intensivists and anaesthetists who can deal with children’s liver problems. Prof Mohamed Rela is well known for his expertise in Paediatric liver transplantation, with over 1000 Paediatric transplants performed by him. He has devised new surgical techniques to overcome the practical problems that happen during Paediatric liver transplantation. Due to this, liver transplantation is possible even in very small infants ( # Sivansh from Nepal)."
 }
 
 const ProgrammeData = {
-    bgImage:"rela-vision-bg.png",
-    image:"rela-vision.png",
+    bgImage:"../department-images/paediatric-liver-transplantation/paediatric-liver-transplant-programme-@-rela-hospital-1.png",
+    image:"../department-images/paediatric-liver-transplantation/paediatric-liver-transplant-programme-@-rela-hospital.png",
     title:"Paediatric liver transplant programme @ Rela Hospital",
     text:"We offer liver transplants for various types of liver disease. Some liver diseases are associated with liver cirrhosis, while some of the disorders, particularly metabolic , Where the liver can look normal. Apart from liver transplantation, the team provides hepatobiliary surgery for children."
 }

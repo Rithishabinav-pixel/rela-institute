@@ -12,7 +12,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Cardiology",
         content:"Heart, the vital muscular organ in the human body is what defines our overall wellbeing. If you are heart healthy, it means your body’s physiology is functioning at its optimal level",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/cardiology/department-of-cardiology.png",
         expertLink:""
     }
 
@@ -81,7 +81,7 @@ const treatmentData = [
 
  const ContentVectorImageData = {
   title:"Diseases and Conditions",
-  image:"so-about-img.png",
+  image:"../department-images/cardiology/diseases-and-conditions.png",
   list:[
     "Coronary Artery Disease (CAD)",
     "Heart Arrhythmias",

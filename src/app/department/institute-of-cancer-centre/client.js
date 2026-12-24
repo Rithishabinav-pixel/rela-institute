@@ -13,12 +13,12 @@ import Accordion from "@/app/components/DepartmentComponents/Accordion/Accordion
 const heroSectionData = {
   title: "Institute of Cancer Centre",
   content: "“Cancer is Curable If Treated Early” – Rela Hospital understands that the road to free oneself from Cancer is the most difficult to travel through.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/institute-of-cancer-centre/institute-of-cancer-centre.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/institute-of-cancer-centre/department-overview.png",
   title: "Department Overview",
   text: "“CANCER IS CURABLE IF TREATED EARLY”<br/><br/>Rela Hospital understands that the road to free oneself from Cancer is the most difficult to travel through. That is why with the strong motivation of our trained healthcare professionals, we are directing our entire focus on improving the patient’s quality of life. Adding a boon to the existing patient-care centre is the Rela Cancer Centre, our latest unit that will outgrow the standards of safe treatment through innovation and compassion to ensure we stand by your side so that you are not left alone in this battle. Your successful cure is the ultimate destination.<br/><br/>An oncologist is a doctor who treats cancer and provides medical care for a person diagnosed with cancer. An oncologist may also be called a cancer specialist."
 }
@@ -51,8 +51,8 @@ const treatmentData = [
 ]
 
 const ServicesData = {
-  image: "fertility-mobile.png",
-  bgImage: "fertility-bg.png",
+  image: "../department-images/institute-of-cancer-centre/services-1.png",
+  bgImage: "../department-images/institute-of-cancer-centre/services.png",
   title: "Services",
   text: "Rela’s multispeciality hospital offers state-of-the-art preventive, diagnostic, therapeutic, and interventional oncology services. In addition, we are reputed to have the best oncologists in Chennai, Tamil Nadu.<br/><br/><b>Paediatric Oncology</b><br/>The team of Paediatric Cancer specialists offers holistic care for children, adolescents, and young adults with all types of cancers. Cancers in children are unique, and we understand their special needs, providing them with comprehensive, compassionate care from diagnosis through recovery. All children newly diagnosed with cancer are evaluated, discussed in a multidisciplinary tumour board, and chemotherapy is instituted as per international standard protocols. The various childhood cancers treated include:",
   list: [
@@ -78,7 +78,7 @@ const InfraData = {
 }
 
 const whyRelaData = {
-  image: "pu-sos.png",
+  image: "../department-images/institute-of-cancer-centre/why-rela.png",
   title: "Why Rela",
   text: "Not all cancers are identical, so we strive to provide individualistic patient care. Despite being built with advanced technology, patients will be treated under a team of Expert oncologists trained to make every decision by keeping a patient’s safety in mind. As a result, the treatments are always customised to provide specialised care to our patients."
 }

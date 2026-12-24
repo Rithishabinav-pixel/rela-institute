@@ -22,19 +22,34 @@ export default function DoctorCard({doctor,cardStyle,type,onClick}) {
     <p className={style.position}>{doctor.mainPosition ?? doctor.position}</p>
 </div>
 
-{type?
-<button
-  type="button"
-  onClick={type === 'popup' ? onClick : undefined}
-  aria-label={doctor.name ? `View ${doctor.name}'s profile` : 'View profile'}
->
-<Image src="/assets/images/doctor-arrow.svg" width={40} height={40} alt=''/>
-</button>
-:
-<Link href={doctor.link} aria-label={doctor.name ? `View ${doctor.name}'s profile` : 'View doctor profile'}>
-<Image src="/assets/images/doctor-arrow.svg" width={40} height={40} alt=''/>
-</Link>
-}
+{type === "popup" ? (
+    <button
+        type="button"
+        onClick={onClick}
+        aria-label={doctor.name ? `View ${doctor.name}'s profile` : "View profile"}
+    >
+        <Image
+            src="/assets/images/doctor-arrow.svg"
+            width={40}
+            height={40}
+            alt=""
+        />
+    </button>
+) : (
+    doctor.link && (
+        <Link
+            href={doctor.link}
+            aria-label={doctor.name ? `View ${doctor.name}'s profile` : "View doctor profile"}
+        >
+            <Image
+                src="/assets/images/doctor-arrow.svg"
+                width={40}
+                height={40}
+                alt=""
+            />
+        </Link>
+    )
+)}
 
 </div>
 

@@ -18,34 +18,30 @@ import DoctorCard from '../components/UI/DoctorCard'
 
 const leadersData = [
     {
-        image:"/assets/images/rela-l.png",
-        name:"Prof. Mohamed Rela",
-        speciality:"Liver Transplant Surgery",
-        position:"Chairman",
-        link:"#"
+        image: "/assets/images/rk.png",
+        name: "Mr. Ramesh Krishnan",
+        speciality: "",
+        position: "Executive Director",
     },
-     {
-        image:"/assets/images/gauthaman-l.png",
-        name:"Dr. DC Gauthaman",
-        speciality:"MBBS, MS (Ortho), MBA",
-        position:"Medical Director",
-        link:"#"
+    {
+        image: "/assets/images/gauthaman-l.png",
+        name: "Dr. DC Gauthaman",
+        speciality: "MBBS, MS (Ortho), MBA",
+        position: "Medical Director",
     },
-     {
-        image:"/assets/images/gomathy-l.png",
-        name:"Dr. Gomathy Narasimhan",
-        speciality:"MBBS, MS, ASTS Fellowship (USA), GMHE (IIMB)",
-        position:"Chairman, Medical Advisory Board",
-        link:"#"
+    {
+        image: "/assets/images/jp.png",
+        name: "Dr. J. Prabhakaran",
+        speciality: "MBBS, MD (Internal Medicine)",
+        position: "Chairman MAB",
     },
-     {
-        image:"/assets/images/farouk-l.png",
-        name:"Mr. Mohammed Farouk",
-        speciality:"",
-        position:"Chief Operating Officer",
-        link:"#"
+    {
+        image: "/assets/images/farouk-l.png",
+        name: "Mr. Mohammed Farouk",
+        speciality: "",
+        position: "Chief Operating Officer",
     },
-]
+];
 
 
 const partnerData = [

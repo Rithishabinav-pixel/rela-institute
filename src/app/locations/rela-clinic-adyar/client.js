@@ -32,28 +32,32 @@ const coeData = [
         title:"General Medicine"
     },
     {
-        icon:"/assets/department-icons/neurosciences.svg",
-        title:"Neuro Care"
-    },
-    {
-        icon:"/assets/department-icons/pulmonary-medicine.svg",
-        title:"Lung Care"
-    },
-    {
         icon:"/assets/department-icons/orthopaedics.svg",
-        title:"Orthopaedic Care"
-    },
-    {
-        icon:"/assets/department-icons/hepatology-medical-gastroenterology.svg",
-        title:"Gastro Care"
+        title:"Ortho Care"
     },
     {
         icon:"/assets/department-icons/cancer-centre.svg",
         title:"Cancer Care"
     },
     {
+        icon:"/assets/department-icons/neurosciences.svg",
+        title:"Neuro Care"
+    },
+    {
+        icon:"/assets/department-icons/hepatology-medical-gastroenterology.svg",
+        title:"Gastro Care"
+    },
+    {
+        icon:"/assets/department-icons/pulmonary-medicine.svg",
+        title:"Lung Care"
+    },
+    {
         icon:"/assets/department-icons/vascular-surgery.svg",
-        title:"Vascular Care"
+        title:"Vascular"
+    },
+    {
+        icon:"/assets/department-icons/clinical-laboratory.svg",
+        title:"Laboratory Services"
     }
 ];
 
@@ -102,7 +106,7 @@ const whyChooseData = [
 
 const locationData = {
     address:`34, 29, Second Main Rd,<br>Kasturba Nagar,<br>Adyar,<br>Chennai,<br>Tamil Nadu-600020`,
-    contact:["+91 9384602201"],
+    contact:["93846 02201"],
     mail:["adyar@relainstitute.com"]
 }
 

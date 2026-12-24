@@ -73,7 +73,7 @@ const locationData = [
     unit: "A Unit of JR Super Speciality Ltd.",
     image: "/assets/images/rela-clinic-adyar.png",
     location: "34, 29, Second Main Road, Kasturba Nagar, Adyar, Chennai, Tamil Nadu 600 020.",
-    locationLink: "/locations/google.com/maps/place/Rela+Clinic/data=!4m2!3m1!1s0x0:0x257cc233d5c0dee0?sa=X&ved=1t:2428&ictx=111",
+    locationLink: "https://www.google.com/maps/place/Rela+Clinic/data=!4m2!3m1!1s0x0:0x257cc233d5c0dee0?sa=X&ved=1t:2428&ictx=111",
     contact: ["93846 02201"],
     mail: "adyar@relainstitute.com",
     link: "/locations/rela-clinic-adyar/"

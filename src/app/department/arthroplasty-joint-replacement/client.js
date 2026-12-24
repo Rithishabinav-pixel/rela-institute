@@ -8,12 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Arthroplasty (Joint Replacement)",
         content:"All contemporary surgical methods in total joint replacement with the most advanced techniques like computer navigation will be offered on an outpatient/ short stay basis using accelerated rehabilitation and pain management protocols.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/arthroplasty-joint-replacement/department-of-arthroplasty.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/arthroplasty-joint-replacement/department-overview.png",
         title:"Department Overview",
         text:"All contemporary surgical methods in total joint replacement with the most advanced techniques like computer navigation will be offered on an outpatient/ short stay basis using accelerated rehabilitation and pain management protocols. The unit has tremendous experience and expertise in the field of revision joint replacement surgery to help patients regain mobility after a failed joint replacement. It is also one of the few units in India offering muscle sparing direct anterior hip replacement surgeries to patients helping patients to return home and recover faster."
     }

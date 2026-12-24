@@ -15,12 +15,12 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
  const heroSectionData = {
         title:"Find the Pediatric Surgery and <span>Urology</span>",
         content:"Our Department of Paediatric Surgery and Urology provides specialised surgical care for infants, children and adolescents, addressing a wide range of conditions with a focus on their individual needs and well-being.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/institute-of-advanced-paediatrics----pediatric-surgery-and-urology/find-the-pediatric-surgery-and-urology.png",
         expertLink:"/department/institute-of-advanced-paediatrics/team"
     }
 
       const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/institute-of-advanced-paediatrics----pediatric-surgery-and-urology/precision-and-care-in-paediatric-surgery.png",
         title:"Precision and Care in Paediatric Surgery",
         text:"The Paediatric Surgery and Urology department offers comprehensive and complete care from the smallest preterm neonates to adolescents, with an emphasis on safe surgical practices and the best evidence-based guidelines followed worldwide.<br><br>The team of experts offer Advanced Laparoscopy and Thoracoscopy surgical techniques for even neonates with the latest minimally invasive surgical systems available.<br><br>A multidisciplinary team approach is followed for fetal diagnosis and counseling of antenatally detected correctable surgical anomalies to ensure the best outcomes, working closely with Obstetricians, Neonatologists, and Fetal medicine experts.<br><br>The stress and anxiety of parents and the child requiring surgical procedures are understandable, and the team of Paediatric trained & oriented staff ensures a friendly and communicative decision-making process with the safety and comfort of the child being paramount.<br><br>The best outcomes for our surgical patients are the primary objective of the team, who have the wealth of both expertise and experience in managing children needing surgical procedures."
     }
@@ -29,7 +29,7 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
 
 
     const ImageSpaceContentData = {
-        image:"pu-sos.png",
+        image:"../department-images/institute-of-advanced-paediatrics----pediatric-surgery-and-urology/scope-of-services.png",
         title:"Scope of Services",
         text:"Paediatric Surgery and Urology encompasses the following subspeciality surgeries for neonates,infants, children & adolescents.  ",
         list:[
@@ -49,8 +49,7 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
 
     const ContentListBgData = {
     title:"Outpatient Services",
-    bgImage:"return-bg.png",
-    image:"family.png",
+    bgImage:"../department-images/institute-of-advanced-paediatrics----pediatric-surgery-and-urology/outpatient-services.png",
     imageWidth:25,
     text:[
         "Antenatal Diagnosis & Counseling",

@@ -34,28 +34,44 @@ const coeData = [
         title:"General Medicine"
     },
     {
+        icon:"/assets/department-icons/dental-surgery.svg",
+        title:"Dental Care"
+    },
+    {
+        icon:"/assets/department-icons/general-surgery.svg",
+        title:"General Surgery"
+    },
+    {
+        icon:"/assets/department-icons/general-paediatrics.svg",
+        title:"Child Care"
+    },
+    {
+        icon:"/assets/department-icons/women-s-health.svg",
+        title:"Women Care"
+    },
+    {
+        icon:"/assets/department-icons/hepatology-medical-gastroenterology.svg",
+        title:"Liver & Gastro Care"
+    },
+    {
         icon:"/assets/department-icons/neurosciences.svg",
         title:"Neuro Care"
+    },
+    {
+        icon:"/assets/department-icons/orthopaedics.svg",
+        title:"Ortho Care"
     },
     {
         icon:"/assets/department-icons/pulmonary-medicine.svg",
         title:"Lung Care"
     },
     {
-        icon:"/assets/department-icons/orthopaedics.svg",
-        title:"Orthopaedic Care"
+        icon:"/assets/department-icons/rehabilitation-specialist.svg",
+        title:"Physiotherapy"
     },
     {
-        icon:"/assets/department-icons/hepatology-medical-gastroenterology.svg",
-        title:"Gastro Care"
-    },
-    {
-        icon:"/assets/department-icons/cancer-centre.svg",
-        title:"Cancer Care"
-    },
-    {
-        icon:"/assets/department-icons/vascular-surgery.svg",
-        title:"Vascular Care"
+        icon:"/assets/department-icons/clinical-laboratory.svg",
+        title:"Laboratory Services"
     }
 ];
 
@@ -104,14 +120,14 @@ const whyChooseData = [
 
 const locationData = {
     address:`144, 6th St, Kamakoti Nagar,<br>Pallikaranai,<br>Chennai-600100`,
-    contact:["+91 93846 02718"],
+    contact:["93846 02718"],
 }
 
 export default function Client({ allTestimonials, featuredTestimonials }) {
   return (
   <>
    {/* hero section  */}
-         <section className={`${style.bannerSection}`} style={{backgroundImage:`url(/assets/images/adyar-bg.png)`}}>
+         <section className={`${style.bannerSection}`} style={{backgroundImage:`url(/assets/images/pallikaranai-bg.png)`}}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
                 <p className={`${style.locationName} white_text`}>Rela Clinic, Pallikaranai</p>

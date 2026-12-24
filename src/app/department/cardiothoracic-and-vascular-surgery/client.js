@@ -11,7 +11,7 @@ const DEPT_URL = "/department/cardiothoracic-and-vascular-surgery"
 const heroSectionData = {
     title:"Department of Cardiothoracic and Vascular Surgery",
     content:"The heart is an incredible muscular organ and the lifeline of human body. Our mere existence depends on its functioning and how it aids other vital organs in the absorption of nutrients, flushing out wastes, even as it pumps us with oxygen.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/cardiothoracic-and-vascular-surgery/department-of-cardiothoracic-and-vascular-surgery.png",
     expertLink:`${DEPT_URL}/team`
 }
 

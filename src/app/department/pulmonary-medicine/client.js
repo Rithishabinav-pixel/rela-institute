@@ -10,12 +10,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Pulmonary Medicine",
         content:"At Rela Department of Pulmonary Medicine, we provide world-class patient care by combining our strengths in clinical care, research and education.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/pulmonary-medicine/department-of-pulmonary-medicine.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/pulmonary-medicine/department-overview.png",
         title:"Department Overview",
         text:"Department of Pulmonary Medicine at Rela Hospital provides world-class patient care by combining our strengths in clinical care, research and education. With a sizeable number of experienced pulmonologists, who are the <b>best doctors in Chennai</b>, allergists/immunologists, infectious disease experts and critical care specialists, the <b>Department of Pulmonary Medicine</b> staff diagnose and treat a wide spectrum of disorders in our outpatient offices, inpatient hospital floors, and intensive care units.<br/><br/>Our expertise in pulmonary and critical care medicine continues the department&rsquo;s tradition of delivering exceptional patient care by using innovative techniques, cutting-edge diagnostic tools and minimally invasive procedures. This has enabled our pulmonologists to establish a reputation for excellence and life-saving care that helps each of our patients breathe a little easier, making us the best chest hospital in Chennai."
     }

@@ -48,16 +48,20 @@ const coeData = [
         title:"Neuro Care"
     },
     {
+        icon:"/assets/department-icons/orthopaedics.svg",
+        title:"Ortho Care"
+    },
+    {
         icon:"/assets/department-icons/pulmonary-medicine.svg",
         title:"Lung Care"
     },
     {
-        icon:"/assets/department-icons/orthopaedics.svg",
-        title:"Orthopaedic Care"
+        icon:"/assets/department-icons/vascular-surgery.svg",
+        title:"Vascular"
     },
     {
-        icon:"/assets/department-icons/vascular-surgery.svg",
-        title:"Vascular Care"
+        icon:"/assets/department-icons/clinical-laboratory.svg",
+        title:"Laboratory Services"
     }
 ];
 
@@ -106,7 +110,7 @@ const whyChooseData = [
 
 const locationData = {
     address:`Sri Vari Illam,<br>35, 1st Main Rd,<br>Opposite to Bata Showroom,<br>Ram Nagar,<br>Nanganallur,<br>Chennai,<br>Tamil Nadu- 600061`,
-    contact:["+91 9384602207"],
+    contact:["93846 02207"],
     mail:["nanganallur@relainstitute.com"]
 }
 

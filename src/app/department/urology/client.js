@@ -199,7 +199,7 @@ export default function Client() {
 
     <Treatment
     treatmentType="with_links"
-    bg="gray_bg"
+cardBg={`gray_bg`}
     title="Treatments and Procedures"
     text="The Department of Urology is dedicated to providing expert diagnosis and treatment of treatment for kidney stones in males, all types of kidney diseases, urologic disease treatment, including urology surgery. Our experienced urologists and our dedicated Kidney specialist in Rela Hospital,Chennai are highly skilled in performing the latest leading-edge surgical procedures and treat the full spectrum of urologic conditions."
     treatmentData={treatmentData}/>

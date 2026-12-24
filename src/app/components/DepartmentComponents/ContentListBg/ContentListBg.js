@@ -93,15 +93,16 @@ export default function ContentListBg({ data,listWrap }) {
         </div>
       </div>
 
-      {!laptop && (
-        <Image style={{width:`${imageWidth}%`}}
-          className={style.familyImg}
-          src={`/assets/images/${image}`}
-          width={719}
-          height={423}
-          alt={(title || '').replace(/<[^>]*>/g, '')}
-        />
-      )}
+    {!laptop && image && (
+  <Image
+    style={{ width: `${imageWidth}%` }}
+    className={style.familyImg}
+    src={`/assets/images/${image}`}
+    width={719}
+    height={423}
+    alt={(title || '').replace(/<[^>]*>/g, '')}
+  />
+)}
     </section>
   );
 }

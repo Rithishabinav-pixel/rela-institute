@@ -107,7 +107,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
             {/* Hero Section */}
             <section
                 className={`${style.bannerSection}`}
-                style={{ backgroundImage: `url(/assets/images/adyar-bg.png)` }}
+                style={{ backgroundImage: `url(/assets/images/mirayee-bg.png)` }}
             >
                 <div className={`${style.container} container`}>
                     <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">

@@ -8,18 +8,18 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 const heroSectionData = {
     title:"Department of Paediatric HPB Surgery & Liver Transplantation",
     content:"The Department of Paediatric Liver Transplantation: The department provides comprehensive evaluation",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/paediatric-hpb-surgery-liver-transplantation/department-of-paediatric-hpb-surgery-&-liver-transplantation.png",
     expertLink:"/department/paediatric-hpb-surgery-liver-transplantation/team"
 }
 
 const ImageContentData = {
-    image:"liver-transplant-overview.png",
+    image:"../department-images/paediatric-hpb-surgery-liver-transplantation/department-overview.png",
     title:"Department Overview",
     text:"The Department of Paediatric Liver Transplantation: The department provides comprehensive evaluation, treatment and care for children with all forms of liver disease, including those with end-stage or potentially fatal liver diseases requiring life-saving liver transplant, or other major surgical procedures such as liver resection."
 }
 
 const OtherServicesData = {
-    image:"pu-sos.png",
+    image:"../department-images/paediatric-hpb-surgery-liver-transplantation/the-other-service-we-offer-are.png",
     title:"The other service we offer are:",
     list:[
         "Jaundice clinic",
@@ -36,7 +36,7 @@ export default function Client({doctorsData}) {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={OtherServicesData}/>
+      <ImageSpaceContent bg={`gray_bg`} reverse={tru} ImageSpaceContentData={OtherServicesData}/>
       <DoctorsSlider
       title="Our Experts"
       text="Meet and talk to our experts !"

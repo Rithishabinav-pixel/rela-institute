@@ -10,18 +10,18 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 const heroSectionData = {
   title: "Find the Right Care for <br/>Your <span>Paediatric Neurology</span>",
   content: "Get the right guidance, specialised treatment and support at every step of your liver care journey.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/institute-of-advanced-paediatrics----paediatric-neurology/find-the-right-care-for-your-paediatric-neurology.png",
   expertLink: "/",
 };
 
 const ImageContentData = {
-  image: "liver-transplant-overview.png",
+  image: "../department-images/institute-of-advanced-paediatrics----paediatric-neurology/about-the-department.png",
   title: "About the Department",
   text: "Pediatric Neurology is one of the most consulted subspecialties in Pediatrics. With the growing incidence of developmental problems, including delays in walking and speech, seizures, epilepsy, and headaches in children, Pediatric Neurology offers effective management of these conditions. It’s important to recognize that children are distinct from adults in their medical needs. With specialized training in Pediatric Neurology, experts can deliver personalized care and precise management, tailoring therapy to your child’s specific condition. This individualized approach enhances outcomes and significantly influences your child’s quality of life.",
 };
 
 const ContentWithBgData = {
-  bgImage: "when_lt.png",
+  bgImage: "../department-images/institute-of-advanced-paediatrics----paediatric-neurology/services-offered.png",
   title: "Services Offered",
   text: "Our Paediatric Neurology team offers specialised assessments and diagnostic tests to evaluate neurological conditions, understand each child's needs and guide appropriate care.",
   list: [

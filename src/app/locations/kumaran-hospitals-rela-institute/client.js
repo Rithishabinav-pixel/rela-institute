@@ -110,7 +110,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
   return (
   <>
    {/* hero section  */}
-         <section className={`${style.bannerSection}`} style={{backgroundImage:`url(/assets/images/adyar-bg.png)`}}>
+         <section className={`${style.bannerSection}`} style={{backgroundImage:`url(/assets/images/kumaran-hospitals-rela-institute-bg.png)`}}>
         <div className={`${style.container} container`}>
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
                 <p className={`${style.locationName} white_text`}>Kumaran Hospitals & Rela Institute</p>

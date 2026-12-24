@@ -10,12 +10,12 @@ import Cta from "@/app/components/DepartmentComponents/Cta/Cta";
 const heroSectionData = {
   title: "Obstetrics and Gynaecology",
   content: "Complete care for a woman at every stage of her life, from primary obstetrical and gynaecological health care to advanced techniques in diagnosing and treating infertility and malignancies of the female reproductive tract.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/obstetrics-and-gynaecology/obstetrics-and-gynaecology.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/obstetrics-and-gynaecology/department-overview.png",
   title: "Department Overview",
   text: "The importance of women’s health cannot be emphasized enough. In several instances, women have neglected their health and well-being due to a lack of time and prioritizing their families and children before their own health. By staying on top of health and making positive changes, we can ensure that no medical issue is overlooked. At Dr Rela’s we are committed to giving our best to women at all times. From primary obstetrical and gynaecological health care to advanced techniques in diagnosing and treating infertility problems and malignancies of the female reproductive tract.<br/><br/>Our Obstetrics and Gynecology department is equipped with the best-in-class facilities and experienced gynaecologists to offer complete care to a woman at every stage of her life. We regularly update our services in line with modern innovations in medicine and rest assured, you will be receiving the most advanced quality of care when you step through our doors.<br/><br/>Obstetrics and gynaecology are medical specialities that focus on two different aspects of the female reproductive system.<br/><br/>Obstetrics deals with the care of pregnant women, the unborn baby, labour and delivery and the immediate period following childbirth. The obstetrician ensures that mother and child get the best prenatal care to ensure labour and delivery is accomplished without complications and should intervention be required, it is done quickly and safely.<br/><br/>Gynaecology deals with any ailment concerning the reproductive organs like the uterus, fallopian tubes, cervix, ovaries and vagina. A gynaecologist may also treat related problems in the bowel, bladder and urinary system since these are closely related to female reproductive organs."
 }
@@ -93,7 +93,7 @@ const diseasesAndConditionsData = [
 ]
 
 const whyRelaData = {
-  image: "pu-sos.png",
+  image: "../department-images/obstetrics-and-gynaecology/why-rela.png",
   title: "Why Rela",
   text: "At Dr Rela’s, Patients are in good and capable hands. Our practitioners have years of experience and are specialized in medical and surgical procedures to offer the best treatment plan for women’s health-related issues. They have dealt with medical issues spanning the spectrum of women’s health and are thus well-versed in the treatment protocols that need to be followed."
 }

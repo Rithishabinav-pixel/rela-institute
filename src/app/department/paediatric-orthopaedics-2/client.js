@@ -10,18 +10,18 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 const heroSectionData = {
     title:"Department of Paediatric Orthopaedics",
     content:"Kids are not small adults. Their orthopaedic problems and their solutions require special and unique expertise. Institute of Orthopaedics has a qualified full time paediatric orthopaedic specialist to deliver high quality paediatric orthopaedic care.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/paediatric-orthopaedics-2/department-of-paediatric-orthopaedics.png",
     expertLink:"/department/paediatric-orthopaedics-2/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/paediatric-orthopaedics-2/department-overview.png",
     title:"Department Overview",
     text:"Kids are not small adults. Their orthopaedic problems and its solutions require special and unique expertise. Institute of Orthopaedics has a qualified full time paediatric orthopaedic specialist to deliver high quality paediatric orthopaedic care. The unit specialises in treating paediatric trauma, acquired and congenital limb deformities<br/><br/>Whether it&rsquo;s a broken arm, a sports-related injury or the most complex condition, our children&rsquo;s orthopaedic department is committed to providing comprehensive and compassionate care for paediatric, adolescent, and young adult patients. We are committed to providing the best possible care for every child we treat.<br/><br/>In our specialty programs and clinics, we treat the full spectrum of orthopaedic conditions &ndash; ranging from fractures and sports-related injuries to scoliosis, hip conditions, brachial plexus and cerebral palsy. We blend cutting-edge treatments and surgical approaches (when needed) with prompt, family-centred care. Our advanced imaging capabilities help us provide the most accurate diagnosis.<br/><br/>Our treatments and innovations have evolved over the time but our philosophy has never changed: to relentlessly provide the best orthopaedic care and patient service possible in order to improve the quality of life for our patients. We&rsquo;re here for your family and are committed to support you every step of the way."
 }
 
 const ServicesData = {
-    image:"pu-sos.png",
+    image:"../department-images/paediatric-orthopaedics-2/paediatric-orthopaedics-services.png",
     title:"Paediatric Orthopaedics Services",
     text:"PAEDIATRIC orthopedists use many techniques, including observation of growth, physical therapy, braces, and splints, and occasionally surgery, to treat various conditions like congenital deformities, injuries, neurological disorders, and scoliosis.<br/><br/>Paediatric orthopaedics services:",
     list:[
@@ -34,7 +34,7 @@ const ServicesData = {
     ]
 }
 
-const achievementImage = "pu-sos.png";
+const achievementImage = "../department-images/paediatric-orthopaedics-2/achievements.png";
 
 const achievementData = [
   {

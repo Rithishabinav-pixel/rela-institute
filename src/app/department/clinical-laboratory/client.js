@@ -14,18 +14,18 @@ const DEPT_URL = `/department/clinical-laboratory`
 const heroSectionData = {
     title:"Department of Clinical Laboratory",
     content:"Our specialized doctors work with different specialties like Liver Transplant, BMT, Gastroenterology, Paediatrics, Oncology, Neurosurgery, Urology and Nephrology. We are also involved in research and publish in peer-reviewed journals.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/clinical-laboratory/department-of-clinical-laboratory.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/clinical-laboratory/department-overview.png",
     title:"Department Overview",
     text:"The Clinical Laboratory Services at Rela Hospital is one of the largest in Chennai and is housed on two floors with over 10000SqFt. The lab services offered by Rela Hospital includes Histopathology, Cytopathology, Microbiology, Serology, Clinical chemistry, Hematology, Transplant immunology and advanced Molecular diagnostics. We are providing round the clock(24×7) comprehensive support for patient diagnosis which is equipped with the latest cutting-edge technology and state of the art diagnostic equipment’s for rapid, accurate and precise lab reports as per international standard. Our specialized doctors work with different specialties like Liver Transplant, BMT, Gastroenterology, Paediatrics, Oncology, Neurosurgery, Urology and Nephrology. We are also involved in research and publish in peer-reviewed journals.<br/><br/><b>How we are better than others</b><br/><br/>Our Clinical Laboratory Services provides the treating physicians with the most comprehensive laboratory in-house testing menu available with appropriate interpretation/advisory services and functioning as a reference clinical laboratory.<br/><br/>We are providing unique diagnostic services to the patients and physician with rapid turnaround time, immediate critical alert reporting as per international standard, for inpatient & outpatient services with utmost customer service.<br/><br/>We are ensuring the quality of results by practising internationally recommended Internal Quality control and participating in External Quality Control conducted by national and international forums."
 }
 
 const MilestonesData = {
-    image:"pu-sos.png",
+    image:"../department-images/clinical-laboratory/milestones.png",
     title:"Milestones",
     text:"Our Clinical Laboratory – The Pinnacle of Technology",
     list:[
@@ -37,8 +37,8 @@ const MilestonesData = {
 }
 
 const AchievementsData = {
-    image:"fertility-mobile.png",
-    bgImage:"fertility-bg.png",
+    image:"../department-images/clinical-laboratory/achievements-2.png",
+    bgImage:"../department-images/clinical-laboratory/achievements.png",
     title:"Achievements",
     text:"Our Clinical Laboratory – The Pinnacle of Technology",
     list:[

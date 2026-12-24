@@ -10,18 +10,18 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
  const heroSectionData = {
         title:"Department Of Cardiothoracic Anaesthesia",
         content:"Welcome to the Rela institute of cardiothoracic anaesthesia. We provide round the clock anaesthesia services to cardiothoracic surgical procedures as well as interventional cardiology.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/cardiothoracic-anaesthesia/department-of-cardiothoracic-anaesthesia.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/cardiothoracic-anaesthesia/department-overview.png",
         title:"Department Overview",
         text:"Welcome to the Rela institute of cardiothoracic anaesthesia. We provide round the clock anaesthesia services to cardiothoracic surgical procedures as well as interventional cardiology. Our services are also extending to the post-operative management of patients in the cardiothoracic intensive care unit. We provide continuous epidural analgesia and patient controlled analgesia for patients after thoracic procedures and selective cardiac procedures."
     }
 
 const ImageSpaceContentData = {
-    image:"pu-sos.png",
+    image:"../department-images/cardiothoracic-anaesthesia/achievements.png",
     title:"Achievements",
     text:"Dr. Rela Hospital Cardiothoracic anaesthesia team had successfully performed coronary artery bypass grafting in the post live donor liver transplant patient without any complications."
 }
@@ -40,7 +40,7 @@ export default function Client({doctorsData}) {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={ImageSpaceContentData}/>
+      <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={ImageSpaceContentData}/>
       <DoctorsSlider
       title="Our Experts"
       text="Meet and talk to our experts !"

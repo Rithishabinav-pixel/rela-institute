@@ -8,18 +8,18 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
 const heroSectionData = {
     title:"Department of Medical Oncology",
     content:"At Rela Hospital, our Medical Oncology Department in Chennai offers comprehensive cancer care using the latest evidence-based treatments and precision medicine approaches.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/medical-oncology/department-of-medical-oncology.png",
     expertLink:"/department/medical-oncology/team"
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/medical-oncology/department-overview.png",
     title:"Department Overview",
     text:"At Rela Hospital, our Medical Oncology Department in Chennai offers comprehensive cancer care using the latest evidence-based treatments and precision medicine approaches. We focus on delivering safe, effective, and personalised cancer treatment, tailored to the unique biology of each patient’s tumour.<br/><br/>Our team of experienced medical oncologists specialises in advanced chemotherapy protocols, targeted cancer therapies, immunotherapy, and hormonal treatments. We treat early-stage, advanced, recurrent, and metastatic cancers with a patient-centred approach aimed at achieving the best possible outcomes while minimising side effects."
 }
 
 // Items follow the live page order.
-const cancerCareImage = "pu-sos.png";
+const cancerCareImage = "../department-images/medical-oncology/medical-oncology-&-personalised-cancer-care.png";
 
 const cancerCareData = [
   {

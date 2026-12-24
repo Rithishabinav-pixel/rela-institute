@@ -13,6 +13,7 @@ export const STATIC_PAGES = [
   { path: '/about-us/awards-honors', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/about-us/from-the-desk-of-prof-mohamed-rela', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/academics', priority: 0.6, changeFrequency: 'monthly' },
+  { path: '/academics/fellowship', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/leadership-team', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/infrastructure', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/patient-care', priority: 0.6, changeFrequency: 'monthly' },

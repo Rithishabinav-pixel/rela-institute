@@ -14,17 +14,17 @@ const DEPT_URL = "/department/hpb-surgery-liver-transplantation"
 const heroSectionData = {
     title:"Department Of HPB Surgery & Liver Transplantation",
     content:"Rela Hospital has a team comprising the best pancreas and liver specialists in Chennai who perform liver and pancreas operations with both the traditional open method and minimally invasive approaches, including robotic and laparoscopic procedures.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/hpb-surgery-liver-transplantation/department-of-hpb-surgery-&-liver-transplantation.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"liver-transplant-overview.png",
+    image:"../department-images/hpb-surgery-liver-transplantation/department-overview.png",
     title:"Department Overview",
     text:"Rela Hospital has a team comprising the best pancreas and liver specialists in Chennai who perform liver and pancreas operations with both the traditional open method and minimally invasive approaches, including robotic and laparoscopic procedures, the Whipple procedure, Auto Islet surgery, bile duct resections, and liver resections.<br/><br/>The HPB surgeons at Rela Hospital provide consistent and seamless treatment for patients with malignancies and diseases in the pancreas, liver, gall bladder and bile duct. These specialists endeavour to provide expert medical treatment and deeply compassionate care at every stage of your journey.<br/><br/>When it comes to liver surgery, Rela Hospital is one the best hospitals for liver cancer in Chennai and is also one of the top 10 liver transplant hospitals in India. Our doctors are experts in liver surgery and also transplantation."
 }
 
-const reasonsImage = "pu-sos.png";
+const reasonsImage = "../department-images/hpb-surgery-liver-transplantation/some-of-the-reasons-to-opt-for-rela-hospital-hpb-&-liver-surgeons_.png";
 
 const reasonsData = [
   {
@@ -54,7 +54,7 @@ const reasonsData = [
 ];
 
 const ConditionsData = {
-    image:"pu-sos.png",
+    image:"../department-images/hpb-surgery-liver-transplantation/the-most-common-conditions-we-treat-include.png",
     title:"The most common conditions we treat include",
     list:[
         "Benign (non-cancerous) tissue growth in the liver, pancreas, bile duct or gall bladder",

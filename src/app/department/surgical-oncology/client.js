@@ -84,8 +84,8 @@ export default function Client({doctorsData}) {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={MultidisciplinaryCareData}/>
-      <ContentWithSubCards ContentWithSubCardsData={AdvancedTechniquesData}/>
+      <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={MultidisciplinaryCareData}/>
+      <ContentWithSubCards reverse={true} ContentWithSubCardsData={AdvancedTechniquesData}/>
       <ContentWithBg ContentWithBgData={SpecialisedSurgeriesData}/>
       <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={BeyondSurgeryData}/>
 

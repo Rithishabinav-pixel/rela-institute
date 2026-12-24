@@ -8,12 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department Of Surgical Gastroenterology",
         content:"Surgical gastroenterology deals with the management of diseases and issues related to the gastrointestinal tract that require surgical intervention.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/surgical-gastroenterology-3/department-of-surgical-gastroenterology.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/surgical-gastroenterology-3/department-overview.png",
         title:"Department Overview",
         text:"Surgical gastroenterology deals with the management of diseases and issues related to the gastrointestinal tract that require surgical intervention. It includes the oesophagus, stomach, pancreas, liver, gall bladder and biliary tract, small and large intestine, rectum and anus."
     }

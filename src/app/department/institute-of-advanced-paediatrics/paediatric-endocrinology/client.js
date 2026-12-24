@@ -12,12 +12,12 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
  const heroSectionData = {
         title:"Department of Paediatric and Adolescent Endocrinology",
         content:"Our Department of Paediatric and Adolescent Endocrinology provides specialised care for children and teenagers with hormonal, growth and metabolic conditions. From diagnosis and evaluation to ongoing management, our team supports their health and development at every stage.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/department-of-paediatric-and-adolescent-endocrinology.png",
         expertLink:""
     }
 
       const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/about-the-department.png",
         title:"About The Department",
         text:"Paediatric endocrinology is a subspecialty that deals with hormonal disorders in children occurring from birth to 18 years of age. Hormonal problems in children can occur when one or more of the following organs are affected:",
         list:[
@@ -28,7 +28,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
 
      const ImageSpaceContentData = {
-        image:"pu-sos.png",
+        image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/thyroid-gland.png",
         title:"Thyroid gland",
         text:"Thyroid gland is required for the normal growth and brain development of the child.<br/><br/>If thyroid gland doesn’t produce adequate thyroid hormone the child can have the following symptoms:",
         list:["Developmental delay","Poor feeding in babies","Lethargy","Constipation","Short stature","Prolonged jaundice in and beyond neonatal period"],
@@ -37,7 +37,8 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
 
     const FullImageContentData={
-      bgImage:"rela-vision-bg.png",
+      bgImage:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/type-1-diabetes.png",
+      image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/type-1-diabetes-1.png",
       title:"Type 1 Diabetes",
       text:"Pancreas is an organ that produces insulin. In type 1 Diabetes mellitus, insulin producing part of the pancreas is destroyed due to antibodies attacking those cells. It is an autoimmune process meaning due to some provoking factor body produces antibodies that attack its own cells.<br/><br/>Symptoms of Type 1 diabetes include:",
     
@@ -53,7 +54,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
     const ContentWithVectorSubCardsData = {
   title:"Understanding Your Child's Endocrine Health",
-  image:"isccm-img.png",
+  image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/understanding-your-child's-endocrine-health.png",
   services:[
 {
   icon:"sample-ceo-icon.svg",name:"Intensive Care",link:"/"
@@ -72,8 +73,8 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
   const ContentWithBgRightData = {
         title:"Services Offered",
-        image:"lt-care.png",
-        mobileImage:"lt-care-m.png",
+        image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/services-offered.png",
+        mobileImage:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/services-offered-1.png",
         splitList:[
           {
             title:"Services offered in this department",

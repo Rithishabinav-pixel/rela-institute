@@ -10,12 +10,12 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 const heroSectionData = {
   title: "Clinical Hematology, BMT and Cellular Therapy",
   content: "The Department of Clinical Hematology, Bone Marrow Transplant (BMT) & Cellular Therapy is dedicated to delivering high-quality, holistic care for patients with both benign and malignant blood disorders.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/clinical-haematology-bmt-and-cellular-therapy/clinical-hematology-bmt-and-cellular-therapy.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/clinical-haematology-bmt-and-cellular-therapy/department-overview.png",
   title: "Department Overview",
 text: "The Department of Clinical Hematology, Bone Marrow Transplant (BMT) &amp; Cellular Therapy is dedicated to delivering high-quality, holistic care for patients with both benign and malignant blood disorders. We believe that excellence in blood care requires precision, compassion, and seamless multidisciplinary coordination.<br/><br/>At Rela Hospital, our patients benefit from an exceptionally integrated ecosystem that brings together:<br/><br/><ul class='common_list'><li>Blood Bank</li><li>Apheresis Centre</li><li>Hematology Laboratory Services</li><li>Day Care Services</li><li>Infectious Disease Department</li><li>24×7 Critical Care Services</li></ul><br/>All housed under one roof, these services work in precise coordination to provide safe, personalised, and comprehensive hematology care."}
 

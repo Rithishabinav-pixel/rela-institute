@@ -8,12 +8,12 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
  const heroSectionData = {
         title:"Institute of Advanced Paediatrics",
         content:"Rela Hospital offers the best quaternary-level Pediatric care in the country in a kid-friendly environment.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/institute-of-advanced-paediatrics/institute-of-advanced-paediatrics.png",
         expertLink:""
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/institute-of-advanced-paediatrics/institute-overview.png",
         title:"Institute Overview",
         text:"The Institute of Advanced Paediatrics at Rela Hospital, Chennai, Consists of multiple Paediatrics of specialities that offer treatment for various children&rsquo;s conditions. It has more than 20 paediatric subspecialties which offers comprehensive services from simple ailments to complex multi-organ transplantation under one roof. In addition, this centre offers <b>24/7 emergency and Intensive care for newborns and children</b> by experienced consultants. Our advanced approaches to <b>paediatric medical and surgical therapies</b> and innovative research help ensure a continuum of excellence patients need and deserve.<br/><br/>Paediatrics services offer specialised medical care to infants, children and adolescents (from birth to 18 years). We provide comprehensive child care, including growth and development assessment, dietary advice, immunisation Services and treatment of common paediatric ailments such as cough, cold, fever and wheezing etc., by experienced paediatricians in a child-friendly ambience. Counselling and appropriate treatment for chronic conditions like wheezing, childhood fits, school-related problems and behavioural issues."
     }

@@ -307,3 +307,33 @@ If no missing images remain, display:
 
 All existing restrictions regarding layout, CSS, content,
 components and functionality remain applicable.
+
+### Nested Department Route Mapping
+
+If a department image folder name contains four consecutive
+hyphens (----), treat them as a nested route separator (/).
+
+Example:
+
+Image folder:
+assets/department-images/institute-of-advanced-paediatrics----neonatology/
+
+Corresponding page:
+department/institute-of-advanced-paediatrics/neonatology/
+
+Rules:
+
+- Replace only the four-hyphen separator (----) with "/" 
+  when resolving the page route.
+- Preserve all single hyphens within department slugs.
+- Do not rename or restructure department folders.
+- Exclude department folder names from filename normalisation.
+- Support multiple nested route levels.
+- Retain the original folder name in image asset paths.
+- If the corresponding page does not exist, skip it and
+  report it in the missing images summary.
+
+Apply this mapping automatically during both
+"Sync Department Images" and "Recheck" executions.
+
+All existing skill rules remain unchanged.

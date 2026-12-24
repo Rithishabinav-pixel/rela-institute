@@ -11,12 +11,12 @@ import Accordion from "@/app/components/DepartmentComponents/Accordion/Accordion
 const heroSectionData = {
   title: "Institute of Neuro Sciences",
   content: "Advanced. Integrated. Patient-Centred. Our Institute of Neuro Sciencess brings together a highly specialised, multidisciplinary team offering advanced surgical expertise, critical care, precision diagnostics, and structured recovery pathways.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/institute-of-neuro-sciences/institute-of-neuro-sciences.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/institute-of-neuro-sciences/department-overview.png",
   title: "Department Overview",
   text: "Advanced. Integrated. Patient-Centred.<br/><br/>Our Institute of Neuro Sciencess brings together a highly specialised, multidisciplinary team offering advanced surgical expertise, critical care, precision diagnostics, and structured recovery pathways. With subspecialists covering every branch of Neuro Sciencess, we deliver comprehensive, outcome-driven care tailored to each patient."
 }
@@ -31,7 +31,7 @@ const TreatmentsCtaData = {
 }
 
 const ContentWithBgData = {
-  bgImage: "cardiac_legacy.png",
+  bgImage: "../department-images/institute-of-neuro-sciences/neurocritical-care-&-acute-neuro-services.png",
   title: "Neurocritical Care &amp; Acute Neuro Services",
   text: "A fully equipped and specialized Neurocritical Care Unit handling:",
   list1Title: "Neuroemergency &amp; Critical Care",

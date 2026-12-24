@@ -11,12 +11,12 @@ import Accordion from "@/app/components/DepartmentComponents/Accordion/Accordion
 const heroSectionData = {
   title: "Neonatology",
   content: "Welcome to Neonatal Intensive Care at Rela Hospital. This is a 15 bedded quaternary care center hospital which provides complete care of the preterm baby.",
-  image: "liver-transplant-hero.png",
+  image: "../department-images/institute-of-advanced-paediatrics----neonatology/neonatology.png",
   expertLink: ""
 }
 
 const ImageContentData = {
-  image: "pediatric-overview.png",
+  image: "../department-images/institute-of-advanced-paediatrics----neonatology/department-overview.png",
   title: "Department Overview",
   text: "A NICU has a specific routine in place. By knowing the routine you can be better prepared as to what to expect during your stay. Find out how long the shifts are, and what time shift change takes place. Ask what time rounds are made, and if you are allowed to be there during these times.<br/><br/>Birth of your baby is a joyous occasion. However, the experience of being in the Neonatal Intensive Care Unit (NICU) can be overwhelming. Concern and fear may take over the excitement surrounding the birth as you are now faced with varied emotions.<br/><br/>Welcome to Neonatal Intensive care at Rela hospital. This is a 15 bedded quaternary care center hospital which provides complete care of the preterm baby. Our ambulance service stretches to our neighborhood and towns and villages nearby.<br/><br/>We care for medically unstable and critically ill newborns requiring constant nursing, complicated surgical procedures, continual respiratory support, or other intensive interventions.<br/><br/>We,",
   list: [
@@ -29,8 +29,8 @@ const ImageContentData = {
 
 const ContentWithBgRightData = {
   title: "Diseases and Conditions",
-  image: "lt-care.png",
-  mobileImage: "lt-care-m.png",
+  image: "../department-images/institute-of-advanced-paediatrics----neonatology/diseases-and-conditions.png",
+  mobileImage: "../department-images/institute-of-advanced-paediatrics----neonatology/diseases-and-conditions-1.png",
   splitList: [
     {
       title: "Common Challenges In Newborns",
@@ -110,7 +110,7 @@ const InfraCtaData = {
 }
 
 const whyRelaData = {
-  image: "raising.png",
+  image: "../department-images/institute-of-advanced-paediatrics----neonatology/why-rela.png",
   title: "Why Rela",
   text: "The staff who work in NICU have a strong commitment to providing exceptional care to infants and their families. We believe that the parent-child relationship should be nurtured from the beginning, throughout and beyond their time in NICU. In order to facilitate this, we work with the following goals in mind:",
   list: [
