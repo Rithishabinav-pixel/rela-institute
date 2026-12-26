@@ -46,7 +46,7 @@ const mainMenuLinks = [
       },
       {
         label: "Book an Appointment",
-        link: "https://appointments.relainstitute.com:8080/",
+        link: "https://appointments.relainstitute.com/",
       },
       {
         label: "Health Check Packages",
@@ -67,7 +67,7 @@ const mainMenuLinks = [
     ],
   },
   {
-    heading: "Center of Excellence",
+    heading: "Centre of Excellence",
     links: [
       {
         label: "Advanced Pediatrics",

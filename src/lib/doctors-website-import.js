@@ -230,9 +230,12 @@ async function createNewDoctorFromProfile(slug, { name, education, position, spe
     .filter((tab) => tab.content)
     .map((tab, index) => ({ ...tab, sortOrder: index }))
 
+  const { _max: maxDoctorOrder } = await prisma.doctor.aggregate({ _max: { sortOrder: true } })
+
   await prisma.doctor.create({
     data: {
       slug,
+      sortOrder: maxDoctorOrder.sortOrder === null ? 0 : maxDoctorOrder.sortOrder + 1,
       name,
       education: education || '',
       position: position || '',

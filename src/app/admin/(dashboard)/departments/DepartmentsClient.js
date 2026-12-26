@@ -116,7 +116,7 @@ export default function DepartmentsClient({ initial }) {
               <th>Symptoms</th>
               <th>ID</th>
               <th>Show in Homepage</th>
-              <th>Center of Excellence</th>
+              <th>Centre of Excellence</th>
               <th></th>
             </tr>
           </thead>
@@ -166,7 +166,7 @@ export default function DepartmentsClient({ initial }) {
                       type="button"
                       role="switch"
                       aria-checked={department.centerOfExcellence}
-                      aria-label={`Mark ${department.name} as Center of Excellence`}
+                      aria-label={`Mark ${department.name} as Centre of Excellence`}
                       className={`${style.toggle} ${department.centerOfExcellence ? style.toggleOn : ''}`}
                       onClick={() => handleToggle(department, 'centerOfExcellence')}
                     />

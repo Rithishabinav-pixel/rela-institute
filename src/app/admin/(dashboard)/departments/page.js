@@ -14,9 +14,14 @@ export default async function DepartmentsPage() {
     <>
       <div className={style.pageHeader}>
         <h1 className={style.pageTitle}>Departments</h1>
-        <Link href="/admin/departments/new" className={style.primaryButton}>
-          + Add Department
-        </Link>
+        <div className={style.headerActions}>
+          <Link href="/admin/departments/rearrange" className={style.secondaryButton}>
+            Rearrange Departments
+          </Link>
+          <Link href="/admin/departments/new" className={style.primaryButton}>
+            + Add Department
+          </Link>
+        </div>
       </div>
       <DepartmentsClient initial={initial} />
     </>

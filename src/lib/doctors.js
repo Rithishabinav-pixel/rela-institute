@@ -163,6 +163,7 @@ export async function importDoctorsFromCsv() {
         await prisma.doctor.create({
           data: {
             slug: row.slug,
+            sortOrder: await getNextDoctorSortOrder(),
             name: row.name,
             education: row.education,
             position: row.position,
@@ -240,25 +241,35 @@ function normalizeDoctorNamePrefix(name) {
   return name.replace(DR_PREFIX_REGEX, 'Dr. ')
 }
 
-const TITLE_PREFIX_REGEX = /^(prof|dr)\s*\.?\s*/i
-const PROF_RELA_SORT_KEY = 'mohamed rela'
+export const DOCTOR_GLOBAL_ORDER = [{ sortOrder: 'asc' }, { id: 'asc' }]
+export const CLINICAL_HEAD_ORDER = [{ sortOrder: 'asc' }, { id: 'asc' }]
 
-function doctorNameSortKey(name) {
-  return (name || '').replace(TITLE_PREFIX_REGEX, '').trim().toLowerCase()
+export function clinicalHeadsCacheTag(departmentSlug) {
+  return `clinical-heads:${departmentSlug}`
 }
 
-// Prof. Mohamed Rela first (when present in the list), then everyone else
-// alphabetically A-Z, case-insensitive, ignoring the Dr./Prof. title prefix.
-function sortDoctorsForDisplay(doctors) {
-  return [...doctors].sort((a, b) => {
-    const aKey = doctorNameSortKey(a.name)
-    const bKey = doctorNameSortKey(b.name)
-    const aIsRela = aKey === PROF_RELA_SORT_KEY
-    const bIsRela = bKey === PROF_RELA_SORT_KEY
-    if (aIsRela && !bIsRela) return -1
-    if (bIsRela && !aIsRela) return 1
-    return aKey.localeCompare(bKey)
-  })
+export function doctorsInDepartmentWhere(departmentId) {
+  return {
+    OR: [
+      { specialityId: departmentId },
+      { departments: { some: { departmentId } } },
+    ],
+  }
+}
+
+export async function getNextDoctorSortOrder() {
+  const result = await prisma.doctor.aggregate({ _max: { sortOrder: true } })
+  const currentMax = result._max.sortOrder
+
+  return currentMax === null || currentMax === undefined ? 0 : currentMax + 1
+}
+
+function orderDoctorsWithClinicalHeads(doctors, clinicalHeadDoctorIds) {
+  const byId = new Map(doctors.map((doctor) => [doctor.id, doctor]))
+  const heads = [...new Set(clinicalHeadDoctorIds)].map((id) => byId.get(id)).filter(Boolean)
+  const headIds = new Set(heads.map((doctor) => doctor.id))
+
+  return [...heads, ...doctors.filter((doctor) => !headIds.has(doctor.id))]
 }
 
 function serializeDoctor(doctor) {
@@ -286,11 +297,11 @@ async function listDoctorsPublicUncached(search, departmentId) {
         : {}),
     },
     // orderBy: { name: 'asc' },
-    orderBy: { sortOrder: 'asc' },
+    orderBy: DOCTOR_GLOBAL_ORDER,
     select: doctorCardSelect,
   })
 
-  return sortDoctorsForDisplay(doctors.map(serializeDoctor))
+  return doctors.map(serializeDoctor)
 }
 
 const cachedListDoctorsPublic = unstable_cache(listDoctorsPublicUncached, ['doctors-public-list'], {
@@ -307,17 +318,12 @@ async function listDoctorsByDepartmentSlugUncached(departmentSlug) {
   if (!department) return []
 
   const doctors = await prisma.doctor.findMany({
-    where: {
-      OR: [
-        { specialityId: department.id },
-        { departments: { some: { departmentId: department.id } } },
-      ],
-    },
-    orderBy: { sortOrder: 'asc' },
+    where: doctorsInDepartmentWhere(department.id),
+    orderBy: DOCTOR_GLOBAL_ORDER,
     select: doctorCardSelect,
   })
 
-  return sortDoctorsForDisplay(doctors.map(serializeDoctor))
+  return doctors.map(serializeDoctor)
 }
 
 const cachedListDoctorsByDepartmentSlug = unstable_cache(listDoctorsByDepartmentSlugUncached, ['doctors-public-by-department-slug'], {
@@ -327,6 +333,35 @@ const cachedListDoctorsByDepartmentSlug = unstable_cache(listDoctorsByDepartment
 
 export async function listDoctorsByDepartmentSlug(departmentSlug) {
   return cachedListDoctorsByDepartmentSlug(departmentSlug)
+}
+
+async function listDepartmentTeamDoctorsUncached(departmentSlug) {
+  const department = await prisma.department.findUnique({ where: { slug: departmentSlug }, select: { id: true } })
+  if (!department) return []
+
+  const [doctors, clinicalHeads] = await Promise.all([
+    prisma.doctor.findMany({
+      where: doctorsInDepartmentWhere(department.id),
+      orderBy: DOCTOR_GLOBAL_ORDER,
+      select: doctorCardSelect,
+    }),
+    prisma.departmentClinicalHead.findMany({
+      where: { departmentId: department.id },
+      orderBy: CLINICAL_HEAD_ORDER,
+      select: { doctorId: true },
+    }),
+  ])
+
+  return orderDoctorsWithClinicalHeads(doctors, clinicalHeads.map((head) => head.doctorId)).map(serializeDoctor)
+}
+
+export async function listDepartmentTeamDoctors(departmentSlug) {
+  const cached = unstable_cache(listDepartmentTeamDoctorsUncached, ['doctors-department-team', departmentSlug], {
+    tags: [DOCTORS_CACHE_TAG, clinicalHeadsCacheTag(departmentSlug)],
+    revalidate: PUBLIC_DOCTORS_REVALIDATE_SECONDS,
+  })
+
+  return cached(departmentSlug)
 }
 
 async function resolveDoctorArticleCards(doctorArticles) {
@@ -378,41 +413,40 @@ export async function getDoctorBySlugPublic(slug) {
   return cachedGetDoctorBySlugPublic(slug)
 }
 
-export async function listDoctorsAdmin({ search = '', page = 1, pageSize = 20 } = {}) {
+export async function listDoctorsAdmin({ search = '', page: requestedPage = 1, pageSize: requestedPageSize = 20 } = {}) {
   const trimmedSearch = search.trim()
+  const page = Math.max(1, Math.floor(Number(requestedPage)) || 1)
+  const pageSize = Math.max(1, Math.floor(Number(requestedPageSize)) || 20)
   const where = trimmedSearch ? { name: { contains: trimmedSearch, mode: 'insensitive' } } : undefined
 
-  // Sorting (Prof. Rela first, then A-Z ignoring title prefixes) has to be
-  // applied in JS, so every matching row is fetched and sorted before the
-  // page is sliced out - otherwise skip/take would paginate the DB's own
-  // sortOrder instead of the display order.
-  const allMatching = await prisma.doctor.findMany({
-    where,
-    select: {
-      id: true,
-      slug: true,
-      name: true,
-      education: true,
-      image: true,
-      position: true,
-      mainPosition: true,
-      showInHomepage: true,
-      quickSearch: true,
-      speciality: { select: { id: true, departmentId: true, name: true } },
-      departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
-    },
-  })
+  const [total, rows] = await Promise.all([
+    prisma.doctor.count({ where }),
+    prisma.doctor.findMany({
+      where,
+      orderBy: DOCTOR_GLOBAL_ORDER,
+      skip: (page - 1) * pageSize,
+      take: pageSize,
+      select: {
+        id: true,
+        slug: true,
+        name: true,
+        education: true,
+        image: true,
+        position: true,
+        mainPosition: true,
+        showInHomepage: true,
+        quickSearch: true,
+        speciality: { select: { id: true, departmentId: true, name: true } },
+        departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
+      },
+    }),
+  ])
 
-  const sorted = sortDoctorsForDisplay(
-    allMatching.map((doctor) => ({
-      ...doctor,
-      name: normalizeDoctorNamePrefix(doctor.name),
-      departments: doctor.departments.map((link) => link.department),
-    }))
-  )
-
-  const total = sorted.length
-  const doctors = sorted.slice((page - 1) * pageSize, (page - 1) * pageSize + pageSize)
+  const doctors = rows.map((doctor) => ({
+    ...doctor,
+    name: normalizeDoctorNamePrefix(doctor.name),
+    departments: doctor.departments.map((link) => link.department),
+  }))
 
   return {
     doctors,
@@ -525,6 +559,7 @@ export async function createDoctorAdmin(input) {
   const doctor = await prisma.doctor.create({
     data: {
       slug,
+      sortOrder: await getNextDoctorSortOrder(),
       name: normalizeDoctorNamePrefix(normalizeWhitespace(input.name)),
       education: normalizeWhitespace(input.education),
       position: normalizeWhitespace(input.position),
@@ -673,20 +708,18 @@ export async function getQuickSearchDepartments() {
 async function getHomepageDoctorCardsUncached() {
   const doctors = await prisma.doctor.findMany({
     where: { showInHomepage: true },
-    orderBy: { sortOrder: 'asc' },
+    orderBy: DOCTOR_GLOBAL_ORDER,
     select: { slug: true, name: true, image: true, position: true, mainPosition: true, speciality: { select: { name: true } } },
   })
 
-  return sortDoctorsForDisplay(
-    doctors.map((doctor) => ({
-      image: doctor.image,
-      name: normalizeDoctorNamePrefix(doctor.name),
-      speciality: doctor.speciality?.name ?? '',
-      position: doctor.position,
-      mainPosition: doctor.mainPosition,
-      link: `/doctor/${doctor.slug}`,
-    }))
-  )
+  return doctors.map((doctor) => ({
+    image: doctor.image,
+    name: normalizeDoctorNamePrefix(doctor.name),
+    speciality: doctor.speciality?.name ?? '',
+    position: doctor.position,
+    mainPosition: doctor.mainPosition,
+    link: `/doctor/${doctor.slug}`,
+  }))
 }
 
 const cachedGetHomepageDoctorCards = unstable_cache(
@@ -717,7 +750,7 @@ export async function getDoctorContentLinkingOptions() {
 
 export async function listDoctorsForRearrangeAdmin() {
   const doctors = await prisma.doctor.findMany({
-    orderBy: { sortOrder: 'asc' },
+    orderBy: DOCTOR_GLOBAL_ORDER,
     select: {
       id: true,
       name: true,
@@ -739,10 +772,28 @@ export async function reorderDoctorsAdmin(orderedIds) {
     throw new Error('orderedIds must be a non-empty array')
   }
 
+  const ids = orderedIds.map((id) => Number(id))
+  if (ids.some((id) => !Number.isInteger(id) || id <= 0)) {
+    throw new Error('orderedIds must contain valid doctor IDs')
+  }
+
+  if (new Set(ids).size !== ids.length) {
+    throw new Error('orderedIds must not contain duplicate doctor IDs')
+  }
+
+  const existing = await prisma.doctor.findMany({ select: { id: true } })
+  const existingIds = new Set(existing.map((doctor) => doctor.id))
+  const unknown = ids.filter((id) => !existingIds.has(id))
+  if (unknown.length > 0) {
+    throw new Error(`Unknown doctor IDs: ${unknown.join(', ')}`)
+  }
+
+  if (ids.length !== existingIds.size) {
+    throw new Error('The doctor list has changed since this page was opened. Reload the page and try again.')
+  }
+
   await prisma.$transaction(
-    orderedIds.map((id, index) =>
-      prisma.doctor.update({ where: { id: Number(id) }, data: { sortOrder: index } })
-    )
+    ids.map((id, index) => prisma.doctor.update({ where: { id }, data: { sortOrder: index } }))
   )
 
   revalidateDoctorPaths([])

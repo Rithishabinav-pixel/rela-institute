@@ -210,13 +210,13 @@ export default function page() {
         <div className={style.motto}>
             <div>
             <h3 className='common_heading'><span>Our Motto</span></h3>
-            <p className='white_text'>Transforming Healthcare with Compassion and Innovation</p>
+            <p className='white_text'>Transforming Healthcare with Compassion And Innovation</p>
             </div>
         </div>
          <div className={style.vision}>
             <div>
             <h3 className='common_heading'><span className='black_text'>Our Vision</span></h3>
-            <p className=''>We envision healthcare where clinical excellence and compassionate care go hand in hand, making quality treatment more accessible through international standards and dedicated teams, with patients always at the heart of what we do.</p>
+            <p className=''>Rela Hospital aims to bring International standards to compassionate healthcare. We envision a patient-centric system dedicated to transforming lives through excellent clinical quality, which is accessible with unmatched physician and employee commitment.</p>
         </div>
         </div>
     </div>
@@ -224,12 +224,12 @@ export default function page() {
     <div className={style.right} data-aos="fade-left">
         <div>
             <h3 className='common_heading'><span className='black_text'>Mission</span></h3>
-           <ul className='common_list'>
-    <li><b>Cure and preserve health</b> through comprehensive, ethical and affordable care delivered with kindness.</li>
-    <li><b>Bring expertise closer to patients</b> by bringing together highly qualified medical professionals and pioneers in their fields.</li>
-    <li><b>Make healthcare accessible</b> by providing primary, secondary and tertiary care to all sections of society, including international patients.</li>
-    <li><b>Foster innovation and collaboration</b> through a supportive team focused on positive outcomes.</li>
-    <li><b>Advance knowledge</b> through academics, research and continuous learning.</li>
+          <ul className="common_list">
+    <li>To cure disease and preserve health by providing comprehensive, ethical and affordable healthcare, delivered with kindness.</li>
+    <li>To bring to the patient highly qualified medical professionals who are pioneers in their respective fields in our quaternary care institute.</li>
+    <li>To provide primary, secondary &amp; tertiary care to all sections of the society and international patients.</li>
+    <li>To create a supportive team by helping drive innovation and focusing on positive outcomes.</li>
+    <li>To foster growth through academics and research.</li>
 </ul>
        </div>
     </div>

@@ -164,7 +164,7 @@ export default function page() {
            
                 <div className={style.buttons}>
                     <Button classname="orange_btn" link="/prof-mohamed-rela-appointment" text={`View Profile`}/>
-                    <Button classname="white_btn orange_stroke" link="https://appointments.relainstitute.com:8080/" text={`Book an Appointment`}/>
+                    <Button classname="white_btn orange_stroke" link="https://appointments.relainstitute.com/" text={`Book an Appointment`}/>
 
                 </div>
             </div>

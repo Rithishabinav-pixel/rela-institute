@@ -5,9 +5,7 @@ import Link from 'next/link'
 import Button from '../UI/Button'
 
 export default function WomenChildrenMegaMenu({activeMenu,setActiveMenu,megaMenuTab,womenMenu,setMegaMenuTab,childrenMenu  }) {
-  // Closes the mega menu as soon as a real link inside it is clicked
-  // (including a link to the current page, since this reacts to the click
-  // itself rather than to a route change).
+
   const closeOnNavClick = (e) => {
     if (e.target.closest('a')) setActiveMenu("")
   }
@@ -133,7 +131,7 @@ return(
                     : ""
                 }
               >
-                Center of Excellence
+                Centre of Excellence
               </button>
             </li>
 
@@ -162,7 +160,7 @@ return(
             <div className={style.menuColumn}>
               <span className={style.menuColumnHeading}>
                 {megaMenuTab === "center-of-excellence"
-                  ? "Center of Excellence"
+                  ? "Centre of Excellence"
                   : "Departments"}
               </span>
 

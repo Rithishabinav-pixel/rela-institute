@@ -46,7 +46,7 @@ export default function BgImageFixedSection({BgImageFixedSectionData}) {
     <h2 className='common_heading white_text'>{BgImageFixedSectionData.title}</h2>
     <p className='white_text'>{BgImageFixedSectionData.text}</p>
      <p className={`white_text ${style.bold}`}><b>{BgImageFixedSectionData.boldText}</b></p>
-                    <Button classname="orange_btn" link="https://appointments.relainstitute.com:8080/" text="Book an Appointment"/>
+                    <Button classname="orange_btn" link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
 
 {BgImageFixedSectionData.list && 
 <ul className='common_list'>

@@ -11,7 +11,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
        title:"Institute of Orthopaedics",
        content:"Our expert team has a wide range of expertise covering primary and revision joint replacement surgery, minimally invasive arthroscopic surgery, pelvic surgery, complex orthopaedic trauma, correction of limb deformities and spine surgery.",
        image:"liver-transplant-hero.png",
-       expertLink:""
+       expertLink:"/department/institute-of-orthopaedics/team"
    }
 
    const ImageContentData = {

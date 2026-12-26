@@ -7,7 +7,7 @@ export const metadata = {
   description: "Rela Hospital's Orthopaedic and Spine Surgery' team is comprised of some of the area's most dedicated and respected doctors and clinical staff, who specialize in Orthopaedics, joint replacement, knee replacement, advanced joint replacement treatments in Chennai and some of the best hip resurfacing doctors in India and Spinal Surgery.",
 }
 
-const departmentName = "orthopaedics"
+const departmentName = "institute-of-orthopaedics"
 const MAX_SLIDER_DOCTORS = 7
 
 export default async function Page() {

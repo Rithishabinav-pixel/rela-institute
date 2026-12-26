@@ -1,4 +1,3 @@
-import { preload } from "react-dom";
 import { getCenterOfExcellenceCards, getHomepageDepartmentCards } from "@/lib/departments";
 import { getHomepageDoctorCards } from "@/lib/doctors";
 import { listHeroBannersPublic } from "@/lib/hero-banners";
@@ -276,10 +275,20 @@ export default async function Home() {
   const allTestimonials = allTestimonialsResult.items;
   const featuredTestimonials = featuredTestimonialsResult.items;
 
+  console.log(coeData)
 
-  if (heroBanners[0]?.image) {
-    preload(heroBanners[0].image, { as: "image" });
-  }
 
-  return <HomeClient coeData={coeData} deptData={deptData} doctorsData={doctorsData} heroBanners={heroBanners} healthPackages={healthPackages} allTestimonials={allTestimonials} featuredTestimonials={featuredTestimonials} />;
+  const firstBanner = heroBanners[0];
+
+  return (
+    <>
+      {firstBanner?.image && (
+        <link rel="preload" as="image" href={firstBanner.image} media="(min-width: 1200px)" fetchPriority="high" />
+      )}
+      {firstBanner?.image && (
+        <link rel="preload" as="image" href={firstBanner.mobileImage || firstBanner.image} media="(max-width: 1199.98px)" fetchPriority="high" />
+      )}
+      <HomeClient coeData={coeData} deptData={deptData} doctorsData={doctorsData} heroBanners={heroBanners} healthPackages={healthPackages} allTestimonials={allTestimonials} featuredTestimonials={featuredTestimonials} />
+    </>
+  );
 }

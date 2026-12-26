@@ -14,6 +14,7 @@ import WomenChildrenMegaMenu, {
 
 const coeMenu = [
   // Column 1
+  { label: "Liver Disease & Transplantation", link: "/department/institute-of-liver-disease-transplantation" },
   { label: "Hepatology & Medical Gastroenterology", link: "/department/hepatology-medical-gastroenterology" },
   { label: "Cardiac Sciences", link: "/department/institute-of-cardiac-sciences" },
   { label: "Cancer Centre", link: "/department/institute-of-cancer-centre" },
@@ -167,7 +168,7 @@ const childrenMenu = {
 };
 
 const specialitiesMenuCategories = [
-  { label: "Center of Excellence", items: coeMenu },
+  { label: "Centre of Excellence", items: coeMenu },
   { label: "Departments", items: departmentMenu },
 ];
 
@@ -453,7 +454,7 @@ const closeMenusOnNavClick = (e) => {
 
 <div className={`${style.searchBar} ${searchBar?style.active:""}`} ref={desktopSearchContainer}>
     {/* {!mobile && <input type='text' placeholder='Search...' aria-label='Search' value={search} onChange={(e)=>setSearch(e.target.value)}/>} */}
-        <Link href={`/search`} className={style.searchBtn}> <Image src="/assets/images/search.svg" width={32} height={32} alt=''/>  </Link>
+        <Link href={`/search`} className={style.searchBtn} aria-label="Search"> <Image src="/assets/images/search.svg" width={32} height={32} alt=''/>  </Link>
 
 </div>
 
@@ -487,13 +488,13 @@ const closeMenusOnNavClick = (e) => {
         <ul className={style.mainMenu} onClickCapture={closeMenusOnNavClick}>
 
             <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu(subMenu === "specialities" ? "" : "specialities"); } }} onMouseEnter={()=>{setActiveMenu("specialities"); setMegaMenuTab("center-of-excellence")}} onMouseLeave={()=>setActiveMenu("")}> <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu} >Specialities</Link>
-            {mobile && <button></button>}
+            {mobile && <button type="button" aria-label="Toggle Specialities menu" aria-expanded={subMenu === "specialities"}></button>}
             {mobile && 
             <ul className={`${style.subMenu} ${subMenu==="specialities"?style.active:""}`}>
                 {specialitiesMenuCategories.map((category) => (
                     <li className={style.subMenuItem} key={category.label} onClick={(e) => { if (mobile) { e.stopPropagation(); setSubMenuCategory(subMenuCategory === category.label ? "" : category.label); } }}>
                         <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu}>{category.label}</Link>
-                        {mobile && <button></button>}
+                        {mobile && <button type="button" aria-label={`Toggle ${category.label} menu`} aria-expanded={subMenuCategory === category.label}></button>}
                         <ul className={`${style.subMenu} ${subMenuCategory===category.label?style.active:""}`}>
                             {category.items.map((item,index) => (
                                 <li className={style.subMenuItem} key={index}> <Link href={item.link}>{item.label}</Link> </li>
@@ -510,15 +511,15 @@ const closeMenusOnNavClick = (e) => {
 
 
 
-            <li className={style.menuItem}> <Link href="/department/c-surgery">Robotic Surgery</Link></li>
+            <li className={style.menuItem}> <Link href="/department/robotic-surgery">Robotic Surgery</Link></li>
             <li className={style.menuItem}> <Link href="/doctors">Find a Doctor</Link> </li>
-            <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu(subMenu === "women-children" ? "" : "women-children"); } }} onMouseEnter={()=>{setActiveMenu("women-children");setMegaMenuTab("women")}} onMouseLeave={()=>setActiveMenu("")}> <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu}>Women & Children’s Hospital</Link> {mobile && <button></button>}
+            <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu(subMenu === "women-children" ? "" : "women-children"); } }} onMouseEnter={()=>{setActiveMenu("women-children");setMegaMenuTab("women")}} onMouseLeave={()=>setActiveMenu("")}> <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu}>Women & Children’s Hospital</Link> {mobile && <button type="button" aria-label="Toggle Women & Children’s Hospital menu" aria-expanded={subMenu === "women-children"}></button>}
             {mobile && 
             <ul className={`${style.subMenu} ${subMenu==="women-children"?style.active:""}`}>
                 {womenChildrenMenuCategories.map(([category,items]) => (
                     <li className={style.subMenuItem} key={category} onClick={(e) => { if (mobile) { e.stopPropagation(); setSubMenuCategory(subMenuCategory === category ? "" : category); } }}>
                         <Link href="#" onClick={(e) => mobile && e.preventDefault()} className={style.hasMenu}>{category}</Link>
-                        {mobile && <button></button>}
+                        {mobile && <button type="button" aria-label={`Toggle ${category} menu`} aria-expanded={subMenuCategory === category}></button>}
                         <ul className={`${style.subMenu} ${subMenuCategory===category?style.active:""}`}>
                             {items.map((item,index) => (
                                 <li className={style.subMenuItem} key={index}> <Link href={item.link}>{item.label}</Link> </li>
@@ -531,7 +532,7 @@ const closeMenusOnNavClick = (e) => {
             </li>
             <li className={style.menuItem}> <Link href="/health-packages">Health Packages</Link></li>
 
-            <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu( subMenu === "patient-service" ? "" : "patient-service" ); } }} onMouseEnter={() => { if (!mobile) setSubMenu("patient-service"); }} onMouseLeave={() => { if (!mobile) setSubMenu(""); }}> <Link href="#" onClick={(e) => e.preventDefault()} className={style.hasMenu}>Patient Services </Link> {mobile && <button></button>}
+            <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu( subMenu === "patient-service" ? "" : "patient-service" ); } }} onMouseEnter={() => { if (!mobile) setSubMenu("patient-service"); }} onMouseLeave={() => { if (!mobile) setSubMenu(""); }}> <Link href="#" onClick={(e) => e.preventDefault()} className={style.hasMenu}>Patient Services </Link> {mobile && <button type="button" aria-label="Toggle Patient Services menu" aria-expanded={subMenu === "patient-service"}></button>}
             <ul className={`${style.subMenu} ${subMenu==="patient-service"?style.active:""}`}>
                 <li className={style.subMenuItem}> <Link href="/rela-clinics">Rela Clinics</Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/department/evening-clinic">Evening Clinic</Link>  </li>
@@ -547,7 +548,7 @@ const closeMenusOnNavClick = (e) => {
 
            
 
-          <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu((prev) => prev === "about-rela" ? "" : "about-rela"); } }} onMouseEnter={()=>{if (!mobile) setSubMenu("about-rela")}} onMouseLeave={()=>{if (!mobile) setSubMenu("")}}> <Link href="#" onClick={(e) => e.preventDefault()} className={style.hasMenu}>About Rela </Link> {mobile && <button type="button"></button>} 
+          <li className={style.menuItem} onClick={() => { if (mobile) { setSubMenu((prev) => prev === "about-rela" ? "" : "about-rela"); } }} onMouseEnter={()=>{if (!mobile) setSubMenu("about-rela")}} onMouseLeave={()=>{if (!mobile) setSubMenu("")}}> <Link href="#" onClick={(e) => e.preventDefault()} className={style.hasMenu}>About Rela </Link> {mobile && <button type="button" aria-label="Toggle About Rela menu" aria-expanded={subMenu === "about-rela"}></button>} 
             <ul className={`${style.subMenu} ${subMenu==="about-rela"?style.active:""}`}>
                 <li className={style.subMenuItem}> <Link href="/about-us">Overview </Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/about-us/from-the-desk-of-prof-mohamed-rela">From the desk of Prof. Mohamed Rela </Link>  </li>
@@ -564,7 +565,7 @@ const closeMenusOnNavClick = (e) => {
         </ul>
         </nav>
         {!mobile && 
-        <Button link="https://appointments.relainstitute.com:8080/" classname={`white_btn`} text="Book an Appointment" type="call"/>
+        <Button link="https://appointments.relainstitute.com/" classname={`white_btn`} text="Book an Appointment" type="call"/>
     }
         </div>
 </div>

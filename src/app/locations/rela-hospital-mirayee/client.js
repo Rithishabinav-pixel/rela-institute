@@ -193,7 +193,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
                                 </p>
 
                                 <Button
-                                    link="https://appointments.relainstitute.com:8080/"
+                                    link="https://appointments.relainstitute.com/"
                                     classname="orange_btn"
                                     text="Book an Appointment"
                                 />

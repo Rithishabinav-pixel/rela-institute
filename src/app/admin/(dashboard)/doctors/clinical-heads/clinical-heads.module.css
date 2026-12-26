@@ -1,0 +1,79 @@
+.accordionList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordion {
+  background: #fff;
+  border: 1px solid #ebebeb;
+  border-radius: 12px;
+}
+
+.accordionSummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1c1f26;
+}
+
+.accordionSummary::-webkit-details-marker {
+  display: none;
+}
+
+.accordionSummary::after {
+  content: '+';
+  font-size: 18px;
+  color: #8a8a8a;
+}
+
+.accordion[open] > .accordionSummary::after {
+  content: '−';
+}
+
+.accordionTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.accordionBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 20px 20px;
+}
+
+.addRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.addRowSelect {
+  flex: 1;
+  max-width: 420px;
+}
+
+.headCard {
+  align-items: center;
+}
+
+.headName {
+  flex: 1;
+}
+
+.actionsRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}

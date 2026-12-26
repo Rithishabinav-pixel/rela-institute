@@ -8,6 +8,8 @@ import LenisInit from "./components/LenisInit";
 import ReferrerInit from "./components/ReferrerInit";
 import FloatingLinks from "./components/FloatingLinks/FloatingLinks";
 
+const TYPEKIT_STYLESHEET = "https://use.typekit.net/oat3iao.css";
+
 const myCustomFont = localFont({
   src: [
     {
@@ -32,7 +34,10 @@ export default function RootLayout({ children }) {
 <head>
 <link rel="preconnect" href="https://use.typekit.net"/>
 <link rel="preconnect" href="https://p.typekit.net" crossOrigin="anonymous"/>
-<link rel="stylesheet" href="https://use.typekit.net/oat3iao.css"/>
+<link rel="preload" as="style" href={TYPEKIT_STYLESHEET}/>
+<Script id="typekit-stylesheet" strategy="beforeInteractive">
+{`if(!document.querySelector('link[rel="stylesheet"][href="${TYPEKIT_STYLESHEET}"]')){var l=document.createElement("link");l.rel="stylesheet";l.href="${TYPEKIT_STYLESHEET}";document.head.appendChild(l);}`}
+</Script>
 </head>
       <body>
         <AOSInit/>

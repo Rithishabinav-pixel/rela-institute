@@ -19,11 +19,13 @@ model Department {
   icon               String?
   showInHomepage     Boolean  @default(false)
   centerOfExcellence Boolean  @default(false)
+  sortOrder          Int      @default(0)
   createdAt          DateTime @default(now())
   updatedAt          DateTime @updatedAt
 
   doctorLinks       DoctorDepartment[]
   doctorsSpeciality Doctor[]                    @relation("DoctorSpeciality")
+  clinicalHeads     DepartmentClinicalHead[]
   symptoms          DepartmentSymptom[]
   mediaArticles     MediaArticleDepartment[]
   successStories    SuccessStoryDepartment[]
@@ -63,6 +65,7 @@ model Doctor {
 
   speciality      Department              @relation("DoctorSpeciality", fields: [specialityId], references: [id])
   departments     DoctorDepartment[]
+  clinicalHeads   DepartmentClinicalHead[]
   tabs            DoctorTab[]
   mediaArticles   MediaArticleDoctor[]
   successStories  SuccessStoryDoctor[]
@@ -83,6 +86,23 @@ model DoctorDepartment {
 
   @@id([doctorId, departmentId])
   @@map("doctor_departments")
+}
+
+model DepartmentClinicalHead {
+  id           Int      @id @default(autoincrement())
+  departmentId Int
+  doctorId     Int
+  sortOrder    Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  department Department @relation(fields: [departmentId], references: [id], onDelete: Cascade)
+  doctor     Doctor     @relation(fields: [doctorId], references: [id], onDelete: Cascade)
+
+  @@unique([departmentId, doctorId])
+  @@index([departmentId, sortOrder])
+  @@index([doctorId])
+  @@map("department_clinical_heads")
 }
 
 model DoctorTab {

@@ -62,16 +62,24 @@ export async function getNextDepartmentId() {
   return currentMax && currentMax >= FIRST_DEPARTMENT_ID ? currentMax + 1 : FIRST_DEPARTMENT_ID
 }
 
+export async function getNextDepartmentSortOrder() {
+  const result = await prisma.department.aggregate({ _max: { sortOrder: true } })
+  const currentMax = result._max.sortOrder
+
+  return currentMax === null || currentMax === undefined ? 0 : currentMax + 1
+}
+
 export async function createDepartment(name) {
   const cleanName = normalizeWhitespace(name)
   const nameNormalized = cleanName.toLowerCase()
 
   for (let attempt = 0; attempt < MAX_ID_ASSIGN_ATTEMPTS; attempt++) {
     const departmentId = await getNextDepartmentId()
+    const sortOrder = await getNextDepartmentSortOrder()
 
     try {
       return await prisma.department.create({
-        data: { departmentId, name: cleanName, nameNormalized },
+        data: { departmentId, name: cleanName, nameNormalized, sortOrder },
       })
     } catch (error) {
       const isUniqueConflict = error?.code === 'P2002'
@@ -96,6 +104,7 @@ export async function importDepartmentsFromCsv() {
   const toCreate = names.filter((name) => !existingKeys.has(name.toLowerCase()))
 
   let nextId = await getNextDepartmentId()
+  let nextSortOrder = await getNextDepartmentSortOrder()
   const createdNow = new Set()
   let created = 0
 
@@ -104,11 +113,12 @@ export async function importDepartmentsFromCsv() {
     if (createdNow.has(nameNormalized)) continue
 
     await prisma.department.create({
-      data: { departmentId: nextId, name, nameNormalized },
+      data: { departmentId: nextId, name, nameNormalized, sortOrder: nextSortOrder },
     })
 
     createdNow.add(nameNormalized)
     nextId++
+    nextSortOrder++
     created++
   }
 
@@ -284,6 +294,7 @@ export async function createDepartmentAdmin(input) {
 
   const slug = await ensureUniqueDepartmentSlug(slugifyDepartmentSlug(input.slug))
   const departmentId = await getNextDepartmentId()
+  const sortOrder = await getNextDepartmentSortOrder()
   const symptoms = dedupeSymptoms(input.symptoms)
   const name = normalizeWhitespace(input.name)
   const icon = normalizeDepartmentIcon(input.icon || null, name)
@@ -291,6 +302,7 @@ export async function createDepartmentAdmin(input) {
   const department = await prisma.department.create({
     data: {
       departmentId,
+      sortOrder,
       name,
       nameNormalized: name.toLowerCase(),
       slug,
@@ -399,7 +411,7 @@ export async function getHomepageDepartmentCards() {
 async function getCenterOfExcellenceCardsUncached() {
   const departments = await prisma.department.findMany({
     where: { centerOfExcellence: true },
-    orderBy: { name: 'asc' },
+    orderBy: [{ sortOrder: 'asc' }, { name: 'asc' }],
     take: HOMEPAGE_COE_MAX,
     select: { name: true, slug: true, icon: true },
   })
@@ -445,7 +457,7 @@ function departmentTeamRouteExists(slug) {
 
 async function getDepartmentListingCardsUncached() {
   const departments = await prisma.department.findMany({
-    orderBy: { name: 'asc' },
+    orderBy: [{ sortOrder: 'asc' }, { name: 'asc' }],
     select: {
       name: true,
       slug: true,
@@ -489,6 +501,48 @@ export async function getDepartmentUsage(id) {
   }
 
   return { doctorCount: doctorIds.size }
+}
+
+export async function listDepartmentsForRearrangeAdmin() {
+  return prisma.department.findMany({
+    orderBy: [{ sortOrder: 'asc' }, { name: 'asc' }],
+    select: { id: true, name: true, slug: true, centerOfExcellence: true, showInHomepage: true },
+  })
+}
+
+export async function reorderDepartmentsAdmin(orderedIds) {
+  if (!Array.isArray(orderedIds) || orderedIds.length === 0) {
+    throw new Error('orderedIds must be a non-empty array')
+  }
+
+  const ids = orderedIds.map((id) => Number(id))
+  if (ids.some((id) => !Number.isInteger(id) || id <= 0)) {
+    throw new Error('orderedIds must contain valid department IDs')
+  }
+
+  if (new Set(ids).size !== ids.length) {
+    throw new Error('orderedIds must not contain duplicate department IDs')
+  }
+
+  const existing = await prisma.department.findMany({ select: { id: true } })
+  const existingIds = new Set(existing.map((department) => department.id))
+  const unknown = ids.filter((id) => !existingIds.has(id))
+  if (unknown.length > 0) {
+    throw new Error(`Unknown department IDs: ${unknown.join(', ')}`)
+  }
+
+  if (ids.length !== existingIds.size) {
+    throw new Error('The department list has changed since this page was opened. Reload the page and try again.')
+  }
+
+  await prisma.$transaction(
+    ids.map((id, index) => prisma.department.update({ where: { id }, data: { sortOrder: index } }))
+  )
+
+  revalidateDepartmentCaches()
+  revalidatePath('/department')
+
+  return listDepartmentsForRearrangeAdmin()
 }
 
 const TOGGLEABLE_DEPARTMENT_FIELDS = new Set(['showInHomepage', 'centerOfExcellence'])

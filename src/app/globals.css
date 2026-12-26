@@ -1,5 +1,14 @@
 
 
+@font-face {
+  font-family: "shelby-fallback";
+  src: local("Arial"), local("ArialMT"), local("Helvetica"), local("Liberation Sans"), local("Arimo"), local("Roboto");
+  size-adjust: 55%;
+  ascent-override: 136%;
+  descent-override: 96%;
+  line-gap-override: 0%;
+}
+
 *{
   margin: 0;
   padding: 0;
@@ -239,7 +248,7 @@ html[lang=ta] .common_heading{
 }
 
 .common_heading span{
-  font-family:"shelby";
+  font-family:"shelby", "shelby-fallback";
   font-size: 115px;
   line-height: 115px;
   color: var(--orange);

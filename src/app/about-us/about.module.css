@@ -126,7 +126,7 @@ width: 50%;
   width: 51%;
   height: auto;
   aspect-ratio: 1 / 1;
-  background-image: url(/assets/images/doc-circle.png);
+  background-image: url(/assets/images/doc-circle.webp);
   border-radius: 100%;
   background-size: cover;
   display: grid;

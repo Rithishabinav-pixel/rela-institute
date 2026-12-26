@@ -2,12 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
-import Lenis from 'lenis'
-import gsap from 'gsap'
-import { ScrollTrigger } from 'gsap/all'
 import { SMOOTH_SCROLL_ENABLED, SMOOTH_SCROLL_OPTIONS } from '@/lib/smooth-scroll'
-
-gsap.registerPlugin(ScrollTrigger)
 
 
 // Runs in the commit phase on the client; plain useEffect on the server (no-op).
@@ -16,24 +11,43 @@ const useIsomorphicLayoutEffect = typeof window === 'undefined' ? useEffect : us
 export default function LenisInit() {
   const pathname = usePathname()
   const lenisRef = useRef(null)
+  const scrollTriggerRef = useRef(null)
 
   useEffect(() => {
     if (!SMOOTH_SCROLL_ENABLED) return
 
-    const lenis = new Lenis(SMOOTH_SCROLL_OPTIONS)
-    lenisRef.current = lenis
-    lenis.on('scroll', ScrollTrigger.update)
+    let cancelled = false
+    let teardown = () => {}
 
-    const syncLenisWithGsapTicker = (time) => {
-      lenis.raf(time * 1000)
-    }
-    gsap.ticker.add(syncLenisWithGsapTicker)
-    gsap.ticker.lagSmoothing(0)
+    Promise.all([import('lenis'), import('gsap'), import('gsap/all')]).then(
+      ([{ default: Lenis }, { default: gsap }, { ScrollTrigger }]) => {
+        if (cancelled) return
+
+        gsap.registerPlugin(ScrollTrigger)
+        scrollTriggerRef.current = ScrollTrigger
+
+        const lenis = new Lenis(SMOOTH_SCROLL_OPTIONS)
+        lenisRef.current = lenis
+        lenis.on('scroll', ScrollTrigger.update)
+
+        const syncLenisWithGsapTicker = (time) => {
+          lenis.raf(time * 1000)
+        }
+        gsap.ticker.add(syncLenisWithGsapTicker)
+        gsap.ticker.lagSmoothing(0)
+        ScrollTrigger.refresh()
+
+        teardown = () => {
+          gsap.ticker.remove(syncLenisWithGsapTicker)
+          lenis.destroy()
+          lenisRef.current = null
+        }
+      }
+    )
 
     return () => {
-      gsap.ticker.remove(syncLenisWithGsapTicker)
-      lenis.destroy()
-      lenisRef.current = null
+      cancelled = true
+      teardown()
     }
   }, [])
 
@@ -50,7 +64,7 @@ export default function LenisInit() {
 
   useEffect(() => {
     if (!SMOOTH_SCROLL_ENABLED) return
-    ScrollTrigger.refresh()
+    scrollTriggerRef.current?.refresh()
   }, [pathname])
 
   return null

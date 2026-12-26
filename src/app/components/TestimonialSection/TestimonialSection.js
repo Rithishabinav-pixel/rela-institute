@@ -45,7 +45,7 @@ export default function TestimonialSection({bg, allTestimonials = [], featuredTe
 
 {/* featured testimonial */}
 {featured &&
-  <div className={style.featureTestimonial} data-aos="fade-up" style={{backgroundImage:`url(/assets/images/testimonial_bg.png)`}}>
+  <div className={style.featureTestimonial} data-aos="fade-up" style={{backgroundImage:`url(/assets/images/testimonial_bg.webp)`}}>
     <div className={style.content}>
     <Image src="/assets/images/quote.svg" className={style.quote} width={78} height={55} alt="" />
     <p className="white_text">{featured.content}</p>

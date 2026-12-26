@@ -18,6 +18,9 @@ export default async function DoctorsPage() {
           <Link href="/admin/doctors/rearrange" className={style.secondaryButton}>
             Rearrange Order
           </Link>
+          <Link href="/admin/doctors/clinical-heads" className={style.secondaryButton}>
+            Clinical Heads
+          </Link>
           <Link href="/admin/doctors/new" className={style.primaryButton}>
             + Add Doctor
           </Link>

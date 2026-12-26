@@ -13,6 +13,7 @@
 }
 
 .heroSection .slide{
+background-image: var(--slide-bg);
 background-size: cover;
 background-position: center center;
 position: relative;
@@ -499,7 +500,7 @@ color: #6B7280;
   width: 51%;
   height: auto;
   aspect-ratio: 1 / 1;
-  background-image: url(/assets/images/doc-circle.png);
+  background-image: url(/assets/images/doc-circle.webp);
   border-radius: 100%;
   background-size: cover;
   display: grid;
@@ -523,7 +524,7 @@ color: #6B7280;
 .advancedSection .container .center div h3{
   font-size: 160px;
   line-height: 160px;
-    font-family:"shelby";
+    font-family:"shelby", "shelby-fallback";
     margin-bottom: -40px;
 }
 
@@ -560,7 +561,7 @@ color: #6B7280;
 .advancedSection .container .right .counter h3{
     font-size: 80px;
   line-height: 80px;
-    font-family:"shelby";
+    font-family:"shelby", "shelby-fallback";
     margin-bottom: -40px;
 }
 
@@ -876,6 +877,12 @@ right: -20%;
 }
 
 /* tablet  */
+
+@media screen and (max-width:1199.98px) {
+.heroSection .slide{
+background-image: var(--slide-bg-mobile);
+}
+}
 
 @media screen and (max-width:1200px) {
 
@@ -1348,6 +1355,7 @@ padding-top: 50px;
 
   .packageSection .content .image span:nth-child(1){
   left:-2%;
+  top: 2%;
 }
 
 .packageSection .content .image span:nth-child(2){
@@ -1356,10 +1364,12 @@ left: 5%;
 
 .packageSection .content .image span:nth-child(3){
 right: 0%;
+top: 40%;
 }
 
 .packageSection .content .image span:nth-child(4){
 right: -2%;
+bottom: 10%;
 }
 
   .packageSection .container .packages{
@@ -1406,4 +1416,16 @@ right: -2%;
   border-bottom: solid rgba(255, 255, 255, 0.2) 1px;
 }
 
+}
+
+.srOnly{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

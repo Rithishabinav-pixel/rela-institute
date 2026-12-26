@@ -162,7 +162,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">The Right Care for Every Health Concern</h2>
 <p>Rela Clinic – Adyar offers outpatient consultations across key medical specialties, supported by diagnostic services and specialist guidance.</p>
-<Button link="https://appointments.relainstitute.com:8080/" classname="orange_btn" text="Book an Appointment"/>
+<Button link="https://appointments.relainstitute.com/" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>
 

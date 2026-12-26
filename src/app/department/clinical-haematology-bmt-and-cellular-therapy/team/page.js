@@ -1,5 +1,5 @@
 import React from 'react'
-import { listDoctorsByDepartmentSlug, getQuickSearchDepartments } from '@/lib/doctors'
+import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
 import DoctorsListing from './DoctorsListing'
 
@@ -14,7 +14,7 @@ export const metadata = {
 
 export default async function Page() {
   const [doctors, departmentRows, quickSearchDepartments] = await Promise.all([
-    listDoctorsByDepartmentSlug('clinical-haematology-bmt-and-cellular-therapy'),
+    listDepartmentTeamDoctors('clinical-haematology-bmt-and-cellular-therapy'),
     getPublicDepartmentList(),
     getQuickSearchDepartments(),
   ])

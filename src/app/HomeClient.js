@@ -28,7 +28,7 @@ const stats = [
     {
     icon:"/assets/images/b_app.svg",
     title:"Book an Appointment",
-    link:"https://appointments.relainstitute.com:8080/"
+    link:"https://appointments.relainstitute.com/"
   },
     {
     icon:"/assets/images/emer_core.svg",
@@ -156,7 +156,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
             if (slide.type === 'image') {
               return (
                 <SwiperSlide key={slide.id}>
-                  <Link href={slide.link || "/"} className={`${style.slide} ${style.imageSlide}`} style={{backgroundImage:`url(${mobile?slide.mobileImage:slide.image})`}}>
+                  <Link href={slide.link || "/"} className={`${style.slide} ${style.imageSlide}`} style={{'--slide-bg':`url(${slide.image})`,'--slide-bg-mobile':`url(${slide.mobileImage || slide.image})`}}>
                   <div className={`container ${style.container}`}>
 
                   </div>
@@ -167,7 +167,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
 
             return (
               <SwiperSlide key={slide.id}>
-                <div className={`${style.slide}`} style={{backgroundImage:`url(${mobile?slide.mobileImage:slide.image})`}}>
+                <div className={`${style.slide}`} style={{'--slide-bg':`url(${slide.image})`,'--slide-bg-mobile':`url(${slide.mobileImage || slide.image})`}}>
                 <div className={`container ${style.container}`}>
 <div className={style.content}>
   <div className={`${style.title} common_heading`}>
@@ -228,7 +228,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
     <div className={style.stats} data-aos="fade-left">
       {stats.map((item,index)=>(
         <Link key={index} href={item.link} target={item.link.includes("https")?"_blank":""} className={style.card} >
-          <Image src={item.icon} width={40} height={40} alt={item.title}/>
+          <Image src={item.icon} width={40} height={40} alt=""/>
           <p className="white_text">{item.title}</p>
         </Link>
       ))}
@@ -247,8 +247,8 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
       <div className={`top_heading ${style.top_heading}`}>
         <h2 className="common_heading">Expert Care for the Conditions That Need It Most</h2>
 
-<p>Our Center of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
-<Button link="/department" classname="orange_btn" text="Explore Our Center of Excellence"/>
+<p>Our Centre of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
+<Button link="/department" classname="orange_btn" text="Explore Our Centre of Excellence"/>
       </div>
     </div>
 
@@ -260,7 +260,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
           <Image src={item.icon} className={style.icon} width={40} height={40} alt=""/>
           </div>
           <h3 className={style.title}>{item.title}</h3>
-          <button> <Image src="/assets/images/dept_arrow.svg" width={24} height={24} alt=""/> </button>
+          <button aria-hidden="true" tabIndex={-1}> <Image src="/assets/images/dept_arrow.svg" width={24} height={24} alt=""/> </button>
         </Link>
       ))}
 
@@ -278,7 +278,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
   <div className={style.left} data-aos="fade-right">
       <div className={`top_heading column ${style.top_heading}`}>
 <h2 className="common_heading">A Vision for <br className="desktop_break"/><span>Better Healthcare</span></h2>
-<Button text={"Read more"} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
+<Button text={<>Read more<span className={style.srOnly}> from the desk of Prof. Mohamed Rela</span></>} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
       </div>
       </div>
 

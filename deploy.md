@@ -222,6 +222,7 @@ and full database backups/restores are separate operations.
 /department-image-sync
 
 age -r age1j7k3z28yleuyfy4c7kgm8j5fr88cldncuyuz0tvd9cy0cz578u6qd7e7rw -o rela-db.sql.age rela-db.sql
+
 <!-- ------------------------------ -->
 git add .
 git add -f rela-db.sql.age

@@ -14,7 +14,7 @@ const heroSectionData = {
   title: "Institute of Cancer Centre",
   content: "“Cancer is Curable If Treated Early” – Rela Hospital understands that the road to free oneself from Cancer is the most difficult to travel through.",
   image: "../department-images/institute-of-cancer-centre/institute-of-cancer-centre.png",
-  expertLink: ""
+  expertLink: "/department/institute-of-cancer-centre/team"
 }
 
 const ImageContentData = {

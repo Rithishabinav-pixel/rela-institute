@@ -18,7 +18,7 @@ const stats = [
     {
     icon:"/assets/images/b_app.svg",
     title:"Book an Appointment",
-    link:"https://appointments.relainstitute.com:8080/"
+    link:"https://appointments.relainstitute.com/"
   },
     {
     icon:"/assets/images/emer_core.svg",
@@ -202,8 +202,8 @@ export default function PunjabClient({allTestimonials,featuredTestimonials }) {
       <div className={`top_heading ${style.top_heading}`}>
         <h2 className="common_heading">Expert Care for the Conditions That Need It Most</h2>
 
-<p>Our Center of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
-<Button link="/department" classname="orange_btn" text="Explore Our Center of Excellence"/>
+<p>Our Centre of Excellence bring together specialised expertise, advanced technology and dedicated teams to deliver focused care for complex medical conditions. </p>
+<Button link="/department" classname="orange_btn" text="Explore Our Centre of Excellence"/>
       </div>
     </div>
 
@@ -232,7 +232,7 @@ export default function PunjabClient({allTestimonials,featuredTestimonials }) {
         
                 <h2 className='common_heading'>Experience <br className='desktop_break'/><span>That Inspires Trust</span></h2>
                 <p>Rela Hospital brings together advanced diagnostic facilities, specialised equipment and experienced medical teams to support patients who need intensive care. From continuous monitoring and organ support to complex bedside procedures, every capability is designed to help doctors make timely decisions and provide appropriate treatment.</p>
-                <Button classname="orange_btn" link="https://appointments.relainstitute.com:8080/" text="Book an Appointment"/>
+                <Button classname="orange_btn" link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
      
         </div>
         <div className={style.image} ref={advancedSectionRef} data-aos="fade-left">

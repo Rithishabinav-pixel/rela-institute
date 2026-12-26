@@ -76,7 +76,7 @@ export default function Footer() {
 
  <div className={style.menuColumn} key={i}>
                 <h3>{menu.heading}
-                    {mobile &&  <button onClick={()=>showMenu(i)}></button> }
+                    {mobile &&  <button type="button" aria-label={`Toggle ${menu.heading} links`} aria-expanded={activeMenu===i} onClick={()=>showMenu(i)}></button> }
                      </h3>
                 <ul className={activeMenu===i?style.active:""}>
                     {menu.links.map((link,index)=>(
@@ -102,7 +102,7 @@ export default function Footer() {
             <div className={style.card} key={i}>
 <h4>{item.heading}  
     
-    {mobile &&  <button onClick={()=>showMenu(i+20)}></button>
+    {mobile &&  <button type="button" aria-label={`Toggle ${item.heading} links`} aria-expanded={activeMenu===i+20} onClick={()=>showMenu(i+20)}></button>
     }
     </h4>
 

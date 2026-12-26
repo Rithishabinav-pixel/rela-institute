@@ -27,11 +27,12 @@
     padding: 8px 10px;
     border: solid var(--orange) 2px;
     border-radius: 50px;
-    font-size: 12px;
-    line-height: 12px;
+    font-size: 14px;
+    line-height: 14px;
     opacity: 0;
     transition: var(--transition);
     transform: translateY(10px);
+    font-weight: 400;
 } 
 
 .points span:global(.active){
