@@ -71,7 +71,7 @@
 }
 
 
-:global(body:has(header[class*="__fixedHeader"])) .contactSection .container .formArea {
+:global(body:has(header.fixed_header)) .contactSection .container .formArea {
   top: 136px;
 }
 

@@ -199,7 +199,7 @@ width: 100%;
     top: 65px;
 }
 
-:global(body:has(header[class*="__fixedHeader"])) #sidebar {
+:global(body:has(header.fixed_header)) #sidebar {
   top: 136px;
 }
 

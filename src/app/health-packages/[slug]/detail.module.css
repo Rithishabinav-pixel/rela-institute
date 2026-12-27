@@ -64,7 +64,7 @@
     top: 65px;
 }
 
-:global(body:has(header[class*="__fixedHeader"])) .packageDetail_section .container .formArea {
+:global(body:has(header.fixed_header)) .packageDetail_section .container .formArea {
   top: 136px;
 }
 

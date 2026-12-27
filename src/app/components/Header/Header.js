@@ -348,7 +348,7 @@ const closeMenusOnNavClick = (e) => {
   return (
     <>
     
-    <header className={revScroll?style.fixedHeader:""} id={style.header}>
+    <header className={revScroll?`${style.fixedHeader} fixed_header`:""} id={style.header}>
 
 {mobile &&
             <div className={`${style.topbarCta} ${searchBar?style.hide:""} `}>

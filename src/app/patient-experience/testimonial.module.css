@@ -188,7 +188,7 @@ color: black;
     position: sticky;
     top: 65px;
 }
-:global(body:has(header[class*="__fixedHeader"])) .articlesGrid .form {
+:global(body:has(header.fixed_header)) .articlesGrid .form {
     top: 136px;
 }
 

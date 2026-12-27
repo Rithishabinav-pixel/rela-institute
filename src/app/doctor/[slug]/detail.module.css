@@ -87,7 +87,7 @@
    top: 65px;
 }
 
-:global(body:has(header[class*="__fixedHeader"])) .doctorProfile .container .docImage {
+:global(body:has(header.fixed_header)) .doctorProfile .container .docImage {
   top: 136px;
 }
 
@@ -242,7 +242,7 @@ width: 100%;
 
 @media screen and (max-width:1200px) {
 
-    :global(body:has(header[class*="__fixedHeader"])) .doctorProfile .container .docImage,
+    :global(body:has(header.fixed_header)) .doctorProfile .container .docImage,
     .doctorProfile .container .docImage{
    position: static;
    top: 0px;

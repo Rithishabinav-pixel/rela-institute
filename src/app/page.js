@@ -275,8 +275,6 @@ export default async function Home() {
   const allTestimonials = allTestimonialsResult.items;
   const featuredTestimonials = featuredTestimonialsResult.items;
 
-  console.log(coeData)
-
 
   const firstBanner = heroBanners[0];
 

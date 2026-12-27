@@ -20,7 +20,6 @@ export default async function Page() {
   ])
 
   const departments = departmentRows.map((d) => ({ id: d.departmentId, name: d.name }))
-  console.log(doctors)
 
   return (
     <DoctorsListing

@@ -189,7 +189,7 @@ line-height: 34px;
         z-index: 2;
     }
 
-    :global(body:has(header[class*="__fixedHeader"])) .mobileTitle {
+    :global(body:has(header.fixed_header)) .mobileTitle {
   top: 125px;
 }
 
@@ -307,7 +307,7 @@ line-height: 30px;
  .mobileTitle{
         top: 64.7px;
     }
-    :global(body:has(header[class*="__fixedHeader"])) .mobileTitle {
+    :global(body:has(header.fixed_header)) .mobileTitle {
   top: 105.7px;
 }
 
