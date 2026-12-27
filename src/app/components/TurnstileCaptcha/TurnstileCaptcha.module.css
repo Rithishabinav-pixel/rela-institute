@@ -1,12 +1,9 @@
 .captcha {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 0 16px;
+  display: contents;
 }
 
 .widget {
-  max-width: 100%;
-  min-height: 65px;
+  position: absolute;
 }
 
 .status {
@@ -59,19 +56,4 @@
   width: 1px;
   height: 1px;
   overflow: hidden;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .captcha {
-    animation: captchaFadeIn 0.2s ease-out;
-  }
-}
-
-@keyframes captchaFadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
 }

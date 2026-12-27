@@ -5,7 +5,6 @@ import style from './TurnstileCaptcha.module.css'
 import { HONEYPOT_FIELD } from '@/lib/form-protection-fields'
 
 const SCRIPT_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'
-const COMPACT_BREAKPOINT = 300
 const SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || ''
 
 let scriptPromise = null
@@ -46,10 +45,10 @@ function loadTurnstile() {
 }
 
 const MESSAGES = {
-  loading: 'Loading security check…',
+  loading: '',
   ready: '',
-  verified: 'Security check complete.',
-  expired: 'Security check expired. Refreshing…',
+  verified: '',
+  expired: '',
   error: 'The security check could not be completed. Please retry.',
   unavailable: 'The security check is unavailable right now. Please try again later.',
 }
@@ -82,13 +81,11 @@ export default function TurnstileCaptcha({
     loadTurnstile()
       .then((turnstile) => {
         if (cancelled || !containerRef.current || widgetIdRef.current !== null) return
-        const width = containerRef.current.offsetWidth
         widgetIdRef.current = turnstile.render(containerRef.current, {
           sitekey: SITE_KEY,
           action,
           theme,
-          appearance: 'always',
-          size: width && width < COMPACT_BREAKPOINT ? 'compact' : 'flexible',
+          appearance: 'interaction-only',
           'refresh-expired': 'auto',
           'refresh-timeout': 'auto',
           retry: 'auto',
@@ -147,7 +144,7 @@ export default function TurnstileCaptcha({
   const currentStatus = SITE_KEY ? status : 'unavailable'
   const isProblem = currentStatus === 'error' || currentStatus === 'unavailable'
   const message =
-    awaiting && currentStatus !== 'verified' && !isProblem ? 'Please complete the security check to continue.' : MESSAGES[currentStatus]
+    awaiting && currentStatus !== 'verified' && !isProblem ? 'Verifying your submission…' : MESSAGES[currentStatus]
 
   return (
     <>
@@ -162,7 +159,7 @@ export default function TurnstileCaptcha({
         <div className={style.captcha} data-status={currentStatus}>
           <div ref={containerRef} className={style.widget} />
           <p
-            className={`${style.status} ${isProblem ? style.statusError : ''} ${currentStatus === 'verified' ? style.srOnly : ''}`}
+            className={isProblem ? `${style.status} ${style.statusError}` : style.srOnly}
             role={isProblem ? 'alert' : 'status'}
             aria-live={isProblem ? 'assertive' : 'polite'}
           >

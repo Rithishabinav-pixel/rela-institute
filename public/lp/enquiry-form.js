@@ -164,6 +164,7 @@
   var HONEYPOT_FIELD = "rela_contact_fax";
   var TURNSTILE_SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
   var CAPTCHA_STATUS_STYLE = "font-size:13px;line-height:1.4;margin:6px 0 0;text-align:left;";
+  var CAPTCHA_SR_ONLY_STYLE = "position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;";
   var captchaActive = false;
   var captchaToken = null;
   var captchaWidgetId = null;
@@ -230,7 +231,7 @@
   function setCaptchaStatus(message, isError) {
     if (!captchaStatus) return;
     captchaStatus.setAttribute("role", isError ? "alert" : "status");
-    captchaStatus.style.cssText = CAPTCHA_STATUS_STYLE + (isError ? "color:#d93025;" : "") + (message ? "" : "display:none;");
+    captchaStatus.style.cssText = isError ? CAPTCHA_STATUS_STYLE + "color:#d93025;" : CAPTCHA_SR_ONLY_STYLE;
     captchaStatus.textContent = message;
     if (captchaRetry) captchaRetry.style.display = isError && captchaWidgetId !== null ? "inline" : "none";
   }
@@ -245,9 +246,9 @@
     captchaActive = true;
 
     captchaBox = document.createElement("div");
-    captchaBox.style.cssText = "width:100%;max-width:100%;margin:0 0 12px;";
+    captchaBox.style.cssText = "display:contents;";
     var widget = document.createElement("div");
-    widget.style.cssText = "max-width:100%;min-height:65px;";
+    widget.style.cssText = "position:absolute;";
     captchaStatus = document.createElement("p");
     captchaStatus.setAttribute("aria-live", "polite");
     captchaRetry = document.createElement("button");
@@ -259,7 +260,7 @@
     captchaBox.appendChild(captchaStatus);
     captchaBox.appendChild(captchaRetry);
     button.parentNode.insertBefore(captchaBox, button);
-    setCaptchaStatus("Loading security check…", false);
+    setCaptchaStatus("", false);
 
     Promise.all([loadSiteKey(), loadTurnstile()])
       .then(function (results) {
@@ -270,8 +271,7 @@
           sitekey: siteKey,
           action: CAPTCHA_ACTION,
           theme: "light",
-          appearance: "always",
-          size: widget.offsetWidth && widget.offsetWidth < 300 ? "compact" : "flexible",
+          appearance: "interaction-only",
           "refresh-expired": "auto",
           "refresh-timeout": "auto",
           retry: "auto",
@@ -292,7 +292,7 @@
             return true;
           }
         });
-        if (!captchaToken) setCaptchaStatus(pendingSubmit ? "Please complete the security check to continue." : "", false);
+        if (!captchaToken) setCaptchaStatus(pendingSubmit ? "Verifying your submission…" : "", false);
       })
       .catch(function () {
         setCaptchaStatus("The security check is unavailable right now. Please try again later.", true);
@@ -333,7 +333,7 @@
     if (!captchaToken) {
       pendingSubmit = true;
       activateCaptcha();
-      setCaptchaStatus("Please complete the security check to continue.", false);
+      setCaptchaStatus("Verifying your submission…", false);
       return;
     }
 
