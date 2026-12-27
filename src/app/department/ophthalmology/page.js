@@ -1,5 +1,6 @@
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import Client from "./client";
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Department Of Ophthalmology - Rela Hospital",
@@ -20,6 +21,6 @@ export default async function Page() {
   }));
 
   return (
-    <Client doctorsData={doctorsData} />
+    <Client teamLink={getDepartmentTeamLink("ophthalmology")} doctorsData={doctorsData} />
   );
 }

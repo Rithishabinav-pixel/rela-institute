@@ -118,7 +118,7 @@ export default function Client() {
 </ul>
 
 <h3>Who to consult for HBV?</h3>
-<p>If you suspect that you may have Hepatitis B or have been diagnosed, you should consult a healthcare professional. A primary care physician or a specialist in infectious diseases or <b><Link href="/department/medical-gastroenterology/">gastroenterology</Link></b> can help diagnose and manage Hepatitis B. In addition, a <Link href="/department/hepatology/team/"><b>hepatologist</b></Link>, a physician specialising in liver diseases, may also be involved in caring for people with Hepatitis B. It&apos;s crucial to find a healthcare professional who has experience and expertise in managing Hepatitis B to ensure that you receive the appropriate care and treatment.</p>
+<p>If you suspect that you may have Hepatitis B or have been diagnosed, you should consult a healthcare professional. A primary care physician or a specialist in infectious diseases or <b><Link href="/department/hepatology-medical-gastroenterology">gastroenterology</Link></b> can help diagnose and manage Hepatitis B. In addition, a <Link href="/department/hepatology-medical-gastroenterology/team"><b>hepatologist</b></Link>, a physician specialising in liver diseases, may also be involved in caring for people with Hepatitis B. It&apos;s crucial to find a healthcare professional who has experience and expertise in managing Hepatitis B to ensure that you receive the appropriate care and treatment.</p>
 
 </div>
 

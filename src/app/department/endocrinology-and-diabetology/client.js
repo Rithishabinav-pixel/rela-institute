@@ -231,7 +231,7 @@ const InfraData = {
     mobileImage: "your-care-m.svg"
 };
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -242,7 +242,7 @@ export default function Client({doctorsData}) {
       title="Endocrine Disorders & Diabetes: Conditions, Symptoms and Treatment"
       text="Our Endocrinology and Diabetology team provides comprehensive care for a wide range of endocrine disorders and diabetes-related conditions. From early diagnosis and understanding symptoms and risk factors to managing complications and providing personalised treatment, we focus on effective disease management and long-term health."
       AccordionData={disordersData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

@@ -1,4 +1,6 @@
 import { NextResponse } from 'next/server'
+import { readLimitedJson, protectFormSubmission, findEnquiryBySubmissionKey, cleanText, isValidPersonName, lengthErrors } from '@/lib/form-security'
+import { CAPTCHA_ACTIONS } from '@/lib/form-protection-fields'
 import { createDoctorEnquiry, findRecentDuplicateEnquiry } from '@/lib/enquiries'
 import { prisma } from '@/lib/prisma'
 import { validateMobileNumber } from '@/lib/phone-validation'
@@ -7,24 +9,25 @@ import { isValidCountryState, getCountryName, getStateName } from '@/lib/geo'
 import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const ENQUIRY_TYPES = ["Specialities", "Symptoms", "International Patients", "Appointments", "Health Packages", "Others"]
 
 export async function POST(request) {
-  let body
-  try {
-    body = await request.json()
-  } catch {
-    return NextResponse.json({ error: 'Invalid request body' }, { status: 400 })
-  }
+  const { body, response } = await readLimitedJson(request)
+  if (response) return response
 
-  const name = (body.name || '').trim()
-  const email = (body.email || '').trim()
-  const country = (body.country || '').trim()
-  const state = (body.state || '').trim()
-  const enquiryType = (body.enquiryType || '').trim()
-  const message = (body.message || '').trim()
+  const guard = await protectFormSubmission(request, { scope: 'doctor-enquiry', action: CAPTCHA_ACTIONS.doctor, fields: body })
+  if (!guard.ok) return guard.response
+
+  const name = cleanText(body.name)
+  const email = cleanText(body.email)
+  const country = cleanText(body.country)
+  const state = cleanText(body.state)
+  const enquiryType = cleanText(body.enquiryType)
+  const message = cleanText(body.message)
 
   const errors = []
   if (!name) errors.push('Name is required')
+  else if (!isValidPersonName(name)) errors.push('Enter a valid name')
   if (!EMAIL_REGEX.test(email)) errors.push('A valid email is required')
 
   const phoneResult = validateMobileNumber(body.phone)
@@ -34,8 +37,16 @@ export async function POST(request) {
     errors.push('Selected state does not belong to the selected country')
   }
 
+  if (enquiryType && !ENQUIRY_TYPES.includes(enquiryType)) errors.push('Select a valid enquiry type')
+  errors.push(...lengthErrors({ Email: [email, 254], Country: [country, 10], State: [state, 10], Message: [message, 5000] }))
+
   if (errors.length > 0) {
     return NextResponse.json({ error: errors.join('; ') }, { status: 400 })
+  }
+
+  const existing = await findEnquiryBySubmissionKey(prisma.doctorEnquiry, guard.submissionKey)
+  if (existing) {
+    return NextResponse.json({ ok: true, id: existing.id, duplicate: true })
   }
 
   // Repeat of an enquiry this visitor just sent (double click / resubmit):
@@ -47,6 +58,7 @@ export async function POST(request) {
 
   try {
     const record = await createDoctorEnquiry({
+      submissionKey: guard.submissionKey,
       name,
       email,
       phone: phoneResult.e164,

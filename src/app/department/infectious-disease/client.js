@@ -127,7 +127,7 @@ const faqData = [
   }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -141,7 +141,7 @@ export default function Client({doctorsData}) {
       text="Infectious diseases are diseases that can spread from person to person. Infectious diseases are caused by pathogens like bacteria, viruses, fungi and parasites.<br/><br/>Human-to-human transmission of these pathogens can happen in many ways."
       AccordionData={transmissionData}/>
       <ImageSpaceContent ImageSpaceContentData={SymptomsData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Our Experts"
       text="Meet and talk to our experts !"

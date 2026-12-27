@@ -8,7 +8,7 @@ import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDep
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 
 const PAGE_NAME = 'Urology';
-const DEPT_URL = "urology"
+const DEPT_URL = "department/urology"
 
 
 export default function Client() {

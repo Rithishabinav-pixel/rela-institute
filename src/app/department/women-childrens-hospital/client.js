@@ -149,7 +149,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
   {
     icon: "/assets/images/sample-ceo-icon.svg",
     title: "Paediatric Gastroenterology & Hepatology",
-    link: "/department/paediatric-gastroenterology-hepatology-and-transplantation"
+    link: "/department/institute-of-advanced-paediatrics/paediatric-gastroenterology-hepatology-and-transplantation"
   },
   {
     icon: "/assets/images/sample-ceo-icon.svg",
@@ -169,7 +169,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
   {
     icon: "/assets/images/sample-ceo-icon.svg",
     title: "Paediatric Endocrinology",
-    link: "/department/paediatric-endocrinology"
+    link: "/department/institute-of-advanced-paediatrics/paediatric-endocrinology"
   },
   {
     icon: "/assets/images/sample-ceo-icon.svg",
@@ -179,7 +179,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
   {
     icon: "/assets/images/sample-ceo-icon.svg",
     title: "Paediatric Intensive Care Unit",
-    link: "/department/paediatric-intensive-care-unit"
+    link: "/department/institute-of-advanced-paediatrics/paediatric-intensive-care-unit"
   },
   {
     icon: "/assets/images/sample-ceo-icon.svg",
@@ -189,7 +189,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
   {
     icon: "/assets/images/sample-ceo-icon.svg",
     title: "Paediatric Neurology",
-    link: "/department/paediatric-neurology"
+    link: "/department/institute-of-advanced-paediatrics/paediatric-neurology"
   },
   {
     icon: "/assets/images/sample-ceo-icon.svg",
@@ -204,7 +204,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
   {
     icon: "/assets/images/sample-ceo-icon.svg",
     title: "Pediatric Surgery and Urology",
-    link: "/department/pediatric-surgery-and-urology"
+    link: "/department/institute-of-advanced-paediatrics/pediatric-surgery-and-urology"
   },
   {
     icon: "/assets/images/sample-ceo-icon.svg",
@@ -234,16 +234,16 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
 ]
   }
 
-export default function Client({womenExperts,childrenExpert}) {
+export default function Client({womenExperts,childrenExpert, teamLink}) {
   return (
     <>
     <HeroSection heroSectionData={heroSectionData}/>
         <ImageContent ImageContentData={ImageContentData}/>
         <Specialities bg={`gray_bg`} SpecialitiesData={WomenSpecialitiesData}/>
-        <DoctorsSlider doctorsData={womenExperts}/>
+        <DoctorsSlider link={teamLink} doctorsData={womenExperts}/>
 
          <Specialities bg={`gray_bg`} SpecialitiesData={ChildSpecialitiesData}/>
-        <DoctorsSlider doctorsData={childrenExpert}/>
+        <DoctorsSlider link={teamLink} doctorsData={childrenExpert}/>
     </>
   );
 }

@@ -5,6 +5,8 @@ import { sanitizePageUrl, sanitizeReferrerUrl } from '@/lib/request-url'
 import { isAllowedResumeType, saveUploadedResume, deleteStoredResume } from '@/lib/resume-upload'
 import { getDeviceTypeFromHeaders } from '@/lib/device-detection'
 import { prisma } from '@/lib/prisma'
+import { checkContentLength, protectFormSubmission, findEnquiryBySubmissionKey, isValidPersonName, cleanText, JSON_BODY_LIMIT_BYTES } from '@/lib/form-security'
+import { captchaActionForWebsiteForm } from '@/lib/form-protection-fields'
 
 // Single submission endpoint for every form that has no dedicated enquiry
 // table: the 11 static landing pages in public/lp and the Academics,
@@ -15,6 +17,7 @@ import { prisma } from '@/lib/prisma'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const MAX_TEXT = 2000
+const MAX_MULTIPART_BYTES = 6 * 1024 * 1024
 
 const STANDARD_LANDING_PAGE = { requireMessage: true, requireConsent: true }
 
@@ -50,12 +53,17 @@ const FORMS = {
       age: { age: true },
       programme: {
         options: [
-          'BIHER Fellowship Program',
+          'BIHER Fellowship Programmes',
           'National Board of Examinations in Medical Sciences (NBEMS)',
           'Liver Transplant Society of India (LTSI)',
           'Intensive Care Fellowship Programme – ISCCM',
           'Society for Emergency Medicine India (SEMI)',
-          'M.Sc. Physician Associate in Clinical Neuro Sciences',
+          'M.Sc. Physician Associate in Clinical Neuroscience',
+          'Fellowship in Endovascular and Non-Vascular Interventional Radiology',
+          'Fellowship in Neonatology',
+          'Fellowship in Infection Prevention & Control',
+          'Fellowship in Infectious Diseases',
+          'Fellowship in Transfusion Medicine',
         ],
       },
     },
@@ -107,13 +115,16 @@ const FORMS = {
 }
 
 function text(value) {
-  return typeof value === 'string' ? value.trim().slice(0, MAX_TEXT) : ''
+  return cleanText(value).slice(0, MAX_TEXT)
 }
 
 async function readBody(request) {
   const contentType = request.headers.get('content-type') || ''
+  const isMultipart = contentType.includes('multipart/form-data')
+  const sizeError = checkContentLength(request, isMultipart ? MAX_MULTIPART_BYTES : JSON_BODY_LIMIT_BYTES)
+  if (sizeError) return { sizeError }
 
-  if (contentType.includes('multipart/form-data')) {
+  if (isMultipart) {
     const formData = await request.formData()
     const fields = {}
     for (const [key, value] of formData.entries()) {
@@ -137,16 +148,22 @@ export async function POST(request) {
   let fields
   let attachment
   try {
-    ;({ fields, attachment } = await readBody(request))
+    const result = await readBody(request)
+    if (result.sizeError) return result.sizeError
+    ;({ fields, attachment } = result)
   } catch {
     return NextResponse.json({ error: 'Invalid request body' }, { status: 400 })
   }
 
   const formName = text(fields.formName)
   const form = FORMS[formName]
-  if (!form) {
+  const captchaAction = captchaActionForWebsiteForm(formName)
+  if (!form || !captchaAction) {
     return NextResponse.json({ error: 'Unknown form' }, { status: 400 })
   }
+
+  const guard = await protectFormSubmission(request, { scope: 'enquiry', action: captchaAction, fields })
+  if (!guard.ok) return guard.response
 
   const errors = []
 
@@ -156,13 +173,16 @@ export async function POST(request) {
     const firstName = text(fields.firstName)
     const lastName = text(fields.lastName)
     if (!firstName) errors.push('First name is required')
+    else if (!isValidPersonName(firstName)) errors.push('Enter a valid first name')
     if (!lastName) errors.push('Last name is required')
+    else if (!isValidPersonName(lastName)) errors.push('Enter a valid last name')
     name = `${firstName} ${lastName}`.trim()
     details.firstName = firstName
     details.lastName = lastName
   } else {
     name = text(fields.name)
     if (!name) errors.push('Name is required')
+    else if (!isValidPersonName(name)) errors.push('Enter a valid name')
   }
 
   const email = text(fields.email)
@@ -223,6 +243,11 @@ export async function POST(request) {
 
   // Repeat of an enquiry this visitor just sent (double click / resubmit):
   // acknowledge it without saving a second copy or calling Zoho again.
+  const existing = await findEnquiryBySubmissionKey(prisma.websiteEnquiry, guard.submissionKey)
+  if (existing) {
+    return NextResponse.json({ ok: true, id: existing.id, duplicate: true })
+  }
+
   const duplicate = await findRecentDuplicateEnquiry(prisma.websiteEnquiry, { phone: phoneResult.e164, formName })
   if (duplicate) {
     return NextResponse.json({ ok: true, id: duplicate.id, duplicate: true })
@@ -240,6 +265,7 @@ export async function POST(request) {
 
   try {
     const record = await createWebsiteEnquiry({
+      submissionKey: guard.submissionKey,
       formName,
       name,
       phone: phoneResult.e164,
@@ -254,7 +280,10 @@ export async function POST(request) {
       referrerUrl: sanitizeReferrerUrl(text(fields.referrerUrl)),
     })
 
-    return NextResponse.json({ ok: true, id: record.id })
+    if (record.duplicate && savedAttachment) {
+      await deleteStoredResume(savedAttachment.storedPath, attachmentSubdir ? { subdir: attachmentSubdir } : undefined)
+    }
+    return NextResponse.json({ ok: true, id: record.id, ...(record.duplicate ? { duplicate: true } : {}) })
   } catch (error) {
     console.error('[enquiry] failed to save enquiry:', error.message)
     // The enquiry row never got created, so the file we just wrote has no

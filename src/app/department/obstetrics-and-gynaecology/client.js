@@ -138,7 +138,7 @@ const CtaData = {
   mobileImage: "your-care-m.svg"
 }
 
-export default function Client({ doctorsData }) {
+export default function Client({ doctorsData, teamLink }) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData} />
@@ -148,7 +148,7 @@ export default function Client({ doctorsData }) {
         bg="gray_bg"
         title="Diseases and Conditions"
         treatmentData={diseasesAndConditionsData} />
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
         bg=""
         title="Our Experts"
         text="Meet and talk to our experts !"

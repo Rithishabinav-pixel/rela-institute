@@ -8,6 +8,8 @@
     display: flex;
 }
 
+
+
 .doctors_section .container .doctorsCards{
     flex-wrap: wrap;
 }

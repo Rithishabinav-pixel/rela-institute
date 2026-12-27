@@ -8,11 +8,15 @@ import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 const PREFERRED_LOCATIONS = ["Chrompet", "Kilpauk", "Red Hills","Nanganallur","Trichy", "Pune"];
 const LOOKING_FOR_OPTIONS = ["Appointment", "Second Opinion", "Health Package", "General Enquiry"];
 
 export default function ContactForm() {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.contact);
   const router = useRouter();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -39,6 +43,9 @@ export default function ContactForm() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    const captchaToken = captcha.requireToken(event.currentTarget);
+    if (!captchaToken) return;
+
     setSubmitting(true);
     setStatus(null);
 
@@ -47,11 +54,12 @@ export default function ContactForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, preferredLocation, lookingFor, message, pageUrl, referrerUrl }),
+        body: JSON.stringify({ ...captcha.protectionFields(captchaToken), name, email, phone, preferredLocation, lookingFor, message, pageUrl, referrerUrl }),
       });
       const data = await res.json();
 
       if (!res.ok) {
+        captcha.resetCaptcha();
         setStatus({ type: "error", text: data.error || "Could not submit your enquiry. Please try again." });
         return;
       }
@@ -59,6 +67,7 @@ export default function ContactForm() {
       router.push("/contact-us/thank-you");
       return;
     } catch {
+      captcha.resetCaptcha();
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });
     } finally {
       setSubmitting(false);
@@ -67,7 +76,7 @@ export default function ContactForm() {
 
   return (
     <div className={style.formContainer}>
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} {...captcha.formProps}>
         <h2>Make an Enquire</h2>
 
         {status && (
@@ -135,6 +144,7 @@ export default function ContactForm() {
           <textarea placeholder="Your Query" value={message} onChange={(e) => setMessage(e.target.value)} />
         </div>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"} <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt='' />
         </button>

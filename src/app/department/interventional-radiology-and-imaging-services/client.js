@@ -62,12 +62,12 @@ const treatmentData = [
   { title: "Image guided cancer management", content: render([["ul", ["Embolization / Ablation", "Cancer – bone", "Cancer – breast", "Cancer – kidney", "Cancer -liver", "Cancer – lung"]]]) }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       bg="gray_bg"

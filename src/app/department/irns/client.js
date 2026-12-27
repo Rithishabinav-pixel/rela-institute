@@ -35,7 +35,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
   "Offer highly specialised intestinal surgery, including intestinal transplant and intestinal lengthening procedures.",
   "Provide comprehensive family support, empowering caregivers with the knowledge and tools to effectively manage their child’s condition."
 ],
-        link:"/"
+        link:"https://appointments.relainstitute.com/"
     }
 
      const ImageSpaceContentData = {

@@ -179,7 +179,7 @@ export default function Client() {
 
 <h3>WHY Rela Hospital</h3>
 <h4>The Rela Hospital Advantage</h4>
-<p><b>Expert Doctors:</b><br />Rela Hospital&rsquo;s expert medical panel consists of the <Link href="/hospitals-chennai/institute-liver-diseases-and-transplantation/team">top liver cirrhosis doctor in India</Link> and is undoubtedly the best hospital for the treatment of liver cirrhosis in Chennai. In case of any complication in liver cirrhosis, you can trust Rela Hospital for timely guidance and treatment.</p>
+<p><b>Expert Doctors:</b><br />Rela Hospital&rsquo;s expert medical panel consists of the <Link href="/department/institute-of-liver-disease-transplantation/team">top liver cirrhosis doctor in India</Link> and is undoubtedly the best hospital for the treatment of liver cirrhosis in Chennai. In case of any complication in liver cirrhosis, you can trust Rela Hospital for timely guidance and treatment.</p>
 <p>The state-of-the-art building is well equipped with all modern medical amenities and infrastructure according to the World Medical Council standards.</p>
 <p><b>Patient Testimonials:</b><br />As Rela Hospital believes in the privacy of its esteemed patients&rsquo; health issues, you may request a patient referral or feedback. Rela Hospital has treated international patients too, at par with world standards, and has a huge satisfied and happy patient community.</p>
 <p>Best Liver Cirrhosis Specialists in Chennai are eager to help and treat you!</p>

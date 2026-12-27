@@ -1,6 +1,7 @@
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
 import Client from "./client";
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Best General Paediatrician in Chennai-Dr. Rela Institute",
@@ -22,7 +23,7 @@ export default async function Page() {
 
   return (
     <>
-      <Client doctorsData={doctorsData} />
+      <Client teamLink={getDepartmentTeamLink("institute-of-advanced-paediatrics/general-paediatrics")} doctorsData={doctorsData} />
       <DepartmentReleaseSections bg="reverse" departmentSlug="institute-of-advanced-paediatrics/general-paediatrics" />
     </>
   );

@@ -147,18 +147,57 @@ async function postToZoho(payload) {
   }
 }
 
-// Sends one stored enquiry to Zoho and records the outcome on the row.
-// Skips rows that are already sent, so it is safe to call more than once.
+const ZOHO_STALE_PROCESSING_MS = 10 * 60 * 1000
+const RECORD_ID_PATTERN = /^[A-Za-z0-9_-]{1,64}$/
+
+function pickRecordId(value) {
+  if (typeof value === 'number' && Number.isFinite(value)) return String(value)
+  if (typeof value === 'string' && RECORD_ID_PATTERN.test(value)) return value
+  return null
+}
+
+export function extractZohoRecordId(body) {
+  if (!body || typeof body !== 'object') return null
+  const direct = pickRecordId(body.id) || pickRecordId(body.details?.id) || pickRecordId(body.data?.[0]?.details?.id)
+  if (direct) return direct
+
+  const output = body.details?.output
+  if (typeof output === 'string' && output.trim().startsWith('{')) {
+    try {
+      const parsed = JSON.parse(output)
+      return pickRecordId(parsed?.id) || pickRecordId(parsed?.record_id) || pickRecordId(parsed?.data?.[0]?.details?.id)
+    } catch {
+      return null
+    }
+  }
+  return null
+}
+
+function zohoClaimWhere(id) {
+  return {
+    id,
+    OR: [
+      { zohoStatus: { in: ['pending', 'failed'] } },
+      { zohoStatus: 'processing', zohoLastAttemptAt: { lt: new Date(Date.now() - ZOHO_STALE_PROCESSING_MS) } },
+    ],
+  }
+}
+
 export async function syncEnquiryToZoho(type, id, { inlineRetries = true } = {}) {
   const config = ZOHO_TYPES[type]
   if (!config) return { ok: false, error: `Unknown enquiry type: ${type}` }
 
   const model = config.model()
-  const record = await model.findUnique({ where: { id } })
-  if (!record || record.zohoStatus === 'sent' || record.zohoStatus === null) {
-    return { ok: record?.zohoStatus === 'sent', skipped: true }
+  const claim = await model.updateMany({
+    where: zohoClaimWhere(id),
+    data: { zohoStatus: 'processing', zohoLastAttemptAt: new Date() },
+  })
+  if (claim.count === 0) {
+    const current = await model.findUnique({ where: { id }, select: { zohoStatus: true } })
+    return { ok: current?.zohoStatus === 'sent', skipped: true }
   }
 
+  const record = await model.findUnique({ where: { id } })
   const payload = buildZohoPayload(config.map(record))
   if (!payload.name || !payload.mobile) {
     await model.update({ where: { id }, data: { zohoStatus: 'failed', zohoError: 'Missing name or mobile' } }).catch(() => {})
@@ -180,8 +219,20 @@ export async function syncEnquiryToZoho(type, id, { inlineRetries = true } = {})
     .update({
       where: { id },
       data: result.ok
-        ? { zohoStatus: 'sent', zohoAttempts: attempts, zohoError: null, zohoSyncedAt: new Date() }
-        : { zohoStatus: 'failed', zohoAttempts: attempts, zohoError: (result.error || 'Unknown error').slice(0, 1000) },
+        ? {
+            zohoStatus: 'sent',
+            zohoAttempts: attempts,
+            zohoError: null,
+            zohoSyncedAt: new Date(),
+            zohoLastAttemptAt: new Date(),
+            zohoRecordId: extractZohoRecordId(result.body),
+          }
+        : {
+            zohoStatus: 'failed',
+            zohoAttempts: attempts,
+            zohoError: (result.error || 'Unknown error').slice(0, 1000),
+            zohoLastAttemptAt: new Date(),
+          },
     })
     .catch((error) => console.error(`[zoho] could not record sync status for ${type} #${id}:`, error.message))
 
@@ -189,18 +240,53 @@ export async function syncEnquiryToZoho(type, id, { inlineRetries = true } = {})
   return result
 }
 
-// Retries enquiries whose earlier Zoho push failed (or never ran, e.g. the
-// server restarted mid-request). Only rows created at least `minAgeMs` ago
-// are picked up, so it never races the inline sync of a brand-new enquiry.
+export async function retryEnquiryZoho(type, id) {
+  const config = ZOHO_TYPES[type]
+  if (!config) return { ok: false, status: 400, error: 'Zoho sync is not applicable to this enquiry type' }
+
+  const record = await config
+    .model()
+    .findUnique({ where: { id }, select: { zohoStatus: true, zohoLastAttemptAt: true, submissionKey: true } })
+  if (!record) return { ok: false, status: 404, error: 'Enquiry not found' }
+  if (!record.submissionKey && !record.zohoLastAttemptAt) {
+    return { ok: false, status: 409, error: 'Enquiries submitted before delivery tracking cannot be retried' }
+  }
+
+  const staleProcessing =
+    record.zohoStatus === 'processing' &&
+    record.zohoLastAttemptAt &&
+    record.zohoLastAttemptAt.getTime() < Date.now() - ZOHO_STALE_PROCESSING_MS
+  if (record.zohoStatus !== 'failed' && !staleProcessing) {
+    return { ok: false, status: 409, error: 'Only failed Zoho deliveries can be retried' }
+  }
+
+  const result = await syncEnquiryToZoho(type, id, { inlineRetries: false })
+  if (result.skipped) return { ok: false, status: 409, error: 'A delivery attempt is already in progress' }
+  return { ok: true, delivered: Boolean(result.ok) }
+}
+
 export async function retryFailedZohoEnquiries({ limit = RETRY_SWEEP_BATCH, minAgeMs = RETRY_SWEEP_MIN_AGE_MS } = {}) {
   const cutoff = new Date(Date.now() - minAgeMs)
+  const staleCutoff = new Date(Date.now() - ZOHO_STALE_PROCESSING_MS)
   const summary = { attempted: 0, sent: 0, failed: 0 }
 
   for (const type of ZOHO_ENQUIRY_TYPES) {
     const rows = await ZOHO_TYPES[type]
       .model()
       .findMany({
-        where: { zohoStatus: { in: ['pending', 'failed'] }, zohoAttempts: { lt: MAX_TOTAL_ATTEMPTS }, createdAt: { lte: cutoff } },
+        where: {
+          zohoAttempts: { lt: MAX_TOTAL_ATTEMPTS },
+          createdAt: { lte: cutoff },
+          OR: [{ submissionKey: { not: null } }, { zohoLastAttemptAt: { not: null } }],
+          AND: [
+            {
+              OR: [
+                { zohoStatus: { in: ['pending', 'failed'] } },
+                { zohoStatus: 'processing', zohoLastAttemptAt: { lt: staleCutoff } },
+              ],
+            },
+          ],
+        },
         orderBy: { createdAt: 'asc' },
         take: limit,
         select: { id: true },

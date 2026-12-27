@@ -166,7 +166,7 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
                 <p>When faced with a medical diagnosis or a major treatment decision, you may want another specialist's perspective before deciding how to proceed.</p>
                 <p>At Rela Hospital, our specialists use advanced tools and collaborate closely to explore available treatment options and help you make informed decisions about your health.</p>
                 <p>Whether you're dealing with a complex condition or seeking reassurance, a second opinion can offer another perspective on your healthcare journey.</p>
-<Button classname="orange_btn" link={`#`} text={`Get a Second Opinion`}/>
+<Button classname="orange_btn" link={`#book`} text={`Get a Second Opinion`}/>
             
             </div>
         </div>
@@ -238,7 +238,16 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
             <div className={`top_heading left`}>
                 <h2 className='common_heading'>Getting a Second Opinion Starts with Three Simple Steps</h2>
                 <p>There are several situations in which another medical perspective may help you better understand your condition and treatment choices:</p>
-<Button classname="orange_btn" link={`#`} text={`Share Your Information`}/>
+ <button onClick={() => {
+    document.getElementById("book")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }}
+  className="common_btn white_btn orange_btn">
+Share Your Information
+  <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
+</button> 
 
 <div className={style.points}>
     <div className={style.point}>
@@ -301,7 +310,16 @@ const whyChooseSecondColumn = whyChooseData.slice(Math.ceil(whyChooseData.length
     <li><b>Advanced Medical Tools:</b> Access the advanced tools used by the medical team.</li>
     <li><b>Informed Decisions:</b> Better understand your healthcare options before deciding on your next steps.</li>
 </ul>
-            <Button classname="orange_btn" link={`#`} text={`Request a Second Opinion`}/>
+            <button onClick={() => {
+    document.getElementById("book")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }}
+  className="common_btn white_btn orange_btn">
+Request a Second Opinion
+  <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
+</button> 
 
             </div>
         </div>

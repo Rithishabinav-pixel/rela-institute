@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import crypto from 'node:crypto'
+import { sanitizeOriginalFileName } from './form-security.js'
 
 const ALLOWED_RESUME_MIME_EXTENSIONS = {
   'application/pdf': 'pdf',
@@ -76,7 +77,7 @@ export async function saveUploadedResume(file, { subdir } = {}) {
 
   return {
     storedPath: fileName,
-    originalName: file.name,
+    originalName: sanitizeOriginalFileName(file.name),
     size: buffer.length,
   }
 }

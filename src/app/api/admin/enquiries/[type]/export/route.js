@@ -32,7 +32,10 @@ export async function GET(request, { params }) {
   const dateFrom = request.nextUrl.searchParams.get('dateFrom') || ''
   const dateTo = request.nextUrl.searchParams.get('dateTo') || ''
 
-  const items = await listEnquiriesForExport(type, { search, dateFrom, dateTo })
+  const emailStatus = request.nextUrl.searchParams.get('emailStatus') || ''
+  const zohoStatus = request.nextUrl.searchParams.get('zohoStatus') || ''
+
+  const items = await listEnquiriesForExport(type, { search, dateFrom, dateTo, emailStatus, zohoStatus })
 
   const dateFields = new Set(['createdAt', ...(typeConfig.dateFields || [])])
   const columns = [...typeConfig.detailFields]

@@ -1,6 +1,7 @@
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Transfusion Medicine Treatment in Chennai | Immunohematology Specialists in India",
@@ -24,7 +25,7 @@ export default async function Page() {
 
   return (
     <>
-      <Client doctorsData={doctorsData} />
+      <Client teamLink={getDepartmentTeamLink("transfusion-medicine")} doctorsData={doctorsData} />
       <DepartmentReleaseSections bg="" departmentSlug={departmentName} />
     </>
   );

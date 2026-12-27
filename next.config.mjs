@@ -66,12 +66,12 @@ const nextConfig = {
   async headers() {
     const csp = [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' https://cdn.gtranslate.net",
+      "script-src 'self' 'unsafe-inline' https://cdn.gtranslate.net https://challenges.cloudflare.com",
       "style-src 'self' 'unsafe-inline' https://use.typekit.net https://p.typekit.net",
       "img-src 'self' data: blob: https: http:",
       "font-src 'self' https://use.typekit.net https://p.typekit.net data:",
       "connect-src 'self' https://cdn.gtranslate.net https://translate.googleapis.com",
-      "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com",
+      "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://challenges.cloudflare.com",
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",

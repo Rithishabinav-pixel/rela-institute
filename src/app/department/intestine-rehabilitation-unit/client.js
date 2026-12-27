@@ -89,7 +89,7 @@ const SpecialitiesData = {
     ]
 }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -98,7 +98,7 @@ export default function Client({doctorsData}) {
       <ImageSpaceContent ImageSpaceContentData={IntegratedCareData}/>
       <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ConditionsData}/>
       <ImageSpaceContent reverse={true} ImageSpaceContentData={ServicesData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Our Experts"
       text="Meet and talk to our IRNS specialists to gain clarity and peace of mind!"

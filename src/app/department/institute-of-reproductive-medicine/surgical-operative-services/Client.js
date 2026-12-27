@@ -6,7 +6,7 @@ import TreatmentSidebar from '@/app/components/DepartmentComponents/TreatmentSid
 import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA';
 
 const PAGE_NAME = 'Reproductive Medicine';
-const DEPT_URL = "institute-of-reproductive-medicine"
+const DEPT_URL = "department/institute-of-reproductive-medicine"
 
 
 export default function Client() {

@@ -43,7 +43,7 @@ const locationData = [
     location: "P.No. B7, 11th Cross W, Thillai Nagar, Tennur, Tiruchirappalli, Tamil Nadu 620018",
     locationLink: "",
     mail: "",
-    link: ""
+    link: "/locations/trichy"
   },
     {
     name: "Rela Hospital – Mirayee",
@@ -103,7 +103,7 @@ const stats = [
     {
     icon:"/assets/images/emer_core.svg",
     title:"Emergency care",
-    link:"/"
+    link:"/department/emergency-medicine"
   },
     {
     icon:"/assets/images/health_pack.svg",
@@ -208,7 +208,7 @@ export default function page() {
                         </a>
                          </li>
                          <li data-aos="fade-up" data-aos-delay="300"> 
-                        <a href='+919384681770'>
+                        <a href='tel:+914466667777'>
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>

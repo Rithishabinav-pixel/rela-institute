@@ -65,14 +65,14 @@ const SpecialitiesData = {
   ]
 }
 
-export default function Client({ doctorsData }) {
+export default function Client({ doctorsData, teamLink }) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData} />
       <ImageContent ImageContentData={ImageContentData} />
       <Cta CtaData={CtaData} />
       <ImageSpaceContent bg="gray_bg" ImageSpaceContentData={whyRelaData} />
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
         bg=""
         title="Our Experts"
         text="Meet and talk to our experts !"

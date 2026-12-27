@@ -121,11 +121,14 @@ export default function page() {
         }
 
         const { overflow } = document.body.style;
+        const htmlOverflow = document.documentElement.style.overflow;
         document.body.style.overflow = "hidden";
+        document.documentElement.style.overflow = "hidden";
         document.addEventListener("keydown", handleKeyDown);
 
         return (()=>{
             document.body.style.overflow = overflow;
+            document.documentElement.style.overflow = htmlOverflow;
             document.removeEventListener("keydown", handleKeyDown);
         })
     },[activeProfile])
@@ -154,7 +157,7 @@ export default function page() {
                 <div className={`${style.details} ${style.text}`}>
                     <h2 className='common_heading'>Prof. Mohamed Rela</h2>
                     <p>MS, FRCS, DSc</p>
-                    <p className='orange_text'>Chairman, Dr. Rela Institute & Medical Centre</p>
+                    <p className='orange_text'>Chairman, Rela Hospital </p>
                 </div>
                 <div className={style.text}>
                     <p>Prof. Mohamed Rela is an internationally recognised liver transplant surgeon with over 25 years of experience. He has served as a Consultant Surgeon and Professor of Liver Surgery at King's College Hospital, London, since 1993, and has been working in India since 2009. His contributions include over 400 peer-reviewed publications, founding the annual Master Class in Liver Disease in 2011, and serving as a council member of the ILTS and Past-chair of its Pediatric Committee. His transplant programme performs over 200 liver transplants annually.
@@ -184,7 +187,7 @@ export default function page() {
    </section>
 
 {activeProfile!==null &&
-<div className={style.profilePopup}>
+<div className={style.profilePopup} data-lenis-prevent>
     <div className={style.overlay} onClick={closeProfile}></div>
     <div className={style.container} role="dialog" aria-modal="true" aria-label={`${doctorsData[activeProfile].name}'s profile`}>
         <button className={style.closeBtn} onClick={closeProfile}> <Image src="/assets/images/close.svg" width={24} height={24} alt="Close" /> </button>

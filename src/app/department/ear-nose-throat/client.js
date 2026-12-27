@@ -55,13 +55,13 @@ const faqData = [
         mobileImage:"../department-images/ear-nose-throat/our-experts-at-rela-hospital-1.png",
     }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
       <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ContentWithBgRightData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

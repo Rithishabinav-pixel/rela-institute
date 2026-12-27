@@ -6,7 +6,7 @@ import TreatmentSidebar from '@/app/components/DepartmentComponents/TreatmentSid
 import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA';
 
 const PAGE_NAME = 'Liver Transplantation';
-const DEPT_URL = "institute-of-liver-disease-transplantation"
+const DEPT_URL = "department/institute-of-liver-disease-transplantation"
 
 
 export default function Client() {

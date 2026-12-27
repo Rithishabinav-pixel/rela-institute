@@ -455,6 +455,10 @@ function departmentTeamRouteExists(slug) {
   return fs.existsSync(path.join(dir, 'page.js')) || fs.existsSync(path.join(dir, 'page.jsx'))
 }
 
+export function getDepartmentTeamLink(slug) {
+  return departmentTeamRouteExists(slug) ? `/department/${slug}/team` : '/doctors'
+}
+
 async function getDepartmentListingCardsUncached() {
   const departments = await prisma.department.findMany({
     orderBy: [{ sortOrder: 'asc' }, { name: 'asc' }],

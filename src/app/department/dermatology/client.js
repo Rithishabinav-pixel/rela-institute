@@ -113,7 +113,7 @@ const appointmentText = "Several indicators or symptoms may prompt you to schedu
 
 const appointmentImage = "../department-images/dermatology/when-should-you-make-an-appointment-with-the-dermatologist_.png";
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -132,7 +132,7 @@ export default function Client({doctorsData}) {
       title="When should you make an appointment with the dermatologist?"
       text={appointmentText}
       AccordionData={appointmentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

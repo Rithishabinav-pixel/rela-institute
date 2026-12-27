@@ -144,7 +144,7 @@ export default function HealthPackagesClient({ packages }) {
     });
   }}
   className="common_btn white_btn orange_btn">
-  Book a Health Check-up
+  Explore Packages 
   <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
 </button>                
 </div>

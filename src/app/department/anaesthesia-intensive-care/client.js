@@ -17,12 +17,12 @@ const ImageContentData = {
     text:"Anaesthesia is defined as the “loss of sensation.” Anaesthetics are medications that cause anaesthesia. Anesthesia refers to the use of drugs to alleviate pain caused by surgery. These medications are known as anaesthetics. They can be administered through injection, inhalation, topical lotion, spray, eye drops, etc."
 }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Our Experts"
       text="Meet and talk to our experts !"

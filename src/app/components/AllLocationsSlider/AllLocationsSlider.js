@@ -48,7 +48,7 @@ const locationData = [
     location: "P.No. B7, 11th Cross W, Thillai Nagar, Tennur, Tiruchirappalli, Tamil Nadu 620018",
     locationLink: "",
     mail: "",
-    link: ""
+    link: "/locations/trichy"
   },
     {
     name: "Rela Hospital – Mirayee",

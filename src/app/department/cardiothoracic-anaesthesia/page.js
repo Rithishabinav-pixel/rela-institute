@@ -1,6 +1,7 @@
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Best Cardiac anesthesia Doctors in Chennai Dr. Rela Hospital",
@@ -24,7 +25,7 @@ export default async function Page() {
 
   return(
     <>
-<Client doctorsData={doctorsData} />
+<Client teamLink={getDepartmentTeamLink("cardiothoracic-anaesthesia")} doctorsData={doctorsData} />
 <DepartmentReleaseSections bg="" departmentSlug="cardiothoracic-anaesthesia" />
 </>
   ) 

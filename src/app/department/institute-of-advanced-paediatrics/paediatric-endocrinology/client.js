@@ -32,7 +32,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Thyroid gland",
         text:"Thyroid gland is required for the normal growth and brain development of the child.<br/><br/>If thyroid gland doesn’t produce adequate thyroid hormone the child can have the following symptoms:",
         list:["Developmental delay","Poor feeding in babies","Lethargy","Constipation","Short stature","Prolonged jaundice in and beyond neonatal period"],
-        link:"/"
+        link:"https://appointments.relainstitute.com/"
     }
 
 
@@ -102,7 +102,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
     }
 
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
   <>
    <HeroSection heroSectionData={heroSectionData}/>
@@ -110,7 +110,7 @@ export default function Client({doctorsData}) {
          <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={ImageSpaceContentData}/>
          <FullImageContent FullImageContentData = {FullImageContentData}/>
          <ContentWithVectorSubCards ContentWithVectorSubCardsData={ContentWithVectorSubCardsData} reverse={true}/>
-         <DoctorsSlider
+         <DoctorsSlider link={teamLink}
          text="Finding the right specialist can help you make informed decisions about your heart health. Connect with Rela’s cardiac care team to discuss your condition and understand the treatment options available to you."
          doctorsData={doctorsData}/>
          <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ContentWithBgRightData}/>

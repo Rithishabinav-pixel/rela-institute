@@ -35,7 +35,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         image:"../department-images/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/how-to-book-an-appointment-for-endoscopy_.png",
         title:"How to book an appointment for endoscopy?",
         text:"For all children with upper GI, endoscopy and colonoscopy are done under sedation. The patient should come empty stomach overnight or as advised by the doctor. Usually, the anaesthetist checks the patient before taking them into the endoscopy suite. Patients who come for colonoscopy should have taken black stative a couple of days before procedure day for having loose, watery stools. This is quite essential to view the inside of the intestine.",
-        link:"/"
+        link:"https://appointments.relainstitute.com/"
     }
 
      const whyChooseData = {
@@ -49,7 +49,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
       image:"../department-images/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/paediatric-hepatology-1.png",
       title:"Paediatric hepatology",
       text:"This speciality deals with liver disorders in children. In contrast to the popular belief that liver disease is not common in children, liver disease can affect children, even newborn babies. Jaundice is a common manifestation of liver disease in children. Jaundice due to viral hepatitis is a self-limiting condition which gets better within a few days. Progressive jaundice persistent for more than 5 days should be investigated as sometimes it is associated with serious disease. We have world-class paediatric liver specialists in rela hospital who can diagnose the underline problem and provide treatment solutions.<br/><br/>Liver disease can be of sudden onset called “acute liver failure”, where the child requires emergency intensive care treatment and sometimes liver transplantation, without which the child might not survive. Most of the time, liver disease is slowly progressive, called “ Chronic liver disease”, which requires investigation and special treatment. We have world-class Paediatric liver specialists at Rela hospital who can diagnose the underline problem and provide treatment solutions.",
-    link:"/",
+    link:"/department",
     linkText:"Explore Our Specialities"
     }
 
@@ -90,7 +90,7 @@ const ContentWithSubCardsData = {
     {
       icon: "sample-ceo-icon.svg",
       name: "Emergency Medicine",
-      link: "/"
+      link: "/department/emergency-medicine"
     },
     {
       icon: "sample-ceo-icon.svg",
@@ -243,7 +243,7 @@ const ContentVectorImageData = {
 
 
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
    <>
    
@@ -256,7 +256,7 @@ export default function Client({doctorsData}) {
        <ContentListBg data={ContentListBgData} listWrap=""/>
        <ContentWithSubCards ContentWithSubCardsData={ContentWithSubCardsData}/>
 <FullImageRightContent FullImageRightContentData={FullImageRightContentData}/>
-<DoctorsSlider
+<DoctorsSlider link={teamLink}
 bg="gray_bg"
 text="Finding the right specialist can help you make informed decisions about your heart health. Connect with Rela’s cardiac care team to discuss your condition and understand the treatment options available to you."
 doctorsData={doctorsData}/>

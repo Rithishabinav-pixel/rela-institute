@@ -40,7 +40,7 @@ const whyRelaData = {
   bottomText: "Rela Hospital’s Ophthalmology department has the know-how to diagnose any eye problems. With Rela Hospital you can get a solution to all your eye problems both simple and complex. At Rela Hospital we perform complex surgical procedures and prescribe corrective measures. Rela Hospital is equipped to meet your comprehensive eye care needs. With Rela Hospital at your service you can relax knowing you are in safe hands."
 }
 
-export default function Client({ doctorsData }) {
+export default function Client({ doctorsData, teamLink }) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData} />
@@ -48,7 +48,7 @@ export default function Client({ doctorsData }) {
       
       <ImageSpaceContent bg="gray_bg" ImageSpaceContentData={whyRelaData} />
       <Cta bg={`gray_bg`} paddingTop={0} CtaData={CtaData} />
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
         bg=""
         title="Our Experts"
         text="Meet and talk to our experts !"

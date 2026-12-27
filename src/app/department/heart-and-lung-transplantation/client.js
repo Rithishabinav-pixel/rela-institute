@@ -99,7 +99,7 @@ const transplantData = [
   }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -110,7 +110,7 @@ export default function Client({doctorsData}) {
       title="Heart & Lung Transplantation: Understanding Organ Donation, Eligibility and Recovery"
       text="Rela Hospital provides comprehensive heart and lung transplantation care, guiding patients and families through every stage of the transplant journey. Learn about organ donation, the transplantation process, conditions that may require a transplant, eligibility criteria and post-transplant recovery, including the ongoing care needed for long-term health."
       AccordionData={transplantData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

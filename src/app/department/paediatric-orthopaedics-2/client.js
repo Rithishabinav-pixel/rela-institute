@@ -76,7 +76,7 @@ const InfraData = {
     mobileImage: "your-care-m.svg"
 };
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -88,7 +88,7 @@ export default function Client({doctorsData}) {
       image={achievementImage}
       title="Achievements"
       AccordionData={achievementData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Our Experts"
       text="Meet and talk to our experts !"

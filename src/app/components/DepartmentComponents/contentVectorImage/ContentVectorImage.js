@@ -27,7 +27,7 @@ export default function ContentVectorImage({bg,ContentVectorImageData}) {
                  }
 
 
-<Button classname="orange_btn" link={`#`} text={`Get a Second Opinion`}/>
+<Button classname="orange_btn" link={`/second-opinion`} text={`Get a Second Opinion`}/>
             
             </div>
         </div>

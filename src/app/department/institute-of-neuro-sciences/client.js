@@ -102,13 +102,13 @@ const faqData = [
   },
 ];
 
-export default function Client({ doctorsData }) {
+export default function Client({ doctorsData, teamLink }) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData} />
       <ImageContent ImageContentData={ImageContentData} />
       <ContentWithBg  ContentWithBgData={ContentWithBgData} />
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg="gray_bg"
         title="Our Experts"
         text="Meet and talk to our experts !"

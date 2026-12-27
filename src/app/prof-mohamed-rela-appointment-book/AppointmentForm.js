@@ -8,6 +8,9 @@ import Image from 'next/image';
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const URL_REGEX = /^https?:\/\/[^\s]+$/i
@@ -17,6 +20,7 @@ const ALLOWED_REPORT_TYPES = ["application/pdf", "image/jpeg", "image/png"]
 const ERROR_BORDER_STYLE = { borderColor: "#c0392b" }
 
 export default function AppointmentForm({ bgStyle, padding, step, setStep, setMaxStepReached }) {
+    const captcha = useTurnstile(CAPTCHA_ACTIONS.appointment);
     const router = useRouter();
     const [firstName, setFirstName] = useState("");
     const [lastName, setLastName] = useState("");
@@ -154,6 +158,9 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
 
         if (!validateStep1() || !validateStep2() || !validateStep3()) return;
 
+        const captchaToken = captcha.requireToken(event.currentTarget);
+        if (!captchaToken) return;
+
         setSubmitting(true);
         setFormMessage(null);
 
@@ -178,10 +185,12 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
             formData.append("pageUrl", pageUrl);
             formData.append("referrerUrl", referrerUrl || "");
 
+            captcha.appendProtectionFields(formData, captchaToken);
             const res = await fetch("/api/appointment-enquiry", { method: "POST", body: formData });
             const data = await res.json();
 
             if (!res.ok) {
+                captcha.resetCaptcha();
                 setFormMessage({ type: "error", text: data.error || "Could not submit your appointment request. Please try again." });
                 return;
             }
@@ -191,6 +200,7 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
             router.push("/prof-mohamed-rela-appointment-book/thank-you");
             return;
         } catch {
+            captcha.resetCaptcha();
             setFormMessage({ type: "error", text: "Could not submit your appointment request. Please try again." });
         } finally {
             setSubmitting(false);
@@ -201,7 +211,7 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
 
 
         <div className={`${style.formContainer} ${style[padding]} ${style[bgStyle]}`}>
-            <form onSubmit={handleSubmit}>
+            <form onSubmit={handleSubmit} {...captcha.formProps}>
 
                 {/* step one start */}
                 {step === 0 && (
@@ -387,6 +397,7 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
                     </button>
                 )}
 
+                {step === 3 && <TurnstileCaptcha {...captcha.captchaProps} />}
                 {step === 3 && (
                     <button className="common_btn orange_btn" type="submit" disabled={submitting || submitted}>
                         {submitting ? "Submitting…" : submitted ? "Request Submitted" : "Submit Appointment Request"} <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt='' />

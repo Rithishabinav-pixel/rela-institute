@@ -1,6 +1,7 @@
 import React from 'react'
 import Clients from './client'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Evening Clinic - Rela Hospital",
@@ -25,7 +26,7 @@ export default async function page() {
 
   return (
     <>
-    <Clients doctorsData={doctorsData}/>
+    <Clients teamLink={getDepartmentTeamLink("evening-clinic")} doctorsData={doctorsData}/>
     </>
   )
 }

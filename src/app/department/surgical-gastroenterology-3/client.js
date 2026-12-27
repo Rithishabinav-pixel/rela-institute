@@ -69,7 +69,7 @@ const treatmentData = [
     },
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -80,7 +80,7 @@ export default function Client({doctorsData}) {
       title="Treatments and Procedures"
       text="Surgical gastroenterology deals with the management of diseases and issues related to the gastrointestinal tract that require surgical intervention."
       treatmentData={treatmentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

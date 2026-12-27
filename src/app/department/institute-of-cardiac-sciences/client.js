@@ -15,7 +15,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Rela Hospital Institute <br/><span>Of Cardiac Sciences</span>",
         content:"Rela Institute of Cardiac Sciences brings together expert teams, advanced technology and coordinated care at every stage of cardiac problems, from diagnosis and interventional cardiology to complex heart surgery and heart and lung transplantation.",
         image:"../department-images/institute-of-cardiac-sciences/rela-hospital-institute-of-cardiac-sciences.png",
-        expertLink:"/"
+        expertLink:"/department/institute-of-cardiac-sciences/team"
     }
 
     const ImageContentData = {
@@ -80,7 +80,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         list: [
             {
                 name: "Coronary Artery Bypass Grafting (CABG)",
-                link: "/department/cardiovascular-thoracic-surgery/coronary-artery-bypass-grafting"
+                link: "/department/cardiothoracic-and-vascular-surgery/coronary-artery-bypass-grafting"
             },
             {
                 name: "Interventional Cardiology",
@@ -88,7 +88,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
             },
             {
                 name: "Primary Angioplasty / Percutaneous Coronary Intervention (PCI)",
-                link: "/"
+                link: "/department/cardiology/primary-angioplasty"
             },
             {
                 name: "Pacemaker Insertion & Battery Change",
@@ -100,11 +100,11 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         list: [
             {
                 name: "Aortic Valve Replacement / Repair",
-                link: "/"
+                link: "/department/cardiothoracic-and-vascular-surgery/aortic-valve-replacements-repair"
             },
             {
                 name: "Mitral Valve Surgery",
-                link: "/department/cardiovascular-thoracic-surgery/mitral-valve-surgery"
+                link: "/department/cardiothoracic-and-vascular-surgery/mitral-valve-surgery"
             },
             {
                 name: "Valve-Sparing or Valve-Repair Surgery",
@@ -135,7 +135,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
             },
             {
                 name: "Redo Sternotomy / Redo Cardiac & Thoracic Procedures",
-                link: "/department/cardiovascular-thoracic-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
+                link: "/department/cardiothoracic-and-vascular-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
             }
         ]
     },
@@ -201,27 +201,27 @@ const SpecialitiesData = {
   {
     icon:"/assets/images/sample-ceo-icon.svg",
     title:"Coronary Artery Bypass Grafting",
-    link:"/department/cardiovascular-thoracic-surgery/coronary-artery-bypass-grafting"
+    link:"/department/cardiothoracic-and-vascular-surgery/coronary-artery-bypass-grafting"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
     title:"Aortic Valve Replacements/ Repair",
-    link:"/department/cardiovascular-thoracic-surgery/aortic-valve-replacements-repair"
+    link:"/department/cardiothoracic-and-vascular-surgery/aortic-valve-replacements-repair"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
     title:"Mitral Valve Surgery",
-    link:"/department/cardiovascular-thoracic-surgery/mitral-valve-surgery"
+    link:"/department/cardiothoracic-and-vascular-surgery/mitral-valve-surgery"
   },
   {
     icon:"/assets/images/sample-ceo-icon.svg",
     title:"Mitral Valve Surgery",
-    link:"/department/cardiovascular-thoracic-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
+    link:"/department/cardiothoracic-and-vascular-surgery/mitral-valve-surgery"
   },
    {
     icon:"/assets/images/sample-ceo-icon.svg",
     title:"Redo Sternotomy/Redo Cardiac & Thoracic Procedures",
-    link:"/department/cardiovascular-thoracic-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
+    link:"/department/cardiothoracic-and-vascular-surgery/redo-sternotomy-redo-cardiac-thoracic-procedures"
   },
    {
     icon:"/assets/images/sample-ceo-icon.svg",
@@ -238,7 +238,7 @@ const SpecialitiesData = {
     icon:"/assets/images/hlt.svg",
     name:"Heart & Lung Transplantation",
     content:"Specialised transplant services for eligible patients with advanced heart or lung disease.",
-    link:""
+    link:"/department/heart-and-lung-transplantation"
   },
   {
     icon:"/assets/images/ahft.svg",
@@ -287,7 +287,7 @@ const faqData = [
     }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
   <>
   
@@ -306,7 +306,7 @@ export default function Client({doctorsData}) {
 
 <Specialities SpecialitiesData={SpecialitiesData}/>
 <DeptCardModel bg={`gray_bg`} data={ConditionData}/>
-<DoctorsSlider
+<DoctorsSlider link={teamLink}
 title="Meet Our Heart Specialists"
 text="Finding the right specialist can help you make informed decisions about your heart health. Connect with Rela’s cardiac care team to discuss your condition and understand the treatment options available to you."
 doctorsData={doctorsData}/>

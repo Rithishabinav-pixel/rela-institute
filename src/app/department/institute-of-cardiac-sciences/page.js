@@ -2,6 +2,7 @@ import React from 'react'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
 import Client from './client'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Best Cardiologist Treatment In India | Dr. Rela Institute",
@@ -25,7 +26,7 @@ export default async function Page() {
 
   return(
     <>
-    <Client  doctorsData={doctorsData}/>
+    <Client teamLink={getDepartmentTeamLink("institute-of-cardiac-sciences")}  doctorsData={doctorsData}/>
     <DepartmentReleaseSections bg="reverse" departmentSlug="institute-of-cardiac-sciences" />
     </>
   );

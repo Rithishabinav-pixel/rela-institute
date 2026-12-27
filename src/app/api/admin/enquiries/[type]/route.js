@@ -35,6 +35,8 @@ export async function GET(request, { params }) {
   const search = request.nextUrl.searchParams.get('search') || ''
   const dateFrom = request.nextUrl.searchParams.get('dateFrom') || ''
   const dateTo = request.nextUrl.searchParams.get('dateTo') || ''
-  const result = await listFn({ page, search, dateFrom, dateTo })
+  const emailStatus = request.nextUrl.searchParams.get('emailStatus') || ''
+  const zohoStatus = request.nextUrl.searchParams.get('zohoStatus') || ''
+  const result = await listFn({ page, search, dateFrom, dateTo, emailStatus, zohoStatus })
   return NextResponse.json(result)
 }

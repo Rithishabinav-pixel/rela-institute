@@ -17,12 +17,12 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         text:"At Rela Hospital, our Department of General Surgery provides comprehensive surgical care, defined by precision, expertise, and compassion. Our highly skilled team handles everything from routine procedures to the most complex surgeries, ensuring every patient receives safe, personalized treatment leveraging the latest techniques and technology.<br/><br/>We prioritize minimally invasive approaches whenever clinically appropriate, facilitating faster recovery and fewer complications. Whether it&rsquo;s hernia repair, gallbladder removal, or intricate gastrointestinal surgery, our surgeons collaborate seamlessly with specialists across departments, guaranteeing truly multidisciplinary care.<br/><br/>With an unwavering commitment to clinical excellence and patient comfort, we guide you every step of the way."
     }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Our Experts"
       text="Meet and talk to our experts !"

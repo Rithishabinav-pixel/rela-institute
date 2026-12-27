@@ -91,7 +91,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
    const CtaData = {
         title:"Looking for the<br/><span>Reproductive Care?</span>",
         content:"Get expert guidance to understand your condition and explore the treatment options available to you.",
-        link:"/",
+        link:"https://appointments.relainstitute.com/",
         linkText:"Consult a Specialist",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"

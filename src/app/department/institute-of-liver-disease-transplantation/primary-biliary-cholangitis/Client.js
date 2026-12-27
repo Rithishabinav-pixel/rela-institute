@@ -55,7 +55,7 @@ export default function Client() {
 
 {/* page contents here  */}
 <p>The disease, <b>Primary Biliary Cholangitis</b> (PBC) or <b>Primary Biliary Cirrhosis,</b> results when the liver&rsquo;s bile ducts are damaged. Through these outlets, bile pours into the small intestine. Here, bile breaks down fats and helps absorb vitamins soluble in fat. It also absorbs other vitamins.</p>
-<p>When <b><Link href="/department/institute-of-liver-disease-transplantation/bile-duct-tumours/">bile ducts</Link></b> are damaged, bile accumulates in the liver. When this happens over a protracted period, the bile build-up harms the liver and could cause cirrhosis and permanent scarring.</p>
+<p>When <b><Link href="/department/institute-of-liver-disease-transplantation/bile-duct-tumors">bile ducts</Link></b> are damaged, bile accumulates in the liver. When this happens over a protracted period, the bile build-up harms the liver and could cause cirrhosis and permanent scarring.</p>
 <p>Though people suffering from PBC do not generally display its symptoms for a 10-year period, once the symptoms are displayed, the individual&rsquo;s life expectancy rarely exceeds 10 years.</p>
 
 <h3>Stages of PBC</h3>

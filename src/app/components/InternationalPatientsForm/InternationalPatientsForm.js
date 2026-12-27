@@ -9,12 +9,16 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 const FORM_NAME = "international-patients";
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const ALLOWED_REPORT_TYPES = ["application/pdf", "application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"];
 
 export default function InternationalPatientsForm({bgStyle}) {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.internationalPatients);
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState(null);
@@ -72,6 +76,9 @@ export default function InternationalPatientsForm({bgStyle}) {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    const captchaToken = captcha.requireToken(event.currentTarget);
+    if (!captchaToken) return;
+
     setSubmitting(true);
     setStatus(null);
 
@@ -91,10 +98,12 @@ export default function InternationalPatientsForm({bgStyle}) {
       formData.append("accommodationAssistance", String(accommodationAssistance));
       if (report) formData.append("attachment", report);
 
+      captcha.appendProtectionFields(formData, captchaToken);
       const res = await fetch("/api/enquiry", { method: "POST", body: formData });
       const result = await res.json();
 
       if (!res.ok) {
+        captcha.resetCaptcha();
         setStatus({ type: "error", text: result.error || "Could not submit your enquiry. Please try again." });
         return;
       }
@@ -102,6 +111,7 @@ export default function InternationalPatientsForm({bgStyle}) {
       router.push("/international-patients/thank-you");
       return;
     } catch {
+      captcha.resetCaptcha();
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });
     } finally {
       setSubmitting(false);
@@ -110,7 +120,7 @@ export default function InternationalPatientsForm({bgStyle}) {
 
   return (
     <div className={`${style.formContainer} ${style[bgStyle]}`} >
-      <form onSubmit={handleSubmit} noValidate>
+      <form onSubmit={handleSubmit} {...captcha.formProps} noValidate>
         <h2>Make an Enquire</h2>
 
         {status && (
@@ -190,6 +200,7 @@ export default function InternationalPatientsForm({bgStyle}) {
           </label>
         </div>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"}
           <Image

@@ -9,11 +9,15 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 const FORM_NAME = "second-opinion";
 const DETAIL_FIELDS = ["age", "location", "condition", "treatment", "speciality"];
 
 export default function SecondOpinionForm({bgStyle}) {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.secondOpinion);
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState(null);
@@ -53,6 +57,9 @@ export default function SecondOpinionForm({bgStyle}) {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    const captchaToken = captcha.requireToken(event.currentTarget);
+    if (!captchaToken) return;
+
     setSubmitting(true);
     setStatus(null);
 
@@ -68,10 +75,12 @@ export default function SecondOpinionForm({bgStyle}) {
       formData.append("referrerUrl", referrerUrl || "");
       for (const key of DETAIL_FIELDS) formData.append(key, (data.get(key) || "").toString().trim());
       if (resume) formData.append("attachment", resume);
+      captcha.appendProtectionFields(formData, captchaToken);
       const res = await fetch("/api/enquiry", { method: "POST", body: formData });
       const result = await res.json();
 
       if (!res.ok) {
+        captcha.resetCaptcha();
         setStatus({ type: "error", text: result.error || "Could not submit your enquiry. Please try again." });
         return;
       }
@@ -79,6 +88,7 @@ export default function SecondOpinionForm({bgStyle}) {
       router.push("/second-opinion/thank-you");
       return;
     } catch {
+      captcha.resetCaptcha();
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });
     } finally {
       setSubmitting(false);
@@ -87,7 +97,7 @@ export default function SecondOpinionForm({bgStyle}) {
 
   return (
     <div className={`${style.formContainer} ${style[bgStyle]}`} >
-      <form onSubmit={handleSubmit} noValidate>
+      <form onSubmit={handleSubmit} {...captcha.formProps} noValidate>
         <h2>Make an Enquire</h2>
 
         {status && (
@@ -180,6 +190,7 @@ export default function SecondOpinionForm({bgStyle}) {
           />
         </div>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"}
           <Image

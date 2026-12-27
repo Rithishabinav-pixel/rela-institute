@@ -8,9 +8,8 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
 import AcademicForm from '@/app/components/AcademicForm/AcademicForm'
 
 function ApplyNowButton() {
-  const handleClick = (e) => {
-    e.preventDefault()
-    document.getElementById('apply_now')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  const handleClick = () => {
+    window.dispatchEvent(new PointerEvent('pointerdown', { button: 1 }))
   }
 
   return (
@@ -348,7 +347,7 @@ export default function Client() {
              
             </div>
         </div>
-        <div className={academicStyle.formArea} id='apply_now'>
+        <div className={`${academicStyle.formArea} ${style.applyNow}`} id='apply_now'>
             <AcademicForm bgStyle={``}/>
         </div>
     </div>

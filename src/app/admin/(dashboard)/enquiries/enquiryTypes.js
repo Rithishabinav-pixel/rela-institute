@@ -1,6 +1,8 @@
 export const ENQUIRY_TYPES = [
   {
     key: 'contact',
+    emailTracking: true,
+    zohoTracking: true,
     label: 'Contact Enquiries',
     dateFields: ['zohoSyncedAt'],
     columns: [
@@ -31,6 +33,8 @@ export const ENQUIRY_TYPES = [
   },
   {
     key: 'career',
+    emailTracking: true,
+    zohoTracking: false,
     label: 'Career Enquiries',
     columns: [
       { key: 'name', label: 'Name' },
@@ -54,6 +58,8 @@ export const ENQUIRY_TYPES = [
   },
   {
     key: 'content',
+    emailTracking: true,
+    zohoTracking: true,
     label: 'Content Enquiries',
     dateFields: ['zohoSyncedAt'],
     columns: [
@@ -87,6 +93,8 @@ export const ENQUIRY_TYPES = [
   },
   {
     key: 'doctor',
+    emailTracking: true,
+    zohoTracking: true,
     label: 'Doctor Enquiries',
     dateFields: ['zohoSyncedAt'],
     columns: [
@@ -118,6 +126,8 @@ export const ENQUIRY_TYPES = [
   },
   {
     key: 'package',
+    emailTracking: true,
+    zohoTracking: true,
     label: 'Package Enquiries',
     dateFields: ['zohoSyncedAt'],
     columns: [
@@ -148,6 +158,8 @@ export const ENQUIRY_TYPES = [
   },
   {
     key: 'appointment',
+    emailTracking: true,
+    zohoTracking: true,
     label: 'Prof. Mohamed Rela Appointment Enquiries',
     hasSearch: true,
     hasReports: true,
@@ -159,7 +171,6 @@ export const ENQUIRY_TYPES = [
       { key: 'country', label: 'Country' },
       { key: 'preferredWeek', label: 'Preferred Week', render: (e) => new Date(e.preferredWeek).toLocaleDateString('en-US', { timeZone: 'Asia/Kolkata' }) },
       { key: 'deviceType', label: 'Device' },
-      { key: 'emailStatus', label: 'Status' },
     ],
     detailFields: [
       ['firstName', 'First Name'],
@@ -185,6 +196,8 @@ export const ENQUIRY_TYPES = [
   },
   {
     key: 'website',
+    emailTracking: false,
+    zohoTracking: true,
     label: 'Website & Landing Page Enquiries',
     hasSearch: true,
     hasAttachment: true,

@@ -2,24 +2,44 @@ import { NextResponse } from 'next/server'
 import { createCareerEnquiry } from '@/lib/enquiries'
 import { validateMobileNumber } from '@/lib/phone-validation'
 import { sanitizePageUrl } from '@/lib/request-url'
-import { isAllowedResumeType, saveUploadedResume } from '@/lib/resume-upload'
+import { isAllowedResumeType, saveUploadedResume, deleteStoredResume } from '@/lib/resume-upload'
 import { prisma } from '@/lib/prisma'
+import { checkContentLength, protectFormSubmission, findEnquiryBySubmissionKey, cleanText, isValidPersonName, lengthErrors } from '@/lib/form-security'
+import { CAPTCHA_ACTIONS } from '@/lib/form-protection-fields'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const MAX_REQUEST_BYTES = 6 * 1024 * 1024
 
 export async function POST(request) {
-  const formData = await request.formData()
+  const sizeError = checkContentLength(request, MAX_REQUEST_BYTES)
+  if (sizeError) return sizeError
 
-  const name = (formData.get('name') || '').toString().trim()
-  const email = (formData.get('email') || '').toString().trim()
-  const phone = (formData.get('phone') || '').toString().trim()
-  const message = (formData.get('message') || '').toString().trim()
-  const jobIdRaw = formData.get('jobId')
-  const pageUrl = sanitizePageUrl((formData.get('pageUrl') || '').toString())
+  let formData
+  try {
+    formData = await request.formData()
+  } catch {
+    return NextResponse.json({ error: 'Invalid request body' }, { status: 400 })
+  }
+
+  const fields = {}
+  for (const [key, value] of formData.entries()) {
+    if (typeof value === 'string') fields[key] = value
+  }
+
+  const guard = await protectFormSubmission(request, { scope: 'career-apply', action: CAPTCHA_ACTIONS.career, fields })
+  if (!guard.ok) return guard.response
+
+  const name = cleanText(fields.name)
+  const email = cleanText(fields.email)
+  const phone = cleanText(fields.phone)
+  const message = cleanText(fields.message)
+  const jobIdRaw = fields.jobId
+  const pageUrl = sanitizePageUrl(cleanText(fields.pageUrl))
   const resumeFile = formData.get('resume')
 
   const errors = []
   if (!name) errors.push('Name is required')
+  else if (!isValidPersonName(name)) errors.push('Enter a valid name')
   if (!EMAIL_REGEX.test(email)) errors.push('A valid email is required')
 
   const phoneResult = validateMobileNumber(phone)
@@ -31,13 +51,20 @@ export async function POST(request) {
     errors.push('Resume must be a PDF, DOC, or DOCX file')
   }
 
+  errors.push(...lengthErrors({ Email: [email, 254], Message: [message, 5000] }))
+
   if (errors.length > 0) {
     return NextResponse.json({ error: errors.join('; ') }, { status: 400 })
   }
 
+  const existing = await findEnquiryBySubmissionKey(prisma.careerEnquiry, guard.submissionKey)
+  if (existing) {
+    return NextResponse.json({ ok: true, id: existing.id, duplicate: true })
+  }
+
   let job = null
   const jobId = Number(jobIdRaw)
-  if (jobId) {
+  if (Number.isInteger(jobId) && jobId > 0) {
     job = await prisma.job.findUnique({
       where: { id: jobId },
       select: { id: true, slug: true, jobTitle: { select: { name: true } }, jobCategory: { select: { name: true } }, jobLocation: { select: { name: true } } },
@@ -54,6 +81,7 @@ export async function POST(request) {
   try {
     const record = await createCareerEnquiry(
       {
+        submissionKey: guard.submissionKey,
         name,
         email,
         phone: phoneResult.e164,
@@ -69,9 +97,11 @@ export async function POST(request) {
       { origin: request.nextUrl.origin, jobSlug: job?.slug ?? null }
     )
 
-    return NextResponse.json({ ok: true, id: record.id })
+    if (record.duplicate) await deleteStoredResume(savedResume.storedPath)
+    return NextResponse.json({ ok: true, id: record.id, ...(record.duplicate ? { duplicate: true } : {}) })
   } catch (error) {
     console.error('[career-apply] failed to save enquiry:', error.message)
+    await deleteStoredResume(savedResume.storedPath)
     return NextResponse.json({ error: 'Could not submit your application. Please try again.' }, { status: 500 })
   }
 }

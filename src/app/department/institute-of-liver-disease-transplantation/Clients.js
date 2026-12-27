@@ -21,7 +21,7 @@ import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
         title:"Find the Right Care<br/><span>for Your Liver</span>",
         content:"Get the right guidance, specialised treatment and support at every step of your liver care journey.",
         image:"liver-transplant-hero.png",
-        expertLink:"/"
+        expertLink:"/department/institute-of-liver-disease-transplantation/team"
     }
 
     const ImageContentData = {
@@ -44,13 +44,13 @@ import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
             "Paediatric liver diseases",
             "Complications of end-stage liver disease"
         ],
-        link:"/"
+        link:"https://appointments.relainstitute.com/"
     }
 
     const CtaData = {
         title:"Looking for the<br/><span>Right Liver Care?</span>",
         content:"Get expert guidance to understand your condition and explore the treatment options available to you.",
-        link:"/",
+        link:"/department/institute-of-liver-disease-transplantation/team",
         linkText:"Consult a Liver Specialist",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"
@@ -63,13 +63,13 @@ import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
             icon:"living-donor.svg",
             title:"Living Donor Liver Transplant",
             text:"A suitable living donor, often a family member, donates a portion of their liver to the recipient. Donor safety, liver anatomy, compatibility and the needs of the recipient are assessed before transplantation.",
-            link:"/"
+            link:"/department/institute-of-liver-disease-transplantation/living-donor-liver-transplantation"
         },
         {
             icon:"deceased.svg",
             title:"Deceased Donor Liver Transplant",
             text:"A liver from a deceased donor is transplanted into a recipient, subject to medical eligibility, donor availability and applicable organ-allocation procedures.",
-            link:"/"
+            link:"/department/institute-of-liver-disease-transplantation/deceased-donor-liver-transplantation"
         },
     ]
     }
@@ -135,94 +135,94 @@ const treatmentData = [
     {
         title: "Liver Diseases & Metabolic Conditions",
         list: [
-            { name: "Liver Diseases", link: "/" },
-            { name: "Liver Cirrhosis", link: "/" },
-            { name: "Chronic Liver Disease", link: "/" },
-            { name: "Non-Alcoholic Fatty Liver Disease (NAFLD)", link: "/" },
-            { name: "Alcoholic Liver Disease", link: "/" },
-            { name: "Hepatitis B", link: "/" },
-            { name: "Hepatitis C", link: "/" },
-            { name: "Hepatomegaly", link: "/" }
+            { name: "Liver Diseases", link: "/department/institute-of-liver-disease-transplantation/liver-diseases" },
+            { name: "Liver Cirrhosis", link: "/department/institute-of-liver-disease-transplantation/liver-cirrhosis" },
+            { name: "Chronic Liver Disease", link: "/department/institute-of-liver-disease-transplantation/chronic-liver-disease" },
+            { name: "Non-Alcoholic Fatty Liver Disease (NAFLD)", link: "/department/institute-of-liver-disease-transplantation/non-alcoholic-fatty-liver-disease" },
+            { name: "Alcoholic Liver Disease", link: "/department/institute-of-liver-disease-transplantation/alcoholic-liver-disease" },
+            { name: "Hepatitis B", link: "/department/institute-of-liver-disease-transplantation/hepatits-b" },
+            { name: "Hepatitis C", link: "/department/institute-of-liver-disease-transplantation/hepatitis-c" },
+            { name: "Hepatomegaly", link: "/department/institute-of-liver-disease-transplantation/hepatomegaly" }
         ]
     },
     {
         title: "Complications & Related Liver Conditions",
         list: [
-            { name: "Ascites", link: "/" },
-            { name: "Hepatic Encephalopathy", link: "/" },
-            { name: "Portal Hypertension", link: "/" },
-            { name: "Budd–Chiari Syndrome", link: "/" },
-            { name: "Primary Biliary Cholangitis", link: "/" },
-            { name: "Hepatorenal Syndrome", link: "/" }
+            { name: "Ascites", link: "/department/institute-of-liver-disease-transplantation/ascites" },
+            { name: "Hepatic Encephalopathy", link: "/department/institute-of-liver-disease-transplantation/hepatic-encephalopathy" },
+            { name: "Portal Hypertension", link: "/department/institute-of-liver-disease-transplantation/portal-hypertension" },
+            { name: "Budd–Chiari Syndrome", link: "/department/institute-of-liver-disease-transplantation/budd-chiari-syndrome" },
+            { name: "Primary Biliary Cholangitis", link: "/department/institute-of-liver-disease-transplantation/primary-biliary-cholangitis" },
+            { name: "Hepatorenal Syndrome", link: "/department/institute-of-liver-disease-transplantation/hepatorenal-syndrome" }
         ]
     },
     {
         title: "Acute & Advanced Liver Failure",
         list: [
-            { name: "Acute Liver Failure", link: "/" },
-            { name: "Management of Chronic Liver Disease", link: "/" },
-            { name: "Management of Acute Liver Failure", link: "/" }
+            { name: "Acute Liver Failure", link: "/department/institute-of-liver-disease-transplantation/acute-liver-failure" },
+            { name: "Management of Chronic Liver Disease", link: "/department/institute-of-liver-disease-transplantation/management-of-chronic-liver-disease" },
+            { name: "Management of Acute Liver Failure", link: "/department/institute-of-liver-disease-transplantation/management-of-acute-liver-failure" }
         ]
     },
     {
         title: "Liver Cancer & Tumours",
         list: [
-            { name: "Liver Cancer", link: "/" },
-            { name: "Liver Tumours", link: "/" },
-            { name: "Primary Hepatocellular Carcinoma (HCC)", link: "/" },
-            { name: "Liver Metastasis", link: "/" },
-            { name: "Liver Adenoma", link: "/" },
-            { name: "Liver Haemangioma", link: "/" },
-            { name: "Hepatoblastoma", link: "/" },
-            { name: "Bile Duct Tumours", link: "/" }
+            { name: "Liver Cancer", link: "/department/institute-of-liver-disease-transplantation/liver-cancer" },
+            { name: "Liver Tumours", link: "/department/institute-of-liver-disease-transplantation/liver-tumours" },
+            { name: "Primary Hepatocellular Carcinoma (HCC)", link: "/department/institute-of-liver-disease-transplantation/primary-hcc-hepatocellular-carcinoma" },
+            { name: "Liver Metastasis", link: "/department/institute-of-liver-disease-transplantation/liver-metastasis" },
+            { name: "Liver Adenoma", link: "/department/institute-of-liver-disease-transplantation/liver-adenoma" },
+            { name: "Liver Haemangioma", link: "/department/institute-of-liver-disease-transplantation/hemangioma" },
+            { name: "Hepatoblastoma", link: "/department/institute-of-liver-disease-transplantation/hepatoblastoma" },
+            { name: "Bile Duct Tumours", link: "/department/institute-of-liver-disease-transplantation/bile-duct-tumors" }
         ]
     },
     {
         title: "Paediatric Liver Diseases & Transplantation",
         list: [
             { name: "Paediatric Liver Disease", link: "/" },
-            { name: "Paediatric Liver Transplantation", link: "/" },
-            { name: "Wilson’s Disease", link: "/" },
-            { name: "Crigler–Najjar Syndrome", link: "/" },
-            { name: "Galactosemia", link: "/" },
-            { name: "Hepatoblastoma", link: "/" }
+            { name: "Paediatric Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/paediatric-liver-transplantation" },
+            { name: "Wilson’s Disease", link: "/department/institute-of-liver-disease-transplantation/wilson-disease" },
+            { name: "Crigler–Najjar Syndrome", link: "/department/institute-of-liver-disease-transplantation/crigler-najjar-syndrome" },
+            { name: "Galactosemia", link: "/department/institute-of-liver-disease-transplantation/galactosemia" },
+            { name: "Hepatoblastoma", link: "/department/institute-of-liver-disease-transplantation/hepatoblastoma" }
         ]
     },
     {
         title: "Bile Duct & Gallbladder Diseases",
         list: [
-            { name: "Gallbladder Diseases", link: "/" },
-            { name: "Gallstone Disease", link: "/" },
-            { name: "Gallbladder Polyps", link: "/" },
-            { name: "Choledocholithiasis (Bile Duct Stones)", link: "/" },
-            { name: "Cholangitis", link: "/" },
-            { name: "Primary Biliary Cholangitis", link: "/" },
-            { name: "Bile Duct Tumours", link: "/" }
+            { name: "Gallbladder Diseases", link: "/department/institute-of-liver-disease-transplantation/gall-bladder-diseases" },
+            { name: "Gallstone Disease", link: "/department/institute-of-liver-disease-transplantation/gall-stone-disease" },
+            { name: "Gallbladder Polyps", link: "/department/institute-of-liver-disease-transplantation/gallbladder-polyps" },
+            { name: "Choledocholithiasis (Bile Duct Stones)", link: "/department/institute-of-liver-disease-transplantation/choledocholithiasis" },
+            { name: "Cholangitis", link: "/department/institute-of-liver-disease-transplantation/cholangitis" },
+            { name: "Primary Biliary Cholangitis", link: "/department/institute-of-liver-disease-transplantation/primary-biliary-cholangitis" },
+            { name: "Bile Duct Tumours", link: "/department/institute-of-liver-disease-transplantation/bile-duct-tumors" }
         ]
     },
     {
         title: "Pancreatic Diseases",
         list: [
-            { name: "Diseases of the Pancreas", link: "/" },
+            { name: "Diseases of the Pancreas", link: "/department/institute-of-liver-disease-transplantation/diseases-of-the-pancreas" },
             { name: "Acute Pancreatitis", link: "/" }
         ]
     },
     {
         title: "Liver Surgery & Transplantation",
         list: [
-            { name: "Liver Transplantation", link: "/" },
-            { name: "Living Donor Liver Transplantation", link: "/" },
-            { name: "Deceased Donor Liver Transplantation", link: "/" },
-            { name: "Paediatric Liver Transplantation", link: "/" },
-            { name: "Combined Liver and Kidney Transplantation", link: "/" },
-            { name: "Liver Resection", link: "/" }
+            { name: "Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/liver-transplantation" },
+            { name: "Living Donor Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/living-donor-liver-transplantation" },
+            { name: "Deceased Donor Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/deceased-donor-liver-transplantation" },
+            { name: "Paediatric Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/paediatric-liver-transplantation" },
+            { name: "Combined Liver and Kidney Transplantation", link: "/department/institute-of-liver-disease-transplantation/combined-liver-and-kidney-transplantation" },
+            { name: "Liver Resection", link: "/department/institute-of-liver-disease-transplantation/liver-resection" }
         ]
     },
     {
         title: "Pancreas & Kidney Transplantation",
         list: [
-            { name: "Pancreas Transplant", link: "/" },
-            { name: "Kidney Transplant", link: "/" },
+            { name: "Pancreas Transplant", link: "/department/pancreatic-transplantation" },
+            { name: "Kidney Transplant", link: "/department/renal-transplantation" },
             { name: "Combined Pancreas & Kidney Transplant", link: "/" }
         ]
     },
@@ -271,76 +271,50 @@ const awardData = [
 const internationalPatients = [
   {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"A.K. Kaluhendiwela",
+    location:"Sri Lanka"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"Ameela Jeewantha",
+    location:"Sri Lanka"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"Aanish Naaser",
+    location:""
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"K. Thiyaganathan",
+    location:"Sri Lanka"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"Nibir Mahmud",
+    location:"Bangladesh"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"Morad Hady",
+    location:"Sudan"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"Abdulwali Rahmani",
+    location:"Afghanistan"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
+    name:"Madyan Al Balushi",
+    location:"Sultanate of Oman"
   },
-   {
+  {
     image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-   {
-    image:"/assets/images/int.png",
-    name:"John Doe",
-    location:"Italy"
-  },
-
-]
+    name:"Boris Milieiev",
+    location:"Ukraine"
+  }
+];
 
 
 const faqData = [
@@ -455,7 +429,7 @@ const ContentListBgData = {
 const CtaData2 = {
         title:"Need help finding <br/><span>the right specialist?</span>",
         content:"Our team can guide you towards an appropriate consultation based on your condition and medical needs.",
-        link:"/",
+        link:"https://appointments.relainstitute.com/",
         linkText:"Book an Appointment",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"
@@ -464,7 +438,7 @@ const CtaData2 = {
     const CtaData3 = {
         title:"Have Questions About Liver<br/><span> Transplantation?</span>",
         content:"Speak with our transplant team to understand the evaluation process and determine the next steps for your care.",
-        link:"/",
+        link:"https://appointments.relainstitute.com/",
         linkText:"Book an Appointment",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"
@@ -473,13 +447,13 @@ const CtaData2 = {
      const CtaData4 = {
         title:"Take the Next Step Towards Advanced<br/><span>Liver Care</span>",
         content:"Speak with a specialist to understand your condition, explore treatment options and discuss the next steps in your care.",
-        link:"/",
+        link:"https://appointments.relainstitute.com/",
         linkText:"Book an Appointment",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"
     }
 
-export default function Clients({doctorsData}) {
+export default function Clients({doctorsData, teamLink}) {
 
         const [mobile,setMobile] = useState(false);
          const [laptop,setLaptop] = useState(false);
@@ -621,7 +595,7 @@ treatmentData={treatmentData}/>
 
 <Cta CtaData={CtaData3} paddingBottom={0}/>
 
-<DoctorsSlider
+<DoctorsSlider link={teamLink}
 title="Trusted Doctors. Advanced Care."
 doctorsData={doctorsData}/>
 

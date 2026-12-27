@@ -162,7 +162,7 @@ export default function page() {
 <p>Discover specialised fellowship programmes at Rela Hospital designed to strengthen clinical knowledge and practical expertise. Gain focused experience through structured learning and guidance from experienced medical professionals.</p>
 </div>
 
-<Button link="/" classname="orange_btn" text="Enquire About Admissions" data-aos="fade-left"/>
+<Button link="/academics#book" classname="orange_btn" text="Enquire About Admissions" data-aos="fade-left"/>
       </div>
 
 <div className={style.tableContainer}>
@@ -244,7 +244,7 @@ export default function page() {
     <li><strong>Application period</strong><p>Applications open three months before each session, in March for the July session and October for the January session.</p></li>
     <li><strong>Application deadline</strong><p>Applications must be submitted at least one month before the fellowship start date.</p></li>
 </ul>
-<Button classname="orange_btn" link={`#`} text={`Enquire Now`}/>
+<Button classname="orange_btn" link={`/academics#book`} text={`Enquire Now`}/>
 
 
              
@@ -287,7 +287,7 @@ export default function page() {
 
                
             
-                <Button classname={`orange_btn`} text={"Enquire Now"} link="/"/>
+                <Button classname={`orange_btn`} text={"Enquire Now"} link="/academics#book"/>
                 
                 </div>
             </div>

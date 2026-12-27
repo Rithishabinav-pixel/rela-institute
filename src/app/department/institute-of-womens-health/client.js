@@ -117,7 +117,7 @@ const SpecialitiesData = {
         { icon:"/assets/images/sample-ceo-icon.svg", title:"Reproductive Medicine", link:IRM_URL },
         { icon:"/assets/images/sample-ceo-icon.svg", title:"Obstetrics and Gynaecology", link:OG_URL },
         { icon:"/assets/images/sample-ceo-icon.svg", title:"Fetal Medicine", link:"/department/fetal-medicine" },
-        { icon:"/assets/images/sample-ceo-icon.svg", title:"Perinatal Centre", link:"/department/perinatal-centre" },
+        { icon:"/assets/images/sample-ceo-icon.svg", title:"Perinatal Centre"},
         { icon:"/assets/images/sample-ceo-icon.svg", title:"Uterine Transplantation", link:"/department/uterine-transplantation" }
     ]
 }
@@ -133,7 +133,7 @@ const treatmentData = [
     title: "Pediatric Gynaecology",
     text: "Pediatric gynaecology is the area of gynaecology which deals with the health of a child’s reproductive development.",
     order:"textFirst",
-    list: readMore(`${OG_URL}/treatments-and-procedures`)
+    list: readMore(`${OG_URL}`)
   },
   {
     title: "Adolescent Gynaecology",
@@ -280,7 +280,7 @@ const faqData = [
   }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -290,7 +290,7 @@ export default function Client({doctorsData}) {
       <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={FetalCareData}/>
       <ImageSpaceContent ImageSpaceContentData={PregnancyCareData}/>
       <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={NewbornCareData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts!"
       doctorsData={doctorsData}/>

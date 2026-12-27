@@ -121,12 +121,12 @@ const awardData = [
   },
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
    <>
    <HeroSection heroSectionData={heroSectionData} width={40} />
    <ImageContent ImageContentData={ImageContentData} />
-   <DoctorsSlider
+   <DoctorsSlider link={teamLink}
    bg={`gray_bg`}
    title="Meet Our Heart Specialists"
    text="Meet our experienced cardiology team, dedicated to providing specialised care for a wide range of heart conditions."

@@ -1,5 +1,6 @@
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Arthroscopy: Purpose, Procedure, Recovery",
@@ -21,5 +22,5 @@ export default async function Page() {
     link: `/doctor/${doctor.slug}`,
   }))
 
-  return <Client doctorsData={doctorsData} />;
+  return <Client teamLink={getDepartmentTeamLink("arthroscopy-sports-medicine")} doctorsData={doctorsData} />;
 }

@@ -17,7 +17,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Neurology",
         content:"Rela Hospital’s Department of Neurology provides comprehensive evaluation and management of a wide range of neurological conditions. Our nervous system is an incredibly complex structure that transmits signals, communicates with different parts of our body, controls behaviour coordination, movement, and so much more.",
         image:"liver-transplant-hero.png",
-        expertLink:"/"
+        expertLink:"/department/neurology/team"
     }
 
     const ImageContentData = {
@@ -64,7 +64,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
     {
       icon: "sample-ceo-icon.svg",
       name: "Liver Transplantation",
-      link: "/"
+      link: "/department/institute-of-liver-disease-transplantation/liver-transplantation"
     },
     {
       icon: "sample-ceo-icon.svg",

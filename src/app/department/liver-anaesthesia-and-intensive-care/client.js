@@ -73,7 +73,7 @@ const whyRelaData = {
   text: "Acute liver failure is one of the most severe and life-threatening illnesses and requires intensive care. Dr. Rela Hospital is equipped with the latest technology to tackle the disease and our doctors are leading figures in liver treatment throughout the country. We have intensive care units that are dedicated exclusively to liver patients and our team is helmed by Professor Mohammed Rela whose extensive experience includes more than 4000 liver transplant surgeries."
 }
 
-export default function Client({ doctorsData }) {
+export default function Client({ doctorsData, teamLink }) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData} />
@@ -86,7 +86,7 @@ export default function Client({ doctorsData }) {
         text="The liver is a cone-shaped organ that is situated just below the rib cage. It is located on the right side of the abdominal cavity and has a characteristic reddish-brown colour. The liver weighs around 1.5 kilograms but its functionality massively outweighs its smaller size. The liver plays an indispensable part in metabolism and detoxification.<br/><br/>Its functions include:"
         AccordionData={liverFunctionData} reverse={true} />
       <Cta paddingTop={0} bg={`gray_bg`} CtaData={TreatmentCtaData} />
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
         bg=""
         title="Our Experts"
         text="Meet and talk to our experts !"

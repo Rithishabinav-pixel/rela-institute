@@ -128,7 +128,7 @@ export default function Client() {
     Positron Emission Tomography or PET scan is a nuclear medicine imaging
     test in which radioactive tracer gets injected in small amounts to take
     pictures of the heart. It is recommended in the case of diagnosing{' '}
-    <Link href="/department/cardiovascular-thoracic-surgery/coronary-artery-bypass-grafting">
+    <Link href="/department/cardiothoracic-and-vascular-surgery/coronary-artery-bypass-grafting">
       <b>coronary artery disease</b>
     </Link>{' '}
     and also to assess the damage of heart following a heart attack. In

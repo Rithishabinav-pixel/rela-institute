@@ -130,8 +130,6 @@ background:linear-gradient(to right,rgba(0, 0, 0, 0.9) 0,transparent 100%);
 
 .excellenceSection .container .left{
   width: 35%;
-  position: sticky;
-  top: 180px;
 }
 .excellenceSection .container .right{
   width: 55%;
@@ -336,6 +334,11 @@ background:linear-gradient(to right,rgba(0, 0, 0, 0.9) 0,transparent 100%);
 
     .excellenceSection .container .left{
 position: relative;
+top: 0;
+}
+
+.map_section .container .content ul li .icon{
+    min-width: 32px;
 }
 
 .why_section .container .cards{

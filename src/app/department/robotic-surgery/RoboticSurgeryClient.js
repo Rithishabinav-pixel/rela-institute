@@ -35,22 +35,22 @@ const roboticCardData = [
     {
         icon: "/assets/images/urology.svg",
         name: "Urology",
-        link: "/"
+        link: "/department/urology"
     },
     {
         icon: "/assets/images/urology.svg",
         name: "Gynaecology",
-        link: "/"
+        link: "/department/obstetrics-and-gynaecology"
     },
     {
         icon: "/assets/images/urology.svg",
         name: "HPB Surgery",
-        link: "/"
+        link: "/department/hpb-surgery-liver-transplantation"
     },
     {
         icon: "/assets/images/urology.svg",
         name: "Cancer Care",
-        link: "/"
+        link: "/department/institute-of-cancer-centre"
     }
 ];
 
@@ -127,7 +127,10 @@ export default function page() {
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
                 <h1 className='white_text common_heading'>Care That Supports You <br className='desktop_break'/><span>at Every Step</span></h1>
                 <p className='white_text'>From admission and appointments to hospital services and discharge support, find the information you need to make your care journey at Rela Hospital easier and more comfortable.</p>
-                <Button classname={`orange_btn`} link="/" text="Book a Health Check-up"/>
+                           <div className={style.buttons}>     <Button classname={`orange_btn`} link="/department/robotic-surgery/team" text="Meet Our Experts"/>
+
+                <Button classname={`white_btn orange_stroke`} link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
+                </div>
             </div>
         </div>
     </section>
@@ -150,7 +153,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
                 <li><b>Flexible instrument movement:</b> Supports precise movements in confined surgical spaces.</li>
                 <li><b>Greater surgical control:</b> Assists with delicate dissection and vascular control.</li>
             </ul>
-            <Button classname={`orange_btn`} link={"/"} text={`Book an Appointment`}/>
+            <Button classname={`orange_btn`} link={"https://appointments.relainstitute.com/"} text={`Book an Appointment`}/>
             </div>
         </div>
     </div>
@@ -196,7 +199,7 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
 <p>A successful robotic living donor liver transplantation for a five-year-old child with a complex metabolic liver disorder.</p>
                 </div>
                 
-            <Button classname={`orange_btn`} link={"/"} text={`Book an Appointment`}/>
+            <Button classname={`orange_btn`} link={"https://appointments.relainstitute.com/"} text={`Book an Appointment`}/>
             </div>
         </div>
     </div>
@@ -279,8 +282,8 @@ With the Da Vinci Robotic System, our surgical team brings advanced visualisatio
 
     <div className={style.stats} data-aos="fade-left">
      <p className='white_text'>Explore robotic donor liver surgery, including the procedure, donor evaluation and care at every stage.</p>
-     <Button classname="white_btn orange_stroke" text={`Meet Our Experts`} link={`/`}/>
-     <Button classname="orange_btn" text={`Book a Consultation`} link={`/`}/>
+     <Button classname="white_btn orange_stroke" text={`Meet Our Experts`} link={`/department/robotic-surgery/team`}/>
+     <Button classname="orange_btn" text={`Book a Consultation`} link={`https://appointments.relainstitute.com/`}/>
 
     </div>
 

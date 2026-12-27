@@ -23,7 +23,7 @@ const stats = [
     {
     icon:"/assets/images/emer_core.svg",
     title:"Emergency care",
-    link:"/"
+    link:"/department/emergency-medicine"
   },
     {
     icon:"/assets/images/health_pack.svg",
@@ -47,7 +47,7 @@ const coeData = [
   {
     icon:"/assets/department-icons/liver-disease-transplantation.svg",
     title:"Liver Disease & Transplantation",
-    link:"/"
+    link:"/department/institute-of-liver-disease-transplantation"
   },
     {
     icon:"/assets/department-icons/cardiac-sciences.svg",

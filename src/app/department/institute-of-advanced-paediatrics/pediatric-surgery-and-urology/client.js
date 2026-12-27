@@ -43,7 +43,7 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
             "Laparoscopy/Thoracoscopy/Minimally Invasive Surgery(MIS) "
         ],
         bottomText:"Outpatient clinics, inpatient services and emergency services are available",
-        link:"/"
+        link:"https://appointments.relainstitute.com/"
     }
 
 
@@ -95,13 +95,13 @@ const faqData = [
     },
 ]
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
 <>
 
  <HeroSection heroSectionData={heroSectionData}/>
     <ImageContent ImageContentData={ImageContentData}/>
-<DoctorsSlider title="Meet Our Heart Specialists" text="Finding the right specialist can help you make informed decisions about your heart health. Connect with Rela’s cardiac care team to discuss your condition and understand the treatment options available to you." bg={`gray_bg`} doctorsData={doctorsData}/>
+<DoctorsSlider link={teamLink} title="Meet Our Heart Specialists" text="Finding the right specialist can help you make informed decisions about your heart health. Connect with Rela’s cardiac care team to discuss your condition and understand the treatment options available to you." bg={`gray_bg`} doctorsData={doctorsData}/>
 
   <ImageSpaceContent ImageSpaceContentData={ImageSpaceContentData}/>
 

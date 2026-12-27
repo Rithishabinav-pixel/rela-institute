@@ -6,7 +6,7 @@ import TreatmentSidebar from '@/app/components/DepartmentComponents/TreatmentSid
 import BackToDepartmentCTA from '@/app/components/DepartmentComponents/BackToDepartmentCTA/BackToDepartmentCTA';
 
 const PAGE_NAME = 'Liver Transplantation';
-const DEPT_URL = "institute-of-liver-disease-transplantation"
+const DEPT_URL = "department/institute-of-liver-disease-transplantation"
 
 
 export default function Client() {
@@ -65,7 +65,7 @@ export default function Client() {
 
   <p>
     Traditional liver transplantation calls for patients to be on{' '}
-    <Link href="/blog/immunosuppressant-drugs">immunosuppressant medications</Link> for the rest of their
+    <Link href="/articles/immunosuppressants-and-their-role-in-organ-transplantation">immunosuppressant medications</Link> for the rest of their
     lives. However, A-OLTX patients need not. Once a section of the donor&rsquo;s liver is attached to the
     patient&rsquo;s failing one, the former helps to clear the patient&rsquo;s system of toxins and prevent
     brain injury in the recovery period.

@@ -99,7 +99,7 @@ export default function Client() {
 <p>If you or your child has a hemangioma, it is recommended to consult with a healthcare professional experienced in diagnosing and treating these conditions. Here are some specialists you may consider consulting:</p>
 <ul className='common_list'>
     <li><b><Link href="/department/institute-of-advanced-paediatrics/general-paediatrics/">Paediatrician</Link>:</b> Your child&apos;s paediatrician is often the first healthcare professional to assess and diagnose a hemangioma. They can guide monitoring the growth and determine if further evaluation or treatment is necessary.</li>
-    <li><b><Link href="/department/dermatology/t">Dermatologist</Link>:</b> Dermatologists specialise in diagnosing and treating skin conditions, including hemangiomas. They can evaluate the hemangioma, provide information about its characteristics, and recommend appropriate treatment options.</li>
+    <li><b><Link href="/department/dermatology/team">Dermatologist</Link>:</b> Dermatologists specialise in diagnosing and treating skin conditions, including hemangiomas. They can evaluate the hemangioma, provide information about its characteristics, and recommend appropriate treatment options.</li>
     <li><b>Pediatric Dermatologist:</b> Pediatric dermatologists specialise in treating skin conditions in children. They have expertise in managing pediatric hemangiomas and can provide comprehensive care and treatment options tailored to your child&apos;s needs.</li>
 </ul>
 

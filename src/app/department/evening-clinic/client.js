@@ -11,7 +11,7 @@ const heroSectionData = {
     title:"Expert Care That Fits Your Schedule",
     content:"Consult experienced specialists across multiple departments from Monday to Saturday, 5:30 PM to 8:30 PM, with reduced waiting times and convenient access under one roof.",
     image:"../department-images/evening-clinic/expert-care-that-fits-your-schedule.png",
-    expertLink:""
+    expertLink:"/department/evening-clinic/team"
 }
 
 const ImageContentData = {
@@ -51,13 +51,13 @@ const SpecialitiesData = {
     ]
 }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
       <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={WhyChooseData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       doctorsData={doctorsData}/>
       <Specialities bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>

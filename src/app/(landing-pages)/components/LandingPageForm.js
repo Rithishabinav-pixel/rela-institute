@@ -9,8 +9,12 @@ import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
 import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha"
+import useTurnstile from "@/hooks/useTurnstile"
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields"
 
 export default function LandingPageForm({ heading = "Book an Appointment", lookingFor }) {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.contact)
   const router = useRouter()
   const [name, setName] = useState("")
   const [email, setEmail] = useState("")
@@ -38,6 +42,9 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
     setErrors(nextErrors)
     if (Object.keys(nextErrors).length > 0) return
 
+    const captchaToken = captcha.requireToken(event.currentTarget)
+    if (!captchaToken) return
+
     setSubmitting(true)
     setStatus(null)
 
@@ -46,11 +53,12 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, lookingFor, message, pageUrl, referrerUrl }),
+        body: JSON.stringify({ ...captcha.protectionFields(captchaToken), name, email, phone, lookingFor, message, pageUrl, referrerUrl }),
       })
       const data = await res.json()
 
       if (!res.ok) {
+        captcha.resetCaptcha()
         setStatus({ type: "error", text: data.error || "Could not submit your enquiry. Please try again." })
         return
       }
@@ -58,6 +66,7 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
       router.push("/contact-us/thank-you")
       return
     } catch {
+      captcha.resetCaptcha()
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." })
     } finally {
       setSubmitting(false)
@@ -66,7 +75,7 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
 
   return (
     <div className={`${formStyle.formContainer} ${formStyle.white_form}`} id="bookanappointment">
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} {...captcha.formProps}>
         <h2>{heading}</h2>
 
         {status && (
@@ -121,6 +130,7 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
         </div>
         {errors.agreed && <p className={formStyle.fieldError}>{errors.agreed}</p>}
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"} <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
         </button>

@@ -53,7 +53,7 @@ const cancerCareData = [
   }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -66,7 +66,7 @@ export default function Client({doctorsData}) {
       title="Medical Oncology & Personalised Cancer Care"
       text="Rela Hospital provides comprehensive medical oncology services, combining precision-based cancer treatment, advanced therapies, day-care chemotherapy and holistic supportive care. Our multidisciplinary team focuses on personalised treatment plans, patient comfort, improved outcomes and continuous support throughout every stage of the cancer journey."
       AccordionData={cancerCareData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

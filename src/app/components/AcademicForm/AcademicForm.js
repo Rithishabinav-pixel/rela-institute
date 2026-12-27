@@ -9,19 +9,28 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 const FORM_NAME = "academics";
 const DETAIL_FIELDS = ["age", "programme"];
 const PROGRAMME_OPTIONS = [
-  "BIHER Fellowship Program",
+  "BIHER Fellowship Programmes",
   "National Board of Examinations in Medical Sciences (NBEMS)",
   "Liver Transplant Society of India (LTSI)",
   "Intensive Care Fellowship Programme – ISCCM",
   "Society for Emergency Medicine India (SEMI)",
-  "M.Sc. Physician Associate in Clinical Neuro Sciences",
+  "M.Sc. Physician Associate in Clinical Neuroscience",
+  "Fellowship in Endovascular and Non-Vascular Interventional Radiology",
+  "Fellowship in Neonatology",
+  "Fellowship in Infection Prevention & Control",
+  "Fellowship in Infectious Diseases",
+  "Fellowship in Transfusion Medicine",
 ];
 
 export default function AcademicForm({bgStyle}) {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.academics);
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState(null);
@@ -49,6 +58,9 @@ export default function AcademicForm({bgStyle}) {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    const captchaToken = captcha.requireToken(event.currentTarget);
+    if (!captchaToken) return;
+
     setSubmitting(true);
     setStatus(null);
 
@@ -59,11 +71,12 @@ export default function AcademicForm({bgStyle}) {
       const res = await fetch("/api/enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ formName: FORM_NAME, name, phone, email, message, details, pageUrl, referrerUrl }),
+        body: JSON.stringify({ ...captcha.protectionFields(captchaToken), formName: FORM_NAME, name, phone, email, message, details, pageUrl, referrerUrl }),
       });
       const result = await res.json();
 
       if (!res.ok) {
+        captcha.resetCaptcha();
         setStatus({ type: "error", text: result.error || "Could not submit your enquiry. Please try again." });
         return;
       }
@@ -71,6 +84,7 @@ export default function AcademicForm({bgStyle}) {
       router.push("/academics/thank-you");
       return;
     } catch {
+      captcha.resetCaptcha();
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." });
     } finally {
       setSubmitting(false);
@@ -79,7 +93,7 @@ export default function AcademicForm({bgStyle}) {
 
   return (
     <div className={`${style.formContainer} ${style[bgStyle]}`} >
-      <form onSubmit={handleSubmit} noValidate>
+      <form onSubmit={handleSubmit} {...captcha.formProps} noValidate>
         <h2>Make an Enquire</h2>
 
         {status && (
@@ -140,6 +154,7 @@ export default function AcademicForm({bgStyle}) {
           />
         </div>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"}
           <Image

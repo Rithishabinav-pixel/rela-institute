@@ -31,7 +31,7 @@ const stats = [
   {
     icon:"/assets/images/doctor.svg",
     title:"Find a Doctor",
-    link:"/"
+    link:"/doctors"
   },
     {
     icon:"/assets/images/visa.svg",
@@ -192,6 +192,15 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
            },[])
 
 
+        const scrollToServices = (e, id) => {
+    e.preventDefault();
+    document.getElementById(id)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+};
+
+
   return (
     <>
     
@@ -201,7 +210,7 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
                 <h1 className='white_text common_heading'>Travelling for Treatment? <br className=''/><span>Let Us Guide You.</span></h1>
                 <p className='white_text'>Access specialised medical care in India with a dedicated team to guide you through treatment planning, travel arrangements and more.</p>
                 <div className={style.buttons}>
-                    <Button classname="orange_btn" text="Explore International Patient Services" link=""/>
+                    <button type="button" className='common_btn orange_btn' onClick={(e) => scrollToServices(e, "services")}>Explore International Patient Services</button>
                 </div>
             </div>
         </div>
@@ -247,7 +256,7 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
                 <div className={style.para}>
                 <p>Travelling abroad for medical treatment involves important decisions, from choosing the right specialist to planning your visit. At Rela Hospital, our dedicated international patient team helps you navigate each step by connecting you with the right doctors and medical services, understanding your healthcare needs, and providing guidance and practical assistance throughout your treatment journey.</p>
                     </div>
-                    <Button classname="orange_btn" text="Request a Medical Opinion" link=""/>
+                    <Button classname="orange_btn" text="Request a Medical Opinion" link="#book"/>
 
             </div>
         </div>
@@ -282,7 +291,7 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
 
 </section>
 
-     <section className={`common_section gray_bg ${style.expertise_section}`} >
+     <section className={`common_section gray_bg ${style.expertise_section}`} id='services' >
         <div className={`container ${style.container} section_container column`}>
             <div className='top_heading center' data-aos="fade-up">
                 <h2 className='common_heading'>What Makes Rela a Preferred Healthcare Destination?</h2>
@@ -361,8 +370,10 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
             <Image className={style.icon} src={card.icon} width={80} height={80} alt={card.title}/>
             <h3>{card.title}</h3>
             <p>{card.content}</p>
-            <button className="link_btn orange_btn">Enquire Now<Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt=''/></button>
-        </div>
+<button type="button" className="link_btn orange_btn" onClick={(e) => scrollToServices(e, "book")}>
+    Enquire Now
+    <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
+</button>        </div>
     ))}
 </div>
 

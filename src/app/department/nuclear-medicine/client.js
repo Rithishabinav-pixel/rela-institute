@@ -255,7 +255,7 @@ const ContentWithSubCardsData = {
     {
       icon: "sample-ceo-icon.svg",
       name: "Liver Transplantation",
-      link: "/"
+      link: "/department/institute-of-liver-disease-transplantation/liver-transplantation"
     },
     {
       icon: "sample-ceo-icon.svg",

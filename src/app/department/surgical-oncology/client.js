@@ -79,7 +79,7 @@ bottomText:"Rela Hospital is a preferred choice for international cancer patient
 }
 
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -89,7 +89,7 @@ export default function Client({doctorsData}) {
       <ContentWithBg ContentWithBgData={SpecialisedSurgeriesData}/>
       <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={BeyondSurgeryData}/>
 
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

@@ -64,7 +64,7 @@ export default function Footer() {
         <p className='white_text'>Speak with our patient-care team for appointments, medical enquiries and treatment assistance.</p>
     </div>
 
-    <Button classname="orange_btn" link="/about-us" text="Discover Rela Hospital"/>
+    <Button classname="orange_btn" link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
 </div>
         </div>
 
@@ -144,10 +144,10 @@ export default function Footer() {
 <div className={style.bottomBar}>
     <div className={`container ${style.container}`}>
         <ul className={style.socialLinks}>
-            <li> <a href='#'> <Image src="/assets/images/fb-i.svg" width={30} height={30} alt='Facebook'/> </a> </li>
-            <li> <a href='#'> <Image src="/assets/images/x-i.svg" width={30} height={30} alt='X (Twitter)'/> </a> </li>
-            <li> <a href='#'> <Image src="/assets/images/insta-i.svg" width={30} height={30} alt='Instagram'/> </a> </li>
-            <li> <a href='#'> <Image src="/assets/images/linkedin-i.svg" width={30} height={30} alt='LinkedIn'/> </a> </li>
+            <li> <a href='https://www.facebook.com/dr.relainstitute/' target='_blank'> <Image src="/assets/images/fb-i.svg" width={30} height={30} alt='Facebook'/> </a> </li>
+            <li> <a href='https://twitter.com/Rela_Institute' target='_blank'> <Image src="/assets/images/x-i.svg" width={30} height={30} alt='X (Twitter)'/> </a> </li>
+            <li> <a href='https://www.instagram.com/relainstitute/' target='_blank'> <Image src="/assets/images/insta-i.svg" width={30} height={30} alt='Instagram'/> </a> </li>
+            <li> <a href='https://www.linkedin.com/company/dr-rela-institute-and-medical-centre/' target='_blank'> <Image src="/assets/images/linkedin-i.svg" width={30} height={30} alt='LinkedIn'/> </a> </li>
         </ul>
         <p className='white_text'>Copyrights © {new Date().getFullYear()} Rela Institute & Medical Centre. All Rights Reserved.</p>
         <ul className={style.bottomLinks}>

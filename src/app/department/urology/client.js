@@ -59,7 +59,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
   {
     icon: "/assets/images/sample-ceo-icon.svg",
     title: "Pediatric Surgery and Urology",
-    link:"//department/institute-of-advanced-paediatrics/pediatric-surgery-and-urology/"
+    link:"/department/institute-of-advanced-paediatrics/pediatric-surgery-and-urology"
   },
   
 ]
@@ -84,7 +84,7 @@ const treatmentData = [
         list: [
             { name: "Penile Prosthesis Insertion", link: "" },
             { name: "Vasectomy and Vasectomy Reversal", link: "" },
-            { name: "Erectile Dysfunction", link: "" },
+            { name: "Erectile Dysfunction", link: "/department/urology/erectile-dysfunction" },
             { name: "Microsurgical Varicocelectomy", link: "" },
             { name: "Peyronie’s Disease Correction", link: "" },
             { name: "Laparoscopic Varicocele Ligation", link: "" }
@@ -93,7 +93,7 @@ const treatmentData = [
     {
         title: "Endourological Procedures",
         list: [
-            { name: "Transurethral Resection of the Prostate (TURP)", link: "" },
+            { name: "Transurethral Resection of the Prostate (TURP)", link: "/department/urology/transurethral-resection-of-the-prostate-turp" },
             { name: "Transurethral Resection of Bladder Tumour (TURBT)", link: "" },
             { name: "Internal Urethrotomy", link: "" },
             { name: "Cystolitholapaxy", link: "" },
@@ -134,8 +134,8 @@ const treatmentData = [
         title: "Stone Treatment",
         list: [
             { name: "PCNL and Mini-PCNL", link: "" },
-            { name: "Flexible Ureteroscopy", link: "" },
-            { name: "Rigid Ureteroscopy", link: "" },
+            { name: "Flexible Ureteroscopy", link: "/department/urology/ureteroscopy" },
+            { name: "Rigid Ureteroscopy", link: "/department/urology/ureteroscopy" },
             { name: "Laser Lithotripsy", link: "" },
             { name: "Cystolitholapaxy", link: "" },
             { name: "ESWL (Extracorporeal Shock Wave Lithotripsy)", link: "" }
@@ -144,7 +144,7 @@ const treatmentData = [
     {
         title: "Diagnostic Procedures",
         list: [
-            { name: "TRUS Biopsy of Prostate", link: "" },
+            { name: "TRUS Biopsy of Prostate", link: "/department/urology/having-a-trans-rectal-ultrasound-trus-and-prostate-biopsy" },
             { name: "Flexible Cystoscopy", link: "" },
             { name: "Uroflowmetry", link: "" },
             { name: "Urodynamics", link: "" },

@@ -155,7 +155,7 @@ export default function page() {
     <div className={`${style.card} ${style.vision}`} data-aos="fade-right">
         <div className={style.innerCard}>
         <h3 className="common_heading"><span className='black_text'>His Vision</span></h3>
-        <p>Prof. Mohamed Rela believes that quality healthcare should be accessible to everyone. His vision is to bring international standards of medical care within reach of all, with a strong focus on patient well-being, clinical excellence and treatment across every level of care, from primary healthcare to complex medical conditions.</p>
+        <p>Prof. Mohamed Rela’s vision is to bring international standards to healthcare. He envisions a patient-centric system dedicated to transforming lives through excellent clinical quality, easily accessible to all. His focus is on complex diseases requiring extensive treatment as well as primary healthcare.</p>
     </div>
     </div>
 
@@ -168,12 +168,12 @@ export default function page() {
         <div className={`${style.card} ${style.mission}`} data-aos="fade-left">
             <div className={style.innerCard}>
         <h3 className="common_heading"><span className='black_text'>His Mission</span></h3>
-       <ul className='common_list'>
-    <li>To provide complete, ethical and affordable healthcare with compassion, respect and kindness.</li>
-    <li>To bring experienced and highly qualified medical professionals together to provide specialised medical care.</li>
-    <li>To make primary, secondary and tertiary healthcare accessible to all sections of society, including international patients.</li>
-    <li>To create a supportive work environment that encourages teamwork, new ideas and better patient outcomes.</li>
-    <li>To strengthen healthcare through medical education, academic development and research.</li>
+       <ul class="common_list">
+    <li>To cure disease and preserve health by providing comprehensive, ethical and affordable healthcare, delivered with kindness</li>
+    <li>To bring to the patient highly qualified medical professionals who are pioneers in their respective field in our quaternary care Institute</li>
+    <li>To provide primary, secondary and tertiary care to all sections of the society and international patients</li>
+    <li>To create a supportive team by helping drive innovation, focusing on positive outcomes</li>
+    <li>To foster growth through academics and research</li>
 </ul>
     </div>
     </div>

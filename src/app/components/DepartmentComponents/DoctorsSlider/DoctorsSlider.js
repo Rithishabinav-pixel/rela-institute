@@ -11,7 +11,7 @@ import Image from "next/image";
 import Button from "../../UI/Button";
 import DoctorCard from "../../UI/DoctorCard";
 
-export default function DoctorsSlider({ title, text, doctorsData = [], bg }) {
+export default function DoctorsSlider({ title, text, doctorsData = [], bg, link = "/doctors" }) {
   const swiperRef = useRef(null);
   const [prevEl, setPrevEl] = useState(null);
   const [nextEl, setNextEl] = useState(null);
@@ -57,7 +57,7 @@ export default function DoctorsSlider({ title, text, doctorsData = [], bg }) {
             </div>
 
             <Button
-              link="/doctors"
+              link={link}
               classname="orange_btn"
               text="See All Doctors"
               data-aos="fade-left"

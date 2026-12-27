@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import crypto from 'node:crypto'
+import { sanitizeOriginalFileName } from './form-security.js'
 
 const ALLOWED_REPORT_MIME_EXTENSIONS = {
   'application/pdf': 'pdf',
@@ -62,7 +63,7 @@ export async function saveUploadedReport(file) {
 
   return {
     storedPath: fileName,
-    originalName: file.name,
+    originalName: sanitizeOriginalFileName(file.name),
     size: buffer.length,
   }
 }
@@ -78,4 +79,13 @@ export async function readStoredReport(storedPath) {
   } catch {
     return null
   }
+}
+
+export async function deleteStoredReport(storedPath) {
+  if (!storedPath || typeof storedPath !== 'string') return
+
+  const resolved = path.resolve(REPORT_STORAGE_DIR, storedPath)
+  if (!resolved.startsWith(REPORT_STORAGE_DIR + path.sep)) return
+
+  await fs.unlink(resolved).catch(() => {})
 }

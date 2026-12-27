@@ -165,6 +165,10 @@ width: calc(50% - 10px);
     border-radius: 16px;
   }
 
+  .locationCards .card{
+width: 100%;
+}
+
 
 
 

@@ -1,6 +1,7 @@
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
 import Client from "./client";
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Best Cancer Treatment Centre in Chennai | Rela Hospital",
@@ -22,7 +23,7 @@ export default async function Page() {
 
   return (
     <>
-      <Client doctorsData={doctorsData} />
+      <Client teamLink={getDepartmentTeamLink("institute-of-cancer-centre")} doctorsData={doctorsData} />
       <DepartmentReleaseSections bg="" departmentSlug="institute-of-cancer-centre" />
     </>
   );

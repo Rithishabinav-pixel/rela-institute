@@ -2,6 +2,7 @@ import React from 'react'
 import Clients from './Clients'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Liver Diseases and Transplantation in India | Expert Liver Specialists",
@@ -26,7 +27,7 @@ export default async function page() {
 
   return (
     <>
-    <Clients doctorsData={doctorsData} />
+    <Clients teamLink={getDepartmentTeamLink("institute-of-liver-disease-transplantation")} doctorsData={doctorsData} />
     <DepartmentReleaseSections bg="reverse" departmentSlug="institute-of-liver-disease-transplantation" />
     </>
   )

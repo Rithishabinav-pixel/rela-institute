@@ -138,7 +138,8 @@
   }
 
   function payload() {
-    var data = { formName: FORM_NAME, phone: normalisePhone(val(fields.phone)), email: val(fields.email), consent: !!(consent && consent.checked),
+    if (!submissionKey) submissionKey = createSubmissionKey();
+    var data = { captchaToken: captchaToken, submissionKey: submissionKey, formName: FORM_NAME, phone: normalisePhone(val(fields.phone)), email: val(fields.email), consent: !!(consent && consent.checked),
       pageUrl: window.location.pathname + window.location.search, referrerUrl: getInitialReferrer(), details: {} };
 
     if (isWellness) {
@@ -155,8 +156,152 @@
       var tab = form.querySelector("[role='tab'][aria-selected='true']");
       if (tab) data.details.enquiryType = tab.textContent.trim();
     }
+    data[HONEYPOT_FIELD] = honeypot.value;
     return data;
   }
+
+  var CAPTCHA_ACTION = "landing_page";
+  var HONEYPOT_FIELD = "rela_contact_fax";
+  var TURNSTILE_SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+  var CAPTCHA_STATUS_STYLE = "font-size:13px;line-height:1.4;margin:6px 0 0;text-align:left;";
+  var captchaActive = false;
+  var captchaToken = null;
+  var captchaWidgetId = null;
+  var captchaBox = null;
+  var captchaStatus = null;
+  var captchaRetry = null;
+  var pendingSubmit = false;
+  var submissionKey = null;
+  var siteKeyPromise = null;
+  var scriptPromise = null;
+
+  var honeypotWrap = document.createElement("div");
+  honeypotWrap.setAttribute("aria-hidden", "true");
+  honeypotWrap.style.cssText = "position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;";
+  var honeypotLabel = document.createElement("label");
+  honeypotLabel.textContent = "Leave this field empty";
+  var honeypot = document.createElement("input");
+  honeypot.type = "text";
+  honeypot.name = HONEYPOT_FIELD;
+  honeypot.tabIndex = -1;
+  honeypot.autocomplete = "off";
+  honeypotLabel.appendChild(honeypot);
+  honeypotWrap.appendChild(honeypotLabel);
+  form.appendChild(honeypotWrap);
+
+  function createSubmissionKey() {
+    var cryptoApi = window.crypto;
+    if (cryptoApi && cryptoApi.randomUUID) return cryptoApi.randomUUID();
+    var bytes = new Uint8Array(16);
+    cryptoApi.getRandomValues(bytes);
+    bytes[6] = (bytes[6] & 0x0f) | 0x40;
+    bytes[8] = (bytes[8] & 0x3f) | 0x80;
+    var hex = Array.prototype.map.call(bytes, function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+    return hex.slice(0, 8) + "-" + hex.slice(8, 12) + "-" + hex.slice(12, 16) + "-" + hex.slice(16, 20) + "-" + hex.slice(20);
+  }
+
+  function loadSiteKey() {
+    if (!siteKeyPromise) {
+      siteKeyPromise = fetch("/api/turnstile-config")
+        .then(function (res) { return res.ok ? res.json() : {}; })
+        .then(function (body) { return (body && body.siteKey) || ""; })
+        .catch(function () { siteKeyPromise = null; return ""; });
+    }
+    return siteKeyPromise;
+  }
+
+  function loadTurnstile() {
+    if (window.turnstile) return Promise.resolve(window.turnstile);
+    if (!scriptPromise) {
+      scriptPromise = new Promise(function (resolve, reject) {
+        var script = document.createElement("script");
+        script.src = TURNSTILE_SRC;
+        script.async = true;
+        script.defer = true;
+        script.setAttribute("data-turnstile-loader", "true");
+        script.onload = function () { if (window.turnstile) resolve(window.turnstile); else reject(new Error("unavailable")); };
+        script.onerror = function () { scriptPromise = null; script.parentNode.removeChild(script); reject(new Error("unavailable")); };
+        document.head.appendChild(script);
+      });
+    }
+    return scriptPromise;
+  }
+
+  function setCaptchaStatus(message, isError) {
+    if (!captchaStatus) return;
+    captchaStatus.setAttribute("role", isError ? "alert" : "status");
+    captchaStatus.style.cssText = CAPTCHA_STATUS_STYLE + (isError ? "color:#d93025;" : "") + (message ? "" : "display:none;");
+    captchaStatus.textContent = message;
+    if (captchaRetry) captchaRetry.style.display = isError && captchaWidgetId !== null ? "inline" : "none";
+  }
+
+  function resetCaptcha() {
+    captchaToken = null;
+    if (captchaWidgetId !== null && window.turnstile) window.turnstile.reset(captchaWidgetId);
+  }
+
+  function activateCaptcha() {
+    if (captchaActive || !button) return;
+    captchaActive = true;
+
+    captchaBox = document.createElement("div");
+    captchaBox.style.cssText = "width:100%;max-width:100%;margin:0 0 12px;";
+    var widget = document.createElement("div");
+    widget.style.cssText = "max-width:100%;min-height:65px;";
+    captchaStatus = document.createElement("p");
+    captchaStatus.setAttribute("aria-live", "polite");
+    captchaRetry = document.createElement("button");
+    captchaRetry.type = "button";
+    captchaRetry.textContent = "Retry security check";
+    captchaRetry.style.cssText = "display:none;margin-top:6px;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;";
+    captchaRetry.addEventListener("click", function () { resetCaptcha(); setCaptchaStatus("", false); });
+    captchaBox.appendChild(widget);
+    captchaBox.appendChild(captchaStatus);
+    captchaBox.appendChild(captchaRetry);
+    button.parentNode.insertBefore(captchaBox, button);
+    setCaptchaStatus("Loading security check…", false);
+
+    Promise.all([loadSiteKey(), loadTurnstile()])
+      .then(function (results) {
+        var siteKey = results[0];
+        var turnstile = results[1];
+        if (!siteKey) throw new Error("unavailable");
+        captchaWidgetId = turnstile.render(widget, {
+          sitekey: siteKey,
+          action: CAPTCHA_ACTION,
+          theme: "light",
+          appearance: "always",
+          size: widget.offsetWidth && widget.offsetWidth < 300 ? "compact" : "flexible",
+          "refresh-expired": "auto",
+          "refresh-timeout": "auto",
+          retry: "auto",
+          "response-field": false,
+          callback: function (token) {
+            captchaToken = token;
+            setCaptchaStatus("", false);
+            if (pendingSubmit) {
+              pendingSubmit = false;
+              submit();
+            }
+          },
+          "expired-callback": function () { captchaToken = null; setCaptchaStatus("Security check expired. Refreshing…", false); },
+          "timeout-callback": function () { captchaToken = null; setCaptchaStatus("Security check expired. Refreshing…", false); },
+          "error-callback": function () {
+            captchaToken = null;
+            setCaptchaStatus("The security check could not be completed. Please retry.", true);
+            return true;
+          }
+        });
+        if (!captchaToken) setCaptchaStatus(pendingSubmit ? "Please complete the security check to continue." : "", false);
+      })
+      .catch(function () {
+        setCaptchaStatus("The security check is unavailable right now. Please try again later.", true);
+      });
+  }
+
+  form.addEventListener("focusin", activateCaptcha);
+  form.addEventListener("input", activateCaptcha);
+  form.addEventListener("change", activateCaptcha);
 
   /* ---------- submit ---------- */
   var submitting = false;
@@ -185,6 +330,13 @@
       return;
     }
 
+    if (!captchaToken) {
+      pendingSubmit = true;
+      activateCaptcha();
+      setCaptchaStatus("Please complete the security check to continue.", false);
+      return;
+    }
+
     setBusy(true);
     fetch("/api/enquiry", {
       method: "POST",
@@ -196,13 +348,17 @@
       })
       .then(function (result) {
         if (!result.ok) {
+          resetCaptcha();
           showStatus("error", (result.body && result.body.error) || "Could not submit your enquiry. Please try again.");
           return;
         }
         form.reset();
+        submissionKey = null;
+        resetCaptcha();
         showStatus("success", "Thank you! Your enquiry has been submitted. Our team will contact you shortly.");
       })
       .catch(function () {
+        resetCaptcha();
         showStatus("error", "Could not submit your enquiry. Please check your connection and try again.");
       })
       .then(function () { setBusy(false); });

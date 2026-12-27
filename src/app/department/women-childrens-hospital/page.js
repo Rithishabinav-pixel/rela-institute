@@ -2,6 +2,7 @@ import React from 'react'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
 import Client from './client'
+import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Women & Children's Hospital - Rela Hospital",
@@ -38,5 +39,5 @@ export default async function Page() {
       link: `/doctor/${doctor.slug}`,
     }))
 
-  return <Client womenExperts={WomendoctorsData} childrenExpert={ChildrendoctorsData} />;
+  return <Client teamLink={getDepartmentTeamLink("women-childrens-hospital")} womenExperts={WomendoctorsData} childrenExpert={ChildrendoctorsData} />;
 }

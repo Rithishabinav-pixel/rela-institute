@@ -121,3 +121,64 @@
   font-weight: 500;
   cursor: pointer;
 }
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+  background: #f2f2f2;
+  color: #4a4a4a;
+}
+
+.badge_pending {
+  background: #fff4e5;
+  color: #8a5300;
+}
+
+.badge_processing {
+  background: #e8f1fd;
+  color: #1a56a8;
+}
+
+.badge_sent {
+  background: #e7f6ec;
+  color: #1e6b34;
+}
+
+.badge_failed {
+  background: #fdecea;
+  color: #b42318;
+}
+
+.badge_not_applicable,
+.badge_not_recorded {
+  background: #f2f2f2;
+  color: #6b6b6b;
+}
+
+.deliveryMeta {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+.deliveryMeta dt {
+  color: #8a8a8a;
+}
+
+.deliveryMeta dd {
+  margin: 0;
+  word-break: break-word;
+}
+
+.deliveryNote {
+  margin: 6px 0;
+  font-size: 12px;
+  color: #6b6b6b;
+}

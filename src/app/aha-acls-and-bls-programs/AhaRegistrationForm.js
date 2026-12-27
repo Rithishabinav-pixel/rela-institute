@@ -9,6 +9,9 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 const FORM_NAME = "aha-acls-and-bls-programs";
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -22,6 +25,7 @@ const COURSE_OPTIONS = ["BLS", "ACLS", "Both"];
 const PROFESSION_OPTIONS = ["Doctor", "Nurse", "Paramedic / EMT", "Medical Student", "Nursing Student", "Other"];
 
 export default function AhaRegistrationForm() {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.ahaRegistration);
   const router = useRouter();
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState(null);
@@ -102,6 +106,9 @@ export default function AhaRegistrationForm() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    const captchaToken = captcha.requireToken(event.currentTarget);
+    if (!captchaToken) return;
+
     setSubmitting(true);
     setStatus(null);
 
@@ -128,10 +135,12 @@ export default function AhaRegistrationForm() {
       formData.append("country", country);
       if (screenshot) formData.append("attachment", screenshot);
 
+      captcha.appendProtectionFields(formData, captchaToken);
       const res = await fetch("/api/enquiry", { method: "POST", body: formData });
       const result = await res.json();
 
       if (!res.ok) {
+        captcha.resetCaptcha();
         setStatus({ type: "error", text: result.error || "Could not submit your registration. Please try again." });
         return;
       }
@@ -139,6 +148,7 @@ export default function AhaRegistrationForm() {
       router.push("/aha-acls-and-bls-programs/thank-you");
       return;
     } catch {
+      captcha.resetCaptcha();
       setStatus({ type: "error", text: "Could not submit your registration. Please try again." });
     } finally {
       setSubmitting(false);
@@ -147,7 +157,7 @@ export default function AhaRegistrationForm() {
 
   return (
     <div className={`${formStyle.formContainer} ${formStyle.no_padding} ${formStyle.white_form}`}>
-    <form onSubmit={handleSubmit} noValidate>
+    <form onSubmit={handleSubmit} {...captcha.formProps} noValidate>
       {status && (
         <div className={status.type === "success" ? formStyle.formSuccessMessage : formStyle.formErrorMessage}>
           {status.text}
@@ -294,6 +304,7 @@ export default function AhaRegistrationForm() {
         <h2>Declaration by candidate</h2>
         <p>I hereby declare that all the particulars stated in the application form are correct to the best of my knowledge and belief. I will obey the rules and regulations of the institution properly. In the event of suppression or distortion of any information provided in my application form shall be liable for cancellation of my admission in the said course.</p>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Register Now"}
           <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />

@@ -90,7 +90,7 @@ const SpecialitiesData = {
         {
             icon:"/assets/images/sample-ceo-icon.svg",
             title:"Robotic Surgery",
-            link:"/robotic-surgery"
+            link:"/department/robotic-surgery"
         }
     ]
 }
@@ -104,7 +104,7 @@ const InfraData = {
     mobileImage: "your-care-m.svg"
 };
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -123,7 +123,7 @@ export default function Client({doctorsData}) {
       title="Treatments & Procedures"
       text="Invasive PEDIATRIC PROCEDURES"
       treatmentData={treatmentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

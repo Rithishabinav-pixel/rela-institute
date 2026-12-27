@@ -28,10 +28,10 @@ return(()=>window.removeEventListener("resize",checkDevice))
     <p>Find a Doctor</p>
     </Link>
 
-       <Link href="/doctors" className={style.card}>
+       <a href="https://appointments.relainstitute.com/" target='_blank' className={style.card}>
     <Image src="/assets/images/mf-date.svg" width={32} height={32} alt=''/>
     <p>Book an Appointment</p>
-    </Link>
+    </a>
 
 </div>
 }

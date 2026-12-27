@@ -44,7 +44,7 @@ export default function Client() {
 <h3>Who needs PGS?</h3>
 <ul className='common_list'>
     <li>Elderly women</li>
-    <li>Couple undergoing <Link href="/department/institute-of-womens-health/in-vitro-fertilization-ivf-treatment"><b>IVF</b></Link>/<b><Link href="/department/institute-of-womens-health/intracytoplasmic-sperm-injection-icsi">ICSI</Link></b> because they have severe male factor infertility</li>
+    <li>Couple undergoing <Link href="/department/institute-of-reproductive-medicine/in-vitro-fertilization-ivf-treatment"><b>IVF</b></Link>/<b><Link href="/department/institute-of-reproductive-medicine/intracytoplasmic-sperm-injection-icsi">ICSI</Link></b> because they have severe male factor infertility</li>
     <li>Women with history of multiple miscarriages</li>
     <li>Fetal death in previous pregnancy</li>
     <li>Baby born with <b>abnormalities</b> in previous pregnancy</li>

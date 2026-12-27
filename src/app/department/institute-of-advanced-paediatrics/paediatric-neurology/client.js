@@ -32,7 +32,7 @@ const ContentWithBgData = {
     "BERA",
     "VEP",
   ],
-  link: "/",
+  link: "https://appointments.relainstitute.com/",
 };
 
 const SpecialitiesData = {
@@ -67,7 +67,7 @@ const SpecialitiesData = {
 const CtaData = {
   title: "Looking for the<br/><span>Right Liver Care?</span>",
   content: "Get expert guidance to understand your condition and explore the treatment options available to you.",
-  link: "/",
+  link: "https://appointments.relainstitute.com/",
   linkText: "Consult a Liver Specialist",
   desktopImage: "your-care.svg",
   mobileImage: "your-care-m.svg",

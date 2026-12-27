@@ -9,10 +9,14 @@ import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
 import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha"
+import useTurnstile from "@/hooks/useTurnstile"
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields"
 
 const ENQUIRY_TYPES = ["Appointment", "Second Opinion", "Video Consultation"]
 
 export default function LiverEnquiryForm() {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.contact)
   const router = useRouter()
   const [enquiryType, setEnquiryType] = useState("Appointment")
   const [name, setName] = useState("")
@@ -42,6 +46,9 @@ export default function LiverEnquiryForm() {
     setErrors(nextErrors)
     if (Object.keys(nextErrors).length > 0) return
 
+    const captchaToken = captcha.requireToken(event.currentTarget)
+    if (!captchaToken) return
+
     setSubmitting(true)
     setStatus(null)
 
@@ -52,11 +59,12 @@ export default function LiverEnquiryForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, lookingFor: `Liver Disease Management - ${enquiryType}`, message: fullMessage, pageUrl, referrerUrl }),
+        body: JSON.stringify({ ...captcha.protectionFields(captchaToken), name, email, phone, lookingFor: `Liver Disease Management - ${enquiryType}`, message: fullMessage, pageUrl, referrerUrl }),
       })
       const data = await res.json()
 
       if (!res.ok) {
+        captcha.resetCaptcha()
         setStatus({ type: "error", text: data.error || "Could not submit your enquiry. Please try again." })
         return
       }
@@ -64,6 +72,7 @@ export default function LiverEnquiryForm() {
       router.push("/contact-us/thank-you")
       return
     } catch {
+      captcha.resetCaptcha()
       setStatus({ type: "error", text: "Could not submit your enquiry. Please try again." })
     } finally {
       setSubmitting(false)
@@ -72,7 +81,7 @@ export default function LiverEnquiryForm() {
 
   return (
     <div className={`${formStyle.formContainer} ${formStyle.white_form}`} id="bookanappointment">
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} {...captcha.formProps}>
         <h2>Enquiry Now</h2>
 
         {status && (
@@ -130,6 +139,7 @@ export default function LiverEnquiryForm() {
         </div>
         {errors.agreed && <p className={formStyle.fieldError}>{errors.agreed}</p>}
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"} <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
         </button>

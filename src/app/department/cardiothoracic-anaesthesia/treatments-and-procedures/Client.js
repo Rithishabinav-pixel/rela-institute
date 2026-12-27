@@ -28,7 +28,7 @@ export default function Client() {
             </h1>
             <p>
               <Link href="/">Dr. Rela Hospital</Link>{' '}
-              <b><Link href="/">Cardiothoracic anaesthesia team</Link></b>{' '}
+              <b><Link href="/department/cardiothoracic-anaesthesia/team">Cardiothoracic anaesthesia team</Link></b>{' '}
               provide 24/7 services to a broad range of contemporary and
               novel procedures in the field of <b>Cardiothoracic surgery</b>.
             </p>

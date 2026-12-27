@@ -8,8 +8,12 @@ import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
 import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha"
+import useTurnstile from "@/hooks/useTurnstile"
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields"
 
 export default function WellnessCardForm() {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.contact)
   const router = useRouter()
   const [name, setName] = useState("")
   const [dob, setDob] = useState("")
@@ -37,6 +41,9 @@ export default function WellnessCardForm() {
     setErrors(nextErrors)
     if (Object.keys(nextErrors).length > 0) return
 
+    const captchaToken = captcha.requireToken(event.currentTarget)
+    if (!captchaToken) return
+
     setSubmitting(true)
     setStatus(null)
 
@@ -47,11 +54,12 @@ export default function WellnessCardForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, lookingFor: "Wellness Card - Neighborhood Community", message, pageUrl, referrerUrl }),
+        body: JSON.stringify({ ...captcha.protectionFields(captchaToken), name, email, phone, lookingFor: "Wellness Card - Neighborhood Community", message, pageUrl, referrerUrl }),
       })
       const data = await res.json()
 
       if (!res.ok) {
+        captcha.resetCaptcha()
         setStatus({ type: "error", text: data.error || "Could not submit your details. Please try again." })
         return
       }
@@ -59,6 +67,7 @@ export default function WellnessCardForm() {
       router.push("/contact-us/thank-you")
       return
     } catch {
+      captcha.resetCaptcha()
       setStatus({ type: "error", text: "Could not submit your details. Please try again." })
     } finally {
       setSubmitting(false)
@@ -67,7 +76,7 @@ export default function WellnessCardForm() {
 
   return (
     <div className={`${formStyle.formContainer} ${formStyle.white_form}`}>
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} {...captcha.formProps}>
         <h2>Get Your Wellness Card</h2>
 
         {status && (
@@ -112,6 +121,7 @@ export default function WellnessCardForm() {
           <textarea placeholder="Address" value={address} onChange={(e) => setAddress(e.target.value)} />
         </div>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"} <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
         </button>

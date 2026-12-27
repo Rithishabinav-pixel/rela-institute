@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { ENQUIRY_TYPES } from './enquiryTypes'
+import { DELIVERY_DETAIL_KEYS } from './deliveryState'
+import { DeliveryBadge, DeliveryDetail } from './DeliveryStatus'
 import adminStyle from '../../content/content-admin.module.css'
 import style from './enquiries.module.css'
 
@@ -48,7 +50,16 @@ function formatFieldValue(key, value) {
   return formatValue(value)
 }
 
-function DetailModal({ typeConfig, enquiry, onClose }) {
+const DELIVERY_FILTER_OPTIONS = [
+  ['', 'All'],
+  ['pending', 'Pending'],
+  ['processing', 'Processing'],
+  ['sent', 'Sent / Synced'],
+  ['failed', 'Failed'],
+  ['not_recorded', 'Not Recorded'],
+]
+
+function DetailModal({ typeConfig, enquiry, onClose, onUpdated }) {
   const dateFields = new Set(['createdAt', ...(typeConfig.dateFields || [])])
 
   return (
@@ -56,7 +67,7 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
       <div className={style.modal} onClick={(event) => event.stopPropagation()}>
         <div className={style.modalTitle}>{typeConfig.label} — #{enquiry.id}</div>
 
-        {typeConfig.detailFields.map(([key, label]) => (
+        {typeConfig.detailFields.filter(([key]) => !DELIVERY_DETAIL_KEYS.has(key)).map(([key, label]) => (
           <div className={style.detailRow} key={key}>
             <div className={style.detailLabel}>{label}</div>
             <div className={style.detailValue}>
@@ -64,6 +75,21 @@ function DetailModal({ typeConfig, enquiry, onClose }) {
             </div>
           </div>
         ))}
+
+        <DeliveryDetail
+          typeKey={typeConfig.key}
+          enquiry={enquiry}
+          channel="email"
+          applicable={typeConfig.emailTracking}
+          onUpdated={onUpdated}
+        />
+        <DeliveryDetail
+          typeKey={typeConfig.key}
+          enquiry={enquiry}
+          channel="zoho"
+          applicable={typeConfig.zohoTracking}
+          onUpdated={onUpdated}
+        />
 
         {typeConfig.hasResume && (
           <div className={style.detailRow}>
@@ -148,6 +174,8 @@ export default function EnquiriesPageClient({ initialResults }) {
   const [search, setSearch] = useState('')
   const [dateFrom, setDateFrom] = useState('')
   const [dateTo, setDateTo] = useState('')
+  const [emailFilter, setEmailFilter] = useState('')
+  const [zohoFilter, setZohoFilter] = useState('')
   const [exporting, setExporting] = useState(false)
   const [reportDateFrom, setReportDateFrom] = useState('')
   const [reportDateTo, setReportDateTo] = useState('')
@@ -156,7 +184,8 @@ export default function EnquiriesPageClient({ initialResults }) {
 
   const activeTypeConfig = ENQUIRY_TYPES.find((t) => t.key === activeType)
   const activeResult = results[activeType]
-  const hasActiveFilters = Boolean(search || dateFrom || dateTo)
+  const hasActiveFilters = Boolean(search || dateFrom || dateTo || emailFilter || zohoFilter)
+  const filters = { search, dateFrom, dateTo, emailStatus: emailFilter, zohoStatus: zohoFilter }
 
   const loadPage = async (type, page, filters = {}) => {
     setLoading(true)
@@ -167,6 +196,8 @@ export default function EnquiriesPageClient({ initialResults }) {
       if (filters.search) params.set('search', filters.search)
       if (filters.dateFrom) params.set('dateFrom', filters.dateFrom)
       if (filters.dateTo) params.set('dateTo', filters.dateTo)
+      if (filters.emailStatus) params.set('emailStatus', filters.emailStatus)
+      if (filters.zohoStatus) params.set('zohoStatus', filters.zohoStatus)
       const res = await fetch(`/api/admin/enquiries/${type}?${params.toString()}`)
       if (!res.ok) throw new Error('Could not load enquiries')
       const data = await res.json()
@@ -183,12 +214,28 @@ export default function EnquiriesPageClient({ initialResults }) {
     setSearch('')
     setDateFrom('')
     setDateTo('')
+    setEmailFilter('')
+    setZohoFilter('')
   }
 
   const handleClearFilters = () => {
     setSearch('')
     setDateFrom('')
     setDateTo('')
+    setEmailFilter('')
+    setZohoFilter('')
+  }
+
+  const handleEnquiryUpdated = (updated) => {
+    setDetailEnquiry(updated)
+    setResults((prev) => {
+      const current = prev[activeType]
+      if (!current) return prev
+      return {
+        ...prev,
+        [activeType]: { ...current, items: current.items.map((item) => (item.id === updated.id ? updated : item)) },
+      }
+    })
   }
 
   const isFirstRender = useRef(true)
@@ -199,11 +246,11 @@ export default function EnquiriesPageClient({ initialResults }) {
     }
 
     const timer = setTimeout(() => {
-      loadPage(activeType, 1, { search, dateFrom, dateTo })
+      loadPage(activeType, 1, { search, dateFrom, dateTo, emailStatus: emailFilter, zohoStatus: zohoFilter })
     }, SEARCH_DEBOUNCE_MS)
 
     return () => clearTimeout(timer)
-  }, [activeType, search, dateFrom, dateTo])
+  }, [activeType, search, dateFrom, dateTo, emailFilter, zohoFilter])
 
   const handleExportCsv = async () => {
     setExporting(true)
@@ -213,6 +260,8 @@ export default function EnquiriesPageClient({ initialResults }) {
       if (search) params.set('search', search)
       if (dateFrom) params.set('dateFrom', dateFrom)
       if (dateTo) params.set('dateTo', dateTo)
+      if (emailFilter) params.set('emailStatus', emailFilter)
+      if (zohoFilter) params.set('zohoStatus', zohoFilter)
       const res = await fetch(`/api/admin/enquiries/${activeType}/export?${params.toString()}`)
       if (!res.ok) throw new Error('Export failed')
       const blob = await res.blob()
@@ -307,6 +356,30 @@ export default function EnquiriesPageClient({ initialResults }) {
           <span className={style.filterLabel}>To</span>
           <input type="date" className={adminStyle.input} value={dateTo} onChange={(e) => setDateTo(e.target.value)} />
         </div>
+        {activeTypeConfig.emailTracking && (
+          <div className={style.filterField}>
+            <span className={style.filterLabel}>Email Status</span>
+            <select className={adminStyle.input} value={emailFilter} onChange={(e) => setEmailFilter(e.target.value)}>
+              {DELIVERY_FILTER_OPTIONS.map(([value, label]) => (
+                <option key={value} value={value}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+        {activeTypeConfig.zohoTracking && (
+          <div className={style.filterField}>
+            <span className={style.filterLabel}>Zoho Status</span>
+            <select className={adminStyle.input} value={zohoFilter} onChange={(e) => setZohoFilter(e.target.value)}>
+              {DELIVERY_FILTER_OPTIONS.map(([value, label]) => (
+                <option key={value} value={value}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
         {hasActiveFilters && (
           <button type="button" className={adminStyle.secondaryButton} onClick={handleClearFilters}>
             Clear Search
@@ -324,6 +397,8 @@ export default function EnquiriesPageClient({ initialResults }) {
               {activeTypeConfig.columns.map((col) => (
                 <th key={col.key}>{col.label}</th>
               ))}
+              <th>Email</th>
+              <th>Zoho CRM</th>
               <th>Submitted At</th>
               <th></th>
             </tr>
@@ -331,19 +406,19 @@ export default function EnquiriesPageClient({ initialResults }) {
           <tbody>
             {error && (
               <tr className={adminStyle.errorRow}>
-                <td colSpan={activeTypeConfig.columns.length + 2}>{error}</td>
+                <td colSpan={activeTypeConfig.columns.length + 4}>{error}</td>
               </tr>
             )}
 
             {!error && loading && (
               <tr className={adminStyle.stateRow}>
-                <td colSpan={activeTypeConfig.columns.length + 2}>Loading…</td>
+                <td colSpan={activeTypeConfig.columns.length + 4}>Loading…</td>
               </tr>
             )}
 
             {!error && !loading && activeResult.items.length === 0 && (
               <tr className={adminStyle.stateRow}>
-                <td colSpan={activeTypeConfig.columns.length + 2}>No enquiries found.</td>
+                <td colSpan={activeTypeConfig.columns.length + 4}>No enquiries found.</td>
               </tr>
             )}
 
@@ -354,6 +429,12 @@ export default function EnquiriesPageClient({ initialResults }) {
                   {activeTypeConfig.columns.map((col) => (
                     <td key={col.key}>{col.render ? col.render(enquiry) : formatFieldValue(col.key, enquiry[col.key])}</td>
                   ))}
+                  <td>
+                    <DeliveryBadge enquiry={enquiry} channel="email" applicable={activeTypeConfig.emailTracking} />
+                  </td>
+                  <td>
+                    <DeliveryBadge enquiry={enquiry} channel="zoho" applicable={activeTypeConfig.zohoTracking} />
+                  </td>
                   <td>{new Date(enquiry.createdAt).toLocaleString('en-US', { timeZone: 'Asia/Kolkata' })}</td>
                   <td>
                     <button type="button" className={adminStyle.secondaryButton} onClick={() => setDetailEnquiry(enquiry)}>
@@ -370,7 +451,7 @@ export default function EnquiriesPageClient({ initialResults }) {
             <button
               type="button"
               disabled={activeResult.page <= 1}
-              onClick={() => loadPage(activeType, activeResult.page - 1, { search, dateFrom, dateTo })}
+              onClick={() => loadPage(activeType, activeResult.page - 1, filters)}
             >
               Prev
             </button>
@@ -380,7 +461,7 @@ export default function EnquiriesPageClient({ initialResults }) {
             <button
               type="button"
               disabled={activeResult.page >= activeResult.totalPages}
-              onClick={() => loadPage(activeType, activeResult.page + 1, { search, dateFrom, dateTo })}
+              onClick={() => loadPage(activeType, activeResult.page + 1, filters)}
             >
               Next
             </button>
@@ -389,7 +470,12 @@ export default function EnquiriesPageClient({ initialResults }) {
       </div>
 
       {detailEnquiry && (
-        <DetailModal typeConfig={activeTypeConfig} enquiry={detailEnquiry} onClose={() => setDetailEnquiry(null)} />
+        <DetailModal
+          typeConfig={activeTypeConfig}
+          enquiry={detailEnquiry}
+          onClose={() => setDetailEnquiry(null)}
+          onUpdated={handleEnquiryUpdated}
+        />
       )}
     </>
   )

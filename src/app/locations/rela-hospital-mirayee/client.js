@@ -361,10 +361,10 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
 
                 </div>
 
-                <iframe
-                    className={style.mapFrame}
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.7128047115125!2d80.25127157572337!3d12.990211914468503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52678d459e150f%3A0xd3ec98736b92a73c!2sMIRA%20HEALTHCARE%20-%20Piles%20Fistula%20Hernia%20Constipation%20Pilonidal%20Sinus!5e0!3m2!1sen!2sin!4v1797333846447!5m2!1sen!2sin"
-                    allowFullScreen=""
+
+                <iframe className={style.mapFrame}
+                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.961064786289!2d73.774594!3d18.575794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9368b7adee7%3A0xc20140132579d991!2sMirayee%20Hospital!5e0!3m2!1sen!2sin!4v1798380135440!5m2!1sen!2sin"
+                allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"
                 ></iframe>

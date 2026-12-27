@@ -33,7 +33,7 @@ const stats = [
     {
     icon:"/assets/images/emer_core.svg",
     title:"Emergency care",
-    link:"/"
+    link:"/department/emergency-medicine"
   },
     {
     icon:"/assets/images/health_pack.svg",
@@ -680,7 +680,7 @@ slidesPerView: 1.5,
 <div className={`container section_container column ${style.container}`}>
   <div className={`top_heading ${style.content}`} data-aos="fade-left">
 <h2 className="common_heading">Robotic Surgery for <br className="desktop_break"/>More Precise Care</h2>
-<Button link="" classname="orange_btn" text="Explore Robotic Surgery"/>
+<Button link="/department/robotic-surgery" classname="orange_btn" text="Explore Robotic Surgery"/>
 <p>Discover how robotic technology and surgical expertise come together at Rela Hospital. Using the Da Vinci Robotic System, our specialists perform complex procedures with enhanced precision, control and a minimally invasive approach. This technology supports delicate surgical movements while keeping patient safety at the centre of care, with the aim of supporting recovery and treatment experiences.</p>
   </div>
   {mobile &&

@@ -257,8 +257,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
         </div>
     </div>
 
-    <iframe className={style.mapFrame} src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.468916575973!2d80.24594998417403!3d13.00578368143212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526783c8fb58db%3A0x257cc233d5c0dee0!2sRela%20Clinic!5e0!3m2!1sen!2sin!4v1793792751511!5m2!1sen!2sin" allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
-
+<iframe className={style.mapFrame} src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.4559336860016!2d80.21102909999999!3d12.9426511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d002418156f%3A0x9087a2ebaecaf5bf!2sRela%20Clinic%20Pallikaranai!5e0!3m2!1sen!2sin!4v1798380287101!5m2!1sen!2sin" allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
 
 </section>
 

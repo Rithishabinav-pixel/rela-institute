@@ -109,12 +109,12 @@ const faqData = [
   { title: "Will I Regain Weight After Surgery?", content: render([["p", "Bariatric surgery gives a durable and sustained weight loss. Rarely there is a chance of weight regain after few years of surgery. The chance of weight regain is more after a sleeve gastrectomy compared to a gastric bypass. Discuss with your doctor to select the best procedure that suits you."]]) }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>

@@ -7,8 +7,12 @@ import PhoneInput from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
+import TurnstileCaptcha from "@/app/components/TurnstileCaptcha/TurnstileCaptcha";
+import useTurnstile from "@/hooks/useTurnstile";
+import { CAPTCHA_ACTIONS } from "@/lib/form-protection-fields";
 
 export default function CareerForm({ job }) {
+  const captcha = useTurnstile(CAPTCHA_ACTIONS.career);
   const router = useRouter();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -43,6 +47,9 @@ export default function CareerForm({ job }) {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    const captchaToken = captcha.requireToken(event.currentTarget);
+    if (!captchaToken) return;
+
     setSubmitting(true);
     setStatus(null);
 
@@ -57,10 +64,12 @@ export default function CareerForm({ job }) {
       formData.append("resume", resume);
       if (job?.id) formData.append("jobId", String(job.id));
 
+      captcha.appendProtectionFields(formData, captchaToken);
       const res = await fetch("/api/career-apply", { method: "POST", body: formData });
       const data = await res.json();
 
       if (!res.ok) {
+        captcha.resetCaptcha();
         setStatus({ type: "error", text: data.error || "Could not submit your application. Please try again." });
         return;
       }
@@ -68,6 +77,7 @@ export default function CareerForm({ job }) {
       router.push("/careers/thank-you");
       return;
     } catch {
+      captcha.resetCaptcha();
       setStatus({ type: "error", text: "Could not submit your application. Please try again." });
     } finally {
       setSubmitting(false);
@@ -76,7 +86,7 @@ export default function CareerForm({ job }) {
 
   return (
     <div className={style.formContainer}>
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} {...captcha.formProps}>
         <h2>Apply Now</h2>
 
         {status && (
@@ -129,6 +139,7 @@ export default function CareerForm({ job }) {
           <textarea placeholder="Your Query" value={message} onChange={(e) => setMessage(e.target.value)} />
         </div>
 
+        <TurnstileCaptcha {...captcha.captchaProps} />
         <button className="common_btn orange_btn" type="submit" disabled={submitting}>
           {submitting ? "Submitting..." : "Submit"} <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt='' />
         </button>

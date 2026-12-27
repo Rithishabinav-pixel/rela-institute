@@ -17,7 +17,7 @@ export const treatmentLinks = [
     name:"Procedures",id:"procedures",
     subLinks:[
       {name:"Barium Swallow",id:"barium-swallow"},
-      {name:"Upper GI Endoscopy",id:"upper-gi-Endoscopy"},
+      {name:"Upper GI Endoscopy",id:"upper-gi-endoscopy"},
       {name:"Colon Cancer Screening and Colonoscopy",id:"colon-cancer-screening-and-colonoscopy"},
       {name:"Endoscopic retrograde cholangiopancreatography (ERCP)",id:"endoscopic-retrograde-cholangiopancreatography"},
     ]

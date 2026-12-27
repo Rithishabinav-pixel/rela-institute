@@ -17,12 +17,12 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         text:"A kidney transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.<br/><br/>When the kidneys lose their ability to filter, harmful levels of fluid and waste accumulate in the body, raising blood pressure and leading to kidney failure (end-stage renal disease). End-stage renal disease occurs when the kidneys have lost approximately 90% of their normal function. End-stage renal disease occurs when the kidneys no longer function."
     }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Our Experts"
       text="Meet and talk to our experts !"

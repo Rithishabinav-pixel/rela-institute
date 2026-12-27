@@ -110,7 +110,7 @@ export default function Client() {
 </ul>
 
 <h3>Who to consult for Hepatitis C?</h3>
-<p>If you suspect you have hepatitis C or would like to consult a doctor about it, it is recommended to visit a healthcare professional specialising in infectious diseases or a <b><Link href="/department/hepatology/team/">hepatologist</Link> (a liver specialist)</b>.</p>
+<p>If you suspect you have hepatitis C or would like to consult a doctor about it, it is recommended to visit a healthcare professional specialising in infectious diseases or a <b><Link href="/department/hepatology-medical-gastroenterology/team">hepatologist</Link> (a liver specialist)</b>.</p>
 
 </div>
 

@@ -146,13 +146,13 @@ const awardData = [
       bottomText:"For unaffordable patients, we do fundraising through crowdfunding and Kids-In-Need (KIN) foundation (www.kinfoundationindia.com)."
     }
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
   <>
    <HeroSection heroSectionData={heroSectionData} width={55} />
    <ImageContent ImageContentData={ImageContentData} />
 
-   <DoctorsSlider
+   <DoctorsSlider link={teamLink}
       bg={`gray_bg`}
       title="Meet Our Heart Specialists"
       text="Meet our experienced team of pediatric heart specialists, dedicated to providing expert guidance and comprehensive care across a wide range of cardiac conditions."

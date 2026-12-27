@@ -76,7 +76,7 @@ export default async function Page({ params }) {
     speciality:doctor.speciality?.name ?? '',
     position: doctor.position,
     mainPosition: doctor.mainPosition,
-    link: "#",
+    link: `/doctor/${slug}`,
   };
 
   return (
@@ -117,7 +117,7 @@ export default async function Page({ params }) {
               />
 
               <Button
-                link="#"
+                link="/second-opinion"
                 classname="white_btn stroked"
                 text="Request a Second Opinion"
               />

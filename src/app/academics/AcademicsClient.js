@@ -60,6 +60,13 @@ const courseData = [
 export default function page() {
 
       const [mobile,setMobile] = useState(false);
+
+       const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   
 
       useEffect(()=>{
@@ -74,9 +81,32 @@ export default function page() {
               return(()=>{
               window.removeEventListener("resize",checkDevice);
               })
-          
-          
+
+
             },[])
+
+      useEffect(()=>{
+          const scrollToForm = () =>{
+              if(window.location.hash!=="#book") return;
+              const section = document.getElementById("book");
+              if(!section) return;
+              const header = document.querySelector("header");
+              const offset = header ? header.offsetHeight : 0;
+              const top = section.getBoundingClientRect().top + window.scrollY - offset;
+              window.scrollTo({ top: Math.max(top - window.innerHeight / 2, 0), behavior: "instant" });
+              requestAnimationFrame(()=>{
+                  window.scrollTo({ top, behavior: "smooth" });
+              })
+          }
+
+          const timer = setTimeout(scrollToForm, 400);
+          window.addEventListener("hashchange",scrollToForm);
+
+          return(()=>{
+              clearTimeout(timer);
+              window.removeEventListener("hashchange",scrollToForm);
+          })
+      },[])
 
   return (
    <>
@@ -89,7 +119,8 @@ export default function page() {
 </span></h1>
                 <p className='white_text'>Explore structured fellowship and postgraduate programmes designed to strengthen clinical skills, build specialised expertise and support the next generation of healthcare professionals.
 </p>
-           <Button classname="orange_btn" text="Explore Our Programmes " link="/health-packages"/>
+       
+           <button onClick={() => scrollToSection("Programme")} className='common_btn orange_btn'>Explore Our Programmes <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt='' /></button>
             </div>
         </div>
     </section>
@@ -140,7 +171,7 @@ export default function page() {
 <div className={style.text}>
     <p className='white_text'>Candidates who have completed postgraduate medical degree programmes recognised by the Medical Council of India are eligible to apply for the Post-Doctoral Fellowship Programmes. Eligible qualifications include MD, MS, DM, MCh and DNB in the relevant speciality.</p>
     <p className='white_text'>Medical professionals who have completed their postgraduate medical education outside India may also apply. Candidates holding qualifications such as postgraduate medical degrees, diplomas in clinical disciplines, FRCS, MRCP, MRCS, FRACS, AB or other equivalent speciality qualifications recognised in their respective countries are eligible for admission to the relevant fellowship programmes.</p>
-    <Button type={`link`} text={`Read more`} classname={`orange_btn`} link={`/eligibility-for-admission`}/>
+    <Button text={`Read more`} classname={`orange_btn`} link={`/eligibility-for-admission`}/>
 </div>
     </div>
 
@@ -155,13 +186,13 @@ export default function page() {
 <section className={`common_section ${style.excellenceSection}`}>
   <div className={`container ${style.container}`}>
 
-<div className={`section_container ${style.section_container}`}>
+<div className={`section_container ${style.section_container}`} id='Programme'>
     <div className={style.left} data-aos="fade-right">
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">Academic & Training Programmes</h2>
 <p>Dr. Rela Institute & Medical Centre offers a wide range of academic and training programmes for doctors and healthcare professionals. Run in association with leading universities, national boards and professional societies, these programmes combine hands-on clinical experience in a quaternary care setting with structured learning, mentorship from experienced specialists and exposure to complex, high-volume cases.</p>
       
-      <Button link="/academics/fellowship" text={`View programs`} classname={`orange_btn`}/>
+      <Button link="/academics/fellowship" text={`View Programmes`} classname={`orange_btn`}/>
       </div>
     </div>
 

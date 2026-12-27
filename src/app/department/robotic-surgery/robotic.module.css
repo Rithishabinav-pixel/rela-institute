@@ -22,6 +22,12 @@ background:linear-gradient(to right,rgba(0, 0, 0, 0.8) 40%,transparent 60%);
     z-index: 2;
 }
 
+.bannerSection .container .buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
 .bannerSection .container .top_heading{
     max-width: 650px;
 }
@@ -500,10 +506,14 @@ max-width: 500px;
     transform: scale(1);
 }
 
+.bannerSection .container .buttons,
     .healthCheck_section .cards{
     gap: 20px;
-    flex-wrap: wrap;
 }
+
+ .healthCheck_section .cards{
+    flex-wrap: wrap;
+ }
 
  .yourCare_section .statsArea,
 .healthCheck_section .cards .card{
@@ -704,6 +714,11 @@ background:rgba(0, 0, 0, 0.445);
 
 .healthCheck_section .cards .card .icon{
     width: 60px;
+}
+
+
+.bannerSection .container .buttons{
+    gap: 16px;
 }
 
 }

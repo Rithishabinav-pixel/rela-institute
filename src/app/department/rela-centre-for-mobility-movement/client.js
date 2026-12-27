@@ -51,7 +51,7 @@ list: [
   }
 ];
 
-export default function Client({doctorsData}) {
+export default function Client({doctorsData, teamLink}) {
   return (
     <>
       <HeroSection heroSectionData={heroSectionData}/>
@@ -62,7 +62,7 @@ export default function Client({doctorsData}) {
       title="Specialised Centres & Services"
       text="As part of this, Rela Hospital launches"
       treatmentData={treatmentData}/>
-      <DoctorsSlider
+      <DoctorsSlider link={teamLink}
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
