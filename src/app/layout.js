@@ -20,7 +20,7 @@ const myCustomFont = localFont({
 })
 
 export const metadata = {
-  metadataBase: new URL("https://www.relainstitute.com"),
+  metadataBase: new URL("https://staging.relainstitute.com/"),
   title: "Rela Hospital - Best Multispecialty Hospital in Chennai",
   description: "Rela Institute is the best multispecialty hospital in Chennai. We deliver high quality medical treatment with expert doctors. Your path to a healthier life starts here.",
   robots: { index: false, follow: false },
