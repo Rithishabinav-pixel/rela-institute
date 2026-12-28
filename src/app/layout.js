@@ -20,12 +20,42 @@ const myCustomFont = localFont({
 })
 
 export const metadata = {
+  metadataBase: new URL("https://www.relainstitute.com"),
   title: "Rela Hospital - Best Multispecialty Hospital in Chennai",
   description: "Rela Institute is the best multispecialty hospital in Chennai. We deliver high quality medical treatment with expert doctors. Your path to a healthier life starts here.",
   robots: { index: false, follow: false },
    verification: {
     google: 'ewMPBPka4bTrlTphhLlagAPaut6C5kgK-9i88FqO5cM',
   },
+  icons: {
+    icon: [
+      { url: "/svg-favicon.svg", type: "image/svg+xml" },
+      { url: "/png-favicon.png", type: "image/png", sizes: "48x48" },
+    ],
+    shortcut: "/ico-favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "Rela Hospital",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Rela Hospital" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/x-image.png"],
+  },
+};
+
+export const viewport = {
+  themeColor: "#F47502",
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Hospital",
+  name: "Rela Hospital",
+  url: "https://www.relainstitute.com",
+  logo: "https://www.relainstitute.com/organisation-logo.png",
 };
 
 export default function RootLayout({ children }) {
@@ -35,6 +65,10 @@ export default function RootLayout({ children }) {
 <link rel="preconnect" href="https://use.typekit.net"/>
 <link rel="preconnect" href="https://p.typekit.net" crossOrigin="anonymous"/>
 <link rel="preload" as="style" href={TYPEKIT_STYLESHEET}/>
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+/>
 <Script id="typekit-stylesheet" strategy="beforeInteractive">
 {`if(!document.querySelector('link[rel="stylesheet"][href="${TYPEKIT_STYLESHEET}"]')){var l=document.createElement("link");l.rel="stylesheet";l.href="${TYPEKIT_STYLESHEET}";document.head.appendChild(l);}`}
 </Script>
