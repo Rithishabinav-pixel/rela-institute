@@ -14,18 +14,18 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
  const heroSectionData = {
         title:"Intestinal Rehabilitation and Nutrition Support",
         content:"Transforming Lives with Comprehensive Care for Intestinal Failure and Related Conditions",
-        image:"liver-transplant-hero.png",
-        expertLink:"/"
+        image:"../department-images/irns/intestinal-rehabilitation-and-nutrition-support.png",
+        expertLink:"/doctors"
     }
 
       const ImageContentData = {
-        image:"liver-transplant-overview.png",
+        image:"../department-images/irns/department-overview.png",
         title:"Department Overview",
         text:"The Centre of Excellence for Intestinal Rehabilitation and Nutrition Support (IRNS) proudly announces its launch at Rela Hospital in Chennai, India. As the first such facility in India, our dedicated centre offers comprehensive care for infants, children, and adolescents with intestinal failure and related complex gastrointestinal conditions. With advanced medical technology, multidisciplinary expertise, and a compassionate approach, we address the unique challenges faced by our patients, aiming to become a beacon of hope for families across India and neighbouring countries."
     }
 
      const ContentWithBgData = {
-        bgImage:"when_lt.png",
+        bgImage:"../department-images/irns/vision-of-the-centre.png",
         title:"Vision of the Centre",
         text:"Our mission at the IRNS is to improve outcomes and enhance the quality of life for children affected by severe intestinal disorders. By integrating surgical, nutritional, and medical expertise, we strive to:",
         list: [
@@ -39,7 +39,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
     }
 
      const ImageSpaceContentData = {
-      image:"raising.png",
+      image:"../department-images/irns/our-integrated-care-approach.png",
       title:"Our Integrated Care Approach",
       text:"At the IRNS, we adopt a comprehensive and multidisciplinary care model to address the unique needs of patients with intestinal failure. Our approach includes:",
       list: [
@@ -88,7 +88,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
     }
 
       const ServicesData = {
-      image:"raising.png",
+      image:"../department-images/irns/our-services.png",
       title:"Our Services",
       text:"Explore our specialized services at the IRNS:",
       list: [
@@ -149,7 +149,7 @@ export default function Client() {
     <IconBoxGrid bgType="gray_bg" cardStyle="threeCard" IconBoxGridData={IconBoxGridData}  />
     <ImageSpaceContent reverse={true} ImageSpaceContentData={ServicesData}/>
     <Cta CtaData={CtaData} paddingTop={0}/>
-    <Specialities bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
+    <Specialities id="specialities" bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
   </>
   );
 }

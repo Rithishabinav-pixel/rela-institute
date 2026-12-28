@@ -10,6 +10,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
         title:"Women Children Hospital",
         content:"Where compassionate care meets expertise.",
         image:"../department-images/women-childrens-hospital/women-children-hospital.png",
+        expertLink:"/doctors"
     }
 
       const ImageContentData = {
@@ -239,7 +240,7 @@ export default function Client({womenExperts,childrenExpert, teamLink}) {
     <>
     <HeroSection heroSectionData={heroSectionData}/>
         <ImageContent ImageContentData={ImageContentData}/>
-        <Specialities bg={`gray_bg`} SpecialitiesData={WomenSpecialitiesData}/>
+        <Specialities id="specialities" bg={`gray_bg`} SpecialitiesData={WomenSpecialitiesData}/>
         <DoctorsSlider link={teamLink} doctorsData={womenExperts}/>
 
          <Specialities bg={`gray_bg`} SpecialitiesData={ChildSpecialitiesData}/>

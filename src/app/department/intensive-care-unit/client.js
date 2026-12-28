@@ -10,7 +10,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
         title:"Institute of Intensive Care Unit",
         content:"At Rela Hospital, the ICU isn’t just a place - it’s a lifeline.",
         image:"../department-images/intensive-care-unit/institute-of-intensive-care-unit.png",
-        expertLink:""
+        expertLink:"/department/intensive-care-unit/team"
     }
 
     const ImageContentData = {
@@ -42,7 +42,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Specialities SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" SpecialitiesData={SpecialitiesData}/>
     </>
   );
 }

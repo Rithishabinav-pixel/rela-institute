@@ -13,7 +13,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Cardiology",
         content:"Heart, the vital muscular organ in the human body is what defines our overall wellbeing. If you are heart healthy, it means your body’s physiology is functioning at its optimal level",
         image:"../department-images/cardiology/department-of-cardiology.png",
-        expertLink:""
+        expertLink:"/department/cardiology/team"
     }
 
     const ImageContentData = {
@@ -99,9 +99,9 @@ export default function Client() {
   <HeroSection heroSectionData={heroSectionData}/>
     <ImageContent ImageContentData={ImageContentData}/>
    <ImageSpaceContent reverse={true} bg={`gray_bg`} ImageSpaceContentData={whyChooseData}/>
-   <Specialities SpecialitiesData={SpecialitiesData}/>
+   <Specialities id="specialities" SpecialitiesData={SpecialitiesData}/>
     <Cta paddingTop={0} CtaData={CtaData}/>
-    <Treatment
+    <Treatment id="treatments" 
     treatmentType=""
     bg="gray_bg"
     title="Treatments and Procedures"

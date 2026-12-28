@@ -85,7 +85,7 @@ export default function Client({doctorsData, teamLink}) {
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
       <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       bg=""
       cardBg={`gray_bg`}

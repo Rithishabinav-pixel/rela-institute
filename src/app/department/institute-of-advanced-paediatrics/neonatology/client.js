@@ -12,7 +12,7 @@ const heroSectionData = {
   title: "Neonatology",
   content: "Welcome to Neonatal Intensive Care at Rela Hospital. This is a 15 bedded quaternary care center hospital which provides complete care of the preterm baby.",
   image: "../department-images/institute-of-advanced-paediatrics----neonatology/neonatology.png",
-  expertLink: ""
+  expertLink:"/doctors"
 }
 
 const ImageContentData = {
@@ -165,8 +165,7 @@ export default function Client() {
       <HeroSection heroSectionData={heroSectionData} />
       <ImageContent ImageContentData={ImageContentData} />
       <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ContentWithBgRightData} />
-      <Treatment
-        treatmentType="with_links"
+      <Treatment id="treatments"         treatmentType="with_links"
         bg=""
         cardBg={`gray_bg`}
         title="Services"

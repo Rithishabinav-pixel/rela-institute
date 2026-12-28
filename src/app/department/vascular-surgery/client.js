@@ -11,7 +11,7 @@ const heroSectionData = {
   title: "Vascular Surgery",
   content: "The world runs on a supply chain that brings us essential goods. The human body is no different and its supply chain is the vascular system.",
   image: "../department-images/vascular-surgery/vascular-surgery.png",
-  expertLink: ""
+  expertLink:"/department/vascular-surgery/team"
 }
 
 const ImageContentData = {

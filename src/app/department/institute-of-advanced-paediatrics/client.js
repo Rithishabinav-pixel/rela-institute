@@ -9,7 +9,7 @@ import Specialities from "@/app/components/DepartmentComponents/Specialities/Spe
         title:"Institute of Advanced Paediatrics",
         content:"Rela Hospital offers the best quaternary-level Pediatric care in the country in a kid-friendly environment.",
         image:"../department-images/institute-of-advanced-paediatrics/institute-of-advanced-paediatrics.png",
-        expertLink:""
+        expertLink:"/department/institute-of-advanced-paediatrics/team"
     }
 
     const ImageContentData = {
@@ -45,7 +45,7 @@ export default function Client() {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <Specialities bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
     </>
   );
 }

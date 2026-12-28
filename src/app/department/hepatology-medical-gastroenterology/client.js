@@ -219,7 +219,7 @@ export default function Client({doctorsData, teamLink}) {
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
       <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={MultidisciplinaryTeamData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType="with_links"
       bg=""
       cardBg={`gray_bg`}

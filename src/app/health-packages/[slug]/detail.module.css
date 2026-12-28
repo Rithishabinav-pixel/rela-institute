@@ -239,6 +239,13 @@ max-height: 2500px;
     cursor: pointer;
 }
 
+.packageSlider :global(.swiper-slide){
+   height: auto;
+}
+
+.packageSlider :global(.swiper-slide) .slide{
+    height: 100%;
+}
 
 /* tablet  */
 

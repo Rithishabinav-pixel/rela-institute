@@ -8,7 +8,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department of Renal Transplantation",
         content:"A kidney transplant is a surgical procedure that involves implanting a healthy kidney from a living or deceased donor into a person whose kidneys are no longer functioning properly.",
         image:"../department-images/renal-transplantation/department-of-renal-transplantation.png",
-        expertLink:""
+        expertLink:"/department/renal-transplantation/team"
     }
 
     const ImageContentData = {

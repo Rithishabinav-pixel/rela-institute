@@ -8,7 +8,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department of Paediatric Surgery",
         content:"Rela Hospital’s Department of Paediatric Surgery is well-known across the globe for our nonpareil surgeons, who are globally recognized in paediatric surgery and they have a long history of providing advanced and compassionate treatment to their patients.",
         image:"liver-transplant-hero.png",
-        expertLink:""
+        expertLink:"/department/paediatric-surgery/team"
     }
 
     const ImageContentData = {

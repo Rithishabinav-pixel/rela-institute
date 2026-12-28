@@ -12,7 +12,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Urology",
         content:"The Department of Urology at Rela Hospital is equipped with state-of-the-art facility to diagnose and treat all varieties of urological diseases under one roof.",
         image:"../department-images/urology/department-of-urology.png",
-        expertLink:""
+        expertLink:"/department/urology/team"
     }
 
     const ImageContentData = {
@@ -193,11 +193,11 @@ export default function Client() {
 <ImageSpaceContent bg={`gray_bg`} reverse={true} ImageSpaceContentData={betterData}/>
 <ImageSpaceContent ImageSpaceContentData={achievementsData}/>
  <Cta paddingTop={0} CtaData={CtaData}/>
-   <Specialities bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
+   <Specialities id="specialities" bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
     <Cta bg="gray_bg" paddingTop={0} CtaData={InfraData}/>
 
 
-    <Treatment
+    <Treatment id="treatments" 
     treatmentType="with_links"
 cardBg={`gray_bg`}
     title="Treatments and Procedures"

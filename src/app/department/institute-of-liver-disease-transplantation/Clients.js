@@ -180,7 +180,7 @@ const treatmentData = [
     {
         title: "Paediatric Liver Diseases & Transplantation",
         list: [
-            { name: "Paediatric Liver Disease", link: "/" },
+            { name: "Paediatric Liver Disease",  },
             { name: "Paediatric Liver Transplantation", link: "/department/institute-of-liver-disease-transplantation/paediatric-liver-transplantation" },
             { name: "Wilson’s Disease", link: "/department/institute-of-liver-disease-transplantation/wilson-disease" },
             { name: "Crigler–Najjar Syndrome", link: "/department/institute-of-liver-disease-transplantation/crigler-najjar-syndrome" },
@@ -204,7 +204,7 @@ const treatmentData = [
         title: "Pancreatic Diseases",
         list: [
             { name: "Diseases of the Pancreas", link: "/department/institute-of-liver-disease-transplantation/diseases-of-the-pancreas" },
-            { name: "Acute Pancreatitis", link: "/" }
+            { name: "Acute Pancreatitis",  }
         ]
     },
     {
@@ -223,13 +223,13 @@ const treatmentData = [
         list: [
             { name: "Pancreas Transplant", link: "/department/pancreatic-transplantation" },
             { name: "Kidney Transplant", link: "/department/renal-transplantation" },
-            { name: "Combined Pancreas & Kidney Transplant", link: "/" }
+            { name: "Combined Pancreas & Kidney Transplant",  }
         ]
     },
     {
         title: "Vascular Access for Dialysis",
         list: [
-            { name: "Vascular Access – Fistula Formation for Dialysis", link: "/" }
+            { name: "Vascular Access – Fistula Formation for Dialysis",  }
         ]
     }
 ];
@@ -581,7 +581,7 @@ export default function Clients({doctorsData, teamLink}) {
 
 <ContentWithBgRight ContentWithBgRightData={ContentWithBgRightData}/>
 
-<Treatment
+<Treatment id="treatments" 
 treatmentType="with_links"
 bg="gray_bg"
 title="The Scope of Liver Care At Rela"

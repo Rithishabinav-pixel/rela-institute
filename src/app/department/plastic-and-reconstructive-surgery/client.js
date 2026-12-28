@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Plastic and Reconstructive Surgery",
         content:"Rela Hospital’s Department of Plastic and Reconstructive Surgery is able to maintain best practice healthcare and patient care outcomes by implementing the latest proven technologies and advanced models of patient care",
         image:"../department-images/plastic-and-reconstructive-surgery/plastic-and-reconstructive-surgery.png",
-        expertLink:""
+        expertLink:"/doctors"
     }
 
     const ImageContentData = {
@@ -91,8 +91,7 @@ export default function Client() {
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
       <Cta CtaData={CtaData}/>
-      <Treatment
-      treatmentType="with_links"
+      <Treatment id="treatments"       treatmentType="with_links"
       bg="gray_bg"
       title="Treatments and Procedures"
       text="Rela Hospital’s Department of Plastic and Reconstructive Surgery is able to maintain best practice healthcare and patient care outcomes by implementing the latest proven technologies and advanced models of patient care."

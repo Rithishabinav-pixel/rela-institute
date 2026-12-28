@@ -11,7 +11,7 @@ const heroSectionData = {
   title: "Find the Right Care for <br/>Your <span>Paediatric Neurology</span>",
   content: "Get the right guidance, specialised treatment and support at every step of your liver care journey.",
   image: "../department-images/institute-of-advanced-paediatrics----paediatric-neurology/find-the-right-care-for-your-paediatric-neurology.png",
-  expertLink: "/",
+  expertLink:"/doctors",
 };
 
 const ImageContentData = {
@@ -79,7 +79,7 @@ export default function Client() {
       <HeroSection heroSectionData={heroSectionData} width={55} />
       <ImageContent ImageContentData={ImageContentData} />
       <ContentWithBg ContentWithBgData={ContentWithBgData} />
-      <Specialities SpecialitiesData={SpecialitiesData} />
+      <Specialities id="specialities" SpecialitiesData={SpecialitiesData} />
       <Cta CtaData={CtaData} paddingTop={0} />
     </>
   );

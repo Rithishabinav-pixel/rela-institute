@@ -297,14 +297,14 @@ export default function Client({doctorsData, teamLink}) {
   <ContentWithBg ContentWithBgData={ContentWithBgData}/>
   <ImageSpaceContent ImageSpaceContentData={ImageSpaceContentData}/>
 
-  <Treatment
+  <Treatment id="treatments" 
   treatmentType="with_links"
   bg="gray_bg"
   title="Discover the Possibilities in Heart Treatment."
   text="At Rela Institute of Cardiac Sciences, expert teams provide coordinated, comprehensive cardiac care, with services available 24/7 to support patients at every stage of treatment."
   treatmentData={treatmentData}/>
 
-<Specialities SpecialitiesData={SpecialitiesData}/>
+<Specialities id="specialities" SpecialitiesData={SpecialitiesData}/>
 <DeptCardModel bg={`gray_bg`} data={ConditionData}/>
 <DoctorsSlider link={teamLink}
 title="Meet Our Heart Specialists"

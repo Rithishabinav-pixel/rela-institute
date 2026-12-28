@@ -9,7 +9,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department Of Fetal Medicine",
         content:"Mediscans is known worldwide for their advanced Perinatal ultrasound scans and fetal therapeutics.",
         image:"../department-images/fetal-medicine/department-of-fetal-medicine.png",
-        expertLink:""
+        expertLink:"/doctors"
     }
 
     const ImageContentData = {

@@ -10,7 +10,7 @@ const heroSectionData = {
   title: "Ophthalmology",
   content: "The eyes have been crowned as “windows to the soul” but that epithet does not do these sensory organs justice.",
   image: "../department-images/ophthalmology/ophthalmology.png",
-  expertLink: ""
+  expertLink:"/doctors"
 }
 
 const ImageContentData = {

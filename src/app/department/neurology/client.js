@@ -16,12 +16,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Neurology",
         content:"Rela Hospital’s Department of Neurology provides comprehensive evaluation and management of a wide range of neurological conditions. Our nervous system is an incredibly complex structure that transmits signals, communicates with different parts of our body, controls behaviour coordination, movement, and so much more.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/neurology/department-of-neurology.png",
         expertLink:"/department/neurology/team"
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/neurology/department-overview.png",
         title:"Department Overview",
         text:"Our nervous system is an incredibly complex structure that transmits signals, communicates with different parts of our body, controls behaviour coordination, movement, and so much more. Despite all the medical advancements, research and tons of studies, the human nervous system is a delicate part of the body and requires expert handling. Disorders of the nervous system is often caused due to functional problems occurring in the nerves. A neurologist employs a variety of diagnostic techniques to determine neurological illnesses and the affected region in order to prescribe a treatment regimen. Neurological disorders vary greatly by age and neurologists often specialize in one spectrum of the illness. Owing to the extensive and influential mechanism of the nervous system, neurological treatment is often multidisciplinary.<br/><br/>Dr. Rela Hospital’s Department of Neurology provides comprehensive evaluation and management of a wide range of neurological conditions. It has state of the art neurodiagnostic lab catering to different neurological disorders and 24 X 7 neuroradiological services for the finest neuro treatment in Chennai. It also has a dedicated neuro physiotherapy unit for patient rehabilitation. On the whole the department offers a holistic and empathetic environment for management of neurological diseases, making it one of the top neurology hospitals in Chennai."
     }
@@ -29,8 +29,8 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
      const ContentWithBgRightData = {
         title:"What is a Neurologist?",
         text:"A specialist physician known as a neurologist treats disorders of the nervous system, such as the brain, spinal cord, and nerves. They identify, for example, conditions like epilepsy, strokes, and Alzheimer’s. Treatment usually involves the use of medication, therapy, or surgery aimed at promoting the neurological well-being in such patients.<br/><br/>It is recommended to consult a neurologist if you experience any of the following discomforts:",
-        image:"lt-care.png",
-        mobileImage:"lt-care-m.png",
+        image:"../department-images/neurology/what-is-a-neurologist_.png",
+        mobileImage:"../department-images/neurology/what-is-a-neurologist_-1.png",
         splitList:[
           {
             title:"",
@@ -56,10 +56,10 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
     }
 
     const ContentWithSubCardsData = {
-  title: "Lorem ipsum dolor sit amet consectetur.",
+  title: "Supporting Every Step Towards Neurological Recovery",
   text:"Medical science has made monumental leaps in terms of treatment methodologies and the evolving technology has brought recovery all the more closer. Dr. Rela Hospital constantly updates our array of medical equipment and is always in sync with modern innovations. Our team of doctors also keep in touch with the latest research to provide the best care available in the world to all our patients. Recovery from neurological illness is demanding as emotional support also plays a notable role during treatment. In addition to medication and the associated treatment protocols, a patient suffering from neurological diseases requires an environment conducive to recovery. Dr. Rela Hospital believes in comprehensive care and we ensure that our patients receive all the care they need under our roof.<br/><br/>Neurological diseases often extend to the scope of other specialties as well. Our various diagnostic teams are a call away if patients require expert opinion. At Dr. Rela’s Institute and Medical Centre your nervous system is in safe hands. Our Neurology Department is one of the finest in the country. Comprehensive care coupled with years of experience is the backbone of our quality services and our results are testament to our commitment.",
   list: [],
-  image: "semi-img.png",
+  image: "../department-images/neurology/supporting-every-step-towards-neurological-recovery.png",
   departments: [
     {
       icon: "sample-ceo-icon.svg",
@@ -75,7 +75,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 }
 
  const whyChooseData = {
-        image:"pu-sos.png",
+        image:"../department-images/neurology/milestones.png",
         title:"Milestones",
         text:"",
         list:[
@@ -89,7 +89,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
     const SpecialitiesData = {
   title:"Specialities",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus volutpat metus eget justo euismod, a consequat est tincidunt. Cras non ultrices leo.",
+  text:"Explore the range of neurological care for conditions affecting the brain, spinal cord and nerves, guided by expertise and a comprehensive approach to treatment.",
   buttonLink:"",  
   lists: [{
     icon:"/assets/images/sample-ceo-icon.svg",
@@ -153,8 +153,8 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 
  const FullImageContentData={
-      bgImage:"rela-vision-bg.png",
-      image:"rela-vision.png",
+      bgImage:"../department-images/neurology/diseases-and-conditions.png",
+      image:"../department-images/neurology/diseases-and-conditions-1.png",
       title:"Diseases and Conditions",
       text:"Neurological conditions, be it genetic or otherwise, usually exhibit symptoms much later than its onset. Therefore, diagnosis and mitigation of the problem is often delayed owing to this. The main aspect for proper recovery from neurological diseases is to seek right care at the right time. Early intervention is the key. In order to achieve this, the subtle signs of neurological disorders need to be familiarized and a medical professional should be consulted promptly on discovery. The effects of neurological disorders can manifest both physically and emotionally. A person afflicted with a neurological disease will exhibit one or more of the following symptoms:",
     link:"",
@@ -172,12 +172,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
        const ContentVectorImageData = {
   title:"Lethargy and reduced alertness",
   text:"Emotional signs of an underlying neurological condition are often subtle and might be more challenging to decipher. Although not exclusive to neurological diseases, the most prevalent emotional signs are mood swings, depression and sudden bursts of anger.<br/><br/>At first glance, these symptoms do not have a significant impact on daily life. However, turning a blind eye to it could prove to be severely detrimental in the long run. If you or your loved ones exhibit any of the above, it is prudent to visit a specialist. Receiving the right care at the right time can significantly hasten recovery. At Dr. Rela Hospital, our specialists will thoroughly examine your condition and will ensure that you receive the necessary care to restore your health and lead a fulfilling life. We use advanced techniques and technologies to evaluate and treat both complex and common neurological disorders. We work with a team of doctors trained in various areas to determine the most appropriate treatment for your individual needs.",
-  image:"so-about-img.png",
+  image:"../department-images/neurology/lethargy-and-reduced-alertness.png",
 }
 
 
  const NeurologySubspecialitiesData = {
-        image:"pu-sos.png",
+        image:"../department-images/neurology/neurology-subspecialities.png",
         title:"Neurology Subspecialities",
         text:"Owing to the complexity of our nervous system, neurologists specialize in certain areas following a fellowship training to narrow their focus. Our Neurologists come with years of experience which is essential for formulating the most effective treatment method. Neurological diseases, albeit affecting the same regions, manifest differently in each demographic. Therefore, neurologists specialize in diseases and treatment of neurological diseases that affect a particular demographic. For instance, the onset of neurological diseases such as autism, epilepsy and cerebral palsy occurs at a younger age and pediatric neurologists will be best equipped to deal with the disease.",
     }
@@ -194,7 +194,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
   },
   {
     title: "Headache/Pain",
-    content: "Headaches and recurring migraines are common neurological conditions that can significantly affect everyday life. They may result from changes in nerve pathways and brain chemicals. Our specialists focus on identifying the underlying causes and providing appropriate treatment to manage headaches and related pain."
+    content: "Headache and recurring migraines are common neurological conditions that can significantly affect everyday life. They may result from changes in nerve pathways and brain chemicals. Our specialists focus on identifying the underlying causes and providing appropriate treatment to manage Headache and related pain."
   },
   {
     title: "Movement Disorder",
@@ -217,11 +217,11 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const faqData = [
   {
     title: "Why should you consult a neurologist?",
-    text: "If you have symptoms or medical concerns related to the nervous system, you should consult a neurologist. These may include headaches, seizures, memory problems, or conditions such as Parkinson's disease, multiple sclerosis, or neuropathies. Neurologists specialise in diagnosing and treating these disorders. Consulting a neurologist is important for proper evaluation, diagnosis, and management of neurological conditions."
+    text: "If you have symptoms or medical concerns related to the nervous system, you should consult a neurologist. These may include Headache, seizures, memory problems, or conditions such as Parkinson's disease, multiple sclerosis, or neuropathies. Neurologists specialise in diagnosing and treating these disorders. Consulting a neurologist is important for proper evaluation, diagnosis, and management of neurological conditions."
   },
   {
     title: "What are the primary symptoms of neurological disorders?",
-    text: "The primary symptoms of neurological disorders can vary depending on the specific condition. Common symptoms include headaches, seizures, weakness or numbness, memory problems, dizziness or loss of balance, vision problems, muscle tremors or spasms, changes in coordination, difficulty with speech or swallowing, and sensations such as tingling or pain. Since neurological disorders cover a wide range of conditions, symptoms may differ considerably. Consult a neurologist if you experience unusual neurological symptoms that persist or do not improve."
+    text: "The primary symptoms of neurological disorders can vary depending on the specific condition. Common symptoms include Headache, seizures, weakness or numbness, memory problems, dizziness or loss of balance, vision problems, muscle tremors or spasms, changes in coordination, difficulty with speech or swallowing, and sensations such as tingling or pain. Since neurological disorders cover a wide range of conditions, symptoms may differ considerably. Consult a neurologist if you experience unusual neurological symptoms that persist or do not improve."
   },
   {
     title: "How common are autoimmune neurological disorders?",
@@ -257,7 +257,7 @@ const faqData = [
   },
   {
     title: "What are the signs of brain damage?",
-    text: "Signs of brain damage can include cognitive impairment, memory problems, difficulty speaking or understanding speech, changes in behaviour or personality, headaches, seizures, and motor function issues, depending on the severity and location of the brain damage."
+    text: "Signs of brain damage can include cognitive impairment, memory problems, difficulty speaking or understanding speech, changes in behaviour or personality, Headache, seizures, and motor function issues, depending on the severity and location of the brain damage."
   },
   {
     title: "Can the brain recover from damage?",
@@ -268,7 +268,7 @@ const faqData = [
     text: `
       <p>Common symptoms of neurological disorders:</p>
       <ul class="common_list">
-        <li>Headaches</li>
+        <li>Headache</li>
         <li>Seizures</li>
         <li>Dizziness or balance problems</li>
         <li>Numbness or tingling in the limbs</li>
@@ -299,7 +299,7 @@ const faqData = [
   },
   {
     title: "When should you consult a neurologist? What are some common neurological disorders?",
-    text: "You should consider consulting a neurologist if you experience any persistent or concerning neurological symptoms, such as chronic headaches, unexplained seizures, weakness, numbness, or difficulties with movement or coordination. Additionally, if you have a family history of neurological disorders or have been referred by another healthcare professional, it’s advisable to seek a neurological evaluation."
+    text: "You should consider consulting a neurologist if you experience any persistent or concerning neurological symptoms, such as chronic Headache, unexplained seizures, weakness, numbness, or difficulties with movement or coordination. Additionally, if you have a family history of neurological disorders or have been referred by another healthcare professional, it’s advisable to seek a neurological evaluation."
   }
 ];
 
@@ -312,16 +312,16 @@ export default function Client() {
   <ContentWithBgRight bg={`gray_bg`} ContentWithBgRightData={ContentWithBgRightData}/>
    <ContentWithSubCards reverse={true} ContentWithSubCardsData={ContentWithSubCardsData}/>
    <ImageSpaceContent reverse={true} bg={`gray_bg`} ImageSpaceContentData={whyChooseData}/>
-  <Specialities SpecialitiesData={SpecialitiesData}/>
+  <Specialities id="specialities" SpecialitiesData={SpecialitiesData}/>
  <Cta paddingTop={0} CtaData={CtaData}/>
 
-  <Treatment
+  <Treatment id="treatments" 
      treatmentType="with_links"
      bg="" 
      cardBg={`gray_bg`}
      paddingTop={"no_padding_top"}
      title="Treatments and Procedures"
-     text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum."
+     text="Our treatment approaches combine clinical expertise, advanced techniques and coordinated care to address neurological conditions and support better patient outcomes."
      treatmentData={treatmentData}/>
  <FullImageContent  bg="gray_bg" FullImageContentData = {FullImageContentData}/>
   <ContentVectorImage ContentVectorImageData={ContentVectorImageData}/>

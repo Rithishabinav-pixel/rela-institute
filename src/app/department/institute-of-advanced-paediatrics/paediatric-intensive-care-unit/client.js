@@ -14,7 +14,7 @@ const heroSectionData = {
   title: "Right Care for Paediatric Intensive <br/><span>Care Unit</span>",
   content: "Our Paediatric Intensive Care Unit provides specialised monitoring and critical care for children with serious illnesses, injuries or complex medical needs.",
   image: "../department-images/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/right-care-for-paediatric-intensive-care-unit.png",
-  expertLink: "/",
+  expertLink:"/doctors",
 };
 
 const ImageContentData = {

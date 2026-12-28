@@ -17,11 +17,12 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
  const heroSectionData = {
         title:"Department Of Nuclear Medicine & Theranostics",
         content:"The Department of Nuclear Medicine and Theranostics at Rela Hospital brings together molecular imaging, radionuclide therapy, and multidisciplinary clinical decision-making within a single continuum — from initial diagnosis and staging, through personalised treatment planning and therapy, to structured response assessment.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/nuclear-medicine/department-of-nuclear-medicine-&-theranostics.png",
+        expertLink:"/doctors"
     }
 
     const ImageContentData = {
-        image:"cardiac-overview.png",
+        image:"../department-images/nuclear-medicine/department-overview.png",
         title:"Department Overview",
         text:"Nuclear medicine is a branch of medical imaging and therapy that uses small, carefully measured amounts of radioactive tracers to visualise how organs and tissues are functioning at a molecular level — rather than relying only on structural imaging such as Xray or CT.<br/><br/>Molecular imaging techniques such as PET/CT and SPECT/CT allow physicians to detect disease activity, assess how a condition is behaving biologically, and identify specific molecular targets within a tumour or organ system, often before structural changes become apparent on other scans.<br/><br/>Theranostics combines this diagnostic capability with targeted therapy. The underlying principle is straightforward: image the target, identify the right patient, treat the target, and assess response. A molecular imaging scan first confirms whether a specific biological target — a receptor or protein expressed by the disease — is present in sufficient amount. If confirmed, a matched radioactive therapeutic agent is then used to deliver treatment directly to those same cells, and follow-up imaging is used to assess how the disease has responded.<br/><br/>This integration allows the department to support more individualised treatment decisions, made in collaboration with a patient’s treating oncologist, surgeon, or physician, and reviewed through multidisciplinary discussion where appropriate."
     }
@@ -106,8 +107,8 @@ const faqData = [
 
 
 const FullImageRightContentData ={
-  image:"fertility-mobile.png",
-  bgImage:"fertility-bg.png",
+  image:"../department-images/nuclear-medicine/oncology-imaging-1.png",
+  bgImage:"../department-images/nuclear-medicine/oncology-imaging.png",
   title:"Oncology Imaging",
   text:"Molecular imaging plays a role across the full cancer care pathway:",
   list:[
@@ -122,7 +123,7 @@ const FullImageRightContentData ={
 }
 
   const whyChooseData = {
-        image:"pu-sos.png",
+        image:"../department-images/nuclear-medicine/tracers-used,-depending-on-clinical-indication-and-availability.png",
         title:"Tracers used, depending on clinical indication and availability",
         text:"",
         list:[
@@ -173,8 +174,8 @@ const FullImageRightContentData ={
   const ContentWithBgRightData = {
         title:"Personalised Radionuclide Therapy Planning",
         text:"Radionuclide therapy at the department is approached as an individualised process:",
-        image:"lt-care.png",
-        mobileImage:"lt-care-m.png",
+        image:"../department-images/nuclear-medicine/personalised-radionuclide-therapy-planning.png",
+        mobileImage:"../department-images/nuclear-medicine/personalised-radionuclide-therapy-planning-1.png",
         splitList:[
           {
             title:"",
@@ -196,7 +197,7 @@ const FullImageRightContentData ={
 
 
      const multidisciplinaryData = {
-        image:"pu-sos.png",
+        image:"../department-images/nuclear-medicine/multidisciplinary-care.png",
         title:"Multidisciplinary Care",
         text:"The department works closely with medical oncology, surgical oncology, radiation oncology, urology, endocrinology, gastroenterology, hepatobiliary surgery, cardiology, neurology, radiology, pathology, and radiation safety/medical physics teams.<br/><br/>This collaborative structure supports more informed patient selection, coordinated treatment planning, and consistent follow-up — particularly for patients being considered for theranostic therapy, where imaging findings, histopathology, and clinical status are reviewed together before a treatment decision is made.",
       
@@ -205,7 +206,7 @@ const FullImageRightContentData ={
     const ContentVectorImageData = {
   title:"Why Choose Our Nuclear Medicine & Theranostics Centre?",
   text:"",
-  image:"so-about-img.png",
+  image:"../department-images/nuclear-medicine/why-choose-our-nuclear-medicine-&-theranostics-centre_.png",
   list:[
     "Integrated diagnostics and therapy within a single department, supporting continuity of care",
     "Multidisciplinary clinical decision-making for therapy candidacy and planning",
@@ -228,8 +229,8 @@ const CtaData = {
 
 
 const BgImageFixedSectionData = {
-  bgImage:"transfusion-bg.png",
-  image:"transfusion-mobile.png",
+  bgImage:"../department-images/nuclear-medicine/for-referring-physicians.png",
+  image:"../department-images/nuclear-medicine/for-referring-physicians-1.png",
   title:"For Referring Physicians",
   text:"The Department of Nuclear Medicine and Theranostics welcomes referrals for diagnostic molecular imaging and theranostic evaluation.",
   boldText:"Consider referral when:",
@@ -250,7 +251,7 @@ const ContentWithSubCardsData = {
    "Relevant histopathology",
    "Renal and haematological parameters, where therapy is being considered",
   ],
-  image: "semi-img.png",
+  image: "../department-images/nuclear-medicine/please-provide-at-referral,-where-available.png",
   departments: [
     {
       icon: "sample-ceo-icon.svg",
@@ -279,8 +280,8 @@ const TreatmentCtaData = {
 };
 
    const FullImageContentData={
-      bgImage:"rela-vision-bg.png",
-      image:"rela-vision.png",
+      bgImage:"../department-images/nuclear-medicine/diseases-and-conditions.png",
+      image:"../department-images/nuclear-medicine/diseases-and-conditions-1.png",
       title:"Diseases and Conditions",
       text:"",
     link:"",

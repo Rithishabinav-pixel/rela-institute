@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Pancreatic Transplantation",
         content:"Pancreas transplantation for treatment of diabetes has evolved significantly since its inception in 1960’s. Most pancreas transplant recipients find the transition for transplantation easier than continued insulin therapy.",
         image:"../department-images/pancreatic-transplantation/pancreatic-transplantation.png",
-        expertLink:""
+        expertLink:"/department/pancreatic-transplantation/team"
     }
 
     const ImageContentData = {
@@ -40,7 +40,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       title="Treatments and Procedures"
       text="Explore specialised surgical procedures for pancreatic and kidney conditions, including organ transplantation and vascular access solutions for dialysis."

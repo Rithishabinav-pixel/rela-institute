@@ -8,7 +8,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department of Paediatric Infectious Disease",
         content:"In India, childhood infections are one of the most common reasons children fall sick. Rela Hospital has excellent paediatric specialists in our Department of Paediatric Infectious Disease",
         image:"../department-images/paediatric-infectious-disease/department-of-paediatric-infectious-disease.png",
-        expertLink:""
+        expertLink:"/doctors"
     }
 
     const ImageContentData = {

@@ -8,7 +8,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department of Paediatric Trauma",
         content:"According to statistics, the leading cause for death in children between the ages of 1 and 14 years is trauma, which also is one of the reasons for temporary or permanent disability in kids.",
         image:"../department-images/paediatric-trauma/department-of-paediatric-trauma.png",
-        expertLink:""
+        expertLink:"/department/paediatric-trauma/team"
     }
 
     const ImageContentData = {

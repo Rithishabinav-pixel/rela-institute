@@ -11,17 +11,18 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
  const heroSectionData = {
         title:"Pediatric Surgery and Urology",
         content:"A plethora of reasons can cause abdominal trauma. Injury may be confined to the abdominal area or accompanied by multi-system trauma. The nature and severity of the damage depend on the forces involved.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/abdominal-trauma/pediatric-surgery-and-urology.png",
+        expertLink:"/department/abdominal-trauma/team"
     }
 
     const ImageContentData = {
-        image:"cardiac-overview.png",
+        image:"../department-images/abdominal-trauma/department-of-abdominal-trauma.png",
         title:"Department Of Abdominal Trauma",
         text:"A plethora of reasons can cause abdominal trauma. Injury may be confined to the abdominal area or accompanied by multi-system trauma. The nature and severity of the damage depend on the forces involved."
     }
 
       const ContentWithBgData = {
-        bgImage:"cardiac_legacy.png",
+        bgImage:"../department-images/abdominal-trauma/understanding-the-types-of-abdominal-trauma.png",
         title:"Understanding The Types Of Abdominal Trauma",
         text:"Types of Abdominal trauma",
         list1Title:"By damaged structure",
@@ -39,7 +40,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
     }
 
      const ImageSpaceContentData = {
-      image:"raising.png",
+      image:"../department-images/abdominal-trauma/signs-and-symptoms-of-abdominal-trauma.png",
       title:"Signs and symptoms of abdominal trauma",
       list:[
         "Abdominal pain is present",
@@ -53,8 +54,8 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
      const ContentWithBgRightData = {
         title:"Causes And Diagnosis Of Abdominal Trauma",
-        image:"lt-care.png",
-        mobileImage:"lt-care-m.png",
+        image:"../department-images/abdominal-trauma/causes-and-diagnosis-of-abdominal-trauma.png",
+        mobileImage:"../department-images/abdominal-trauma/causes-and-diagnosis-of-abdominal-trauma-1.png",
         splitList:[
           {
             title:"Causes of abdominal trauma",

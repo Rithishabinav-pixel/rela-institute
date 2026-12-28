@@ -32,10 +32,23 @@ function hostnameVariants(hostname) {
   return host.startsWith('www.') ? [host, host.slice(4)] : [host, `www.${host}`]
 }
 
+// Accepts either a bare hostname ("localhost", "relainstitute.com") or a
+// full origin ("http://localhost:3000") so a stray scheme/port in
+// TURNSTILE_ALLOWED_HOSTNAMES doesn't silently make every entry unmatchable -
+// Cloudflare's siteverify response always gives back a bare hostname.
+function parseHostname(value) {
+  if (!value.includes('://')) return value.replace(/:\d+$/, '')
+  try {
+    return new URL(value).hostname
+  } catch {
+    return value
+  }
+}
+
 export function getAllowedHostnames() {
   const configured = (process.env.TURNSTILE_ALLOWED_HOSTNAMES || '')
     .split(',')
-    .map((value) => value.trim().toLowerCase())
+    .map((value) => parseHostname(value.trim().toLowerCase()))
     .filter(Boolean)
   if (configured.length > 0) return new Set(configured)
 

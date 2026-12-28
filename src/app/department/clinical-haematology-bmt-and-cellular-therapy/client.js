@@ -11,7 +11,7 @@ const heroSectionData = {
   title: "Clinical Hematology, BMT and Cellular Therapy",
   content: "The Department of Clinical Hematology, Bone Marrow Transplant (BMT) & Cellular Therapy is dedicated to delivering high-quality, holistic care for patients with both benign and malignant blood disorders.",
   image: "../department-images/clinical-haematology-bmt-and-cellular-therapy/clinical-hematology-bmt-and-cellular-therapy.png",
-  expertLink: ""
+  expertLink:"/department/clinical-haematology-bmt-and-cellular-therapy/team"
 }
 
 const ImageContentData = {
@@ -78,7 +78,7 @@ export default function Client({ doctorsData, teamLink }) {
         text="Meet and talk to our experts !"
         doctorsData={doctorsData} />
       <Cta paddingTop={0} CtaData={InfraCtaData} />
-      <Specialities bg="gray_bg" SpecialitiesData={SpecialitiesData} />
+      <Specialities id="specialities" bg="gray_bg" SpecialitiesData={SpecialitiesData} />
     </>
   );
 }

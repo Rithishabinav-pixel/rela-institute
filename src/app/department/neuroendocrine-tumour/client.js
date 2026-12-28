@@ -10,7 +10,7 @@ const heroSectionData = {
     title:"Department Of Neuroendocrine Tumour",
     content:"Neuroendocrine Tumours are cancers that begin in specialised cells called Neuroendocrine cells. Neuroendocrine cells have traits similar to those of nerve cells and hormone-producing cells.",
     image:"../department-images/neuroendocrine-tumour/department-of-neuroendocrine-tumour.png",
-    expertLink:""
+    expertLink:"/doctors"
 }
 
 const ImageContentData = {
@@ -81,7 +81,7 @@ export default function Client() {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       bg="gray_bg"
       title="Treatment"

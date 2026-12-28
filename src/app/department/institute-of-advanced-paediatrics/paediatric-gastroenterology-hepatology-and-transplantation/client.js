@@ -21,7 +21,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Paediatric Gastroenterology, Hepatology and Transplantation",
         content:"Our department provides specialised care for digestive, liver and nutritional conditions in children, including complex disorders that may require advanced treatment or organ transplantation.",
         image:"../department-images/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/paediatric-gastroenterology,-hepatology-and-transplantation.png",
-        expertLink:"/department/institute-of-advanced-paediatrics/team"
+        expertLink:"/doctors"
     }
 
       const ImageContentData = {

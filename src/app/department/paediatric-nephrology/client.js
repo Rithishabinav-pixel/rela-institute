@@ -8,7 +8,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department of Paediatric Nephrology",
         content:"At Rela Hospital’s Department of Paediatric Nephrology, we believe childhood kidney disease is a continuum from prevention, to acute kidney injury (AKI) or disease, to chronic kidney disease (CKD), to dialysis, to transplantation, to rehabilitation.",
         image:"../department-images/paediatric-nephrology/department-of-paediatric-nephrology.png",
-        expertLink:""
+        expertLink:"/department/paediatric-nephrology/team"
     }
 
     const ImageContentData = {

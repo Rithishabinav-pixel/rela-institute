@@ -11,7 +11,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Department Of Cardiothoracic Anaesthesia",
         content:"Welcome to the Rela institute of cardiothoracic anaesthesia. We provide round the clock anaesthesia services to cardiothoracic surgical procedures as well as interventional cardiology.",
         image:"../department-images/cardiothoracic-anaesthesia/department-of-cardiothoracic-anaesthesia.png",
-        expertLink:""
+        expertLink:"/department/cardiothoracic-anaesthesia/team"
     }
 
     const ImageContentData = {

@@ -74,7 +74,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       bg="gray_bg"
       title="Treatments and Procedures"

@@ -12,7 +12,7 @@ const heroSectionData = {
     title:"AASAI – Rela’s Fertility Unit.",
     content:"Where compassionate care meets advanced reproductive science, right here in Chennai.",
     image:"../department-images/aasai/aasai-–-rela’s-fertility-unit..png",
-    expertLink:""
+    expertLink:"/doctors"
 }
 
 const ImageContentData = {
@@ -176,7 +176,7 @@ export default function Client() {
       title="Why Choose AASAI – Rela Fertility Unit"
       text="Choosing a fertility center is a deeply personal decision. At AASAI, we combine world-class care with a heartfelt commitment to walk with you, every step of the way."
       AccordionData={whyChooseData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType="with_links"
       bg=""
       cardBg={`gray_bg`}

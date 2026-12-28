@@ -220,6 +220,8 @@ opacity: 0.2;
   align-items: center;
   position: relative;
   justify-content: flex-end;
+  background: none;
+  border: none;
 }
 
 .yourCare_section .container .stats .card,

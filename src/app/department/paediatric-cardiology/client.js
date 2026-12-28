@@ -53,7 +53,7 @@ export default function Client({doctorsData, teamLink}) {
       bg="gray_bg"
       doctorsData={doctorsData}/>
       <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       bg=""
       title="Treatments and Procedures"

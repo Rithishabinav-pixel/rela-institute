@@ -11,17 +11,17 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Department of Neuro Sciences",
         content:"In case if you are diagnosed with a brain or spine condition, Rela Department of Neurosurgery is here for you. We welcome you to contact our Neurosurgical team about your options, what to expect, and how we can help you. We strive to provide appointments within 24 to 48 hours of your call.",
-        image:"liver-transplant-hero.png",
-        expertLink:""
+        image:"../department-images/neurosurgery/department-of-neuro-sciences.png",
+        expertLink:"/department/neurosurgery/team"
     }
 
     const ImageContentData = {
-        image:"pediatric-overview.png",
+        image:"../department-images/neurosurgery/department-overview.png",
         title:"Department Overview",
         text:"Our neurosurgeons Dr. M. Anbuselvam, Dr. Natesan Damodaran and Dr. Muralidharan Vetrivel provide treatment for a wide range of neurological conditions involving the brain and spine. Emphasizing on patient education help enable the patients to fully participate in the selection of treatment plans. They were very compassionate and understand the questions and concerns you have regarding the patient and advice different treatment plans and guide you the proper treatment suitable to patient. We strive to give 24 x 7 Emergency Neurosurgical care along with OPD and Regular Neurosurgical services with high standards.<br/><br/>Dr. M. Anbuselvam, Dr. Natesan Damodaran and Dr. Muralidharan Vetrivel would be honoured to offer you the compassionate support and effective medical care balancing the approach to non-surgical and surgical care plans that you deserve in order to live an active and fulfilling life. We like to apply our skill and training to improve quality of life and to save lives through surgical and non-surgical treatment of brain and spine conditions. With high end facilities and good experience and advanced training they are able to perform the most complex surgical procedures and provide a holistic approach to treatment. In case if you are diagnosed with a brain or spine condition, Rela Department of Neurosurgery is here for you. We welcome you to contact our Neurosurgical team about your options, what to expect, and how we can help you. We strive to provide appointments within 24 to 48 hours of your call."
     }
 
-const achievementImage = "pu-sos.png";
+const achievementImage = "../department-images/neurosurgery/achievements.png";
 
 const achievementData = [
   {
@@ -106,6 +106,7 @@ export default function Client() {
 <Accordion 
 type="image_with_accordion"
 bg={`gray_bg`}
+reverse={true}
 image={achievementImage}
 title="Achievements"
 text="We are a team of experts in the Management of Complex Road Traffic Accidents, Head Injuries and Polytrauma. We have been successfully rendering Neurosurgical services inclusive of developmental malformations, brain tumours, spine disorders and intracranial vascular pathologies across any age, antenatal, newborn, adults and even geriatric patients in their 9th decade."
@@ -113,7 +114,7 @@ AccordionData={achievementData}/>
  <Cta paddingTop={0} bg={`gray_bg`} CtaData={CtaData}/>
 
 
-<Treatment
+<Treatment id="treatments" 
 treatmentType=""
 bg=""
 title="Treatments and Procedures"

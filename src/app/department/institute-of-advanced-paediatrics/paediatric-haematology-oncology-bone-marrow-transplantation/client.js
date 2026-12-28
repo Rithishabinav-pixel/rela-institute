@@ -11,12 +11,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 const heroSectionData = {
   title: "Paediatric Haematology, Oncology & Bone<br/><span> Marrow Transplantation</span>",
   content: "We provide specialised care for children with blood disorders and cancers, including advanced treatment options and bone marrow transplantation.",
-  image: "liver-transplant-hero.png",
-  expertLink: "/",
+  image: "../department-images/institute-of-advanced-paediatrics----paediatric-haematology-oncology-bone-marrow-transplantation/paediatric-haematology,-oncology-&-bone-marrow-transplantation.png",
+  expertLink:"/doctors",
 };
 
 const ImageContentData = {
-  image: "liver-transplant-overview.png",
+  image: "../department-images/institute-of-advanced-paediatrics----paediatric-haematology-oncology-bone-marrow-transplantation/about-the-department.png",
   title: "About the Department",
   text: "We are a team of Paediatric Haematology and Oncology specialists, providing holistic care for children, adolescents, and young adults with all types of cancers, blood disorders, and congenital immune problems. Our mission is to treat and cure these children by understanding their special needs and providing them with comprehensive, compassionate care from diagnosis through recovery. Our specialists are trained to connect with children and adolescents to ensure effective examinations, diagnosis, and treatments.<br/><br/>This state-of-the-art facility is managed by a dedicated team of paediatric haemato-oncologists, bone marrow transplant specialists, paediatric intensivists, infectious disease specialists, pathologists, counsellors, and dedicated nurses specialized in this field. We are ably supported by:",
   list: [
@@ -29,7 +29,7 @@ const ImageContentData = {
 
 
   const ContentWithBgData = {
-        bgImage:"when_lt.png",
+        bgImage:"../department-images/institute-of-advanced-paediatrics----paediatric-haematology-oncology-bone-marrow-transplantation/services-offered.png",
         title:"Services Offered",
         text:"We provide comprehensive evaluation, diagnosis, and management of blood disorders, childhood cancers, and immune deficiency diseases in children. Our services include cancer staging, multidisciplinary Tumour Board discussions for newly diagnosed patients, and chemotherapy administered according to internationally recognised standard protocols.<br/><br/>We also offer specialised Bone Marrow Transplantation (BMT) services for children with blood disorders, cancers, and immune deficiencies, covering the following transplant procedures:",
         list: [
@@ -134,7 +134,7 @@ const awardData = [
 
 
   const ImageSpaceContentData = {
-      image:"raising.png",
+      image:"../department-images/institute-of-advanced-paediatrics----paediatric-haematology-oncology-bone-marrow-transplantation/why-should-you-choose-us_.png",
       title:"Why should you choose us?",
       text:"Our dedicated team provides specialised bone marrow transplant care, combining clinical expertise, advanced treatment approaches and support throughout the patient journey.",
       list:[
@@ -159,7 +159,7 @@ export default function Client({doctorsData, teamLink}) {
       doctorsData={doctorsData}/>
        <ContentWithBg ContentWithBgData={ContentWithBgData}/>
 
-       <Treatment
+       <Treatment id="treatments" 
        treatmentType="with_links"
        cardBg="gray_bg"
        bg=""

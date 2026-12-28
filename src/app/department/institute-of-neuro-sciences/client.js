@@ -12,7 +12,7 @@ const heroSectionData = {
   title: "Institute of Neuro Sciences",
   content: "Advanced. Integrated. Patient-Centred. Our Institute of Neuro Sciencess brings together a highly specialised, multidisciplinary team offering advanced surgical expertise, critical care, precision diagnostics, and structured recovery pathways.",
   image: "../department-images/institute-of-neuro-sciences/institute-of-neuro-sciences.png",
-  expertLink: ""
+  expertLink:"/department/institute-of-neuro-sciences/team"
 }
 
 const ImageContentData = {
@@ -115,7 +115,7 @@ export default function Client({ doctorsData, teamLink }) {
         doctorsData={doctorsData} />
       <Cta bg="gray_bg" paddingTop={0} CtaData={TreatmentsCtaData} />
 
-      <Specialities  SpecialitiesData={SpecialitiesData} />
+      <Specialities id="specialities"  SpecialitiesData={SpecialitiesData} />
       <Cta paddingTop={0}  CtaData={InfraCtaData} />
 
       <Accordion positionStyle={`single`}  bg="gray_bg" title="Frequently Asked Questions" AccordionData={faqData} />

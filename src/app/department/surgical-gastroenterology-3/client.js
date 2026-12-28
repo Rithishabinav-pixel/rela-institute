@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department Of Surgical Gastroenterology",
         content:"Surgical gastroenterology deals with the management of diseases and issues related to the gastrointestinal tract that require surgical intervention.",
         image:"../department-images/surgical-gastroenterology-3/department-of-surgical-gastroenterology.png",
-        expertLink:""
+        expertLink:"/department/surgical-gastroenterology-3/team"
     }
 
     const ImageContentData = {
@@ -74,7 +74,7 @@ export default function Client({doctorsData, teamLink}) {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType="with_links"
       bg="gray_bg"
       title="Treatments and Procedures"

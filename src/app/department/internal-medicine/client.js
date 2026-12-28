@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Internal Medicine",
         content:"Internists at Rela Hospital Department of Internal Medicine in Chennai are primary care doctors who are experts in treating patients with common as well as rare diseases.",
         image:"../department-images/internal-medicine/department-of-internal-medicine.png",
-        expertLink:""
+        expertLink:"/department/internal-medicine/team"
     }
 
     const ImageContentData = {
@@ -44,7 +44,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       cardBg={`gray`}
       title="Treatments and Procedures"

@@ -10,7 +10,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department Of Neuro Spine",
         content:"Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries",
         image:"../department-images/neuro-spine/department-of-neuro-spine.png",
-        expertLink:""
+        expertLink:"/department/neuro-spine/team"
     }
 
     const ImageContentData = {
@@ -42,7 +42,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       title="Treatments and Procedures"
       text="Our Neuro Spine team provides specialised surgical care for complex spinal conditions, including spinal tumours, congenital spinal disorders and neurological emergencies, with a focus on precision and patient safety."

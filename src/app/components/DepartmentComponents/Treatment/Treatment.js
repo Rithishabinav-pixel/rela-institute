@@ -1,16 +1,20 @@
 "use client"
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import style from './Treatment.module.css'
 import Image from 'next/image';
 import Link from 'next/link';
+import useSectionScroll from '../useSectionScroll'
 
 
 
-export default function Treatment({treatmentType,order,paddingTop,cardBg,bg,title,text,treatmentData}) {
+export default function Treatment({treatmentType,order,paddingTop,cardBg,bg,title,text,treatmentData,id}) {
 
 const splitIndex = Math.ceil(treatmentData.length / 2);
 const firstFaq = treatmentData.slice(0, splitIndex);
 const secondFaq = treatmentData.slice(splitIndex);
+
+         const sectionRef = useRef(null);
+         useSectionScroll(id, sectionRef);
 
          const [mobile,setMobile] = useState(false);
          const [activeFaq,setActiveFaq] = useState(0);
@@ -32,7 +36,7 @@ const secondFaq = treatmentData.slice(splitIndex);
            },[])
 
   return (
-    <section className={`common_section ${paddingTop} ${bg}  ${style.faq_section}`}>
+    <section ref={sectionRef} id={id} className={`common_section ${paddingTop} ${bg}  ${style.faq_section}`}>
 <div className={`container section_container column ${style.container}`}>
     <div className={`top_heading ${style.top_heading} center`} data-aos="fade-up">
    

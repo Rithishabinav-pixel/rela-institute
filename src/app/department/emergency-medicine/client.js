@@ -10,7 +10,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Emergency Medicine",
         content:"In an emergency, every decision matters but the first step stands most crucial. We ensure that our first step covers it all!",
         image:"../department-images/emergency-medicine/department-of-emergency-medicine.png",
-        expertLink:""
+        expertLink:"/department/emergency-medicine/team"
     }
 
     const ImageContentData = {
@@ -87,10 +87,9 @@ export default function Client() {
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
       <ImageSpaceContent bg={`gray_bg`} ImageSpaceContentData={ImageSpaceContentData}/>
-      <Treatment
-      treatmentType=""
+      <Treatment id="treatments"       treatmentType=""
       title="Treatments and Procedures"
-      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+      text="Our emergency team provides round-the-clock care for medical emergencies, trauma, poisoning, burns, cardiac events and injuries, supported by advanced life-saving interventions and specialised emergency services."
       treatmentData={treatmentData}/>
       <Accordion bg="gray_bg" positionStyle="single" title="Frequently Asked Questions" AccordionData={faqData}/>
     </>

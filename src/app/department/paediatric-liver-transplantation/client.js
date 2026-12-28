@@ -10,7 +10,7 @@ const heroSectionData = {
     title:"Department of Paediatric Liver Transplantation",
     content:"Paediatric liver transplant programme at Rela Hospital, is one of the world's largest children liver transplant programs. With more than 100 Paediatric liver transplants per year in 2022, it has evolved as the largest Paediatric liver transplant programme.",
     image:"../department-images/paediatric-liver-transplantation/department-of-paediatric-liver-transplantation.png",
-    expertLink:""
+    expertLink:"/doctors"
 }
 
 const ImageContentData = {

@@ -37,13 +37,7 @@ const doctorsData = [
     speciality: "",
     position: "Executive Director",
     link: "#",
-    text: `<p><strong>Ramesh Krishnan</strong> is an executive director on the board of Rela Hospital. His 30+ years of professional experience includes more than 15 years in leading healthcare organizations such as Fortis and IHH.</p>
-
-    <p>Having served in more than 20 boards across leading organizations, Ramesh brings strategic thought leadership as his unique value add into the organization. He has also been an operating partner with Everstone capital and understands investments especially in the M&A context very well.</p>
-
-    <p>Prior to his tenure at healthcare organizations, he had spent 2 decades in leadership roles in the pharma space where he had served organizations such as Piramal Healthcare and Aurobindo Pharma.</p>
-
-    <p>With basic training in Chemical Engineering, Ramesh went on to complete his MBA from the niche Indian Institute of Foreign Trade (IIFT) and later did an advanced management program from Harvard Business School.</p>`
+    text: "Ramesh Krishnan is an Executive Director on the board of Rela Hospital, bringing over 30 years of professional experience, including more than 15 years in leading healthcare organisations such as Fortis and IHH. Having served on over 20 boards, he offers strategic leadership and expertise in organisational growth. As an Operating Partner at Everstone Capital, he has also developed strong expertise in investments and mergers and acquisitions. Earlier in his career, he held leadership roles at Piramal Healthcare and Aurobindo Pharma. He holds a degree in Chemical Engineering, an MBA from the Indian Institute of Foreign Trade (IIFT) and has completed an Advanced Management Programme at Harvard Business School."
 },
      {
         image:"/assets/images/gauthaman-l.png",
@@ -51,16 +45,7 @@ const doctorsData = [
         speciality:"MBBS, MS (Ortho), MBA",
         position:"Medical Director",
         link:"#",
-        text: `<p>A highly skilled and accomplished medical professional with diverse expertise in healthcare administration, medical affairs, healthcare finance and accounting, process reengineering besides corporate business development. With over 24 years of experience of which more than 15 years he has lobbied the strategies, integrated service delivery, improving quality, skills and knowledge in healthcare business and practices.</p>
-
-<p><strong>His expansive services includes:</strong></p>
-
-<ul class="common_list">
-    <li>Spearheaded as a Medical Director and VP Medical services at Gleneagles Global Hospitals</li>
-    <li>Augmented as Director Business Administrator at Lifeline- Rigid Hospitals Pvt. Ltd.</li>
-    <li>Captained medical operations and JMD at MIOT accident and rescue services, complimented as Orthopedic Registrar and Deputy Head at Apollo Hospitals</li>
-    <li>Orchestrated as an Advisor to Medcorridor Health Group, Bonspero Medicare Pvt. Ltd. and Right Curve Healthcare Business Consulting – Overseas.</li>
-</ul>`
+        text: `Dr. DC Gauthaman brings over 24 years of experience across healthcare administration, medical affairs, finance, process reengineering and business development. With more than 15 years in strategic leadership, he has contributed to integrated service delivery, quality improvement and organisational development. His previous leadership roles include Medical Director and Vice President of Medical Services at Gleneagles Global Hospitals, Director of Business Administration at Lifeline-Rigid Hospitals Pvt. Ltd., and leadership positions at MIOT Accident and Rescue Services and Apollo Hospitals. He has also served as an advisor to Medcorridor Health Group, Bonspero Medicare Pvt. Ltd. and Right Curve Healthcare Business Consulting.`
     },
     {
         image:"/assets/images/jp.png",
@@ -68,7 +53,7 @@ const doctorsData = [
         speciality:"MBBS, MD (Internal Medicine)",
         position:"Chairman MAB",
         link:"#",
-        text: `Dr. J. Prabhakaran is a distinguished physician with more than three decades of experience in Internal Medicine. Over his career, he has built wide-ranging expertise in Critical Care, Cardiac Care, Emergency Medicine, Diabetology and Rheumatology. He is known for his exceptional diagnostic insight and clinical judgement. As Senior Consultant in Internal Medicine, he brings this experience to the care of every patient. His approach combines clinical precision with compassion, and he is committed to comprehensive care. His contributions to medicine have been recognised with the Best Doctor Award from the Government of Tamil Nadu and the Times of India Service Excellence Award in General Medicine (2022).`
+        text: "Dr. Jimmy Prabhakaran, Chairman of the Medical Advisory Board, brings over 30 years of experience in Internal Medicine. An MBBS and MD graduate, he has extensive expertise in critical care, cardiac care, emergency medicine, diabetology and rheumatology, supported by strong diagnostic and clinical skills. As a Senior Consultant in Internal Medicine, he is committed to delivering comprehensive and compassionate patient care. His contributions have been recognised with the Best Doctor Award from the Government of Tamil Nadu and the Times of India Service Excellence Award in General Medicine (2022)."
     },
      {
         image:"/assets/images/farouk-l.png",
@@ -76,7 +61,7 @@ const doctorsData = [
         speciality:"",
         position:"Chief Operating Officer",
         link:"#",
-        text:'<p><strong>Mr. Mohammed Farouk</strong> is a distinguished global healthcare business leader with over two decades of extensive experience in driving operational excellence, fostering international collaborations, and propelling institutional growth across diverse international markets. He is adept at building sustainable growth models in hospital management, medical tourism, and digital transformation, all with a steadfast focus on patient-centric innovation.</p> <p><strong>His key contributions and expertise include:</strong></p> <ul class="common_list"> <li>Leading high-impact teams across diverse international healthcare landscapes.</li> <li>Spearheading operational excellence and institutional growth initiatives at the forefront of patient-centric innovation.</li> <li>Developing and implementing sustainable growth models for hospital management, medical tourism, and digital transformation.</li> <li>Actively pursuing advanced research as a PhD candidate in Early Cancer Diagnosis, uniquely bridging academic rigor with real-world strategy.</li> <li>Mentoring promising healthcare startups and contributing to policy as a member of the CII Sub-Committee for Healthcare, actively shaping the future of the Indian and global health ecosystem.</li> </ul>'
+        text:"Mr. Mohammed Farouk is a global healthcare business leader with over two decades of experience in operational excellence, international collaborations and institutional growth. His expertise spans hospital management, medical tourism and digital transformation, with a focus on developing sustainable, patient-centric healthcare models. He has led teams across international healthcare markets, mentored emerging healthcare startups and contributed to industry policy as a member of the CII Sub-Committee for Healthcare. He is also pursuing a PhD in Early Cancer Diagnosis, bringing together academic research and strategic healthcare leadership."
     },
 ]
 

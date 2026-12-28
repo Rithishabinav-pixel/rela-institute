@@ -9,7 +9,7 @@ const heroSectionData = {
   title: "Uterine Transplantation",
   content: "Uterine Transplantation is a very recent breakthrough in the world of reproductive medicine and organ transplant.",
   image: "../department-images/uterine-transplantation/uterine-transplantation.png",
-  expertLink: ""
+  expertLink:"/doctors"
 }
 
 const ImageContentData = {

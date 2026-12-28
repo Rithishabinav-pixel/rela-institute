@@ -117,7 +117,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Some of the reasons to opt for Rela Hospital HPB & Liver surgeons:"
       AccordionData={reasonsData}/>
       <ImageSpaceContent ImageSpaceContentData={ConditionsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       bg="gray_bg"
       title="Treatments & Procedures"
@@ -127,7 +127,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Specialities bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
       <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
     </>
   );

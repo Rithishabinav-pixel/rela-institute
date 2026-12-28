@@ -12,7 +12,7 @@ const heroSectionData = {
   title: "Liver Anaesthesia and Intensive Care",
   content: "Busy schedules and bustling lives tend to push our health down in our priority list. The liver bears the brunt of such a lifestyle and the rising instances of liver-related ailments are a testament to this phenomenon.",
   image: "../department-images/liver-anaesthesia-and-intensive-care/liver-anaesthesia-and-intensive-care.png",
-  expertLink: ""
+  expertLink:"/department/liver-anaesthesia-and-intensive-care/team"
 }
 
 const ImageContentData = {

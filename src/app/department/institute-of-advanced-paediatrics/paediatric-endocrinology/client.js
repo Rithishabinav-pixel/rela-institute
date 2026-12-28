@@ -13,7 +13,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Department of Paediatric and Adolescent Endocrinology",
         content:"Our Department of Paediatric and Adolescent Endocrinology provides specialised care for children and teenagers with hormonal, growth and metabolic conditions. From diagnosis and evaluation to ongoing management, our team supports their health and development at every stage.",
         image:"../department-images/institute-of-advanced-paediatrics----paediatric-endocrinology/department-of-paediatric-and-adolescent-endocrinology.png",
-        expertLink:""
+        expertLink:"/doctors"
     }
 
       const ImageContentData = {

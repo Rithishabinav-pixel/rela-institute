@@ -1,15 +1,20 @@
-import React from 'react'
+"use client"
+
+import React, { useRef } from 'react'
 import style from './Specialities.module.css'
 import Button from '../../UI/Button'
 import Link from 'next/link'
 import Image from 'next/image'
 import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
+import useSectionScroll from '../useSectionScroll'
 
 
 
-export default function Specialities({bg,SpecialitiesData}) {
+export default function Specialities({bg,SpecialitiesData,id}) {
+  const sectionRef = useRef(null)
+  useSectionScroll(id, sectionRef)
   return (
-    <section className={`common_section ${bg} ${style.excellenceSection}`}>
+    <section ref={sectionRef} id={id} className={`common_section ${bg} ${style.excellenceSection}`}>
   <div className={`container ${style.container}`}>
 
 <div className={`section_container ${style.section_container}`}>

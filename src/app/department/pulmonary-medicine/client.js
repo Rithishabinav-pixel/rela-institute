@@ -11,7 +11,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Pulmonary Medicine",
         content:"At Rela Department of Pulmonary Medicine, we provide world-class patient care by combining our strengths in clinical care, research and education.",
         image:"../department-images/pulmonary-medicine/department-of-pulmonary-medicine.png",
-        expertLink:""
+        expertLink:"/department/pulmonary-medicine/team"
     }
 
     const ImageContentData = {
@@ -80,7 +80,7 @@ const pulmonaryInfoData = [
   },
   {
     title: "How is sleep apnea diagnosed and treated?",
-    content: "Sleep apnea is diagnosed through sleep studies, such as polysomnography, that monitor a patient&rsquo;s breathing and other vital signs during sleep. Treatment may involve continuous positive airway pressure (CPAP) therapy or lifestyle changes to improve sleep patterns."
+    content: "Sleep apnea is diagnosed through a sleep study, such as polysomnography, which monitors breathing patterns, oxygen levels and other vital signs during sleep. Treatment may include CPAP therapy, lifestyle modifications or other interventions based on the severity and underlying cause of the condition."
   },
   {
     title: "What does a pulmonologist treat?",
@@ -121,7 +121,7 @@ const pulmonaryInfoData = [
 
 const SpecialitiesData = {
   title:"Specialities",
-  text:"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed urna enim, facilisis sit amet odio eget, porttitor congue tortor. Sed ultrices dolor non metus bibendum dictum.",
+  text:"Rela Hospital provides specialised care for respiratory and lung conditions, supported by experienced pulmonologists, advanced diagnostic facilities and comprehensive treatment approaches, including heart and lung transplantation.",
   buttonLink:"",
   lists: [
     { icon:"/assets/images/sample-ceo-icon.svg", title:"Heart and Lung Transplantation", link:"/department/heart-and-lung-transplantation" },
@@ -203,8 +203,8 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Specialities bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
-      <Treatment
+      <Specialities id="specialities" bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
+      <Treatment id="treatments" 
       treatmentType=""
       
       title="Treatments and Procedures"

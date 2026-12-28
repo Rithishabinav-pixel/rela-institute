@@ -103,7 +103,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our IRNS specialists to gain clarity and peace of mind!"
       doctorsData={doctorsData}/>
-      <Specialities SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" SpecialitiesData={SpecialitiesData}/>
     </>
   );
 }

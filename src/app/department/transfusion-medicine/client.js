@@ -10,7 +10,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
        title:"Department of Transfusion Medicine",
        content:"Department of Transfusion Medicine at Rela Hospital provides round the clock facility with complete solutions to patients in need of blood component therapy, therapeutic apheresis, and immunohaematology laboratory diagnostics.",
        image:"../department-images/transfusion-medicine/department-of-transfusion-medicine.png",
-       expertLink:""
+       expertLink:"/department/transfusion-medicine/team"
    }
 
    const ImageContentData = {
@@ -93,7 +93,7 @@ export default function Client({doctorsData, teamLink}) {
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
       <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType="with_links"
       bg=""
       cardBg={`gray_bg`}

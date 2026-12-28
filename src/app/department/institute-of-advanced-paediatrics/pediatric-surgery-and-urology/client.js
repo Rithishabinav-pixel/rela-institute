@@ -16,7 +16,7 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
         title:"Find the Pediatric Surgery and <span>Urology</span>",
         content:"Our Department of Paediatric Surgery and Urology provides specialised surgical care for infants, children and adolescents, addressing a wide range of conditions with a focus on their individual needs and well-being.",
         image:"../department-images/institute-of-advanced-paediatrics----pediatric-surgery-and-urology/find-the-pediatric-surgery-and-urology.png",
-        expertLink:"/department/institute-of-advanced-paediatrics/team"
+        expertLink:"/doctors"
     }
 
       const ImageContentData = {

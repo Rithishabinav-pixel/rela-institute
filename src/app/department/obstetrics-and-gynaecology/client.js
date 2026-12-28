@@ -11,7 +11,7 @@ const heroSectionData = {
   title: "Obstetrics and Gynaecology",
   content: "Complete care for a woman at every stage of her life, from primary obstetrical and gynaecological health care to advanced techniques in diagnosing and treating infertility and malignancies of the female reproductive tract.",
   image: "../department-images/obstetrics-and-gynaecology/obstetrics-and-gynaecology.png",
-  expertLink: ""
+  expertLink:"/department/obstetrics-and-gynaecology/team"
 }
 
 const ImageContentData = {
@@ -155,6 +155,7 @@ export default function Client({ doctorsData, teamLink }) {
         doctorsData={doctorsData} />
       <ImageSpaceContent bg="gray_bg" ImageSpaceContentData={whyRelaData} />
       <Treatment
+      id="treatments"
       cardBg={`gray_bg`}
         treatmentType="with_links"
         title="Treatments and Procedures"

@@ -1,3 +1,7 @@
+:global(.swiper-slide) .card{
+height: 100%;
+}
+
 .cardTop .discount,
 .cardTop,
 .actions,

@@ -12,7 +12,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department Of Ear, Nose & Throat",
         content:"The ENT or the ear nose and throat department in Rela Hospital caters to the diagnosis and treatment of people who are suffering from illnesses and disorders pertaining to the Ear, Nose and Throat.",
         image:"../department-images/ear-nose-throat/department-of-ear,-nose-&-throat.png",
-        expertLink:""
+        expertLink:"/department/ear-nose-throat/team"
     }
 
     const ImageContentData = {

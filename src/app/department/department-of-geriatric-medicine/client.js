@@ -10,11 +10,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Geriatric Medicine",
         content:"Our Geriatric Medicine team provides specialised care for older adults, focusing on age-related health concerns, managing chronic conditions and supporting healthy ageing through personalised medical care.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/department-of-geriatric-medicine/geriatric-medicine.png",
+        expertLink:"/department/department-of-geriatric-medicine/team"
     }
 
         const ImageContentData = {
-        image:"cardiac-overview.png",
+        image:"../department-images/department-of-geriatric-medicine/department-of-geriatric-medicine.png",
         title:"Department Of Geriatric Medicine",
         text:"At Rela Hospital, Chromepet, we believe aging is a journey that deserves dedicated care, deep empathy, and specialized medical expertise. The Department of Geriatrics & senior Care provides comprehensive, 360-degree healthcare tailored to the unique physical, cognitive, emotional, and social needs of adults aged 60 and above.<br/><br/>Our approach goes beyond treating illnesses. We focus on promoting healthy ageing, preserving independence and enhancing quality of life. Unlike conventional adult medicine—which often treats health conditions in isolation—geriatric care looks at the complete picture. Our multidisciplinary specialists work together to manage complex, co-existing medical conditions, support cognitive health and physical health, prevent falls and functional decline, optimize medications and promote healthy ageing. Our goal is not just a longer life but also a healthier and more independent life."
     }
@@ -112,7 +113,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 
 ]
 
-const geriatricFaqImage = "pu-sos.png";
+const geriatricFaqImage = "../department-images/department-of-geriatric-medicine/frequently-asked-questions.png";
 
 export default function Client() {
   return (
@@ -120,7 +121,7 @@ export default function Client() {
    
  <HeroSection heroSectionData={heroSectionData}/>
  <ImageContent ImageContentData={ImageContentData}/>
- <Treatment
+ <Treatment id="treatments" 
      treatmentType="with_links"
      bg="gray_bg"
      title="Specialized Clinical Services"
@@ -129,7 +130,7 @@ export default function Client() {
 
 
      <IconBoxGrid IconBoxGridData={IconBoxGridData}  />
-     <Accordion type="image_with_accordion" cardBg="gray" image={geriatricFaqImage} title="Frequently Asked Questions" AccordionData={faqData}/>
+     <Accordion type="image_with_accordion" bg={`gray_bg`} image={geriatricFaqImage} title="Frequently Asked Questions" AccordionData={faqData}/>
 
    </>
   );

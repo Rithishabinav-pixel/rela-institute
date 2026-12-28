@@ -246,7 +246,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Specialities bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
       <Cta paddingTop={0} bg={`gray_bg`} CtaData={InfraData}/>
     </>
   );

@@ -11,7 +11,7 @@ const heroSectionData = {
   title: "Psychiatry and Psychotherapy",
   content: "The Department of Psychiatry at Rela Hospital is an integrated clinic with compassionate staff to treat acute to complex mental health conditions such as Depression, Anxiety Disorder, PTSD, OCD, Schizophrenia, Bipolar Disorder, Alcohol dependence, and other addictions.",
   image: "../department-images/psychiatry-and-psychotherapy/psychiatry-and-psychotherapy.png",
-  expertLink: ""
+  expertLink:"/department/psychiatry-and-psychotherapy/team"
 }
 
 const ImageContentData = {

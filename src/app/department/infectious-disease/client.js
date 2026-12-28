@@ -146,7 +146,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Specialities SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" SpecialitiesData={SpecialitiesData}/>
       <ContentVectorImage bg={`gray_bg`} ContentVectorImageData={ContentVectorImageData}/>
       <Accordion positionStyle={`single`} title="Frequently Asked Questions" cardBg="gray" AccordionData={faqData}/>
     </>

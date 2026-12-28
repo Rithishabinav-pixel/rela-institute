@@ -11,6 +11,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Institute of Reproductive Medicine",
         content:"Infertility or inability to procreate, is unfortunately a major issue that is being confronted by millions of couples across the globe. Reproductive system is quite a complex structure in the human body, where physical, mental, hormonal, emotional factors should align for the reproductive health to be fully functional.",
         image:"../department-images/institute-of-reproductive-medicine/institute-of-reproductive-medicine.png",
+        expertLink:"/department/institute-of-reproductive-medicine/team"
     }
 
 
@@ -163,19 +164,30 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
 ]
 
 
+  const teamData = {
+    title: "Meet Our<br/><span>Expert Team</span>",
+    content: "Our experienced specialists provide personalised reproductive care, guiding you through every step of your fertility journey.",
+    link: "/department/institute-of-reproductive-medicine/team",
+    linkText: "Meet Our Experts",
+    desktopImage: "your-care.svg",
+    mobileImage: "your-care-m.svg"
+}
+
+
 export default function Client() {
   return (
    <>
    
     <HeroSection heroSectionData={heroSectionData}/>
      <ImageContent ImageContentData={ImageContentData}/>
-     <Specialities bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
+     <Specialities id="specialities" bg="gray_bg" SpecialitiesData={SpecialitiesData}/>
      <Cta bg="gray_bg" CtaData={CtaData} paddingTop={0}/>
 
-     <Treatment
+     <Treatment id="treatments" 
      title="The Scope of Liver Care At Rela"
      text="Rela Institute of Liver Disease & Transplantation provides specialised care for liver, biliary and related conditions in adults and children, from medical management and surgery to liver transplantation."
      treatmentData={treatmentData}/>
+      <Cta CtaData={teamData} paddingTop={0}/>
 
    </>
   );

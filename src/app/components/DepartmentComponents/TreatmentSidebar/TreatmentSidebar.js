@@ -4,7 +4,33 @@ import React, { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import style from '../../../department/TreatmentPage.module.css'
+import { departmentQuickLinks } from '../../../department/departmentQuickLinks'
 
+function buildInfraQuickLinks(items, deptSlug) {
+  const bareSlug = deptSlug.replace(/^department\//, '')
+  const config = departmentQuickLinks[bareSlug]
+  const overviewHref = `/${deptSlug}`
+  const nameFor = (hash) => items.find((item) => item.hash === hash)?.name
+  const links = []
+
+  const overviewName = nameFor('overview')
+  if (overviewName) links.push({ key: 'overview', name: overviewName, href: overviewHref })
+
+  const teamName = nameFor('team')
+  if (teamName) links.push({ key: 'team', name: teamName, href: config?.teamLink || '/doctors' })
+
+  const specialitiesName = nameFor('specialities')
+  if (specialitiesName && config?.hasSpecialities) {
+    links.push({ key: 'specialities', name: specialitiesName, href: `${overviewHref}?scrollTo=specialities` })
+  }
+
+  const treatmentsName = nameFor('treatments')
+  if (treatmentsName && config?.hasTreatment) {
+    links.push({ key: 'treatments', name: treatmentsName, href: `${overviewHref}?scrollTo=treatments` })
+  }
+
+  return links
+}
 
 export default function TreatmentSidebar({
   mode = 'links',
@@ -71,14 +97,27 @@ export default function TreatmentSidebar({
         </button>
         }
 
-        {mode === 'links' ? (
+        {mode === 'links' && type === 'infra' ? (
+          <>
+            <p className={style.heading}>{title}</p>
+            <ul>
+              {buildInfraQuickLinks(items, deptSlug).map((item) => (
+                <li key={item.key}>
+                  <Link href={item.href} onClick={closeOnMobile}>
+                    {item.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : mode === 'links' ? (
           <>
             <p className={style.heading}>{title}</p>
             <ul>
               {items.map((item,id) => (
                 <li key={id}>
                   <Link
-  href={type === "infra" ? `/${deptSlug}#${item.hash}` : `/department/${deptSlug}/${item.slug}`}
+  href={`/department/${deptSlug}/${item.slug}`}
   className={item.slug && item.slug === currentSlug ? style.active : undefined}
   onClick={closeOnMobile}
 >

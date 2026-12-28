@@ -168,7 +168,7 @@ export default function page() {
         <div className={`${style.card} ${style.mission}`} data-aos="fade-left">
             <div className={style.innerCard}>
         <h3 className="common_heading"><span className='black_text'>His Mission</span></h3>
-       <ul class="common_list">
+       <ul className="common_list">
     <li>To cure disease and preserve health by providing comprehensive, ethical and affordable healthcare, delivered with kindness</li>
     <li>To bring to the patient highly qualified medical professionals who are pioneers in their respective field in our quaternary care Institute</li>
     <li>To provide primary, secondary and tertiary care to all sections of the society and international patients</li>

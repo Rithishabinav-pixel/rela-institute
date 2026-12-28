@@ -133,7 +133,7 @@ export default function Client({ doctorsData, teamLink }) {
     <>
       <HeroSection heroSectionData={heroSectionData} />
       <ImageContent ImageContentData={ImageContentData} />
-      <Treatment
+      <Treatment id="treatments" 
         treatmentType="with_links"
         bg="gray_bg"
         title="Treatments and Procedures"
@@ -148,7 +148,7 @@ export default function Client({ doctorsData, teamLink }) {
         title="Our Experts"
         text="Meet and talk to our experts !"
         doctorsData={doctorsData} />
-      <Specialities bg={`gray_bg`}  SpecialitiesData={SpecialitiesData} />
+      <Specialities id="specialities" bg={`gray_bg`}  SpecialitiesData={SpecialitiesData} />
       <Accordion positionStyle="single"cardBg={`gray`} title="Frequently Asked Questions" AccordionData={faqData} />
     </>
   );

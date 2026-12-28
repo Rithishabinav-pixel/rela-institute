@@ -9,7 +9,7 @@ const heroSectionData = {
   title: "Centre for Hearing, Communication &amp; Swallow Sciences",
   content: "Centre for Hearing, communication & swallow sciences is one of the advanced centres to offer comprehensive acute and long-term care to people across age groups, from newborns to geriatrics, with hearing, speaking, swallowing and cognition issues which are important for the development of an individual.",
   image: "../department-images/centre-for-hearing-communication-swallow-sciences/centre-for-hearing,-communication-&-swallow-sciences.png",
-  expertLink: ""
+  expertLink:"/doctors"
 }
 
 const ImageContentData = {
@@ -68,8 +68,7 @@ export default function Client() {
     <>
       <HeroSection heroSectionData={heroSectionData} />
       <ImageContent ImageContentData={ImageContentData} />
-      <Treatment
-        treatmentType="with_links"
+      <Treatment id="treatments"         treatmentType="with_links"
         bg="gray_bg"
         title="Services"
         text="The centre provides in-patient, out-patient and on tele mode services as clinically indicated."

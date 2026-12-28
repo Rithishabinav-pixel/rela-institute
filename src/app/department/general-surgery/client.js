@@ -8,7 +8,7 @@ import ImageContent from "@/app/components/DepartmentComponents/ImageContent/Ima
         title:"Department of General Surgery",
         content:"From routine procedures to complex interventions, delivering safe, advanced care for your fastest recovery.",
         image:"../department-images/general-surgery/department-of-general-surgery.png",
-        expertLink:""
+        expertLink:"/department/general-surgery/team"
     }
 
     const ImageContentData = {

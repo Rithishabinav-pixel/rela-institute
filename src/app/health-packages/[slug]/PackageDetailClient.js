@@ -36,14 +36,15 @@ export default function PackageDetailClient({ pkg, explorePackages }) {
                     <div className={style.detail}>
                          {/* test count  */}
                         <p className={style.tests}>{pkg.testCount}</p>
-                        {/* disclaimer */}
-                        {pkg.disclaimer && <p className={style.disclaimer}>*{pkg.disclaimer}</p>}
+                        
 
                          <div className={style.price}>
                             {/* offer price  */}
                     <h3 className={style.offerPrice}>₹{pkg.offerPrice}</h3>
                      {/* actual price  */}
+                     {pkg.actualPrice && 
                      <del className={style.actualPrice}>₹{pkg.actualPrice}</del>
+                     }
                 </div>
 
                 {/* package details */}
@@ -56,6 +57,12 @@ export default function PackageDetailClient({ pkg, explorePackages }) {
     </div>
 ))}
                 </div>
+
+
+{/* disclaimer */}
+                        {pkg.disclaimer && <p className={style.disclaimer}>*{pkg.disclaimer}</p>}
+{/* note  */}
+<p className={style.disclaimer}>Note: </p>
                     </div>
 
                     {/* package image  */}

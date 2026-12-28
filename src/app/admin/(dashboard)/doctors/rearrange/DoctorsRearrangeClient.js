@@ -130,7 +130,7 @@ export default function DoctorsRearrangeClient({ initial }) {
             <div>
               <p className={style.rearrangeName}>{doctor.name}</p>
               <p className={style.rearrangeSpeciality}>{doctor.speciality?.name}</p>
-              {doctor.departments.length > 0 && (
+              {/* {doctor.departments.length > 0 && (
                 <div className={style.tagList}>
                   {doctor.departments.map((department) => (
                     <span key={department.id} className={style.tag}>
@@ -138,7 +138,7 @@ export default function DoctorsRearrangeClient({ initial }) {
                     </span>
                   ))}
                 </div>
-              )}
+              )} */}
             </div>
           </div>
         ))}

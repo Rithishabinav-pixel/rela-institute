@@ -14,7 +14,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Spine Surgery",
         content:"Spine surgery is a medical procedure that involves surgical interventions performed on the spine to address various conditions affecting the vertebral column.",
         image:"../department-images/spine-surgery/department-of-spine-surgery.png",
-        expertLink:""
+        expertLink:"/department/spine-surgery/team"
     }
 
     const ImageContentData = {
@@ -206,7 +206,7 @@ bg={`gray_bg`}
 reverse={true}
 image={"../department-images/spine-surgery/benefits-of-spine-surgery.png"}
 title="Benefits of Spine Surgery"
-text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus porta justo est, imperdiet consequat sapien gravida in. Praesent porta vitae nisi eu imperdiet. "
+text="pine surgery can help relieve persistent pain, improve mobility, restore spinal stability, correct deformities and enhance overall functionality, supporting a better quality of life."
 AccordionData={BenefitsData}/>
            <FullImageRightContent FullImageRightContentData={FullImageRightContentData}/>
 

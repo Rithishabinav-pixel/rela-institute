@@ -8,11 +8,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
         title:"Physical Medicine Rehabilitation",
         content:"Our Physical Medicine and Rehabilitation team focuses on improving mobility, restoring physical function and supporting recovery through personalised rehabilitation programmes and specialised care.",
-        image:"liver-transplant-hero.png",
+        image:"../department-images/department-of-physical-medicine-rehabilitation/physical-medicine-rehabilitation.png",
+        expertLink:"/doctors"
     }
 
       const ImageContentData = {
-        image:"cardiac-overview.png",
+        image:"../department-images/department-of-physical-medicine-rehabilitation/department-of-physical-medicine-rehabilitation.png",
         title:"Department Of Physical Medicine Rehabilitation",
         text:"The Department of Physical Medicine & Rehabilitation (PMR) at Rela Hospital provides comprehensive, patient-centred rehabilitation for individuals experiencing difficulties with movement, function, communication, swallowing, and activities of daily living.<br/><br/>Our rehabilitation programmes are tailored to each patient’s condition, goals, and stage of recovery. Through a multidisciplinary approach, we focus on restoring function, improving mobility, managing pain, preventing complications, and promoting independence and quality of life."
     }
@@ -69,7 +70,7 @@ export default function Client() {
    <>
     <HeroSection heroSectionData={heroSectionData}/>
     <ImageContent ImageContentData={ImageContentData}/>
-    <Treatment
+    <Treatment id="treatments" 
     treatmentType="with_links"
     bg="gray_bg"
     title="Comprehensive Rehabilitation Services"

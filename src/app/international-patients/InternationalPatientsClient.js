@@ -21,12 +21,10 @@ const stats = [
     {
     icon:"/assets/images/medical-opinion.svg",
     title:"Medical Opinion",
-    link:"/"
   },
   {
     icon:"/assets/images/cost-estimation.svg",
     title:"Cost Estimation",
-    link:"/"
   },
   {
     icon:"/assets/images/doctor.svg",
@@ -36,19 +34,15 @@ const stats = [
     {
     icon:"/assets/images/visa.svg",
     title:"Visa & Travel",
-    link:"/"
   },
     {
     icon:"/assets/images/stay.svg",
     title:"Assistance for Stay",
-    link:"/"
   },
     {
     icon:"/assets/images/la.svg",
     title:"Language Assistance",
-    link:"/"
   },
-
 
 ]
 
@@ -234,12 +228,19 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
       }
     </div>
     <div className={style.stats} data-aos="fade-left">
-      {stats.map((item,index)=>(
-        <Link key={index} href={item.link} className={style.card} >
-          <Image src={item.icon} width={40} height={40} alt={item.title}/>
-          <p className="white_text">{item.title}</p>
+      {stats.map((item, index) => (
+    item.link ? (
+        <Link key={index} href={item.link} className={style.card}>
+            <Image src={item.icon} width={40} height={40} alt={item.title} />
+            <p className="white_text">{item.title}</p>
         </Link>
-      ))}
+    ) : (
+        <button key={index} type="button" className={style.card} onClick={(e) => scrollToServices(e, "book")}>
+            <Image src={item.icon} width={40} height={40} alt={item.title} />
+            <p className="white_text">{item.title}</p>
+        </button>
+    )
+))}
     </div>
 
 </div>
@@ -256,7 +257,11 @@ export default function InternationalPatientsClient({deptData, allTestimonials, 
                 <div className={style.para}>
                 <p>Travelling abroad for medical treatment involves important decisions, from choosing the right specialist to planning your visit. At Rela Hospital, our dedicated international patient team helps you navigate each step by connecting you with the right doctors and medical services, understanding your healthcare needs, and providing guidance and practical assistance throughout your treatment journey.</p>
                     </div>
-                    <Button classname="orange_btn" text="Request a Medical Opinion" link="#book"/>
+                   
+                    <button type="button" className="common_btn orange_btn" onClick={(e) => scrollToServices(e, "book")}>
+    Request a Medical Opinion
+    <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt="" />
+</button>  
 
             </div>
         </div>

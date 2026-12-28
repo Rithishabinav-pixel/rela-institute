@@ -9,7 +9,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Department of Arthroplasty (Joint Replacement)",
         content:"All contemporary surgical methods in total joint replacement with the most advanced techniques like computer navigation will be offered on an outpatient/ short stay basis using accelerated rehabilitation and pain management protocols.",
         image:"../department-images/arthroplasty-joint-replacement/department-of-arthroplasty.png",
-        expertLink:""
+        expertLink:"/department/arthroplasty-joint-replacement/team"
     }
 
     const ImageContentData = {
@@ -44,10 +44,10 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType=""
       title="Treatments and Procedures"
-      text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed maximus volutpat fermentum. Quisque pulvinar nisl tellus. Nulla facilisi. Ut sit amet justo metus."
+      text="Our joint replacement procedures combine surgical precision with personalised care to improve joint function, ease discomfort and support a smoother recovery."
       treatmentData={treatmentData}/>
     </>
   );

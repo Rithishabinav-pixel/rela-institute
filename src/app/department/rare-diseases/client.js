@@ -10,7 +10,7 @@ const heroSectionData = {
     title:"Where Rare Diseases Meet Rare Expertise",
     content:"At Rela Hospital’s Centre of Excellence for Rare Diseases, we believe rare conditions deserve extraordinary care delivered with empathy, precision, and multidisciplinary strength.",
     image:"../department-images/rare-diseases/where-rare-diseases-meet-rare-expertise.png",
-    expertLink:""
+    expertLink:"/doctors"
 }
 
 const ImageContentData = {
@@ -69,7 +69,7 @@ export default function Client() {
     <>
       <HeroSection heroSectionData={heroSectionData}/>
       <ImageContent ImageContentData={ImageContentData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType="with_links"
       bg="gray_bg"
       title="Diseases and Conditions"

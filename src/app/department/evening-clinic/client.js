@@ -60,7 +60,7 @@ export default function Client({doctorsData, teamLink}) {
       <DoctorsSlider link={teamLink}
       title="Our Experts"
       doctorsData={doctorsData}/>
-      <Specialities bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
+      <Specialities id="specialities" bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
     </>
   );
 }

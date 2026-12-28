@@ -12,7 +12,7 @@ const heroSectionData = {
     title:"Department Of Bariatric & Metabolic Surgery",
     content:"Bariatric surgery works in various methods, including limiting the quantity of food a stomach can contain and decreasing the body's capability to absorb nutrients or a mixture of both.",
     image:"../department-images/bariatric-metabolic-surgery/department-of-bariatric-&-metabolic-surgery.png",
-    expertLink:`${DEPT_URL}/team`
+    expertLink:`/doctors`
 }
 
 const ImageContentData = {
@@ -118,7 +118,7 @@ export default function Client({doctorsData, teamLink}) {
       title="Our Experts"
       text="Meet and talk to our experts !"
       doctorsData={doctorsData}/>
-      <Treatment
+      <Treatment id="treatments" 
       treatmentType="with_links"
       bg="gray_bg"
       title="Treatments and Procedures"
