@@ -45,6 +45,11 @@ export default function DoctorEditForm({
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState('')
 
+  const handleRemoveImage = () => {
+    setImage('')
+    setImageError('')
+  }
+
   const handleImageChange = async (event) => {
     const file = event.target.files?.[0]
     if (!file) return
@@ -226,6 +231,16 @@ export default function DoctorEditForm({
           </span>
           <div>
             <input type="file" accept="image/png,image/jpeg,image/webp" onChange={handleImageChange} />
+            {image && (
+              <button
+                type="button"
+                className={style.secondaryButton}
+                style={{ marginLeft: '8px' }}
+                onClick={handleRemoveImage}
+              >
+                Remove Image
+              </button>
+            )}
             {imageUploading && <p className={style.hint}>Uploading…</p>}
             {imageError && <p className={style.hint} style={{ color: '#c0392b' }}>{imageError}</p>}
             {!imageError && !imageUploading && (
