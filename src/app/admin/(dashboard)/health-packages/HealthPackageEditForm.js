@@ -35,6 +35,7 @@ export default function HealthPackageEditForm({ mode, pkg }) {
   const [gender, setGender] = useState(pkg?.gender ?? '')
   const [fastingFor, setFastingFor] = useState(pkg?.fastingFor ?? '')
   const [reportsWithin, setReportsWithin] = useState(pkg?.reportsWithin ?? '')
+  const [notes, setNotes] = useState(pkg?.notes ?? '')
   const [faqs, setFaqs] = useState(pkg?.faqs?.length ? pkg.faqs : [])
   const [packageImage, setPackageImage] = useState(pkg?.packageImage ?? '')
   const [imageUploading, setImageUploading] = useState(false)
@@ -105,6 +106,7 @@ export default function HealthPackageEditForm({ mode, pkg }) {
       gender,
       fastingFor,
       reportsWithin,
+      notes,
       faqs,
       packageImage,
       metaTitle,
@@ -226,6 +228,13 @@ export default function HealthPackageEditForm({ mode, pkg }) {
         <div className={style.field}>
           <label className={style.label}>Reports Within</label>
           <input className={style.input} placeholder="0.5" value={reportsWithin} onChange={(e) => setReportsWithin(e.target.value)} />
+        </div>
+      </div>
+
+      <div className={style.formRow}>
+        <div className={style.field}>
+          <label className={style.label}>Notes</label>
+          <input className={style.input} value={notes} onChange={(e) => setNotes(e.target.value)} />
         </div>
       </div>
 

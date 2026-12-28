@@ -21,7 +21,7 @@ export default function Footer() {
     const [activeMenu,setActiveMenu] = useState();
 
     const showMenu = (i) =>{
-        activeMenu===i?setActiveMenu(null):setActiveMenu(i)       ;
+        activeMenu===i?setActiveMenu(null):setActiveMenu(i);
     }
 
     
@@ -132,8 +132,8 @@ export default function Footer() {
         </div>
 
         <p className='white_text'>
-            Rela Hospital is a multispeciality and quaternary care hospital in Chennai, providing advanced care across liver transplantation, critical care, cardiac sciences, cancer care, Neuro Sciencess, orthopaedics, women’s health, paediatrics and other medical specialities.
-        </p>
+Rela Hospital is a Leading Multispeciality Hospital in Chennai, bringing together advanced medical technology, innovative treatment approaches and specialised clinical expertise to deliver comprehensive care across a wide range of medical disciplines.
+</p>
 
 
     </div>

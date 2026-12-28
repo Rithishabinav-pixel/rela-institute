@@ -35,6 +35,7 @@ async function getTestimonialSearchEntriesUncached() {
 
 async function getDoctorSearchEntriesUncached() {
   const rows = await prisma.doctor.findMany({
+    where: { isActive: true },
     select: {
       name: true,
       slug: true,

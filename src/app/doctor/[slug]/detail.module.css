@@ -93,7 +93,9 @@
 
 .doctorProfile .container .docContent hr{
     margin: 24px 0;
-    background-color: #C3C3C3;
+    background-color: rgba(0, 0, 0, 0.075);
+    border: none;
+    height: 1px;
 }
 
 

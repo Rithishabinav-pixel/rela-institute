@@ -273,6 +273,7 @@ const mediaArticleDetailSelect = {
           name: true,
           image: true,
           position: true,
+          isActive: true,
           speciality: { select: { id: true, departmentId: true, name: true } },
         },
       },
@@ -342,7 +343,12 @@ function serializeMediaArticleDetail(article) {
     pageLink: article.pageLink,
     content: sanitizeRichHtml(article.content),
     departments: article.departments.map((link) => link.department),
-    doctors: article.doctors.map((link) => link.doctor),
+    doctors: article.doctors
+      .filter((link) => link.doctor.isActive)
+      .map((link) => {
+        const { isActive, ...doctor } = link.doctor
+        return doctor
+      }),
     gallery: article.gallery,
   }
 }

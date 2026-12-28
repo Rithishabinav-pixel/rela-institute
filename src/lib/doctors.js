@@ -205,6 +205,7 @@ const doctorDetailSelect = {
   position: true,
   mainPosition: true,
   image: true,
+  isActive: true,
   speciality: { select: { id: true, departmentId: true, name: true } },
   departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
   tabs: { orderBy: { sortOrder: 'asc' }, select: { id: true, heading: true, content: true, sortOrder: true } },
@@ -243,6 +244,7 @@ function normalizeDoctorNamePrefix(name) {
 
 export const DOCTOR_GLOBAL_ORDER = [{ sortOrder: 'asc' }, { id: 'asc' }]
 export const CLINICAL_HEAD_ORDER = [{ sortOrder: 'asc' }, { id: 'asc' }]
+export const ACTIVE_DOCTOR_WHERE = { isActive: true }
 
 export function clinicalHeadsCacheTag(departmentSlug) {
   return `clinical-heads:${departmentSlug}`
@@ -291,6 +293,7 @@ async function listDoctorsPublicUncached(search, departmentId) {
 
   const doctors = await prisma.doctor.findMany({
     where: {
+      ...ACTIVE_DOCTOR_WHERE,
       ...(trimmedSearch ? { name: { contains: trimmedSearch, mode: 'insensitive' } } : {}),
       ...(deptId
         ? { departments: { some: { department: { departmentId: deptId } } } }
@@ -318,7 +321,7 @@ async function listDoctorsByDepartmentSlugUncached(departmentSlug) {
   if (!department) return []
 
   const doctors = await prisma.doctor.findMany({
-    where: doctorsInDepartmentWhere(department.id),
+    where: { AND: [ACTIVE_DOCTOR_WHERE, doctorsInDepartmentWhere(department.id)] },
     orderBy: DOCTOR_GLOBAL_ORDER,
     select: doctorCardSelect,
   })
@@ -341,7 +344,7 @@ async function listDepartmentTeamDoctorsUncached(departmentSlug) {
 
   const [doctors, clinicalHeads] = await Promise.all([
     prisma.doctor.findMany({
-      where: doctorsInDepartmentWhere(department.id),
+      where: { AND: [ACTIVE_DOCTOR_WHERE, doctorsInDepartmentWhere(department.id)] },
       orderBy: DOCTOR_GLOBAL_ORDER,
       select: doctorCardSelect,
     }),
@@ -384,7 +387,7 @@ async function resolveDoctorArticleCards(doctorArticles) {
 
 async function getDoctorBySlugPublicUncached(slug) {
   const doctor = await prisma.doctor.findUnique({ where: { slug }, select: doctorDetailSelect })
-  if (!doctor) return null
+  if (!doctor || !doctor.isActive) return null
 
   return {
     id: doctor.id,
@@ -436,6 +439,7 @@ export async function listDoctorsAdmin({ search = '', page: requestedPage = 1, p
         mainPosition: true,
         showInHomepage: true,
         quickSearch: true,
+        isActive: true,
         speciality: { select: { id: true, departmentId: true, name: true } },
         departments: { select: { department: { select: { id: true, departmentId: true, name: true } } } },
       },
@@ -661,7 +665,7 @@ export async function deleteDoctorAdmin(id) {
   return deleted
 }
 
-const TOGGLEABLE_DOCTOR_FIELDS = new Set(['showInHomepage', 'quickSearch'])
+const TOGGLEABLE_DOCTOR_FIELDS = new Set(['showInHomepage', 'quickSearch', 'isActive'])
 
 export async function toggleDoctorField(id, field, value) {
   if (!TOGGLEABLE_DOCTOR_FIELDS.has(field)) {
@@ -671,7 +675,7 @@ export async function toggleDoctorField(id, field, value) {
   const doctor = await prisma.doctor.update({
     where: { id },
     data: { [field]: Boolean(value) },
-    select: { id: true, slug: true, showInHomepage: true, quickSearch: true },
+    select: { id: true, slug: true, showInHomepage: true, quickSearch: true, isActive: true },
   })
 
   revalidateDoctorPaths([doctor.slug])
@@ -681,7 +685,7 @@ export async function toggleDoctorField(id, field, value) {
 
 async function getQuickSearchDepartmentsUncached() {
   const links = await prisma.doctorDepartment.findMany({
-    where: { doctor: { quickSearch: true } },
+    where: { doctor: { quickSearch: true, isActive: true } },
     select: { department: { select: { id: true, departmentId: true, name: true } } },
   })
 
@@ -707,7 +711,7 @@ export async function getQuickSearchDepartments() {
 
 async function getHomepageDoctorCardsUncached() {
   const doctors = await prisma.doctor.findMany({
-    where: { showInHomepage: true },
+    where: { showInHomepage: true, isActive: true },
     orderBy: DOCTOR_GLOBAL_ORDER,
     select: { slug: true, name: true, image: true, position: true, mainPosition: true, speciality: { select: { name: true } } },
   })

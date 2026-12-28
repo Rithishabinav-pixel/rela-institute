@@ -3,7 +3,7 @@ import style from './doctorCard.module.css'
 import Image from 'next/image'
 import Link from 'next/link'
 
-export default function DoctorCard({doctor,cardStyle,type,onClick}) {
+export default function DoctorCard({doctor,cardStyle,type,onClick,disableLink}) {
    
   return (
     <div className={`${style.doctorCard} ${style[cardStyle]}`} >
@@ -22,32 +22,25 @@ export default function DoctorCard({doctor,cardStyle,type,onClick}) {
     <p className={style.position}>{doctor.mainPosition ?? doctor.position}</p>
 </div>
 
-{type === "popup" ? (
-    <button
-        type="button"
-        onClick={onClick}
-        aria-label={doctor.name ? `View ${doctor.name}'s profile` : "View profile"}
-    >
-        <Image
-            src="/assets/images/doctor-arrow.svg"
-            width={40}
-            height={40}
-            alt=""
-        />
-    </button>
-) : (
-    doctor.link && (
-        <Link
-            href={doctor.link}
-            aria-label={doctor.name ? `View ${doctor.name}'s profile` : "View doctor profile"}
+
+{!disableLink && (
+    type === "popup" ? (
+        <button
+            type="button"
+            onClick={onClick}
+            aria-label={doctor.name ? `View ${doctor.name}'s profile` : "View profile"}
         >
-            <Image
-                src="/assets/images/doctor-arrow.svg"
-                width={40}
-                height={40}
-                alt=""
-            />
-        </Link>
+            <Image src="/assets/images/doctor-arrow.svg" width={40} height={40} alt="" />
+        </button>
+    ) : (
+        doctor.link && (
+            <Link
+                href={doctor.link}
+                aria-label={doctor.name ? `View ${doctor.name}'s profile` : "View doctor profile"}
+            >
+                <Image src="/assets/images/doctor-arrow.svg" width={40} height={40} alt="" />
+            </Link>
+        )
     )
 )}
 

@@ -16,6 +16,7 @@ import DoctorsSlider from '@/app/components/DepartmentComponents/DoctorsSlider/D
 import Treatment from '@/app/components/DepartmentComponents/Treatment/Treatment'
 import ContentListBg from '@/app/components/DepartmentComponents/ContentListBg/ContentListBg'
 import Awards from '@/app/components/DepartmentComponents/Awards/Awards'
+import Specialities from '@/app/components/DepartmentComponents/Specialities/Specialities'
 
  const heroSectionData = {
         title:"Find the Right Care<br/><span>for Your Liver</span>",
@@ -427,13 +428,13 @@ const ContentListBgData = {
 
 
 const CtaData2 = {
-        title:"Need help finding <br/><span>the right specialist?</span>",
-        content:"Our team can guide you towards an appropriate consultation based on your condition and medical needs.",
-        link:"https://appointments.relainstitute.com/",
-        linkText:"Book an Appointment",
-        desktopImage:"your-care.svg",
-        mobileImage:"your-care-m.svg"
-    }
+    title: "Infrastructure &<br/><span>Technology</span>",
+    content: "Explore our advanced medical technology, modern facilities and specialised infrastructure designed to support comprehensive patient care.",
+    link: "/department/institute-of-liver-disease-transplantation/infrastructure-and-technology",
+    linkText: "Explore Our Infrastructure",
+    desktopImage: "your-care.svg",
+    mobileImage: "your-care-m.svg"
+}
 
     const CtaData3 = {
         title:"Have Questions About Liver<br/><span> Transplantation?</span>",
@@ -452,6 +453,59 @@ const CtaData2 = {
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"
     }
+
+    const SpecialitiesData = {
+  title:"Specialities",
+  text:"Explore our specialised Liver disease transplantation services, delivered by experienced teams using advanced technology and a comprehensive approach to heart care.",
+  buttonLink:"",  
+  lists: [
+    {
+        icon: "/assets/department-icons/robotic-surgery.svg",
+        title: "Robotic Surgery",
+        link: "/department/robotic-surgery"
+    },
+    {
+        icon: "/assets/department-icons/hpb-surgery-liver-transplantation.svg",
+        title: "HPB Surgery & Liver Transplantation",
+        link: "/department/hpb-surgery-liver-transplantation"
+    },
+    {
+        icon: "/assets/department-icons/paediatric-hpb-surgery-liver-transplantation.svg",
+        title: "Paediatric HPB Surgery & Liver Transplantation",
+        link: "/department/institute-of-liver-disease-transplantation/paediatric-liver-transplantation"
+    },
+    {
+        icon: "/assets/department-icons/hepatology-medical-gastroenterology.svg",
+        title: "Hepatology & Medical Gastroenterology",
+        link: "/department/hepatology-medical-gastroenterology"
+    },
+    {
+        icon: "/assets/department-icons/paediatric-gastroenterology-hepatology-and-transplantation.svg",
+        title: "Paediatric Gastroenterology, Hepatology and Transplantation",
+        link: "/department/paediatric-gastroenterology-hepatology-and-transplantation"
+    },
+    {
+        icon: "/assets/department-icons/abdominal-trauma.svg",
+        title: "Abdominal Trauma",
+        link: "/department/abdominal-trauma"
+    },
+    {
+        icon: "/assets/department-icons/liver-anaesthesia-and-intensive-care.svg",
+        title: "Liver Anaesthesia and Intensive Care",
+        link: "/department/liver-anaesthesia-and-intensive-care"
+    },
+    {
+        icon: "/assets/department-icons/transfusion-medicine.svg",
+        title: "Transfusion medicine",
+        link: "/department/transfusion-medicine"
+    },
+    {
+        icon: "/assets/department-icons/pancreatic-transplantation.svg",
+        title: "Pancreatic Transplantation",
+        link: "/department/pancreatic-transplantation"
+    }
+]
+  }
 
 export default function Clients({doctorsData, teamLink}) {
 
@@ -580,15 +634,15 @@ export default function Clients({doctorsData, teamLink}) {
 <IconBoxGrid bgType="gray_bg" IconBoxGridData={IconBoxGridData}  />
 
 <ContentWithBgRight ContentWithBgRightData={ContentWithBgRightData}/>
-
+ <Specialities id="specialities" bg={`gray_bg`} SpecialitiesData={SpecialitiesData}/>
 <Treatment id="treatments" 
 treatmentType="with_links"
-bg="gray_bg"
+cardBg={`gray_bg`}
 title="The Scope of Liver Care At Rela"
 text="Rela Institute of Liver Disease & Transplantation provides specialised care for liver, biliary and related conditions in adults and children, from medical management and surgery to liver transplantation."
 treatmentData={treatmentData}/>
 
-<Cta bg="gray_bg" CtaData={CtaData2} paddingTop={0}/>
+<Cta bg="" CtaData={CtaData2} paddingTop={0}/>
 
 {/* return section  */}
 <ContentListBg data={ContentListBgData}/>

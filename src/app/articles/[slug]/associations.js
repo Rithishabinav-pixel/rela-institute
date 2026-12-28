@@ -5,7 +5,7 @@ import { decodeEntities, getDepartmentIds, getDepartments, getDoctorIds, getWpDo
 const MATCHING_REVALIDATE_SECONDS = 3600
 
 async function listInternalDoctorsForMatchingUncached() {
-  return prisma.doctor.findMany({ select: { slug: true, name: true, image: true } })
+  return prisma.doctor.findMany({ where: { isActive: true }, select: { slug: true, name: true, image: true } })
 }
 
 const cachedListInternalDoctorsForMatching = unstable_cache(

@@ -313,6 +313,7 @@ export function createContentModule(config) {
             name: true,
             image: true,
             position: true,
+            isActive: true,
             speciality: { select: { id: true, departmentId: true, name: true } },
           },
         },
@@ -357,7 +358,12 @@ export function createContentModule(config) {
       pageLink: record.pageLink,
       content: sanitizeRichHtml(record.content),
       departments: record.departments.map((link) => link.department),
-      doctors: record.doctors.map((link) => link.doctor),
+      doctors: record.doctors
+        .filter((link) => link.doctor.isActive)
+        .map((link) => {
+          const { isActive, ...doctor } = link.doctor
+          return doctor
+        }),
       gallery: record.gallery,
     }
   }

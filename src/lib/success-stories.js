@@ -273,6 +273,7 @@ const successStoryDetailSelect = {
           name: true,
           image: true,
           position: true,
+          isActive: true,
           speciality: { select: { id: true, departmentId: true, name: true } },
         },
       },
@@ -339,7 +340,12 @@ function serializeSuccessStoryDetail(story) {
     pageLink: story.pageLink,
     content: sanitizeRichHtml(story.content),
     departments: story.departments.map((link) => link.department),
-    doctors: story.doctors.map((link) => link.doctor),
+    doctors: story.doctors
+      .filter((link) => link.doctor.isActive)
+      .map((link) => {
+        const { isActive, ...doctor } = link.doctor
+        return doctor
+      }),
     gallery: story.gallery,
   }
 }

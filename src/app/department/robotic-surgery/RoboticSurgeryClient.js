@@ -33,22 +33,22 @@ const healthCheckData = [
 
 const roboticCardData = [
     {
-        icon: "/assets/images/urology.svg",
+        icon: "/assets/department-icons/urology.svg",
         name: "Urology",
         link: "/department/urology"
     },
     {
-        icon: "/assets/images/urology.svg",
+        icon: "/assets/department-icons/obstetrics-and-gynaecology.svg",
         name: "Gynaecology",
         link: "/department/obstetrics-and-gynaecology"
     },
     {
-        icon: "/assets/images/urology.svg",
+        icon: "/assets/department-icons/hpb-surgery-liver-transplantation.svg",
         name: "HPB Surgery",
         link: "/department/hpb-surgery-liver-transplantation"
     },
     {
-        icon: "/assets/images/urology.svg",
+        icon: "/assets/department-icons/cancer-centre.svg",
         name: "Cancer Care",
         link: "/department/institute-of-cancer-centre"
     }

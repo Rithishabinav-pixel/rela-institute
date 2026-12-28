@@ -113,31 +113,30 @@ export default function DoctorsClient({ initial }) {
               <th>Image</th>
               <th>Name</th>
               <th>Education</th>
-              <th>Departments</th>
               <th>Speciality</th>
-              <th>Position</th>
               <th>Main Position</th>
               <th>Show in Homepage</th>
               <th>Quick Search</th>
+              <th>Status</th>
               <th></th>
             </tr>
           </thead>
           <tbody>
             {error && (
               <tr className={style.errorRow}>
-                <td colSpan={10}>{error}</td>
+                <td colSpan={9}>{error}</td>
               </tr>
             )}
 
             {!error && loading && doctors.length === 0 && (
               <tr className={style.stateRow}>
-                <td colSpan={10}>Loading doctors…</td>
+                <td colSpan={9}>Loading doctors…</td>
               </tr>
             )}
 
             {!error && !loading && doctors.length === 0 && (
               <tr className={style.stateRow}>
-                <td colSpan={10}>No doctors found.</td>
+                <td colSpan={9}>No doctors found.</td>
               </tr>
             )}
 
@@ -156,17 +155,7 @@ export default function DoctorsClient({ initial }) {
                   </td>
                   <td>{doctor.name}</td>
                   <td>{doctor.education}</td>
-                  <td>
-                    <div className={style.tagList}>
-                      {doctor.departments.map((department) => (
-                        <span key={department.id} className={style.tag}>
-                          {department.name}
-                        </span>
-                      ))}
-                    </div>
-                  </td>
                   <td>{doctor.speciality?.name}</td>
-                  <td>{doctor.position}</td>
                   <td>{doctor.mainPosition}</td>
                   <td>
                     <button
@@ -186,6 +175,16 @@ export default function DoctorsClient({ initial }) {
                       aria-label={`Include ${doctor.name} in Quick Search`}
                       className={`${style.toggle} ${doctor.quickSearch ? style.toggleOn : ''}`}
                       onClick={() => handleToggle(doctor, 'quickSearch')}
+                    />
+                  </td>
+                  <td>
+                    <button
+                      type="button"
+                      role="switch"
+                      aria-checked={doctor.isActive}
+                      aria-label={`Mark ${doctor.name} as ${doctor.isActive ? 'Inactive' : 'Active'}`}
+                      className={`${style.toggle} ${doctor.isActive ? style.toggleOn : ''}`}
+                      onClick={() => handleToggle(doctor, 'isActive')}
                     />
                   </td>
                   <td>

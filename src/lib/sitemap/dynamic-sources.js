@@ -10,7 +10,11 @@ import { prisma } from '../prisma.js'
 import { listArticlesForDoctorLinking } from '../articles.js'
 
 export async function getDoctorSitemapEntries() {
-  const rows = await prisma.doctor.findMany({ select: { slug: true, updatedAt: true } })
+  // Mirrors the `isActive: true` filter used by listDoctorsPublic / getDoctorBySlugPublic.
+  const rows = await prisma.doctor.findMany({
+    where: { isActive: true },
+    select: { slug: true, updatedAt: true },
+  })
   return rows.map((row) => ({ slug: row.slug, lastmod: row.updatedAt }))
 }
 

@@ -159,7 +159,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
         </div>
 
         <div className={style.image} data-aos="fade-left">
-            <Image src="/assets/images/adyar-feature-img.png" width={750} height={574} alt='Rela Clinic, Pallikaranai'/>
+            <Image src="/assets/images/pallikaranai-feature-img.png" width={750} height={574} alt='Rela Clinic, Pallikaranai'/>
         </div>
 
     </div>

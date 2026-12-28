@@ -10,22 +10,22 @@ import useSectionInView from '../components/UI/useSectionInView'
 
 const decisionsData = [
     {
-        icon: "/assets/images/automated.svg",
+        icon: "/assets/images/advanced-diagnostic-facilities.svg",
         title: "Advanced Diagnostic Facilities",
         text: "Modern laboratory, microbiology and radiology facilities support early detection and help doctors make informed treatment decisions."
     },
     {
-        icon: "/assets/images/stainer.svg",
+        icon: "/assets/images/comprehensive-organ-support.svg",
         title: "Comprehensive Organ Support",
         text: "Ventilators, dialysis systems and ECMO equipment provide specialised support for patients with complex medical needs."
     },
     {
-        icon: "/assets/images/test.svg",
+        icon: "/assets/images/bedside-diagnostic-technology.svg",
         title: "Bedside Diagnostic Technology",
         text: "Dedicated ultrasound, X-ray and echocardiogram equipment allow essential investigations to be performed within the ICU."
     },
     {
-        icon: "/assets/images/maldi.svg",
+        icon: "/assets/images/specialised-icu-infrastructure.svg",
         title: "Specialised ICU Infrastructure",
         text: "Individual patient cubicles, isolation facilities and specialised mattresses support patient comfort, safety and infection prevention."
     },

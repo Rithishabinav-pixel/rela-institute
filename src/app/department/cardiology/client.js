@@ -40,7 +40,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
   lists: [{
     icon:"/assets/images/sample-ceo-icon.svg",
     title:"Department of Paediatric Cardiology",
-    link:"/department/institute-of-cardiac-sciences/heart-transplantation"
+    link:"/department/paediatric-cardiology"
   },
   
     ]

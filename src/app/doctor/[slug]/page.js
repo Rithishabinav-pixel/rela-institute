@@ -1,4 +1,5 @@
 import React from "react";
+import { notFound } from "next/navigation";
 import style from "./detail.module.css";
 import DoctorCard from "@/app/components/UI/DoctorCard";
 import Button from "@/app/components/UI/Button";
@@ -42,13 +43,7 @@ export default async function Page({ params }) {
   }
 
   if (!doctor) {
-    return (
-      <section className={style.doctorProfile}>
-        <div className={`container ${style.container}`}>
-          <p>Doctor not found</p>
-        </div>
-      </section>
-    );
+    notFound();
   }
 
   const sliderTab = doctor.tabs.map((tab) => ({
@@ -130,6 +125,7 @@ export default async function Page({ params }) {
             <DoctorCard
               doctor={cardDoctor}
               cardStyle="doctorDetailCard"
+              disableLink={true}
             />
           </div>
         </div>

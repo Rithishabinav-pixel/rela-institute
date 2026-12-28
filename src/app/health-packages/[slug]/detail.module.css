@@ -42,6 +42,10 @@
     font-style: italic;
 }
 
+.packageDetail_section .container .content .detail .disclaimer.note{
+    margin-top: -16px;
+}
+
 .packageDetail_section .container .content .detail .cards{
     flex-wrap: wrap;
 }

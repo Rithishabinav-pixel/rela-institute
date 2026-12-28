@@ -59,6 +59,7 @@ model Doctor {
   specialityId   Int
   showInHomepage Boolean  @default(false)
   quickSearch    Boolean  @default(false)
+  isActive       Boolean  @default(true)
   sortOrder      Int      @default(0)
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
@@ -711,6 +712,7 @@ model HealthPackage {
   gender          String?
   fastingFor      String?
   reportsWithin   String?
+  notes           String?
   packageImage    String?
   metaTitle       String?
   metaDescription String?

@@ -554,6 +554,7 @@ const closeMenusOnNavClick = (e) => {
                 <li className={style.subMenuItem}> <Link href="/about-us/from-the-desk-of-prof-mohamed-rela">From the desk of Prof. Mohamed Rela </Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/leadership-team">Leadership Team</Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/about-us/awards-honors">Awards</Link>  </li>
+                <li className={style.subMenuItem}> <Link href="/infrastructure">Infrastructure</Link>  </li>
                 <li className={style.subMenuItem}> <Link href="/academics">Academics</Link>  </li>
                  {laptop && 
             <li className={style.menuItem}> <Link href="/locations">Location</Link> </li>

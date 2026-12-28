@@ -62,7 +62,7 @@ export default function PackageDetailClient({ pkg, explorePackages }) {
 {/* disclaimer */}
                         {pkg.disclaimer && <p className={style.disclaimer}>*{pkg.disclaimer}</p>}
 {/* note  */}
-<p className={style.disclaimer}>Note: </p>
+                        {pkg.notes && <p className={`${style.disclaimer} ${style.note}`}>*{pkg.notes}</p>}
                     </div>
 
                     {/* package image  */}
