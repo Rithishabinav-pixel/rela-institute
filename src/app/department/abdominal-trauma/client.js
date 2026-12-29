@@ -9,7 +9,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
 
 
  const heroSectionData = {
-        title:"Pediatric Surgery and Urology",
+        title:"Department Of Abdominal Trauma",
         content:"A plethora of reasons can cause abdominal trauma. Injury may be confined to the abdominal area or accompanied by multi-system trauma. The nature and severity of the damage depend on the forces involved.",
         image:"../department-images/abdominal-trauma/pediatric-surgery-and-urology.png",
         expertLink:"/department/abdominal-trauma/team"
