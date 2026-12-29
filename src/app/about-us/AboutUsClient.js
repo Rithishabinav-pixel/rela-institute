@@ -251,7 +251,7 @@ export default function page() {
 <div className={style.animatesContainer}>
     <AboutAnimation/>
     {mobile && 
-    <Image className={style.mobileImg} src="/assets/images/rela-text-mobile.svg" width={1916} height={598} alt=''/>
+    <Image className={style.mobileImg} src="/assets/images/rela-text-mobile.svg" width={393} height={394} alt=''/>
     }
 </div>
 

@@ -132,7 +132,7 @@ export default function Footer() {
         </div>
 
         <p className='white_text'>
-Rela Hospital is a Leading Multispeciality Hospital in Chennai, bringing together advanced medical technology, innovative treatment approaches and specialised clinical expertise to deliver comprehensive care across a wide range of medical disciplines.
+Rela Hospital is a Leading Multispeciality Hospital in Chennai, bringing together advanced medical technology, innovative treatment approaches and specialised clinical expertise to deliver comprehensive care across a wide range of medical disciplines. With advanced robotic surgery systems and technology-driven innovations, we continue to explore new possibilities in precision-led patient care.
 </p>
 
 

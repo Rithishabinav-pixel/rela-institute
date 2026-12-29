@@ -1,7 +1,7 @@
 import React from 'react'
 import style from './ReleaseSection.module.css'
 import Button from '../../UI/Button'
-import Image from 'next/image'
+import ArticleImage from '../../ArticleImage'
 import DepartmentImageDimensions from '../DepartmentImageDimensions/DepartmentImageDimensions'
 
 // items: [{ id, image, title, link }]. seeAllLink is optional — when the category's
@@ -28,7 +28,7 @@ export default function ReleaseSection({ title, bg, items, seeAllLink }) {
 <div className={style.card} key={item.id}>
     <div className={style.top}>
         {/* feature image  */}
-        <Image className={style.featureImg} src={item.image} width={360} height={202} alt={item.title}/>
+        <ArticleImage className={style.featureImg} src={item.image} width={360} height={202} alt={item.title}/>
         {/* Temporary department image dimension label */}
         <DepartmentImageDimensions sizes={[{ width: 360, height: 202 }]} />
         {/* title  */}

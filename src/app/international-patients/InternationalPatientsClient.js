@@ -14,7 +14,6 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import DepartmentCard from '../components/UI/DepartmentCard'
 import TestimonialSection from '../components/TestimonialSection/TestimonialSection'
-import SecondOpinionForm from '../components/SecondOpinionForm/SecondOpinionForm'
 import InternationalPatientsForm from '../components/InternationalPatientsForm/InternationalPatientsForm'
 
 const stats = [

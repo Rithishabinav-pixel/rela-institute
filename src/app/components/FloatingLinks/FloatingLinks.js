@@ -8,6 +8,7 @@ import Link from 'next/link'
 export default function FloatingLinks() {
 
 const [mobile,setMobile] = useState(false);
+const [showMenu,setShowMenu] = useState(false);
 
 useEffect(()=>{
 const checkDevice = () =>{
@@ -17,6 +18,25 @@ checkDevice();
 window.addEventListener("resize",checkDevice);
 return(()=>window.removeEventListener("resize",checkDevice))
 },[])
+
+useEffect(() => {
+    let lastScrollY = window.scrollY;
+
+    const handleScroll = () => {
+        const currentScrollY = window.scrollY;
+
+        setShowMenu(currentScrollY > 100 && currentScrollY < lastScrollY);
+
+        lastScrollY = currentScrollY;
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => window.removeEventListener("scroll", handleScroll);
+}, []);
+
+if (!showMenu) return null;
+
 
   return (
 <>

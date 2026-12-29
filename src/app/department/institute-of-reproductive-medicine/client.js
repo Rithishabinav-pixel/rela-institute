@@ -18,7 +18,7 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         const ImageContentData = {
         image:"../department-images/institute-of-reproductive-medicine/department-overview.png",
         title:"Department Overview",
-        text:"Rela Institute has set up a state-of-the-art Institute of Reproductive Medicine that provides exceptional Fertility care. We have teamed up with GBR Fertility who has 15 years of experience to provide service at Institute of Reproductive Medicine. Our Reproductive Medicine department provides advanced treatments like PGD, PGS, ERA etc., for our patients who come in advanced age and stage with multiple complications. Expectant mothers who have conceived through assisted reproductive techniques like IVF & ICSI treatment and having other health issues like previous multiple miscarriages, genetic issues, high blood pressure, diabetes, bleeding disorders, thalassemia, etc. needs comprehensive care."
+        text:"Rela Institute has set up a state-of-the-art Institute of Reproductive Medicine that provides exceptional Fertility care. We have teamed up with Fertility who has 15 years of experience to provide service at Institute of Reproductive Medicine. Our Reproductive Medicine department provides advanced treatments like PGD, PGS, ERA etc., for our patients who come in advanced age and stage with multiple complications. Expectant mothers who have conceived through assisted reproductive techniques like IVF & ICSI treatment and having other health issues like previous multiple miscarriages, genetic issues, high blood pressure, diabetes, bleeding disorders, thalassemia, etc. needs comprehensive care."
     }
 
     const SpecialitiesData = {

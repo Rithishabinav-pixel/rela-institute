@@ -456,6 +456,8 @@ color: white;
     width: calc(33.33% - 20px);
 }
 
+
+
 .menuTabContent .menuColumn .menuColumnHeading{
     font-size: 16px;
     line-height: 24px;
@@ -513,7 +515,32 @@ color: white;
 
 /* laptop */
 
+@media screen and (min-width:1201px) and (max-width:1500px)  {
+ .menuTabContent .menuColumn.childrenColumn0{
+    width: calc(60% - 15px);
+}
+
+ .menuTabContent .menuColumn.childrenColumn0 ul{
+    display: flex;
+    flex-flow: column wrap;
+    height: 280px;
+ }
+
+  .menuTabContent .menuColumn.childrenColumn0 ul li{
+    width: calc(50% - 15px);
+  }
+
+.menuTabContent .menuColumn.childrenColumn1,
+.menuTabContent .menuColumn.childrenColumn2,
+.menuTabContent .menuColumn.childrenColumn3{
+    width: calc(40% - 15px);
+}
+}
+
+
 @media screen and (max-width:1500px) {
+
+   
 
     .navigations .container nav ul li a.hasMenu{
     padding-right: 26px

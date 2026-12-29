@@ -103,7 +103,7 @@ export default function Page() {
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Rely on <span>Rela</span> for Liver Disease <span>Management</span></h1>
-            <p className="white_text">At Rela Institute of Liver Disease &amp; Transplantation (RILDT), our values are rooted in compassion, excellence, and innovation.</p>
+            <p className="white_text">At Rela Institute of Liver Disease &amp; Transplantation  our values are rooted in compassion, excellence, and innovation.</p>
 
             <div style={{ marginTop: "16px" }}>
               <StatCounterRow stats={stats} light />
@@ -140,7 +140,7 @@ export default function Page() {
         <div className="container section_container">
           <div className={`${style.contentHalf} top_heading left`} data-aos="fade-right">
             <h2 className="common_heading">Why <span>Rela Hospital?</span></h2>
-            <p>Rela Institute of Liver Disease &amp; Transplantation (RILDT), the best liver center in India, offers state-of-the-art medical care together with compassionate support, home to the largest intensive care unit in the world for liver patients, with NABH and ISO accreditations.</p>
+            <p>Rela Institute of Liver Disease &amp; Transplantation  the best liver center in India, offers state-of-the-art medical care together with compassionate support, home to the largest intensive care unit in the world for liver patients, with NABH and ISO accreditations.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
             <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/450-bed.png" alt="Rela Hospital infrastructure" width={600} height={420} />

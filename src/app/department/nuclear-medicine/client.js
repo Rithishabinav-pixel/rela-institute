@@ -18,7 +18,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Department Of Nuclear Medicine & Theranostics",
         content:"The Department of Nuclear Medicine and Theranostics at Rela Hospital brings together molecular imaging, radionuclide therapy, and multidisciplinary clinical decision-making within a single continuum — from initial diagnosis and staging, through personalised treatment planning and therapy, to structured response assessment.",
         image:"../department-images/nuclear-medicine/department-of-nuclear-medicine-&-theranostics.png",
-        expertLink:"/doctors"
+        expertLink:"/department/nuclear-medicine/team"
     }
 
     const ImageContentData = {

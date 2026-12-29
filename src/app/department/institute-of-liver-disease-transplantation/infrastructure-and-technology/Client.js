@@ -30,7 +30,7 @@ export default function Client() {
   </div>
 
   <p>
-    At the Rela Institute of Liver Disease & Transplantation (RILDT), our infrastructure is built to meet
+    At the Rela Institute of Liver Disease & Transplantation  our infrastructure is built to meet
     the highest global standards of safety, precision, and excellence in liver care. Every component of
     our ecosystem, from critical care to surgical technology, is designed to support complex treatments
     with unmatched reliability.

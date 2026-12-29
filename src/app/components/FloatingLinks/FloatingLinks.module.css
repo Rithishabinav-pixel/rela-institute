@@ -48,7 +48,16 @@
     width: 100%;
     left: 0;
     bottom: 0;
-    z-index: 9;
+    z-index: 8;
+    animation: show 0.3s forwards;
+    transform: translateY(100%);
+    transition: 0.3s all;
+}
+
+@keyframes show {
+    to{
+transform: translateY(0);
+    }
 }
 
 .mobilewidget .card{

@@ -3,7 +3,7 @@
 import React, { useState } from 'react'
 import Image from 'next/image'
 
-export default function ArticleImage({ src, alt, width = 360, height = 202, fallback = '/assets/images/sample-article-img.png' }) {
+export default function ArticleImage({ src, alt, width = 360, height = 202, fallback = '/assets/images/sample-article-img.png', className }) {
   const [failed, setFailed] = useState(false)
 
   const detectEarlyError = (img) => {
@@ -17,6 +17,7 @@ export default function ArticleImage({ src, alt, width = 360, height = 202, fall
       width={width}
       height={height}
       alt={alt || ''}
+      className={className}
       onError={() => setFailed(true)}
     />
   )

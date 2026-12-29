@@ -93,26 +93,12 @@ const womenMenu = {
     { label: "Lactation Counselling", link: "/department/women-childrens-hospital/lactation-counselling" },
     { label: "Antenatal Classes", link: "/department/women-childrens-hospital/antenatal-classes" },
   ],
-  "Cosmetology": [
-    { label: "Cosmetology", link: "/doctors" },
-  ],
-
-  "Breast Care": [
-    { label: "Breast Care", link: "/doctors" },
-  ],
-  "Gynaecology": [
-    { label: "Gynaecology", link: "/doctors" },
-    { label: "Robotic Surgeries", link: "/department/women-childrens-hospital/robotic-surgeries" },
-    { label: "Laparoscopic Surgeries", link: "/department/women-childrens-hospital/laparoscopic-surgeries" },
-    { label: "Endoscopic Surgeries", link: "/department/women-childrens-hospital/endoscopic-surgeries" },
-    { label: "Uro-Gynecology", link: "/department/women-childrens-hospital/uro-gynecology" },
-    { label: "Gynae-Oncology", link: "/department/women-childrens-hospital/gynae-oncology" },
-  ],
-   "Fetal Medicine": [
+  "Allied Specialities": [
     { label: "Fetal Medicine", link: "/department/fetal-medicine" },
+    { label: "Cosmetology", link: "/department" },
+    { label: "Breast Care", link: "/department" },
   ],
-
-  "Reproductive Medicine": [
+   "Reproductive Medicine": [
     { label: "Reproductive Medicine", link: "/department/institute-of-reproductive-medicine" },
     { label: "Ovulation Induction", link: "/department/women-childrens-hospital/ovulation-induction" },
     { label: "In Vitro Fertilization (IVF) Treatment", link: "/department/institute-of-reproductive-medicine/in-vitro-fertilization-ivf-treatment" },
@@ -124,13 +110,19 @@ const womenMenu = {
     { label: "Infertility", link: "/department/women-childrens-hospital/infertility" },
   ],
 
- 
-
+  "Gynaecology": [
+    { label: "Robotic Surgeries", link: "/department/women-childrens-hospital/robotic-surgeries" },
+    { label: "Laparoscopic Surgeries", link: "/department/women-childrens-hospital/laparoscopic-surgeries" },
+    { label: "Endoscopic Surgeries", link: "/department/women-childrens-hospital/endoscopic-surgeries" },
+    { label: "Uro-Gynecology", link: "/department/women-childrens-hospital/uro-gynecology" },
+    { label: "Gynae-Oncology", link: "/department/women-childrens-hospital/gynae-oncology" },
+  ],
 
 };
 
 const childrenMenu = {
   "Paediatric Specialities": [
+    { label: "General Paediatrics", link: "/department/institute-of-advanced-paediatrics/general-paediatrics" },
     { label: "Paediatric Gastroenterology & Hepatology", link: "/department/institute-of-advanced-paediatrics/paediatric-gastroenterology-hepatology-and-transplantation" },
     { label: "Paediatric Hematology", link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" },
     { label: "Paediatric Hemato Oncology", link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" },
@@ -143,6 +135,7 @@ const childrenMenu = {
     { label: "Paediatric Orthopaedics", link: "/department/paediatric-orthopaedics-2" },
     { label: "Paediatric Trauma", link: "/department/paediatric-trauma" },
     { label: "Pediatric Surgery and Urology", link: "/department/institute-of-advanced-paediatrics/pediatric-surgery-and-urology" },
+    { label: "Paediatric Faciomaxillary Surgery", link: "/department/women-childrens-hospital/paediatric-faciomaxillary-surgery" },
   ],
 
   "Paediatrics Transplantation": [
@@ -153,14 +146,7 @@ const childrenMenu = {
     { label: "Paediatric Bone Marrow Transplantation", link: "/department/institute-of-advanced-paediatrics/paediatric-haematology-oncology-bone-marrow-transplantation" },
     { label: "Paediatric Kidney Transplantation", link: "/department/renal-transplantation" },
     { label: "Paediatric Small Bowel Transplantation", link: "/department/women-childrens-hospital/paediatric-small-bowel-transplantation" },
-  ],
-
-  "Paediatric Faciomaxillary Surgery": [
-    { label: "Paediatric Faciomaxillary Surgery", link: "/department/women-childrens-hospital/paediatric-faciomaxillary-surgery" },
-  ],
-    "General Paediatrics": [
-    { label: "General Paediatrics", link: "/doctors" },
-  ],
+  ],    
 
   Newborn: [
     { label: "Neonatology", link: "/doctors" },

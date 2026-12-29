@@ -1233,13 +1233,13 @@ height: 100%;
 
 .heroSection .slide .container .content .title h1,
 .heroSection .slide .container .content .title h2{
-  font-size: 50px;
-  line-height: 50px;
+  font-size: 34px;
+  line-height: 42px;
 }
 
 .heroSection .slide .container .content .title span{
   font-size: 75px;
-  line-height: 75px;
+  line-height: 70px;
 }
 
 .heroSection .slide .container{
@@ -1267,6 +1267,7 @@ padding-top: 50px;
 
 
 
+   .heroSection .slide .container .content p,
     .internationalSection .container .right .userMarqueeWrapper .card .detail .name{
   font-size: 16px;
   line-height: 24px;
@@ -1294,7 +1295,7 @@ padding-top: 50px;
 
   
    
-      
+     
   .internationalSection .container .right .userMarqueeWrapper .wrapper{
   gap: 10px;
 }
@@ -1397,6 +1398,12 @@ bottom: 10%;
     .excellenceSection .section_container .right .card button{
       margin-top: auto;
     }
+
+     .heroSection .slide .container .content{
+      gap: 16px;
+     }
+
+    
 
 }
 

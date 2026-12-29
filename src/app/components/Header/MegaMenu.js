@@ -60,8 +60,8 @@ return (
       >
         {Object.entries(
           megaMenuTab === "women" ? womenMenu : childrenMenu
-        ).map(([category, items]) => (
-          <div className={style.menuColumn} key={category}>
+        ).map(([category, items],index) => (
+          <div className={`${style.menuColumn} ${megaMenuTab === "children" ? style[`childrenColumn${index}`] || "" : ""}`} key={category}>
             <span className={style.menuColumnHeading}>
               {category}
             </span>

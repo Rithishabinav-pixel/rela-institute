@@ -28,7 +28,7 @@ import Specialities from '@/app/components/DepartmentComponents/Specialities/Spe
     const ImageContentData = {
         image:"liver-transplant-overview.png",
         title:"Expert Guidance for Your Liver Health",
-        text:"The liver plays an important role in digestion, metabolism and overall health. When liver disease affects its function, specialised care can help manage the condition and determine the right treatment.<br/><br/>At Rela Institute of Liver Disease & Transplantation (RILDT), liver specialists, surgeons, nurses and supporting teams work together to provide medical treatment, surgery and liver transplantation when needed.<br/><br/>From initial evaluation to treatment, recovery and long-term follow-up, care is planned around each patient's condition and individual needs."
+        text:"The liver plays an important role in digestion, metabolism and overall health. When liver disease affects its function, specialised care can help manage the condition and determine the right treatment.<br/><br/>At Rela Institute of Liver Disease & Transplantation  liver specialists, surgeons, nurses and supporting teams work together to provide medical treatment, surgery and liver transplantation when needed.<br/><br/>From initial evaluation to treatment, recovery and long-term follow-up, care is planned around each patient's condition and individual needs."
     }
 
     const ContentWithBgData = {
@@ -271,50 +271,46 @@ const awardData = [
 
 const internationalPatients = [
   {
-    image:"/assets/images/int.png",
-    name:"A.K. Kaluhendiwela",
+    image:"/assets/images/ali-alshhimy.png",
+    name:"Ali Alshhimy",
     location:"Sri Lanka"
   },
   {
-    image:"/assets/images/int.png",
-    name:"Ameela Jeewantha",
+    image:"/assets/images/nathaniel.png",
+    name:"Nathaniel",
     location:"Sri Lanka"
   },
   {
-    image:"/assets/images/int.png",
-    name:"Aanish Naaser",
+    image:"/assets/images/noorul-haseena.png",
+    name:"Noorul Haseena",
     location:""
   },
   {
-    image:"/assets/images/int.png",
-    name:"K. Thiyaganathan",
+    image:"/assets/images/mohammad-zahir.png",
+    name:"Mohammad Zahir-Ul-Islam-Khan",
     location:"Sri Lanka"
   },
   {
-    image:"/assets/images/int.png",
-    name:"Nibir Mahmud",
+    image:"/assets/images/jaleel.png",
+    name:"A.M Jaleel",
     location:"Bangladesh"
   },
   {
-    image:"/assets/images/int.png",
-    name:"Morad Hady",
+    image:"/assets/images/indrachapa.png",
+    name:"M.N Indrachapa Fernando",
     location:"Sudan"
   },
   {
-    image:"/assets/images/int.png",
-    name:"Abdulwali Rahmani",
+    image:"/assets/images/siheli.png",
+    name:"Baby Siheli Rehansa",
     location:"Afghanistan"
   },
   {
-    image:"/assets/images/int.png",
-    name:"Madyan Al Balushi",
+    image:"/assets/images/raini.png",
+    name:"Raini Umariya",
     location:"Sultanate of Oman"
   },
-  {
-    image:"/assets/images/int.png",
-    name:"Boris Milieiev",
-    location:"Ukraine"
-  }
+ 
 ];
 
 

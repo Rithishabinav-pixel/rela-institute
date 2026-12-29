@@ -21,8 +21,20 @@ const heroSectionData = {
 const ImageContentData = {
     image:"../department-images/institute-of-womens-health/department-overview.png",
     title:"Department Overview",
-    text:"Women’s Health is a “Comprehensive Perinatal Centre” – a relatively new concept that deals in totality from pre-pregnancy to post-delivery, including newborn care under one roof. Although the perinatal period usually covers Pregnancy & delivery, we go a step ahead & provide pre-pregnancy counselling and fertility services.<br/><br/>The Women’s Health Department offers a range of healthcare services designed explicitly for the unique needs of women. These services may include, but are not limited to:<br/><br/>Gynaecological exams and screenings<br/>Obstetrical care, including prenatal and postpartum care<br/>Contraception counselling and management<br/>Menopause management<br/>Treatment for conditions such as endometriosis, pelvic pain, and fibroids<br/>Breast health services, including mammograms and biopsies<br/><br/>Our team of highly trained and compassionate doctors is committed to providing women with personalised, evidence-based care in a welcoming and supportive environment. We strive to empower women to take control of their health and wellness and to support them through every stage of their lives."
-}
+text: `<p>Women’s Health is a “Comprehensive Perinatal Centre” – a relatively new concept that deals in totality from pre-pregnancy to post-delivery, including newborn care under one roof. Although the perinatal period usually covers Pregnancy & delivery, we go a step ahead & provide pre-pregnancy counselling and fertility services.</p>
+
+<p>The Women’s Health Department offers a range of healthcare services designed explicitly for the unique needs of women. These services may include, but are not limited to:</p>
+<br/>
+<ul class="common_list">
+    <li>Gynaecological exams and screenings</li>
+    <li>Obstetrical care, including prenatal and postpartum care</li>
+    <li>Contraception counselling and management</li>
+    <li>Menopause management</li>
+    <li>Treatment for conditions such as endometriosis, pelvic pain, and fibroids</li>
+    <li>Breast health services, including mammograms and biopsies</li>
+</ul>
+<br/>
+<p>Our team of highly trained and compassionate doctors is committed to providing women with personalised, evidence-based care in a welcoming and supportive environment. We strive to empower women to take control of their health and wellness and to support them through every stage of their lives.</p>`}
 
 const DiagnosticToolsData = {
     image:"../department-images/institute-of-womens-health/diagnostic-tools.png",
@@ -39,7 +51,7 @@ const DiagnosticToolsData = {
 const FertilityCareData = {
     image:"../department-images/institute-of-womens-health/fertility-care.png",
     title:"Fertility Care",
-    text:"Rela Institute has set up a state-of-the-art Institute of Reproductive Medicine that provides exceptional Fertility care. We have teamed up with GBR Fertility who has 15 years of experience to provide service at Institute of Reproductive Medicine. Our Reproductive Medicine department provides advanced treatments like PGD, PGS, ERA etc., for our patients who come in advanced age and stage with multiple complications. Expectant mothers who have conceived through assisted reproductive techniques like IVF & ICSI treatment and having other health issues like previous multiple miscarriages, genetic issues, high blood pressure, diabetes, bleeding disorders, thalassemia, etc. needs comprehensive care (link – Department of Reproductive Medicine)<br/><br/><b>Services:</b>",
+    text:"Rela Institute has set up a state-of-the-art Institute of Reproductive Medicine that provides exceptional Fertility care. We have teamed up with Fertility who has 15 years of experience to provide service at Institute of Reproductive Medicine. Our Reproductive Medicine department provides advanced treatments like PGD, PGS, ERA etc., for our patients who come in advanced age and stage with multiple complications. Expectant mothers who have conceived through assisted reproductive techniques like IVF & ICSI treatment and having other health issues like previous multiple miscarriages, genetic issues, high blood pressure, diabetes, bleeding disorders, thalassemia, etc. needs comprehensive care (link – Department of Reproductive Medicine)<br/><br/><b>Services:</b>",
     list:[
         "Obstretics Ultrasound",
         "Intrauterine Insemination",
