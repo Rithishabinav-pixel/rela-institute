@@ -11,12 +11,12 @@ const DEPT_URL = "/department/arthroscopy-sports-medicine"
 const heroSectionData = {
     title:"Arthoscopy & Sports Medicine",
     content:"Arthroscopy is a surgical procedure that is performed on joints. It is done to diagnose and treat joint problems. It is a minimally invasive procedure.",
-    image:"liver-transplant-hero.png",
+    image:"../department-images/arthroscopy-sports-medicine/arthoscopy-&-sports-medicine.png",
     expertLink:`${DEPT_URL}/team`
 }
 
 const ImageContentData = {
-    image:"pediatric-overview.png",
+    image:"../department-images/arthroscopy-sports-medicine/department-overview.png",
     title:"Department Overview",
     text:"Arthroscopy is a minimally invasive surgical procedure that allows doctors to visualise, diagnose, and treat problems within a joint. It involves using a small camera called an arthroscope, which is inserted into the joint through a small incision. This procedure is commonly used to examine and treat conditions affecting the knee, shoulder, hip, ankle, elbow, and wrist joints."
 }

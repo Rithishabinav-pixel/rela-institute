@@ -10,12 +10,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
        title:"Institute of Orthopaedics",
        content:"Our expert team has a wide range of expertise covering primary and revision joint replacement surgery, minimally invasive arthroscopic surgery, pelvic surgery, complex orthopaedic trauma, correction of limb deformities and spine surgery.",
-       image:"liver-transplant-hero.png",
+       image:"../department-images/institute-of-orthopaedics/institute-of-orthopaedics.png",
        expertLink:"/department/institute-of-orthopaedics/team"
    }
 
    const ImageContentData = {
-       image:"pediatric-overview.png",
+       image:"../department-images/institute-of-orthopaedics/department-overview.png",
        title:"Department Overview",
        text:"Our expert team has a wide range of expertise covering primary and revision joint replacement surgery, minimally invasive arthroscopic surgery, pelvic surgery, complex orthopaedic trauma, correction of limb deformities and spine surgery. We provide comprehensive care using proven treatments and state-of-the-art technology to achieve good outcomes.<br/><br/>We are committed to providing the highest standards of patient safety and quality of care. Our hospital is equipped with advanced medical technology and we follow strict protocols to ensure a safe and sterile environment for our patients. We also believe in a multidisciplinary approach to patient care, working closely with other medical specialties to provide comprehensive care to our patients.<br/><br/>We understand that orthopedic conditions can be painful and debilitating, and we offer a range of non-surgical and surgical treatment options to meet the unique needs of each patient. Our hospital is equipped with advanced physical therapy and rehabilitation facilities, which are an integral part of our patient care.<br/><br/>Contact us today to schedule a consultation with one of our experts."
    }
@@ -124,7 +124,7 @@ const treatmentData = [
     },
 ];
 
-const diseasesAndConditionsImage = "pu-sos.png";
+const diseasesAndConditionsImage = "../department-images/institute-of-orthopaedics/diseases-and-conditions.png";
 
 const diseasesData = [
     {

@@ -29,7 +29,7 @@ const CtaData = {
 }
 
 const whyRelaData = {
-  image: "pu-sos.png",
+  image: "../department-images/clinical-haematology-bmt-and-cellular-therapy/why-rela.png",
   title: "Why Rela",
   text: "<b>Excellence in Bone Marrow Transplantation</b><br/><br/>Our strong BMT outcomes have helped many patients return to cancer-free lives. Rela’s BMT specialists treat adults and children with leukemia and a wide spectrum of blood, plasma, and bone marrow disorders. We ensure that every patient is counselled about all appropriate treatment options—including advanced and experimental therapies—so that care is tailored to their individual needs.<br/><br/>Our team manages a wide range of conditions, including:",
   list: [

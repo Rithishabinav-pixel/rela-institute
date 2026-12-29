@@ -73,6 +73,10 @@ export default async function page() {
         const allTestimonials = allTestimonialsResult.items;
         const featuredTestimonials = featuredTestimonialsResult.items;
 
+    
+
+      
+
 
   return <InternationalPatientsClient deptData={deptData} allTestimonials={allTestimonials} featuredTestimonials={featuredTestimonials}/>
 }

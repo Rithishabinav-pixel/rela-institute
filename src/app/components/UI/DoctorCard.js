@@ -9,7 +9,7 @@ export default function DoctorCard({doctor,cardStyle,type,onClick,disableLink}) 
     <div className={`${style.doctorCard} ${style[cardStyle]}`} >
 
 <div className={style.image}>
-    <Image src={doctor.image || "/assets/images/doc-sample-img.png"} alt={doctor.name || ''} width={361} height={423}/>
+    <Image src={doctor.image || "/assets/images/doc-sample-img.png"} alt={doctor.name || ''} width={360} height={423}/>
 </div>
 
 

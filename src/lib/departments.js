@@ -373,7 +373,7 @@ async function getHomepageDepartmentCardsUncached() {
   if (departments.length === 0) return []
 
   const doctors = await prisma.doctor.findMany({
-    where: { specialityId: { in: departments.map((d) => d.id) } },
+    where: { specialityId: { in: departments.map((d) => d.id) }, isActive: true },
     select: { slug: true, specialityId: true },
   })
 
@@ -388,13 +388,8 @@ async function getHomepageDepartmentCardsUncached() {
     icon: department.icon || '/assets/images/sample-ceo-icon.svg',
     name: department.name,
     specialities: department.symptoms.map((s) => s.name),
-    // No standalone department detail page exists in this app, so this
-    // falls back to the doctors directory — the same convention already
-    // used by doctorLink below.
-    departmentLink: '/doctors',
-    doctorLink: doctorSlugBySpeciality.has(department.id)
-      ? `/doctor/${doctorSlugBySpeciality.get(department.id)}`
-      : '/doctors',
+    departmentLink: department.slug ? `/department/${department.slug}` : '/doctors',
+    doctorLink: `/department/${department.slug}/team`,
   }))
 }
 

@@ -115,8 +115,8 @@ const proceduresData = [
 const ResearchData = {
     title:"Research & Academic Excellence",
     text:"The department is internationally recognized for its pioneering contributions to translational research and academic medicine, with active engagement in:",
-    image:"lt-care.png",
-    mobileImage:"lt-care-m.png",
+    image:"../department-images/hepatology-medical-gastroenterology/research-&-academic-excellence.png",
+    mobileImage:"../department-images/hepatology-medical-gastroenterology/research-&-academic-excellence-1.png",
     splitList:[
         {
             list:[
@@ -130,8 +130,8 @@ const ResearchData = {
 }
 
 const CarePhilosophyData = {
-    image:"fertility-mobile.png",
-    bgImage:"fertility-bg.png",
+    image:"../department-images/hepatology-medical-gastroenterology/our-care-philosophy-1.png",
+    bgImage:"../department-images/hepatology-medical-gastroenterology/our-care-philosophy.png",
     title:"Our Care Philosophy",
     text:"We believe in advancing beyond the traditional treatment paradigm by emphasizing:",
     list:[
@@ -142,8 +142,8 @@ const CarePhilosophyData = {
     ]
 }
 
-const diagnosticProceduresImage = "pu-sos.png";
-const diseasesAndConditionsImage = "pu-sos.png";
+const diagnosticProceduresImage = "../department-images/hepatology-medical-gastroenterology/diagnostic-and-therapeutic-procedures.png";
+const diseasesAndConditionsImage = "../department-images/hepatology-medical-gastroenterology/diseases-and-conditions.png";
 
 const diseasesData = [
   {

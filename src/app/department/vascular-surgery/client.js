@@ -35,7 +35,7 @@ const TreatmentCtaData = {
   mobileImage: "your-care-m.svg"
 }
 
-const diagnosisImage = "pu-sos.png";
+const diagnosisImage = "../department-images/vascular-surgery/diagnosis.png";
 
 const diagnosisData = [
   {
@@ -63,7 +63,7 @@ const InfraCtaData = {
 }
 
 const whyRelaData = {
-  image: "pu-sos.png",
+  image: "../department-images/vascular-surgery/why-rela.png",
   title: "Why Rela",
   text: "<b>Our Expertise</b><br/>Rela Hospital is proud to be the home for a vascular surgery department that is at par with international standards. Comprising top-notch surgeons, courteous support staff and state-of-the-art equipment, we are one of the premier institutions in the region.<br/><br/>Our medical professionals conduct thousands of vascular surgeries annually and possess years of experience in treating vascular diseases. From accurate diagnosis to effective treatments, our experts ensure you get the best care.<br/><br/>With our experts by your side, you can rest without fear. We will ensure that you get back on your feet in no time.<br/><br/>A prime vascular system is essential for long and fulfilling life. We understand the importance of vascular health and will always be by your side in the quest for a higher quality of life."
 }

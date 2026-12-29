@@ -35,13 +35,13 @@ useEffect(() => {
     return () => window.removeEventListener("scroll", handleScroll);
 }, []);
 
-if (!showMenu) return null;
+
 
 
   return (
 <>
 
-{mobile && 
+{mobile && showMenu && (
 <div className={style.mobilewidget}>
     <Link href="/doctors" className={style.card}>
     <Image src="/assets/images/mf-doctor.svg" width={32} height={32} alt=''/>
@@ -54,6 +54,7 @@ if (!showMenu) return null;
     </a>
 
 </div>
+)
 }
 
     <div className={style.floatingLinksContainer}>
