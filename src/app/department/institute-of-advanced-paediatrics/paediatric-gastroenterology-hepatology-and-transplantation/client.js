@@ -88,13 +88,14 @@ const ContentWithSubCardsData = {
   image: "../department-images/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/conditions-that-require-liver-transplant.png",
   departments: [
     {
-      icon: "sample-ceo-icon.svg",
-      name: "Emergency Medicine",
+      icon: "paediatric-liver-transplantation.svg",
+      name: "Paediatric Liver Transplant",
       link: "/department/emergency-medicine"
     },
     {
-      icon: "sample-ceo-icon.svg",
-      name: "Emergency Medicine"
+      icon: "hepatology-medical-gastroenterology.svg",
+      name: "Hepatology and Transplantation",
+      link: "/department/emergency-medicine"
     }
   ]
 }
@@ -125,19 +126,19 @@ const FullImageRightContentData ={
         title:"Services Offered",
         cards:[
             {
-                icon:"expertise.svg",
+                icon:"../department-icons/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/Children Gastro & Liver Clinic.svg",
                 title:"Children Gastro  & Liver Clinic ",
             },
             {
-                icon:"every-age.svg",
+                icon:"../department-icons/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/Liver transplant clinic.svg",
                 title:"Liver transplant clinic",
             },
             {
-                icon:"surgical-innovation.svg",
+                icon:"../department-icons/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/Liver transplantation for children.svg",
                 title:"Liver transplantation for children",
             },
             {
-                icon:"critical-care.svg",
+                icon:"../department-icons/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/Endoscopic related services for children.svg",
                 title:"Endoscopic related services for children",
             }
         ]
@@ -220,7 +221,7 @@ const ContentWithVectorSubCardsData = {
   image:"../department-images/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/endoscopic-&-gastro-procedures-for-children.png",
   services:[
 {
-  icon:"sample-ceo-icon.svg",name:"Intensive Care",link:"/"
+  icon:"intensive-care-unit.svg",name:"Intensive Care",link:"/department/intensive-care-unit"
 },
   ],
   list:[

@@ -10,12 +10,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
        title:"Your Breast Health Deserves Attention. Your Care Deserves Expertise.",
        content:"From understanding changes in your breast health to evaluating concerns and exploring treatment options, find compassionate, expert-led care at Rela Hospital.",
-       image:"../department-images/institute-of-orthopaedics/institute-of-orthopaedics.png",
+       image:"../department-images/breast-care/your-breast-health-deserves-attention.-your-care-deserves-expertise..png",
        expertLink:"/department/breast-care/team"
    }
 
    const ImageContentData = {
-       image:"../department-images/institute-of-orthopaedics/department-overview.png",
+       image:"../department-images/breast-care/understanding-your-breast-health-starts-here.png",
        title:"Understanding Your Breast Health Starts Here",
        text:"Breast health is an important part of your overall well-being. Whether you have noticed a change, are experiencing discomfort, need guidance on screening or have been advised to undergo further evaluation, seeking timely medical attention can make a difference. At Rela Hospital, we aim to support women through every stage of their breast health journey, with a focus on understanding individual concerns, identifying potential problems and guiding patients towards appropriate care. From routine assessments and diagnostic evaluation to treatment planning and ongoing support, our approach places your health, comfort and confidence at the centre of care."
    }
@@ -31,7 +31,7 @@ const teamData = {
 };
 
 
-const diseasesAndConditionsImage = "../department-images/institute-of-orthopaedics/diseases-and-conditions.png";
+const diseasesAndConditionsImage = "../department-images/breast-care/why-choose-rela-hospital-for-breast-care_.png";
 
 const diseasesData = [
     {

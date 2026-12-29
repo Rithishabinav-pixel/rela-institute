@@ -49,42 +49,42 @@ const ImageContentData = {
         text:"There are several common problems that can lead to children being admitted to a paediatric intensive care unit (PICU). Some of these problems include:",
        cards: [
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Respiratory failure.svg",
     title: "Respiratory failure",
     text: "This occurs when a child’s lungs are unable to provide enough oxygen to their body or remove enough carbon dioxide."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Sepsis.svg",
     title: "Sepsis",
     text: "Sepsis is a life-threatening condition that occurs when the body’s immune response to infection becomes dysregulated, leading to widespread inflammation and organ dysfunction."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Cardiac failure.svg",
     title: "Cardiac failure",
     text: "This can occur due to a variety of reasons such as congenital heart defects, cardiomyopathy, or arrhythmias."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Trauma.svg",
     title: "Trauma",
     text: "Children can be admitted to the PICU due to injuries sustained from accidents or physical abuse."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Neurological problems.svg",
     title: "Neurological problems",
     text: "These can include seizures, traumatic brain injuries, and meningitis."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Metabolic problems.svg",
     title: "Metabolic problems",
     text: "This includes conditions such as diabetic ketoacidosis, metabolic acidosis, or electrolyte imbalances."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Poisoning or drug overdose.svg",
     title: "Poisoning or drug overdose",
     text: "Accidental or intentional ingestion of toxic substances or medications can lead to the need for intensive care."
   },
   {
-    icon: "living-donor.svg",
+    icon: "../department-icons/institute-of-advanced-paediatrics----paediatric-intensive-care-unit/Post-operative care.svg",
     title: "Post-operative care",
     text: "Some children may require intensive care after undergoing surgery, especially if the surgery was complex or involved a major organ system."
   },

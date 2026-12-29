@@ -71,22 +71,22 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
         title:"Why Choose Rela Hospital for Geriatric Medicine?",
       cards: [
   {
-    icon: "expertise.svg",
+    icon: "../department-icons/department-of-geriatric-medicine/Quaternary Care Infrastructure.svg",
     title: "Quaternary Care Infrastructure",
     text: "Access to over 50 medical and surgical subspecialties within a 450+-bed state-of-the-art facility in Chromepet, Chennai."
   },
   {
-    icon: "every-age.svg",
+    icon: "../department-icons/department-of-geriatric-medicine/Integrated Care Team.svg",
     title: "Integrated Care Team",
     text: "A unified team of geriatricians, neurologists, orthopedicians, psychiatrists, clinical dietitians, and physiotherapists under one roof."
   },
   {
-    icon: "surgical-innovation.svg",
+    icon: "../department-icons/department-of-geriatric-medicine/Caregiver Empowerment.svg",
     title: "Caregiver Empowerment",
     text: "Dedicated counseling and education to assist adult children and family caregivers in managing senior care with confidence and ease."
   },
   {
-    icon: "critical-care.svg",
+    icon: "../department-icons/department-of-geriatric-medicine/Patient-Centric Environment.svg",
     title: "Patient-Centric Environment",
     text: "Facilities designed to be accessible, safe, and comfortable for elderly visitors."
   }

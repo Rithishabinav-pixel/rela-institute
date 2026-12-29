@@ -31,22 +31,22 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Why Patients Turn to Rela for Liver Care",
         cards:[
             {
-                icon:"expertise.svg",
+                icon:"../department-icons/nuclear-medicine/Diagnostic Molecular Imaging.svg",
                 title:"Diagnostic Molecular Imaging",
                 text:"PET/CT, SPECT/CT, and organ-specific scintigraphy studies"
             },
             {
-                icon:"every-age.svg",
+                icon:"../department-icons/nuclear-medicine/Oncology Imaging.svg",
                 title:"Oncology Imaging",
                 text:"Cancer detection, staging, restaging, and response assessment"
             },
             {
-                icon:"surgical-innovation.svg",
+                icon:"../department-icons/nuclear-medicine/Theranostics.svg",
                 title:"Theranostics",
                 text:"Radionuclide therapies matched to molecular imaging findings"
             },
             {
-                icon:"critical-care.svg",
+                icon:"../department-icons/nuclear-medicine/Personalised Radionuclide Therapy Planning.svg",
                 title:"Personalised Radionuclide Therapy Planning",
                 text:"dosimetry and multidisciplinary treatment planning, where available"
             }
@@ -254,13 +254,14 @@ const ContentWithSubCardsData = {
   image: "../department-images/nuclear-medicine/please-provide-at-referral,-where-available.png",
   departments: [
     {
-      icon: "sample-ceo-icon.svg",
-      name: "Liver Transplantation",
-      link: "/department/institute-of-liver-disease-transplantation/liver-transplantation"
+      icon: "renal-sciences.svg",
+      name: "Renal Sciences",
+      link: "/department/institute-of-renal-sciences"
     },
     {
-      icon: "sample-ceo-icon.svg",
-      name: "Liver Transplantation"
+      icon: "radiation-oncology.svg",
+      name: "Radiology and Imaging Services",
+      link:"/department/interventional-radiology-and-imaging-services"
     }
   ],
   contactDetail:{

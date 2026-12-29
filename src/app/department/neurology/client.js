@@ -62,13 +62,14 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
   image: "../department-images/neurology/supporting-every-step-towards-neurological-recovery.png",
   departments: [
     {
-      icon: "sample-ceo-icon.svg",
-      name: "Liver Transplantation",
-      link: "/department/institute-of-liver-disease-transplantation/liver-transplantation"
+      icon: "paediatric-neurology.svg",
+      name: "Paediatric Neurology",
+      link: "/department/institute-of-advanced-paediatrics/paediatric-neurology"
     },
     {
-      icon: "sample-ceo-icon.svg",
-      name: "Liver Transplantation"
+      icon: "neurosurgery.svg",
+      name: "Neurological Disorders",
+      link: "/articles/neurological-disorders-causes-symptoms-diagnosis-and-treatment"
     }
   ],
 

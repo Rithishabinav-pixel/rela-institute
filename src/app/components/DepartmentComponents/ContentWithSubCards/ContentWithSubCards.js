@@ -59,7 +59,7 @@ export default function ContentWithSubCards({reverse,ContentWithSubCardsData}) {
                 <span style={{ position: 'relative', display: 'inline-block' }}>
                   <Image
                     className={style.icon}
-                    src={`/assets/images/${department.icon}`}
+                    src={`/assets/department-icons/${department.icon}`}
                     width={80}
                     height={80}
                     alt=""

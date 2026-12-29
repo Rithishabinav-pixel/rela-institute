@@ -44,7 +44,18 @@ const AdvancedTechniquesData = {
         "Video-Assisted Thoracoscopic Surgery (VATS) for thoracic cancers"
     ],
     image:"../department-images/surgical-oncology/advanced-surgical-oncology-techniques.png",
-    departments:[]
+      departments: [
+    {
+      icon: "robotic-surgery.svg",
+      name: "Robotic Surgery",
+      link: "/department/robotic-surgery"
+    },
+    {
+      icon: "cancer-centre.svg",
+      name: "Cancer surgeries",
+      link: "/department/institute-of-cancer-centre"
+    }
+  ],
 }
 
 const SpecialisedSurgeriesData = {

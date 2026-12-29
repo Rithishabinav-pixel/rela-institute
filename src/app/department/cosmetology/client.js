@@ -10,12 +10,12 @@ import Treatment from "@/app/components/DepartmentComponents/Treatment/Treatment
  const heroSectionData = {
        title:"Feel More Like the You You've Always Imagined.",
        content:"Explore cosmetic and aesthetic surgical options with personalised medical guidance, experienced care and attention to your individual goals at Rela Hospital.",
-       image:"../department-images/institute-of-orthopaedics/institute-of-orthopaedics.png",
+       image:"../department-images/cosmetology/feel-more-like-the-you-you've-always-imagined..png",
        expertLink:"/doctors"
    }
 
    const ImageContentData = {
-       image:"../department-images/institute-of-orthopaedics/department-overview.png",
+       image:"../department-images/cosmetology/care-that-brings-out-your-confidence.png",
        title:"Care That Brings Out Your Confidence",
        text:"Choosing to undergo cosmetic surgery is a personal decision. Whether you wish to address a physical feature, explore reconstructive possibilities or make changes to your appearance, understanding your options is an important first step. At Rela Hospital, our approach to cosmetology focuses on understanding your expectations, discussing suitable procedures and helping you make informed decisions about your care. Every individual's needs and goals are different, and we believe that the right approach begins with a thorough understanding of what matters to you."
    }
@@ -31,7 +31,7 @@ const teamData = {
 };
 
 
-const diseasesAndConditionsImage = "../department-images/institute-of-orthopaedics/diseases-and-conditions.png";
+const diseasesAndConditionsImage = "../department-images/cosmetology/why-choose-rela-hospital-for-cosmetology_.png";
 
 const diseasesData = [
     {
