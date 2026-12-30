@@ -35,7 +35,7 @@ const awards = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/rela-facilty.jpg)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/rela-facilty.jpg)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Consult India&apos;s leading <br className="desktop_break" /><span>Orthopedic Surgery</span> Specialists in Chennai</h1>
@@ -50,7 +50,7 @@ export default function Page() {
       <section className="common_section">
         <div className="container section_container">
           <div className={`${style.imageHalf}`} data-aos="fade-right">
-            <Image src="https://www.relainstitute.com/wp-content/cache/flying-press/93919ae7b5004662df1aa9c34ebe2430.jpg" alt="Orthopedic care at Rela Hospital" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/93919ae7b5004662df1aa9c34ebe2430.jpg" alt="Orthopedic care at Rela Hospital" width={600} height={420} />
           </div>
           <div className={`${style.contentHalf} top_heading left`} data-aos="fade-left">
             <h2 className="common_heading">Department of <span>Orthopedics</span></h2>
@@ -96,7 +96,7 @@ export default function Page() {
           </div>
           <div className={style.testimonialMediaGrid} data-aos="fade-up">
             <div className={style.testimonialMediaCard}>
-              <Image src="https://www.relainstitute.com/wp-content/cache/flying-press/d89eca7e06706669f2ecef7e9f4a331d.jpg" alt="Dr Rufus Vasanth Raj - Awarded as the Best Arthroscopy and Sports Medicine Doctor by WASME Global" width={360} height={220} />
+              <Image src="/assets/images/landing-pages/d89eca7e06706669f2ecef7e9f4a331d.jpg" alt="Dr Rufus Vasanth Raj - Awarded as the Best Arthroscopy and Sports Medicine Doctor by WASME Global" width={360} height={220} />
             </div>
           </div>
         </div>

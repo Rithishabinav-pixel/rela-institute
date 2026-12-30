@@ -7,6 +7,9 @@ import AOSInit from "./components/AOSInit";
 import LenisInit from "./components/LenisInit";
 import ReferrerInit from "./components/ReferrerInit";
 import FloatingLinks from "./components/FloatingLinks/FloatingLinks";
+import { SITE_URL } from "@/lib/sitemap/config";
+
+const ALLOW_SEARCH_INDEXING = process.env.ALLOW_SEARCH_INDEXING === "true";
 
 const TYPEKIT_STYLESHEET = "https://use.typekit.net/oat3iao.css";
 
@@ -20,10 +23,10 @@ const myCustomFont = localFont({
 })
 
 export const metadata = {
-  metadataBase: new URL("https://staging.relainstitute.com/"),
+  metadataBase: new URL(SITE_URL),
   title: "Rela Hospital - Best Multispecialty Hospital in Chennai",
   description: "Rela Institute is the best multispecialty hospital in Chennai. We deliver high quality medical treatment with expert doctors. Your path to a healthier life starts here.",
-  robots: { index: false, follow: false },
+  robots: { index: ALLOW_SEARCH_INDEXING, follow: ALLOW_SEARCH_INDEXING },
    verification: {
     google: 'ewMPBPka4bTrlTphhLlagAPaut6C5kgK-9i88FqO5cM',
   },
@@ -54,8 +57,8 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Hospital",
   name: "Rela Hospital",
-  url: "https://www.relainstitute.com",
-  logo: "https://www.relainstitute.com/organisation-logo.png",
+  url: SITE_URL,
+  logo: `${SITE_URL}/organisation-logo.png`,
 };
 
 export default function RootLayout({ children }) {

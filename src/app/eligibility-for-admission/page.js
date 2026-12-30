@@ -2,8 +2,8 @@ import EligibilityClient from './EligibilityClient'
 import { canonicalUrl } from '@/lib/seo'
 
 export const metadata = {
-  title: "Eligibility for Admission - Rela Hospital",
-  description: "Discover fellowship opportunities across various specialities at Rela Hospital, with structured training to develop your clinical knowledge and skills.",
+  title: "Post Doctoral Fellowship Eligibility | Rela Hospital",
+  description: "Check post doctoral fellowship eligibility at Rela Hospital across liver, paediatrics, radiology, orthopaedics and other specialties.",
   alternates: { canonical: canonicalUrl('/eligibility-for-admission') },
 }
 

@@ -26,7 +26,7 @@ const successStories = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/rela-doctor-team-liver-department-banner.jpg)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/rela-doctor-team-liver-department-banner.jpg)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">India&apos;s Leading <br className="desktop_break" /><span>Liver Doctors</span> in Chennai</h1>

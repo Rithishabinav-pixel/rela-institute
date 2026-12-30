@@ -406,7 +406,7 @@ async function getDoctorBySlugPublicUncached(slug) {
     tabs: doctor.tabs.map((tab) => ({ ...tab, content: sanitizeRichHtml(tab.content) })),
     mediaArticleCards: doctor.mediaArticles.map((link) => buildContentCard(link.mediaArticle, '/media')),
     successStoryCards: doctor.successStories.map((link) => buildContentCard(link.successStory, '/success-stories')),
-    expertTalkCards: doctor.expertTalks.map((link) => buildContentCard(link.expertTalk, '/expert-talks')),
+    expertTalkCards: doctor.expertTalks.map((link) => buildContentCard(link.expertTalk, '/expert-talk')),
     articleCards: await resolveDoctorArticleCards(doctor.articles),
   }
 }

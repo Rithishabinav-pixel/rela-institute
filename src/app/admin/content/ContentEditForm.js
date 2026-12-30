@@ -39,7 +39,7 @@ function extractYoutubeVideoId(url) {
 }
 
 /**
- * Generic create/edit form shared by Expert Talks and Events (same shape as
+ * Generic create/edit form shared by Expert Talk and Events (same shape as
  * the already-shipped Media Article / Success Story admin forms, which stay
  * on their own dedicated components — this one is only for new modules).
  *
@@ -48,8 +48,8 @@ function extractYoutubeVideoId(url) {
  * @param {object} [props.item] - existing record in edit mode
  * @param {{id:number,name:string}[]} props.departments
  * @param {{id:number,name:string}[]} props.doctors
- * @param {string} props.apiBasePath - e.g. '/api/admin/expert-talks'
- * @param {string} props.listPath - e.g. '/admin/expert-talks'
+ * @param {string} props.apiBasePath - e.g. '/api/admin/expert-talk'
+ * @param {string} props.listPath - e.g. '/admin/expert-talk'
  * @param {string} props.entityLabel - e.g. 'Expert Talk'
  * @param {string} [props.contentLabel] - label above the rich text editor
  */

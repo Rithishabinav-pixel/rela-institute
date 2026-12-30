@@ -46,7 +46,7 @@ const mainMenuLinks = [
       },
       {
         label: "Book an Appointment",
-        link: "https://appointments.relainstitute.com/",
+        link: "/book-an-appointment",
       },
       {
         label: "Health Check Packages",
@@ -62,7 +62,7 @@ const mainMenuLinks = [
       },
       {
         label: "Video Consultation",
-        link: "https://appointments.relainstitute.com/",
+        link: "/book-an-appointment",
       },
     ],
   },
@@ -152,8 +152,8 @@ const mainMenuLinks = [
         link: "/patient-experience",
       },
       {
-        label: "Expert Talks",
-        link: "/expert-talks",
+        label: "Expert Talk",
+        link: "/expert-talk",
       },
       {
         label: "Resource Centre",

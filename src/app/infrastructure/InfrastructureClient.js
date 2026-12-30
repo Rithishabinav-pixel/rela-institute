@@ -74,7 +74,7 @@ export default function InfrastructureClient() {
         
                 <h2 className='common_heading'>The Science And Systems <span>Behind Patient Care</span></h2>
                 <p>Rela Hospital brings together advanced diagnostic facilities, specialised equipment and experienced medical teams to support patients who need intensive care. From continuous monitoring and organ support to complex bedside procedures, every capability is designed to help doctors make timely decisions and provide appropriate treatment.</p>
-                <Button classname="orange_btn" link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
+                <Button classname="orange_btn" link="/book-an-appointment" text="Book an Appointment"/>
      
         </div>
         <div className={style.image} ref={advancedSectionRef} data-aos="fade-left">
@@ -153,7 +153,7 @@ export default function InfrastructureClient() {
 <div className={`top_heading left`}>
     <h2 className='common_heading white_text'>Blood Bank And Transfusion Services</h2>
     <p className='white_text'>Rela Hospital’s blood bank supports critical care by providing essential blood components for patients who need transfusions as part of their treatment.</p>
-                    <Button classname="orange_btn" link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
+                    <Button classname="orange_btn" link="/book-an-appointment" text="Book an Appointment"/>
 
     <ul className='common_list'>
         <li className='white_text'>Blood Component Availability</li>

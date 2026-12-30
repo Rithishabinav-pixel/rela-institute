@@ -1,23 +1,17 @@
-import { notFound } from 'next/navigation'
-import { getExpertTalkByIdAdmin } from '@/lib/expert-talks'
 import { listDepartments } from '@/lib/departments'
 import { listDoctorsAdmin } from '@/lib/doctors'
 import ContentEditForm from '../../../content/ContentEditForm'
 import style from '../../../content/content-admin.module.css'
 
 export const metadata = {
-  title: 'Edit Expert Talk — Admin',
+  title: 'Add Expert Talk — Admin',
 }
 
-export default async function EditExpertTalkPage({ params }) {
-  const { id } = await params
-  const [item, departmentRows, doctorResult] = await Promise.all([
-    getExpertTalkByIdAdmin(Number(id)),
+export default async function NewExpertTalkPage() {
+  const [departmentRows, doctorResult] = await Promise.all([
     listDepartments(),
     listDoctorsAdmin({ pageSize: 1000 }),
   ])
-
-  if (!item) notFound()
 
   const departments = departmentRows.map((d) => ({ id: d.departmentId, name: d.name }))
   const doctors = doctorResult.doctors.map((d) => ({ id: d.id, name: d.name }))
@@ -25,15 +19,14 @@ export default async function EditExpertTalkPage({ params }) {
   return (
     <>
       <div className={style.pageHeader}>
-        <h1 className={style.pageTitle}>Edit Expert Talk</h1>
+        <h1 className={style.pageTitle}>Add Expert Talk</h1>
       </div>
       <ContentEditForm
-        mode="edit"
-        item={item}
+        mode="create"
         departments={departments}
         doctors={doctors}
-        apiBasePath="/api/admin/expert-talks"
-        listPath="/admin/expert-talks"
+        apiBasePath="/api/admin/expert-talk"
+        listPath="/admin/expert-talk"
         entityLabel="Expert Talk"
         contentLabel="Talk Summary"
       />

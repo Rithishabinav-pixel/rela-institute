@@ -2,8 +2,8 @@ import { canonicalUrl } from '@/lib/seo'
 import AwardsHonorsClient from './AwardsHonorsClient'
 
 export const metadata = {
-  title: "Awards & Honors - Rela Hospital",
-  description: "At Rela Hospital, we’re proud of the awards that recognize the quality of care we give our patients and families, and the supportive work environment we",
+  title: "Awards and Accreditations | Rela Hospital Chennai",
+  description: "View the awards, accreditations and recognitions received by Rela Hospital, Chennai, for patient care, clinical work and medical programmes.",
   alternates: { canonical: canonicalUrl('/about-us/awards-honors') },
 }
 

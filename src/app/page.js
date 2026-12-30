@@ -9,6 +9,8 @@ import { canonicalUrl } from "@/lib/seo";
 export const revalidate = 3600;
 
 export const metadata = {
+  description: "Rela Hospital, one of the best multispecialty hospitals in Chennai, offers advanced medical treatments, expert doctors and comprehensive patient care.",
+  title: "Rela Hospital | Best Multispecialty Hospital in Chennai",
   alternates: { canonical: canonicalUrl('/') },
 };
 

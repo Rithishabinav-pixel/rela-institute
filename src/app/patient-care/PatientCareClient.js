@@ -420,7 +420,7 @@ export default function page() {
             <div className={`top_heading ${style.top_heading} left`} data-aos="fade-up">
                 <h1 className='white_text common_heading'>Care That Supports You <br className='desktop_break'/><span>at Every Step</span></h1>
                 <p className='white_text'>From admission and appointments to hospital services and discharge support, find the information you need to make your care journey at Rela Hospital easier and more comfortable.</p>
-                <Button classname={`orange_btn`} link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
+                <Button classname={`orange_btn`} link="/book-an-appointment" text="Book an Appointment"/>
             </div>
         </div>
     </section>

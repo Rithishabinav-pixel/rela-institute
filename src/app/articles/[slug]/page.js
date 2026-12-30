@@ -14,12 +14,15 @@ import {
   getArticlePath,
   getArticlesCategoryId,
   getFeaturedMedia,
+  resolveMediaUrl,
+  toLocalMediaUrls,
 } from '../wordpress'
 import { getArticleDepartments, getArticleDoctors } from './associations'
 import ArticleContent from './ArticleContent'
 import ArticlesForm from '@/app/components/ArticlesForm/ArticlesForm'
 import GlobalShare from './GlobalShare'
 import { canonicalUrl } from '@/lib/seo'
+import { toLocalDepartmentLinks } from '@/lib/wp-department-links'
 
 const FEATURE_FALLBACK_IMAGE = '/assets/images/sample-feature-img.png'
 const RELATED_LIMIT = 5
@@ -70,7 +73,7 @@ async function getRelatedArticles(post, categoryId) {
         slug: candidate.slug,
         title,
         formattedDate: formatDate(candidate.date),
-        image: media?.source_url || FALLBACK_IMAGE,
+        image: resolveMediaUrl(media?.source_url) || FALLBACK_IMAGE,
         imageAlt: media?.alt_text || title,
       }
     })
@@ -187,7 +190,7 @@ export default async function page({ params }) {
 {/* feature image  */}
 <div className={style.featureImage}>
     <ArticleImage
-      src={media?.source_url || FEATURE_FALLBACK_IMAGE}
+      src={resolveMediaUrl(media?.source_url) || FEATURE_FALLBACK_IMAGE}
       width={1140}
       height={639}
       alt={media?.alt_text || ''}
@@ -196,7 +199,7 @@ export default async function page({ params }) {
 </div>
 
     {/* <div className={style.articleContents} dangerouslySetInnerHTML={{ __html: toLocalArticleLinks(post.content?.rendered) }}/> */}
-    <ArticleContent content={post.content?.rendered}/>
+    <ArticleContent content={toLocalDepartmentLinks(toLocalMediaUrls(post.content?.rendered))}/>
 
 
     </div>

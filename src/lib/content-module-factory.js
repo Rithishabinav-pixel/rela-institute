@@ -1,7 +1,7 @@
 // Generic factory for "press content" modules that share the exact same shape
 // as MediaArticle/SuccessStory: title/slug/publishedAt/featureType/featureImage/
 // youtubeUrl/readMoreUrl/pageLink/content/quickSearch, with Department + Doctor
-// many-to-many links and an ordered gallery. Used by Expert Talks and Events.
+// many-to-many links and an ordered gallery. Used by Expert Talk and Events.
 //
 // MediaArticle and SuccessStory predate this factory and are NOT migrated onto
 // it — they're already shipped, tested, and working, and retrofitting proven

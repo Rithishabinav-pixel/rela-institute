@@ -208,7 +208,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">Specialised Care for Your Health Needs</h2>
 <p>Rela MS Hospital- Red Hills offers patient consultations across key medical specialties, supported by diagnostic services and specialist guidance.</p>
-<Button link="https://appointments.relainstitute.com/" classname="orange_btn" text="Book an Appointment"/>
+<Button link="/book-an-appointment" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>
 

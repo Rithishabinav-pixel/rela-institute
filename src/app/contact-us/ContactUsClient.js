@@ -98,7 +98,7 @@ const stats = [
     {
     icon:"/assets/images/b_app.svg",
     title:"Book an Appointment",
-    link:"https://appointments.relainstitute.com/"
+    link:"/book-an-appointment"
   },
     {
     icon:"/assets/images/emer_core.svg",

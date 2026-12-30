@@ -7,8 +7,8 @@ import TestimonialClient from './TestimonialClient'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Patient Experience - Rela Hospital',
-  description: 'Real stories, real care. Read patient experiences from Rela Hospital, sharing their journeys of treatment, recovery and compassionate medical care.',
+  title: "Patient Experience and Support | Rela Hospital",
+  description: "Learn about patient services and support at Rela Hospital, Chennai, and share your feedback about your visit or hospital stay.",
   alternates: { canonical: canonicalUrl('/patient-experience') },
 }
 

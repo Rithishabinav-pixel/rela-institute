@@ -7,8 +7,8 @@ import ResourcesClient from './ResourcesClient'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Resources',
-  description: 'Browse the Resource Centre at Rela Hospital for helpful guides and materials across multiple departments and specialities.',
+  title: "Patient Education Resources | Rela Hospital",
+  description: "Access patient education resources and health guides from Rela Hospital to understand conditions, procedures, recovery and everyday care.",
   alternates: { canonical: canonicalUrl('/resources') },
 }
 

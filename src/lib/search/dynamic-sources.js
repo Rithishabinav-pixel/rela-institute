@@ -15,7 +15,7 @@ async function getSuccessStorySearchEntriesUncached() {
 
 async function getExpertTalkSearchEntriesUncached() {
   const rows = await prisma.expertTalk.findMany({ select: { title: true, slug: true, content: true } })
-  return rows.map((row) => ({ title: row.title, content: row.content, link: `/expert-talks/${row.slug}` }))
+  return rows.map((row) => ({ title: row.title, content: row.content, link: `/expert-talk/${row.slug}` }))
 }
 
 async function getEventSearchEntriesUncached() {

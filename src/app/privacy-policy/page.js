@@ -5,8 +5,8 @@ import "@/app/components/UI/ContentPageBanner.css"
 import Link from 'next/link'
 
 export const metadata = {
-  title: "Privacy Policy - Rela Hospital",
-  description: "By accessing http://www.relainstitute.com (\"this Website\"), you (\"the User\") are giving your consent to our processing of your information as set forth in",
+  title: "Privacy Policy | Rela Hospital Chennai",
+  description: "Read how Rela Hospital collects, uses and protects your personal information when you use our website and online services.",
   alternates: { canonical: canonicalUrl('/privacy-policy') },
 }
 

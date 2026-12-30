@@ -4,7 +4,7 @@ import ContentListingClient from '../../content/ContentListingClient'
 import style from '../../content/content-admin.module.css'
 
 export const metadata = {
-  title: 'Expert Talks — Admin',
+  title: 'Expert Talk — Admin',
 }
 
 export default async function ExpertTalksPage() {
@@ -13,15 +13,15 @@ export default async function ExpertTalksPage() {
   return (
     <>
       <div className={style.pageHeader}>
-        <h1 className={style.pageTitle}>Expert Talks</h1>
-        <Link href="/admin/expert-talks/new" className={style.primaryButton}>
+        <h1 className={style.pageTitle}>Expert Talk</h1>
+        <Link href="/admin/expert-talk/new" className={style.primaryButton}>
           + Add Expert Talk
         </Link>
       </div>
       <ContentListingClient
         initial={initial}
-        apiBasePath="/api/admin/expert-talks"
-        editBasePath="/admin/expert-talks"
+        apiBasePath="/api/admin/expert-talk"
+        editBasePath="/admin/expert-talk"
         entityLabel="expert talk"
       />
     </>

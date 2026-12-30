@@ -4,6 +4,6 @@ import { getExpertTalkSitemapEntries } from '@/lib/sitemap/dynamic-sources'
 export const revalidate = 3600
 
 export const GET = createDynamicSitemapHandler({
-  basePath: '/expert-talks',
+  basePath: '/expert-talk',
   getEntries: getExpertTalkSitemapEntries,
 })

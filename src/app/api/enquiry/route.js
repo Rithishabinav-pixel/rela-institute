@@ -88,6 +88,13 @@ const FORMS = {
       speciality: { options: ['Cardiology', 'Neurology', 'Oncology', 'Other'] },
     },
   },
+  'book-an-appointment': {
+    requireEmail: true,
+    requireMessage: true,
+    details: {
+      location: { required: true, label: 'Location' },
+    },
+  },
   'aha-acls-and-bls-programs': {
     requireEmail: true,
     allowAttachment: true,

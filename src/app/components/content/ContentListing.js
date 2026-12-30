@@ -15,7 +15,7 @@ function formatDate(value) {
 
 /**
  * Generic public listing (search + department dropdown + Quick Search chips +
- * sort + card grid) shared by Media Articles, Success Stories, Expert Talks,
+ * sort + card grid) shared by Media Articles, Success Stories, Expert Talk,
  * and Events. Reproduces the markup/classNames of the original MediaListing
  * component exactly — only the data source, heading, empty-state text, and
  * card link base path differ per module.
@@ -24,7 +24,7 @@ function formatDate(value) {
  * @param {object[]} props.items - serialized list items (slug, thumbnailUrl, publishedAt, title, departments)
  * @param {{id:number,name:string}[]} props.allDepartments - every department with >=1 record in this module
  * @param {{id:number,name:string}[]} props.quickSearchDepartments - departments with >=1 Quick-Search-enabled record
- * @param {string} props.basePath - e.g. '/media', '/success-stories', '/expert-talks', '/events'
+ * @param {string} props.basePath - e.g. '/media', '/success-stories', '/expert-talk', '/events'
  * @param {string} props.heading - e.g. 'Media', 'Success Stories'
  * @param {string} props.emptyMessage - e.g. 'No media found.'
  */

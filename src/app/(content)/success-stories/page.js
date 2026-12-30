@@ -9,8 +9,8 @@ import SuccessStoriesListing from './SuccessStoriesListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Success Stories - Rela Hospital',
-  description: 'Discover the inspiring success stories from Rela Hospital introduces the purpose of the page, which is to showcase success stories.',
+  title: "Patient Success Stories | Rela Hospital Chennai",
+  description: "Read patient success stories from Rela Hospital, Chennai, and learn about their conditions, treatment journeys and recovery.",
   alternates: { canonical: canonicalUrl('/success-stories') },
 }
 

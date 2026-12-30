@@ -2,8 +2,8 @@ import { canonicalUrl } from '@/lib/seo'
 import ContactUsClient from './ContactUsClient'
 
 export const metadata = {
-  title: "Contact Us - Rela Hospital",
-  description: "Contact Rela Hospital for inquiries, feedback, or to learn more about our services. Our dedicated team is here to assist you. Get in touch today!",
+  title: "Contact Us | Best Private Hospital in Chennai",
+  description: "Contact Rela Hospital, CLC Works Road, Chromepet, Chennai 600044. Call +91 44 6666 7777 for appointments, enquiries and directions.",
   alternates: { canonical: canonicalUrl('/contact-us') },
 }
 

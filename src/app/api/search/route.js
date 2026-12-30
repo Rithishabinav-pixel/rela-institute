@@ -17,7 +17,7 @@ const SOURCES = [
   { category: 'Articles', getEntries: getArticleSearchEntries },
   { category: 'Media', getEntries: getMediaArticleSearchEntries },
   { category: 'Success Stories', getEntries: getSuccessStorySearchEntries },
-  { category: 'Expert Talks', getEntries: getExpertTalkSearchEntries },
+  { category: 'Expert Talk', getEntries: getExpertTalkSearchEntries },
   { category: 'Events', getEntries: getEventSearchEntries },
   { category: 'Wellness Network', getEntries: getWellnessNetworkSearchEntries },
   { category: 'Testimonials', getEntries: getTestimonialSearchEntries },

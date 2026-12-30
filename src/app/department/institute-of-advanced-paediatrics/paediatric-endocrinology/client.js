@@ -32,7 +32,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         title:"Thyroid gland",
         text:"Thyroid gland is required for the normal growth and brain development of the child.<br/><br/>If thyroid gland doesn’t produce adequate thyroid hormone the child can have the following symptoms:",
         list:["Developmental delay","Poor feeding in babies","Lethargy","Constipation","Short stature","Prolonged jaundice in and beyond neonatal period"],
-        link:"https://appointments.relainstitute.com/"
+        link:"/book-an-appointment"
     }
 
 

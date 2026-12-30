@@ -7,8 +7,8 @@ import DoctorsListing from './DoctorsListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Find Doctors in Chennai - Rela Hospital',
-  description: 'Discover expert doctors in Chennai at Rela Hospital. Experience top-notch medical services, including HPB surgery, liver transplantation, and trauma care. Book your appointment now.',
+  title: "Best Doctors in Chennai | Book Appointment at Rela Hospital",
+  description: "Find specialist doctors at Rela Hospital in Chromepet, Chennai. Search by name or department, view doctor profiles and book an appointment.",
   alternates: { canonical: canonicalUrl('/doctors') },
 }
 

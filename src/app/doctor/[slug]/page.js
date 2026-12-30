@@ -111,7 +111,7 @@ export default async function Page({ params }) {
 
             <div className={style.buttons}>
               <Button
-                link="https://appointments.relainstitute.com/"
+                link="/book-an-appointment"
                 classname="orange_btn"
                 text="Book an Appointment"
               />

@@ -3,8 +3,8 @@ import Client from './client'
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
 
 export const metadata = {
-  title: "Rela MS Hospital - Red Hills - Rela Hospital",
-  description: "Welcome to Rela MS Hospital Red Hills. Experience expert medical care, advanced facilities, and compassionate treatment for your health needs. Visit us now!",
+  title: "Mirayee Hospital by Rela | Liver Transplant Care",
+  description: "Mirayee Hospital by Rela provides liver transplant and hepatobiliary care. Find specialist details, contact information and appointments.",
   alternates: { canonical: canonicalUrl('/locations/rela-hospital-mirayee') },
 }
 

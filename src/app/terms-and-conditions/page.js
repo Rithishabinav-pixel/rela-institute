@@ -5,8 +5,8 @@ import "@/app/components/UI/ContentPageBanner.css"
 import Link from 'next/link'
 
 export const metadata = {
-  title: "TERMS AND CONDITIONS - Rela Hospital",
-  description: "Please read these terms and conditions carefully before accessing or using the services of this website.",
+  title: "Terms and Conditions | Rela Hospital Chennai",
+  description: "Read the terms and conditions that apply to your use of the Rela Hospital website and its online services before you proceed.",
   alternates: { canonical: canonicalUrl('/terms-and-conditions') },
 }
 

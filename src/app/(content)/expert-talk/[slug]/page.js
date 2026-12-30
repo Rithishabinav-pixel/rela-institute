@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   return {
     title: item.title,
     description: excerptFromHtml(item.content ?? ''),
-    alternates: { canonical: canonicalUrl(`/expert-talks/${slug}`) },
+    alternates: { canonical: canonicalUrl(`/expert-talk/${slug}`) },
   }
 }
 
@@ -28,8 +28,8 @@ export default async function Page({ params }) {
     <ContentDetailLayout
       item={item}
       relatedItems={relatedItems}
-      basePath="/expert-talks"
-      relatedHeading="Related Expert Talks"
+      basePath="/expert-talk"
+      relatedHeading="Related Expert Talk"
     />
   )
 }

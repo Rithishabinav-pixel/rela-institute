@@ -2,8 +2,8 @@ import { canonicalUrl } from '@/lib/seo'
 import AcademicsClient from './AcademicsClient'
 
 export const metadata = {
-  title: "Academics | Fellowships At Rela hospital - Rela Hospital",
-  description: "Keeping in view the explosion of knowledge in modern medicine, Rela hospital (accredited Bharat Institute of Higher Education & Research) has introduced a series of Post-Doctoral Fellowship Programmes",
+  title: "Medical Academic Programmes in Chennai | Rela Hospital",
+  description: "Explore academic programmes and medical training at Rela Hospital, Chennai. Find details on courses, eligibility and how to apply.",
   alternates: { canonical: canonicalUrl('/academics') },
 }
 

@@ -99,7 +99,7 @@ const teamGroups = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/rela-doctor-team-liver-department-banner.jpg)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/rela-doctor-team-liver-department-banner.jpg)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Rely on <span>Rela</span> for Liver Disease <span>Management</span></h1>
@@ -143,7 +143,7 @@ export default function Page() {
             <p>Rela Institute of Liver Disease &amp; Transplantation  the best liver center in India, offers state-of-the-art medical care together with compassionate support, home to the largest intensive care unit in the world for liver patients, with NABH and ISO accreditations.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/450-bed.png" alt="Rela Hospital infrastructure" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/450-bed.png" alt="Rela Hospital infrastructure" width={600} height={420} />
           </div>
         </div>
       </section>

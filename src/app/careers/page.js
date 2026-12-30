@@ -7,8 +7,8 @@ import { listJobsPublic } from '@/lib/jobs'
 import CareersTableClient from './CareersTableClient'
 
 export const metadata = {
-  title: "Careers - Rela Hospital",
-  description: "Discover exciting career opportunities at Rela Hospital. Join our team of dedicated healthcare professionals and make a difference in patient care. Apply now!",
+  title: "Hospital Jobs in Chennai | Careers at Rela Hospital",
+  description: "Explore careers at Rela Hospital in Chromepet, Chennai. View current openings for medical, nursing and support roles and submit your application.",
   alternates: { canonical: canonicalUrl('/careers') },
 }
 

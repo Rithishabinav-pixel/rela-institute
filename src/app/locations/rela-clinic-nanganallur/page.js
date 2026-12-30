@@ -3,8 +3,8 @@ import Client from './client'
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials'
 
 export const metadata = {
-  title: "Rela Clinic – Nanganallur - Rela Hospital",
-  description: "Visit Rela Clinic, Nanganallur for accessible, expert healthcare right around the corner, with convenient consultations across multiple specialities.",
+  title: "Rela Clinic in Nanganallur | Doctor Consultation",
+  description: "Visit Rela Clinic, your clinic in Nanganallur, for doctor consultations and follow-up care, with referral to Rela Hospital when needed.",
   alternates: { canonical: canonicalUrl('/locations/rela-clinic-nanganallur') },
 }
 

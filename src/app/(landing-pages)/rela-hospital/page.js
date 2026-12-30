@@ -52,7 +52,7 @@ const successStories = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/rimc-image.jpg)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/rimc-image.jpg)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Dr. Rela Institute &amp; <br className="desktop_break" /><span>Medical Centre</span></h1>

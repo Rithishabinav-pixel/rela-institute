@@ -159,7 +159,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">The Right Care for Every Health Concern</h2>
 <p>Rela Clinic – Pallikaranai offers consultations across key medical specialities, along with diagnostic services and expert guidance to help you get the right care at every step.</p>
-<Button link="https://appointments.relainstitute.com/" classname="orange_btn" text="Book an Appointment"/>
+<Button link="/book-an-appointment" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>
 

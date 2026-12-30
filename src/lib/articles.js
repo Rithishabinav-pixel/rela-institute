@@ -6,6 +6,7 @@ import {
   getArticlePath,
   getArticlesCategoryId,
   getFeaturedMedia,
+  resolveMediaUrl,
 } from '@/app/articles/wordpress'
 
 async function getArticlePosts() {
@@ -33,7 +34,7 @@ export async function listArticlesForDoctorLinking() {
       date: post.date,
       formattedDate: formatDate(post.date),
       link: getArticlePath(post.slug),
-      image: media?.source_url || FALLBACK_IMAGE,
+      image: resolveMediaUrl(media?.source_url) || FALLBACK_IMAGE,
     }
   })
 }

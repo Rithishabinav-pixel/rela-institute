@@ -11,11 +11,12 @@ import {
   getDepartmentIds,
   getDepartments,
   getFeaturedMedia,
+  resolveMediaUrl,
 } from './wordpress'
 
 export const metadata = {
-  title: "Articles - Rela Hospital",
-  description: "Explore health articles from Rela Hospital's expert doctors, covering a wide range of medical topics, treatments and wellness advice.",
+  title: "Health Articles by Doctors | Rela Hospital Chennai",
+  description: "Read health articles from Rela Hospital doctors on diseases, symptoms, treatment options and prevention to help you make informed decisions.",
   alternates: { canonical: canonicalUrl('/articles') },
 }
 
@@ -44,7 +45,7 @@ export default async function page() {
       date: post.date,
       formattedDate: formatDate(post.date),
       link: getArticlePath(post.slug),
-      image: media?.source_url || FALLBACK_IMAGE,
+      image: resolveMediaUrl(media?.source_url) || FALLBACK_IMAGE,
       imageAlt: media?.alt_text || title,
       departments: getDepartmentIds(post),
     }

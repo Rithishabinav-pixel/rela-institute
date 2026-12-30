@@ -18,7 +18,7 @@ export const CHILD_SITEMAPS = [
   'articles',
   'media',
   'success-stories',
-  'expert-talks',
+  'expert-talk',
   'events',
   'wellness-network',
 ]

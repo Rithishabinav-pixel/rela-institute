@@ -20,7 +20,7 @@ const doctorStats = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/udhay-360.png)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/udhay-360.png)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Get Consulted from Rela&apos;s Best <br className="desktop_break" /><span>Cardiologist</span> in Chennai</h1>
@@ -28,7 +28,7 @@ export default function Page() {
 
             <div className={style.doctorStrip}>
               <div className={style.avatar}>
-                <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/udhay-360.png" alt="Dr Narendra Kumar" width={72} height={72} />
+                <Image src="/assets/images/landing-pages/udhay-360.png" alt="Dr Narendra Kumar" width={72} height={72} />
               </div>
               <div>
                 <h4>Dr Narendra Kumar</h4>

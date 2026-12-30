@@ -2,10 +2,8 @@ import { load } from 'cheerio'
 import { prisma } from './prisma.js'
 import { sanitizeRichHtml } from './sanitize-html.js'
 import { resolveDepartmentsByName } from './press-content-helpers.js'
-import { decodeEntities } from '../app/articles/wordpress.js'
+import { decodeEntities, WP_API, WP_MEDIA_ORIGIN as SITE_BASE } from '../app/articles/wordpress.js'
 
-const WP_API = 'https://www.relainstitute.com/wp-json/wp/v2'
-const SITE_BASE = 'https://www.relainstitute.com'
 const PER_PAGE = 100
 
 const PROFILE_SECTION_HEADINGS = {
@@ -60,7 +58,7 @@ async function fetchDoctorDetailHtml(slug) {
 // (e.g. /department/... detail pages) are left as absolute external links.
 const INTERNAL_LINK_REWRITES = [
   [/https?:\/\/(?:www\.)?relainstitute\.com\/articles\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/articles/$1'],
-  [/https?:\/\/(?:www\.)?relainstitute\.com\/expert-talk\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/expert-talks/$1'],
+  [/https?:\/\/(?:www\.)?relainstitute\.com\/expert-talk\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/expert-talk/$1'],
   [/https?:\/\/(?:www\.)?relainstitute\.com\/media\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/media/$1'],
   [/https?:\/\/(?:www\.)?relainstitute\.com\/success-story\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/success-stories/$1'],
   [/https?:\/\/(?:www\.)?relainstitute\.com\/doctor\/([^"'#?\s<>]+?)\/?(?=["'#?\s<>])/gi, '/doctor/$1'],

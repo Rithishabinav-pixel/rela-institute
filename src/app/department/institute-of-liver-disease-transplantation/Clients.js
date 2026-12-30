@@ -45,7 +45,7 @@ import Specialities from '@/app/components/DepartmentComponents/Specialities/Spe
             "Paediatric liver diseases",
             "Complications of end-stage liver disease"
         ],
-        link:"https://appointments.relainstitute.com/"
+        link:"/book-an-appointment"
     }
 
     const CtaData = {
@@ -435,7 +435,7 @@ const CtaData2 = {
     const CtaData3 = {
         title:"Have Questions About Liver<br/><span> Transplantation?</span>",
         content:"Speak with our transplant team to understand the evaluation process and determine the next steps for your care.",
-        link:"https://appointments.relainstitute.com/",
+        link:"/book-an-appointment",
         linkText:"Book an Appointment",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"
@@ -444,7 +444,7 @@ const CtaData2 = {
      const CtaData4 = {
         title:"Take the Next Step Towards Advanced<br/><span>Liver Care</span>",
         content:"Speak with a specialist to understand your condition, explore treatment options and discuss the next steps in your care.",
-        link:"https://appointments.relainstitute.com/",
+        link:"/book-an-appointment",
         linkText:"Book an Appointment",
         desktopImage:"your-care.svg",
         mobileImage:"your-care-m.svg"

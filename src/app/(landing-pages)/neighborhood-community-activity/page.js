@@ -40,7 +40,7 @@ const includedServices = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/uploads/2024/12/Image-people.png)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/Image-people.png)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Welcome to the Rela Hospital <br className="desktop_break" /><span>Family!</span></h1>

@@ -18,7 +18,7 @@ const stats = [
     {
     icon:"/assets/images/b_app.svg",
     title:"Book an Appointment",
-    link:"https://appointments.relainstitute.com/"
+    link:"/book-an-appointment"
   },
     {
     icon:"/assets/images/emer_core.svg",
@@ -232,7 +232,7 @@ export default function PunjabClient({allTestimonials,featuredTestimonials }) {
         
                 <h2 className='common_heading'>Experience <br className='desktop_break'/><span>That Inspires Trust</span></h2>
                 <p>Rela Hospital brings together advanced diagnostic facilities, specialised equipment and experienced medical teams to support patients who need intensive care. From continuous monitoring and organ support to complex bedside procedures, every capability is designed to help doctors make timely decisions and provide appropriate treatment.</p>
-                <Button classname="orange_btn" link="https://appointments.relainstitute.com/" text="Book an Appointment"/>
+                <Button classname="orange_btn" link="/book-an-appointment" text="Book an Appointment"/>
      
         </div>
         <div className={style.image} ref={advancedSectionRef} data-aos="fade-left">

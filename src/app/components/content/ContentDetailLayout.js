@@ -10,6 +10,7 @@ import DepartmentCard from '@/app/components/UI/DepartmentCard'
 import DoctorCard from '@/app/components/UI/DoctorCard'
 import GalleryLightbox from '@/app/components/GalleryLightbox'
 import ContentForm from '../ContentForm/ContentForm'
+import { toLocalDepartmentLinks } from '@/lib/wp-department-links'
 
 const FEATURE_FALLBACK_IMAGE = '/assets/images/sample-article-img.png'
 
@@ -63,7 +64,7 @@ function mapDoctorToCard(doctor) {
 
 /**
  * Generic public detail-page layout shared by Media Articles, Success
- * Stories, Expert Talks, and Events. Reproduces the original Media Article
+ * Stories, Expert Talk, and Events. Reproduces the original Media Article
  * detail markup/classNames exactly — only the data source, base path, and
  * related-items heading differ per module.
  *
@@ -71,7 +72,7 @@ function mapDoctorToCard(doctor) {
  * @param {object} props.item - serialized detail record (title, slug, publishedAt, featureType,
  *   featureImage, youtubeUrl, readMoreUrl, content, departments, doctors, gallery)
  * @param {object[]} props.relatedItems - serialized list items (slug, thumbnailUrl, publishedAt, title)
- * @param {string} props.basePath - e.g. '/media', '/success-stories', '/expert-talks', '/events'
+ * @param {string} props.basePath - e.g. '/media', '/success-stories', '/expert-talk', '/events'
  * @param {string} props.relatedHeading - e.g. 'Related Media', 'Related Success Stories'
  */
 export default async function ContentDetailLayout({ item, relatedItems, basePath, relatedHeading }) {
@@ -155,7 +156,7 @@ export default async function ContentDetailLayout({ item, relatedItems, basePath
               <Button link={item.readMoreUrl} classname="common_btn orange_btn" text="Read The Articles" />
             )}
 
-            {item.content && <ContentRichText content={item.content} />}
+            {item.content && <ContentRichText content={toLocalDepartmentLinks(item.content)} />}
 
             {item.gallery.length > 0 && (
               <GalleryLightbox

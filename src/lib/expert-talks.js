@@ -8,8 +8,8 @@ const expertTalksModule = createContentModule({
   fkField: 'expertTalkId',
   cacheTag: 'expert-talks',
   csvFileName: 'rela-expert-talks.csv',
-  uploadFolder: 'expert-talks',
-  publicBasePath: '/expert-talks',
+  uploadFolder: 'expert-talk',
+  publicBasePath: '/expert-talk',
   slugFallback: 'expert-talk',
 })
 

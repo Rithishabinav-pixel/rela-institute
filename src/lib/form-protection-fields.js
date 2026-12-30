@@ -14,6 +14,7 @@ export const CAPTCHA_ACTIONS = {
   secondOpinion: 'second_opinion',
   ahaRegistration: 'aha_registration',
   landingPage: 'landing_page',
+  bookAppointment: 'book_appointment',
 }
 
 export function captchaActionForWebsiteForm(formName) {
@@ -23,5 +24,6 @@ export function captchaActionForWebsiteForm(formName) {
   if (formName === 'international-patients') return CAPTCHA_ACTIONS.internationalPatients
   if (formName === 'second-opinion') return CAPTCHA_ACTIONS.secondOpinion
   if (formName === 'aha-acls-and-bls-programs') return CAPTCHA_ACTIONS.ahaRegistration
+  if (formName === 'book-an-appointment') return CAPTCHA_ACTIONS.bookAppointment
   return null
 }

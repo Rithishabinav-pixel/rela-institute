@@ -30,7 +30,7 @@ const stats = [
     {
     icon:"/assets/images/b_app.svg",
     title:"Book an Appointment",
-    link:"https://appointments.relainstitute.com/"
+    link:"/book-an-appointment"
   },
     {
     icon:"/assets/images/emer_core.svg",
@@ -109,7 +109,7 @@ const faqData = [
         title: "How can I book an appointment with a specialist at Rela Hospital?",
         content: (
             <>
-                Patients can schedule an appointment through the <Link href="https://appointments.relainstitute.com/">Rela Hospital online appointment portal</Link> or by contacting the hospital's appointment desk. Appointments can be booked based on the required speciality and preferred consultant.
+                Patients can schedule an appointment through the <Link href="/book-an-appointment">Rela Hospital online appointment portal</Link> or by contacting the hospital's appointment desk. Appointments can be booked based on the required speciality and preferred consultant.
             </>
         )
     },

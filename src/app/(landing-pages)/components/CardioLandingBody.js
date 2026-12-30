@@ -42,7 +42,7 @@ export default function CardioLandingBody({ procedureHeading, consultLinkText })
             </ul>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/heart-transplant.jpg" alt="Cardiology team at Rela Hospital" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/heart-transplant.jpg" alt="Cardiology team at Rela Hospital" width={600} height={420} />
           </div>
         </div>
       </section>

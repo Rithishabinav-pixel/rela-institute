@@ -1,6 +1,6 @@
-const PDF_BASE = 'https://www.relainstitute.com/resource-center/pdfs/'
-const IMG_BASE = 'https://www.relainstitute.com/resource-center/images/'
-const UPLOADS = 'https://www.relainstitute.com/wp-content/uploads/'
+const PDF_BASE = 'https://articles.relainstitute.com/resource-center/pdfs/'
+const IMG_BASE = 'https://articles.relainstitute.com/resource-center/images/'
+const UPLOADS = 'https://articles.relainstitute.com/wp-content/uploads/'
 
 export const resourceCategoryRows = [
   {

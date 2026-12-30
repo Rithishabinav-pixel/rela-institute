@@ -26,7 +26,7 @@ export default function LiverLandingBody({ gastroIntro, successStories }) {
             <p>Prof. Mohamed Rela is a pioneer in liver transplantation with over 28 years of experience. He has performed more than 4000 liver transplant surgeries and pioneered the technique of split liver transplantation, where one cadaver liver is split into two and transplanted into two individuals.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/rela-doctor-team-liver-department-banner.jpg" alt="Prof. Mohamed Rela and the liver transplant team" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/rela-doctor-team-liver-department-banner.jpg" alt="Prof. Mohamed Rela and the liver transplant team" width={600} height={420} />
           </div>
         </div>
       </section>
@@ -39,7 +39,7 @@ export default function LiverLandingBody({ gastroIntro, successStories }) {
             <p>RILDT is a comprehensive, multidisciplinary disease-management centre offering specialized treatment of liver and pancreas related diseases. Our team has performed over 1400 liver transplants in Tamil Nadu since 2010, including a record-setting transplant on a 42-day-old baby — the youngest successful paediatric liver transplant in India.</p>
           </div>
           <div className={`${style.imageHalf} ${style.floatImageWrap}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/450-bed.png" alt="RILDT infrastructure" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/450-bed.png" alt="RILDT infrastructure" width={600} height={420} />
             <div className={`${style.floatCard} ${style.topRight}`}>
               <Image src="/assets/images/liver-transplantation.svg" alt="" width={36} height={36} />
               <h3>1400+ Transplants Since 2010</h3>

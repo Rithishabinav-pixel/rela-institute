@@ -5,8 +5,8 @@ import { canonicalUrl } from '@/lib/seo'
 export const revalidate = 3600
 
 export const metadata = {
-  title: "Health Packages - Rela Hospital",
-  description: "Explore comprehensive health check packages at Rela Hospital, designed to help you monitor and manage your health proactively.",
+  title: "Health Check Up Packages in Chennai | Rela Hospital",
+  description: "Compare health check up packages at Rela Hospital, Chromepet. View tests and consultations included, check prices and book your health check.",
   alternates: { canonical: canonicalUrl('/health-packages') },
 }
 

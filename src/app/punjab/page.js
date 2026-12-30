@@ -6,8 +6,8 @@ import { canonicalUrl } from '@/lib/seo';
 export const revalidate = 3600;
 
 export const metadata = {
-  title: "Expert Healthcare for Patients from Punjab - Rela Hospital",
-  description: "Access advanced medical expertise at Rela Hospital, Chennai. From specialist consultations to complex treatments, we support patients from Punjab throughout their healthcare journey.",
+  title: "Rela Hospital in Punjab | Specialist and Transplant Care",
+  description: "Rela Hospital in Punjab: explore cardiac, liver, cancer, orthopaedic, lung and transplant care, and contact our team for an appointment.",
   alternates: { canonical: canonicalUrl('/punjab') },
 };
 

@@ -5,8 +5,8 @@ import ContentListing from '@/app/components/content/ContentListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Wellness Network - Rela Hospital',
-  description: 'Join the Wellness Network at Rela Institute to access a community dedicated to promoting health and well-being. Connect, learn, and thrive together.',
+  title: "Rela Wellness Network | Health and Wellness Community",
+  description: "Join the Rela Wellness Network, a community focused on health and well-being. Connect, learn and take steps towards healthier living.",
   alternates: { canonical: canonicalUrl('/wellness-network') },
 }
 

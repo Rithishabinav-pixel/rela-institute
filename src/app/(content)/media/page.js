@@ -9,8 +9,8 @@ import MediaListing from './MediaListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Media - Rela Hospital',
-  description: 'Stay updated with Rela Institute\'s media section for the latest news, events, and healthcare breakthroughs. Join us in shaping a healthier future.',
+  title: "Rela Hospital News and Media Coverage",
+  description: "Read news, press releases and media coverage about Rela Hospital, Chennai, including medical milestones, announcements and public initiatives.",
   alternates: { canonical: canonicalUrl('/media') },
 }
 

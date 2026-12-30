@@ -25,7 +25,7 @@ const treatments = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/obyn.png)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/obyn.png)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Consult India&apos;s leading <br className="desktop_break" /><span>Obstetrician And Gynecologists</span> in Chennai</h1>
@@ -45,7 +45,7 @@ export default function Page() {
             <p>Our department is equipped with best-in-class facilities and experienced gynecologists to offer complete care to a woman at every stage of her life, including treatment for uterine fibroids, PCOS and infertility procedures such as IVF, IUI, ICSI and Laser Assisted Hatching.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/cache/flying-press/73a40c207af055737822349f885b2aef.jpg" alt="Obstetrics and Gynaecology care at Rela Hospital" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/73a40c207af055737822349f885b2aef.jpg" alt="Obstetrics and Gynaecology care at Rela Hospital" width={600} height={420} />
           </div>
         </div>
       </section>
@@ -58,7 +58,7 @@ export default function Page() {
           <div className={style.featureCards} data-aos="fade-up">
             {features.map((item) => (
               <div className={style.featureCard} key={item.name}>
-                <Image src={`https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/${item.image}`} alt={item.name} width={80} height={80} />
+                <Image src={`/assets/images/landing-pages/${item.image}`} alt={item.name} width={80} height={80} />
                 <h3>{item.name}</h3>
               </div>
             ))}
@@ -86,10 +86,10 @@ export default function Page() {
           </div>
           <div className={style.testimonialMediaGrid} data-aos="fade-up">
             <div className={style.testimonialMediaCard}>
-              <Image src="https://www.relainstitute.com/wp-content/cache/flying-press/73a40c207af055737822349f885b2aef.jpg" alt="Dr. G. Buvaneswari, Infertility Specialist and Laparoscopic Surgeon - Oncofertility Clinic at RIMC" width={360} height={220} />
+              <Image src="/assets/images/landing-pages/73a40c207af055737822349f885b2aef.jpg" alt="Dr. G. Buvaneswari, Infertility Specialist and Laparoscopic Surgeon - Oncofertility Clinic at RIMC" width={360} height={220} />
             </div>
             <div className={style.testimonialMediaCard}>
-              <Image src="https://www.relainstitute.com/wp-content/cache/flying-press/040524c6e75b29dac1c85f08ee96a2d6.jpg" alt="Best Infertility Hospital In India - Dr. G. Buvaneswari - Rela institute and Medical Centre" width={360} height={220} />
+              <Image src="/assets/images/landing-pages/040524c6e75b29dac1c85f08ee96a2d6.jpg" alt="Best Infertility Hospital In India - Dr. G. Buvaneswari - Rela institute and Medical Centre" width={360} height={220} />
             </div>
           </div>
         </div>

@@ -29,6 +29,8 @@ dist/
 
 /rela-db.sql.age
 
+backup-*-tmp.json
+
 department-icons/
 public/assets/
 public/uploads/

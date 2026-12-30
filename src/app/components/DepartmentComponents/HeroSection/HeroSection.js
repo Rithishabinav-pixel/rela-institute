@@ -36,7 +36,7 @@ export default function HeroSection({heroSectionData,width}) {
                   {heroSectionData.expertLink && 
                   <Button classname={`orange_btn`} text={`Meet Our Experts`} link={heroSectionData.expertLink}/>
                   }
-                  <Button classname={`${heroSectionData.expertLink?"white_btn orange_stroke":"orange_btn"}`} text={`Book an Appointment`} link={`https://appointments.relainstitute.com/`}/>
+                  <Button classname={`${heroSectionData.expertLink?"white_btn orange_stroke":"orange_btn"}`} text={`Book an Appointment`} link={`/book-an-appointment`}/>
                 </div>
              
             </div>

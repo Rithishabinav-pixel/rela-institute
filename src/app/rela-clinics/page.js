@@ -5,8 +5,8 @@ import Button from '../components/UI/Button';
 import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
-  title: "Rela Clinics - Rela Hospital",
-  description: "Closer to you, here when you need us. Find a Rela Clinic near you for accessible, expert healthcare across multiple convenient locations.",
+  title: "Rela Clinics in Chennai | Adyar, Nanganallur and More",
+  description: "Find Rela Clinics in Chennai, including Adyar, Nanganallur and Pallikaranai, for doctor consultations close to home.",
   alternates: { canonical: canonicalUrl('/rela-clinics') },
 };
 

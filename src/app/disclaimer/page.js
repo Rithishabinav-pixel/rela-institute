@@ -5,8 +5,8 @@ import "@/app/components/UI/ContentPageBanner.css"
 import Link from 'next/link'
 
 export const metadata = {
-  title: "DISCLAIMER - Rela Hospital",
-  description: "We at Dr. Rela Hospital offer you the online booking for medical facilities quite in advance to avoid any inconveniences. Kindly provide all the",
+  title: "Disclaimer | Rela Hospital Chennai",
+  description: "Read the disclaimer for the Rela Hospital website, including important information on online booking and the use of medical content.",
   alternates: { canonical: canonicalUrl('/disclaimer') },
 }
 
@@ -42,9 +42,7 @@ export default function page() {
   <p>
     <strong>A.</strong> The User expressly agrees that the use of{" "}
     <Link
-      href="https://www.relainstitute.com"
-      target="_blank"
-      rel="noopener noreferrer"
+      href="/"
     >
       www.relainstitute.com
     </Link>{" "}

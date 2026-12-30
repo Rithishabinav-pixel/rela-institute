@@ -26,7 +26,7 @@ const KNOWN_LIVE_LINKS = {
   'https://www.relainstitute.com/media/media-coverage-of-sri-lankan-professor-undergoing-liver-transplant-amid-covid-lockdown-at-rela-institute':
     '/media/media-coverage-of-sri-lankan-professor-undergoing-liver-transplant-amid-covid-lockdown-at-rela-institute',
   'https://www.relainstitute.com/media/rela-hospital-kickstarts-covid-vaccination-drive': '/media/rela-hospital-kickstarts-covid-vaccination-drive',
-  'https://www.relainstitute.com/expert-talk/standing-upright-from-scoliosis-scoliosis-treatment/': '/expert-talks/standing-upright-from-scoliosis-scoliosis-treatment',
+  'https://www.relainstitute.com/expert-talk/standing-upright-from-scoliosis-scoliosis-treatment/': '/expert-talk/standing-upright-from-scoliosis-scoliosis-treatment',
   'https://www.relainstitute.com/wp-content/uploads/2023/04/Coffee-table-book.pdf': '/assets/pdf/Coffee-table-book.pdf',
 }
 
@@ -40,7 +40,7 @@ function toLocalKnownLinks(html = '') {
 
 /**
  * Generic rich-HTML content renderer shared by Media Articles, Success
- * Stories, Expert Talks, and Events (previously duplicated as MediaContent /
+ * Stories, Expert Talk, and Events (previously duplicated as MediaContent /
  * StoryContent). Rewrites any relainstitute.com article links to local
  * `/articles/<slug>` paths, rewrites a verified set of other relainstitute.com
  * navigation/PDF links to their local equivalents, and wires up the ez-toc

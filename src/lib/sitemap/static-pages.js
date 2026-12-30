@@ -42,7 +42,7 @@ export const STATIC_PAGES = [
   { path: '/testimonials-and-reviews', priority: 0.5, changeFrequency: 'weekly' },
   { path: '/media', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/success-stories', priority: 0.7, changeFrequency: 'weekly' },
-  { path: '/expert-talks', priority: 0.7, changeFrequency: 'weekly' },
+  { path: '/expert-talk', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/events', priority: 0.6, changeFrequency: 'weekly' },
   { path: '/wellness-network', priority: 0.6, changeFrequency: 'weekly' },
   { path: '/punjab', priority: 0.6, changeFrequency: 'monthly' },

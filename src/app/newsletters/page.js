@@ -6,8 +6,8 @@ import NewsLetterClient from './NewsLetterClient'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Newsletters - Rela Hospital',
-  description: 'Stay informed with Rela Institute\'s newsletters. Get the latest updates on health, medical advancements, and patient success stories. Subscribe now!',
+  title: "Health Newsletters | Rela Hospital Chennai",
+  description: "Read Rela Hospital newsletters for health information, medical updates, patient stories and news from our departments in Chennai.",
   alternates: { canonical: canonicalUrl('/newsletters') },
 }
 

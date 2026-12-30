@@ -15,7 +15,7 @@ const NAV_ITEMS = [
   { label: 'Media', href: '/admin/media' },
   { label: 'Media Articles', href: '/admin/media-articles' },
   { label: 'Success Stories', href: '/admin/success-stories' },
-  { label: 'Expert Talks', href: '/admin/expert-talks' },
+  { label: 'Expert Talk', href: '/admin/expert-talk' },
   { label: 'Events', href: '/admin/events' },
   { label: 'Wellness Network', href: '/admin/wellness-network' },
   { label: 'Newsletters', href: '/admin/newsletters' },

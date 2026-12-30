@@ -48,7 +48,7 @@ const whyRela = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/image-2.png)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/image-2.png)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Consult India&apos;s best <br className="desktop_break" /><span>paediatricians</span> in Chennai</h1>
@@ -68,7 +68,7 @@ export default function Page() {
             <p>With a centre for Advanced Paediatrics encompassing multiple sub-disciplines, sophisticated laboratories and the best pediatricians available, children&apos;s care is all assured.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/Successful-liver-transplantation-for-a-one-month-old-baby.jpg" alt="Advanced Paediatrics care at Rela Hospital" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/Successful-liver-transplantation-for-a-one-month-old-baby.jpg" alt="Advanced Paediatrics care at Rela Hospital" width={600} height={420} />
           </div>
         </div>
       </section>
@@ -81,7 +81,7 @@ export default function Page() {
           <div className={style.featureCards} data-aos="fade-up">
             {diseaseTypes.map((item) => (
               <div className={style.featureCard} key={item.name}>
-                <Image src={`https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/${item.image}`} alt={item.name} width={80} height={80} />
+                <Image src={`/assets/images/landing-pages/${item.image}`} alt={item.name} width={80} height={80} />
                 <h3>{item.name}</h3>
               </div>
             ))}
@@ -120,7 +120,7 @@ export default function Page() {
           <div className={style.testimonialMediaGrid} data-aos="fade-up">
             {whyRela.map((item) => (
               <div className={style.testimonialMediaCard} key={item.title}>
-                <Image src={`https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/${item.image}`} alt={item.title} width={360} height={240} />
+                <Image src={`/assets/images/landing-pages/${item.image}`} alt={item.title} width={360} height={240} />
               </div>
             ))}
           </div>
@@ -134,7 +134,7 @@ export default function Page() {
             <p>Dr. Rela Institute &amp; Medical Centre, an international medical facility, is a quaternary care hospital with cutting-edge technology and experienced, caring medical professionals. Our hospital has a facility of over 450 beds inclusive of 130 critical care beds, 14 operating rooms, contemporary reference laboratories and radiology services, spread over 36 acres in Chromepet, Chennai, India.</p>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/World-renowned-doctors-committed-to-childrens-care.jpg" alt="Dr. Rela Institute and Medical Centre" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/World-renowned-doctors-committed-to-childrens-care.jpg" alt="Dr. Rela Institute and Medical Centre" width={600} height={420} />
           </div>
         </div>
       </section>

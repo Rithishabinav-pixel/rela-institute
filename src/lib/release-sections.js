@@ -11,7 +11,7 @@ const CATEGORIES = [
   { key: 'successStories', title: 'Success Stories', basePath: '/success-stories', listPublic: listSuccessStoriesPublic },
   { key: 'media', title: 'Media', basePath: '/media', listPublic: listMediaArticlesPublic },
   { key: 'events', title: 'Events', basePath: '/events', listPublic: listEventsPublic },
-  { key: 'expertTalks', title: 'Expert Talks', basePath: '/expert-talks', listPublic: listExpertTalksPublic },
+  { key: 'expertTalks', title: 'Expert Talk', basePath: '/expert-talk', listPublic: listExpertTalksPublic },
 ]
 
 function buildReleaseCard(item, basePath) {
@@ -23,7 +23,7 @@ function buildReleaseCard(item, basePath) {
   }
 }
 
-// Fetches Success Stories / Media / Events / Expert Talks for the given department
+// Fetches Success Stories / Media / Events / Expert Talk for the given department
 // (by its public slug), using the same cached listPublic() functions and departmentId
 // filter already used by the public /doctors-style listing pages. Returns only the
 // categories that actually have records for this department, in the fixed category

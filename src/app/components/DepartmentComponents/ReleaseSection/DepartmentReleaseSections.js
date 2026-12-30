@@ -2,7 +2,7 @@ import React from 'react'
 import ReleaseSection from './ReleaseSection'
 import { getDepartmentReleaseSections } from '@/lib/release-sections'
 
-// Fetches Success Stories / Media / Events / Expert Talks for departmentSlug and
+// Fetches Success Stories / Media / Events / Expert Talk for departmentSlug and
 // renders only the categories that have records, alternating backgrounds based on
 // their final rendered order (1st & 3rd get gray_bg, 2nd & 4th get none).
 export default async function DepartmentReleaseSections({ bg, departmentSlug }) {

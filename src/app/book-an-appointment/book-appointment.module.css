@@ -1,0 +1,19 @@
+.form_section .container{
+    justify-content: space-between;
+}
+
+.form_section .container .content{
+    width: 50%;
+}
+
+.form_section .container .formArea{
+    width: 42%;
+    max-width: 745px;
+}
+
+@media screen and (max-width:1200px) {
+    .form_section .container .content,
+    .form_section .container .formArea{
+        width: 100%;
+    }
+}

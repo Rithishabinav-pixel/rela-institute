@@ -552,7 +552,7 @@ const closeMenusOnNavClick = (e) => {
         </ul>
         </nav>
         {!mobile && 
-        <Button link="https://appointments.relainstitute.com/" classname={`white_btn`} text="Book an Appointment" type="call"/>
+        <Button link="/book-an-appointment" classname={`white_btn`} text="Book an Appointment" type="call"/>
     }
         </div>
 </div>

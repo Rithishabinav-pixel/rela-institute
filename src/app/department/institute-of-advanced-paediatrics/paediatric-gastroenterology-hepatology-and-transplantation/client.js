@@ -35,7 +35,7 @@ import ImageSpaceContent from "@/app/components/DepartmentComponents/ImageSpaceC
         image:"../department-images/institute-of-advanced-paediatrics----paediatric-gastroenterology-hepatology-and-transplantation/how-to-book-an-appointment-for-endoscopy_.png",
         title:"How to book an appointment for endoscopy?",
         text:"For all children with upper GI, endoscopy and colonoscopy are done under sedation. The patient should come empty stomach overnight or as advised by the doctor. Usually, the anaesthetist checks the patient before taking them into the endoscopy suite. Patients who come for colonoscopy should have taken black stative a couple of days before procedure day for having loose, watery stools. This is quite essential to view the inside of the intestine.",
-        link:"https://appointments.relainstitute.com/"
+        link:"/book-an-appointment"
     }
 
      const whyChooseData = {

@@ -5,8 +5,8 @@ import "@/app/components/UI/ContentPageBanner.css"
 import Link from 'next/link'
 
 export const metadata = {
-  title: "CANCELLATION & REFUND POLICY - Rela Hospital",
-  description: "We are in service sector and as such we did not entertain request for cancellation of services rendered to patients. Our Policy for the cancellation and",
+  title: "Cancellation and Refund Policy | Rela Hospital",
+  description: "Read the Rela Hospital cancellation and refund policy for appointments, services and online payments before you book or pay.",
   alternates: { canonical: canonicalUrl('/cancellation-refund-policy') },
 }
 

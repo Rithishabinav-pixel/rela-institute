@@ -2,8 +2,8 @@ import { canonicalUrl } from '@/lib/seo'
 import ProfMohamedRelaAppointmentClient from './ProfMohamedRelaAppointmentClient'
 
 export const metadata = {
-  title: "Prof. Mohamed Rela Appointment - Rela Hospital",
-  description: "Take charge of your health. Book an appointment with Prof. Mohamed Rela at Rela Hospital and get expert care from a world-renowned liver transplant surgeon.",
+  title: "Prof. Mohamed Rela Appointment | Liver Consultation",
+  description: "Request a Prof. Mohamed Rela appointment for liver disease and liver transplant consultation at Rela Hospital, Chennai.",
   alternates: { canonical: canonicalUrl('/prof-mohamed-rela-appointment') },
 }
 

@@ -41,7 +41,7 @@ const treatments = [
 export default function Page() {
   return (
     <>
-      <section className={style.bannerSection} style={{ backgroundImage: "url(https://www.relainstitute.com/wp-content/themes/relainstitute/img/landing-pages/rela-facilty.jpg)" }}>
+      <section className={style.bannerSection} style={{ backgroundImage: "url(/assets/images/landing-pages/rela-facilty.jpg)" }}>
         <div className="container">
           <div className={`top_heading left ${style.heroContent}`} data-aos="fade-up">
             <h1 className="common_heading white_text">Get the best <br className="desktop_break" /><span>IVF treatment</span> in Chennai today!</h1>
@@ -99,7 +99,7 @@ export default function Page() {
             </ul>
           </div>
           <div className={`${style.imageHalf}`} data-aos="fade-left">
-            <Image src="https://www.relainstitute.com/wp-content/cache/flying-press/040524c6e75b29dac1c85f08ee96a2d6.jpg" alt="Best Infertility Hospital In India - Dr. G. Buvaneswari - Rela institute and Medical Centre" width={600} height={420} />
+            <Image src="/assets/images/landing-pages/040524c6e75b29dac1c85f08ee96a2d6.jpg" alt="Best Infertility Hospital In India - Dr. G. Buvaneswari - Rela institute and Medical Centre" width={600} height={420} />
           </div>
         </div>
       </section>

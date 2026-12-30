@@ -5,8 +5,8 @@ import Image from 'next/image';
 import Button from '../components/UI/Button';
 
 export const metadata = {
-  title: "Best Hospitals in India - Rela Hospital",
-  description: "Discover our multiple convenient locations for world-class healthcare services at Rela Institute. Find expert medical care near you. Visit us today!",
+  title: "Rela Hospital Locations | Branches and Clinics",
+  description: "View all Rela Hospital locations, including hospitals and clinics, with addresses, contact numbers and directions to find the one near you.",
   alternates: { canonical: canonicalUrl('/locations') },
 }
 

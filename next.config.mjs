@@ -1,9 +1,8 @@
+const ALLOW_SEARCH_INDEXING = process.env.ALLOW_SEARCH_INDEXING === 'true'
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   /* config options here */
-    images: {
-    qualities: [50, 75, 90, 100],
-  },
   reactCompiler: true,
   poweredByHeader: false,
   experimental: {
@@ -17,10 +16,11 @@ const nextConfig = {
     staticGenerationMaxConcurrency: 4,
   },
   images: {
+    qualities: [50, 75, 90, 100],
     remotePatterns: [
-      new URL('https://www.relainstitute.com/wp-content/uploads/**'),
-      new URL('https://www.relainstitute.com/wp-content/themes/**'),
-      new URL('https://www.relainstitute.com/wp-content/cache/**'),
+      new URL('https://articles.relainstitute.com/wp-content/uploads/**'),
+      new URL('https://articles.relainstitute.com/wp-content/themes/**'),
+      new URL('https://articles.relainstitute.com/wp-content/cache/**'),
       new URL('https://img.youtube.com/vi/**'),
     ],
     // Needed so next/image can serve uploaded Department Icon SVGs (see
@@ -78,21 +78,26 @@ const nextConfig = {
       "frame-ancestors 'self'",
     ].join('; ');
 
+    const headers = [
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      {
+        key: 'Permissions-Policy',
+        value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()',
+      },
+      { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+      { key: 'Content-Security-Policy-Report-Only', value: csp },
+    ];
+
+    if (!ALLOW_SEARCH_INDEXING) {
+      headers.push({ key: 'X-Robots-Tag', value: 'noindex, nofollow' });
+    }
+
     return [
       {
         source: '/:path*',
-        headers: [
-          { key: 'X-Content-Type-Options', value: 'nosniff' },
-          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
-          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
-          {
-            key: 'Permissions-Policy',
-            value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()',
-          },
-          { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
-          { key: 'Content-Security-Policy-Report-Only', value: csp },
-          { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
-        ],
+        headers,
       },
     ];
   },

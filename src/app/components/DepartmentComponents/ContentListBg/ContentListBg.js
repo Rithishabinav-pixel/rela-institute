@@ -68,7 +68,7 @@ export default function ContentListBg({ data,listWrap }) {
                 <Button
                   classname="orange_btn"
                   text="Book an Appointment"
-                  link="https://appointments.relainstitute.com/"
+                  link="/book-an-appointment"
                 />
 
                 <Button

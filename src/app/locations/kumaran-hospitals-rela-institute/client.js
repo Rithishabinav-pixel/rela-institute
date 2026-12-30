@@ -158,7 +158,7 @@ export default function Client({ allTestimonials, featuredTestimonials }) {
       <div className={`top_heading ${style.top_heading}`}>
 <h2 className="common_heading">The Right Care for Every Health Concern</h2>
 <p>Kumaran Hospitals & Rela Institute offers consultations across key medical specialities, supported by diagnostic services and specialist medical guidance.</p>
-<Button link="https://appointments.relainstitute.com/" classname="orange_btn" text="Book an Appointment"/>
+<Button link="/book-an-appointment" classname="orange_btn" text="Book an Appointment"/>
       </div>
     </div>
 

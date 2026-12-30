@@ -43,7 +43,7 @@ import Accordion from '@/app/components/DepartmentComponents/Accordion/Accordion
             "Laparoscopy/Thoracoscopy/Minimally Invasive Surgery(MIS) "
         ],
         bottomText:"Outpatient clinics, inpatient services and emergency services are available",
-        link:"https://appointments.relainstitute.com/"
+        link:"/book-an-appointment"
     }
 
 

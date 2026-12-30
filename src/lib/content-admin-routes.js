@@ -1,5 +1,5 @@
 // Shared Next.js Route Handler builders for the four "content" admin modules
-// (Media Articles, Success Stories, Expert Talks, Events). Keeps auth checks,
+// (Media Articles, Success Stories, Expert Talk, Events). Keeps auth checks,
 // request parsing, and error shaping consistent without four near-duplicate
 // route.js files per module.
 import { NextResponse } from 'next/server'

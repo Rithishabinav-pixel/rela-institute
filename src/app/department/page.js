@@ -6,8 +6,8 @@ import DepartmentListing from './DepartmentListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Departments - Rela Hospital',
-  description: 'Departments Archive - Rela Hospital',
+  title: "Medical Departments | Rela Hospital Chennai",
+  description: "Browse medical and surgical departments at Rela Hospital, Chennai, including liver, heart, kidney and neuro care, and find the right specialist.",
   alternates: { canonical: canonicalUrl('/department') },
 }
 

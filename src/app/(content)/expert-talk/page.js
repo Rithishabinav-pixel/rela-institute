@@ -5,9 +5,9 @@ import ContentListing from '@/app/components/content/ContentListing'
 export const revalidate = 3600
 
 export const metadata = {
-  title: 'Expert Talks',
-  description: 'Explore expert talks from the specialists at Rela Hospital, featuring insights, advice and the latest updates on a wide range of health topics.',
-  alternates: { canonical: canonicalUrl('/expert-talks') },
+  title: "Health Talks by Doctors | Rela Hospital Chennai",
+  description: "Watch health talks by Rela Hospital doctors on common conditions, symptoms, treatments and prevention, explained in simple terms.",
+  alternates: { canonical: canonicalUrl('/expert-talk') },
 }
 
 export default async function Page() {
@@ -23,8 +23,8 @@ export default async function Page() {
         items={items}
         allDepartments={allDepartments}
         quickSearchDepartments={quickSearchDepartments}
-        basePath="/expert-talks"
-        heading="Expert Talks"
+        basePath="/expert-talk"
+        heading="Expert Talk"
         emptyMessage="No expert talks found."
       />
     </div>

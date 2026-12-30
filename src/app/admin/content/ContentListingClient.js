@@ -13,12 +13,12 @@ function formatDate(value) {
 }
 
 /**
- * Generic admin listing table shared by Expert Talks and Events.
+ * Generic admin listing table shared by Expert Talk and Events.
  *
  * @param {object} props
  * @param {{items:object[], total:number, page:number, pageSize:number, totalPages:number}} props.initial
- * @param {string} props.apiBasePath - e.g. '/api/admin/expert-talks'
- * @param {string} props.editBasePath - e.g. '/admin/expert-talks'
+ * @param {string} props.apiBasePath - e.g. '/api/admin/expert-talk'
+ * @param {string} props.editBasePath - e.g. '/admin/expert-talk'
  * @param {string} props.entityLabel - e.g. 'expert talk'
  */
 export default function ContentListingClient({ initial, apiBasePath, editBasePath, entityLabel }) {
