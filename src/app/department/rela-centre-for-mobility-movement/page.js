@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Rela Centre For Mobility & Movement - Rela Hospital",
   description: "Mobility Impairment & Movement disorders are a global concern of disability. Disorders of movement can arise from alterations in chemicals or injury to the brain regions that control movement, leading to increased, reduced",
+  alternates: { canonical: canonicalUrl('/department/rela-centre-for-mobility-movement') },
 }
 
 const departmentName = "rela-centre-for-mobility-movement"

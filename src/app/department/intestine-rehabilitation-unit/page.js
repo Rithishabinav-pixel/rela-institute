@@ -1,9 +1,12 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Intestine Rehabilitation Unit - Rela Hospital",
+  description: "The Centre of Excellence for Intestinal Rehabilitation and Nutrition Support (IRNS) at Rela Hospital offers comprehensive care for intestinal failure and related conditions.",
+  alternates: { canonical: canonicalUrl('/department/intestine-rehabilitation-unit') },
 }
 
 const departmentName = "intestine-rehabilitation-unit"

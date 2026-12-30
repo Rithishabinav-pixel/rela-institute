@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import InternationalPatientsClient from './InternationalPatientsClient'
 import { getHomepageDepartmentCards } from '@/lib/departments';
@@ -6,6 +7,7 @@ import { listInternationalTestimonialsPublic, listFeaturedInternationalTestimoni
 export const metadata = {
   title: "International Patients - Rela Hospital",
   description: "People from across the globe are electing to have treatments at Rela Hospital as our surgeons have made a name and place for themselves in the field of transplant and other medical disciplines.",
+  alternates: { canonical: canonicalUrl('/international-patients') },
 }
 
 const FALLBACK_DEPT_DATA = [

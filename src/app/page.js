@@ -4,8 +4,13 @@ import { listHeroBannersPublic } from "@/lib/hero-banners";
 import { getHomepageHealthPackageCards } from "@/lib/health-packages";
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from "@/lib/testimonials";
 import HomeClient from "./HomeClient";
+import { canonicalUrl } from "@/lib/seo";
 
 export const revalidate = 3600;
+
+export const metadata = {
+  alternates: { canonical: canonicalUrl('/') },
+};
 
 
 const FALLBACK_COE_DATA = [

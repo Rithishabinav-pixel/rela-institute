@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
 import Client from "./client";
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Best Cancer Treatment Centre in Chennai | Rela Hospital",
   description: "\"Rela Cancer Treatment Centre\" specialised in Clinical Haemato, Gastrointestinal, Gynaecologic, Medical, Paediatric Haematology, and Radiation Oncology treatment",
+  alternates: { canonical: canonicalUrl('/department/institute-of-cancer-centre') },
 };
 
 const MAX_SLIDER_DOCTORS = 7;

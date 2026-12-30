@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best Gynaecologist in Chennai | Female Gynaecologist Doctor',
   description: 'Dr. Rela Hospital has a highly experienced team of good gynaecologist doctors in Chennai, India. Book an appointment with our gynecologist.',
+  alternates: { canonical: canonicalUrl('/department/obstetrics-and-gynaecology/team') },
 }
 
 

@@ -1,9 +1,12 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Cardiothoracic And Heart & Lung Transplant Intensive Care Unit - Rela Hospital",
+  description: "The Cardiothoracic and Heart & Lung Transplant Intensive Care Unit at Rela Institute & Medical Center specialises in advanced critical care planning for cardiothoracic patients.",
+  alternates: { canonical: canonicalUrl('/department/cardiothoracic-and-heart-lung-transplant-intensive-care-unit') },
 }
 
 const departmentName = "cardiothoracic-and-heart-lung-transplant-intensive-care-unit"

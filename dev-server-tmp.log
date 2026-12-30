@@ -1,0 +1,25 @@
+
+> rela-institute@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.81:3000
+- Environments: .env
+✓ Ready in 420ms
+✓ Running next.config.mjs took 35ms
+- Experiments (use with caution):
+  · staticGenerationMaxConcurrency: 4
+  · staticGenerationMinPagesPerWorker: 150
+
+ GET /admin/doctors/82 200 in 2.9s (next.js: 1629ms, application-code: 1305ms)
+ GET /manifest.webmanifest 200 in 95ms (next.js: 53ms, application-code: 42ms)
+ GET /manifest.webmanifest 200 in 6ms (next.js: 1.4ms, application-code: 5ms)
+ GET /doctor/dr-jyotsna-venkatamathi-p 200 in 1576ms (next.js: 1419ms, application-code: 156ms)
+ GET /doctor/dr-jyotsna-venkatamathi-p 200 in 106ms (next.js: 9ms, application-code: 97ms)
+✓ Compiled in 42ms
+ GET /admin/doctors/82 200 in 165ms (next.js: 13ms, application-code: 152ms)
+ GET /manifest.webmanifest 200 in 7ms (next.js: 1.5ms, application-code: 5ms)
+DEBUG getDoctorBySlugPublicUncached dr-jyotsna-venkatamathi-p TEST SEO TITLE TEST SEO DESCRIPTION
+DEBUG getDoctorBySlugPublicUncached dr-jyotsna-venkatamathi-p TEST SEO TITLE TEST SEO DESCRIPTION
+ GET /doctor/dr-jyotsna-venkatamathi-p 200 in 173ms (next.js: 11ms, application-code: 162ms)

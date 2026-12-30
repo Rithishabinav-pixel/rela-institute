@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import Client from "./client";
 import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Neuro Sciencess - Rela Hospital",
   description: "Neuro Sciences, also called neural science, is the study of how the nervous system develops, structures and functions.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-neuro-sciences') },
 };
 
 const MAX_SLIDER_DOCTORS = 7;

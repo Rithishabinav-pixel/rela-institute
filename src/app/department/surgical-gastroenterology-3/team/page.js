@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Surgical Gastroenterology Treatment in Chennai | Gastroentorology Doctors in India',
   description: 'Dr. Rela Hospital has eminent team of surgical gastroenterology specialists who are experts in treating patients suffering with gastro problems. On emergency, meet the top surgical gastroenterologist in Chennai.',
+  alternates: { canonical: canonicalUrl('/department/surgical-gastroenterology-3/team') },
 }
 
 

@@ -1,8 +1,15 @@
 import DepartmentReleaseSections from '../components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import PunjabClient from './PunjabClient';
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from '@/lib/testimonials';
+import { canonicalUrl } from '@/lib/seo';
 
 export const revalidate = 3600;
+
+export const metadata = {
+  title: "Expert Healthcare for Patients from Punjab - Rela Hospital",
+  description: "Access advanced medical expertise at Rela Hospital, Chennai. From specialist consultations to complex treatments, we support patients from Punjab throughout their healthcare journey.",
+  alternates: { canonical: canonicalUrl('/punjab') },
+};
 
 
 export default async function page() {

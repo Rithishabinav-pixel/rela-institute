@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric HPB Surgery & Liver Transplantation - Rela Hospital",
   description: "The department provides comprehensive evaluation, treatment and care for children with all forms of liver disease, including those with end-stage",
+  alternates: { canonical: canonicalUrl('/department/paediatric-hpb-surgery-liver-transplantation') },
 }
 
 const departmentName = "paediatric-hpb-surgery-liver-transplantation"

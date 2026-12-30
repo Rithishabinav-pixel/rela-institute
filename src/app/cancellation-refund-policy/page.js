@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import ContentPageBanner from '../components/UI/ContentPageBanner'
 import "@/app/components/UI/ContentPageBanner.css"
@@ -6,6 +7,7 @@ import Link from 'next/link'
 export const metadata = {
   title: "CANCELLATION & REFUND POLICY - Rela Hospital",
   description: "We are in service sector and as such we did not entertain request for cancellation of services rendered to patients. Our Policy for the cancellation and",
+  alternates: { canonical: canonicalUrl('/cancellation-refund-policy') },
 }
 
 export default function page() {

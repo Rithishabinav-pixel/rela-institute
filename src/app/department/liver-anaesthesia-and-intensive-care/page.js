@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
 import Client from "./client";
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Liver Anaesthesia and Intensive Care - Rela Hospital",
   description: "Busy schedules and bustling lives tend to push our health down in our priority list. The liver bears the brunt of such a lifestyle and the rising instances of liver-related ailments are a testament to this phenomenon.",
+  alternates: { canonical: canonicalUrl('/department/liver-anaesthesia-and-intensive-care') },
 };
 
 const MAX_SLIDER_DOCTORS = 7;

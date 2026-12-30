@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Best Trauma Hospital & Surgeon India (Trauma Centre & Care)",
   description: "Dr. Rela Hospital has the top trauma surgeons with the best equipment, specialized and experienced trauma care doctors in India.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-trauma-centre-and-care') },
 }
 
 const departmentName = "institute-of-trauma-centre-and-care"

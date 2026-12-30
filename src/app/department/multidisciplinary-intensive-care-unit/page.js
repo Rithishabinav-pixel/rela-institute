@@ -1,9 +1,12 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Multidisciplinary Intensive Care Unit - Rela Hospital",
+  description: "The Multidisciplinary Intensive Care Unit (MDICU) at RIMC is a highly specialised critical care facility managing patients with life-threatening and multi-organ conditions.",
+  alternates: { canonical: canonicalUrl('/department/multidisciplinary-intensive-care-unit') },
 }
 
 const departmentName = "multidisciplinary-intensive-care-unit"

@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import {
   listMediaArticlesPublic,
   getMediaArticleDepartmentsForFilter,
@@ -10,6 +11,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Media - Rela Hospital',
   description: 'Stay updated with Rela Institute\'s media section for the latest news, events, and healthcare breakthroughs. Join us in shaping a healthier future.',
+  alternates: { canonical: canonicalUrl('/media') },
 }
 
 export default async function Page() {

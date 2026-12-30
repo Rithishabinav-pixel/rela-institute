@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Ear, Nose & Throat - Rela Hospital",
   description: "The ENT or the ear nose and throat department in Rela Hospital caters to the diagnosis and treatment of people who are suffering from illnesses and disorders pertaining to the Ear, Nose and Throat.",
+  alternates: { canonical: canonicalUrl('/department/ear-nose-throat') },
 }
 
 const departmentName = "ear-nose-throat"

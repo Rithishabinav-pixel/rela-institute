@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import ArticlesListing from './ArticlesListing'
 import {
@@ -14,6 +15,8 @@ import {
 
 export const metadata = {
   title: "Articles - Rela Hospital",
+  description: "Explore health articles from Rela Hospital's expert doctors, covering a wide range of medical topics, treatments and wellness advice.",
+  alternates: { canonical: canonicalUrl('/articles') },
 }
 
 async function getArticlePosts() {

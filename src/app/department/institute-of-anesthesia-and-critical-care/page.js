@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Expert Specialists in Anesthesia and Critical Care, Dr. Rela Institute Chennai",
   description: "Our Anesthesiology & Critical Care department maintains the best high standard quality in providing anaesthesia care medicine.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-anesthesia-and-critical-care') },
 }
 
 const departmentName = "institute-of-anesthesia-and-critical-care"

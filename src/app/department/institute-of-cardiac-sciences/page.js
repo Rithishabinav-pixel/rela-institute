@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
@@ -7,6 +8,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Best Cardiologist Treatment In India | Dr. Rela Institute",
   description: "Dr. Rela Hospital provides the best cardiac treatment services. Our Cardiologists provides world class heart disease treatment to patients.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-cardiac-sciences') },
 }
 
 const departmentName = "institute-of-cardiac-sciences"

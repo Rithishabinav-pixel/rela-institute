@@ -19,6 +19,7 @@ import { getArticleDepartments, getArticleDoctors } from './associations'
 import ArticleContent from './ArticleContent'
 import ArticlesForm from '@/app/components/ArticlesForm/ArticlesForm'
 import GlobalShare from './GlobalShare'
+import { canonicalUrl } from '@/lib/seo'
 
 const FEATURE_FALLBACK_IMAGE = '/assets/images/sample-feature-img.png'
 const RELATED_LIMIT = 5
@@ -33,7 +34,7 @@ async function getArticle(slug) {
     status: 'publish',
     categories: categoryId,
     _embed: 'wp:featuredmedia',
-    _fields: 'id,slug,status,date,title,content,tags,categories,acf,_links.wp:featuredmedia,_embedded',
+    _fields: 'id,slug,status,date,title,content,excerpt,tags,categories,acf,_links.wp:featuredmedia,_embedded',
   }, 1)
 
   if (!post || post.status !== 'publish' || !post.categories?.includes(categoryId)) return null
@@ -100,7 +101,11 @@ export async function generateMetadata({ params }) {
   const article = await getArticle(slug)
   if (!article) return {}
 
-  return { title: decodeEntities(article.post.title?.rendered) }
+  return {
+    title: decodeEntities(article.post.title?.rendered),
+    description: decodeEntities(article.post.excerpt?.rendered) || undefined,
+    alternates: { canonical: canonicalUrl(getArticlePath(slug)) },
+  }
 }
 
 export default async function page({ params }) {

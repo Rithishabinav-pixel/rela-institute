@@ -1,6 +1,6 @@
 import style from './detail.module.css'
 import { getHealthPackageBySlugPublic, listHealthPackagesPublic } from '@/lib/health-packages'
-import { buildCanonicalUrl } from '@/lib/site-url'
+import { canonicalUrl } from '@/lib/seo'
 import PackageDetailClient from './PackageDetailClient'
 
 export const revalidate = 3600
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }) {
       title: pkg.metaTitle || pkg.testName,
       description: pkg.metaDescription || '',
       alternates: {
-        canonical: pkg.canonicalUrl || buildCanonicalUrl(`/health-packages/${slug}`),
+        canonical: pkg.canonicalUrl || canonicalUrl(`/health-packages/${slug}`),
       },
     }
   } catch {

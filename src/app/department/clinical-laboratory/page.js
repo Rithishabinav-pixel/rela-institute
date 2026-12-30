@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Clinical Laboratory - Rela Hospital",
   description: "Our specialized doctors work with different specialties like Liver Transplant, BMT, Gastroenterology, Paediatrics, Oncology, Neurosurgery, Urology and Nephrology. We are also involved in research and publish in peer-reviewed journals.",
+  alternates: { canonical: canonicalUrl('/department/clinical-laboratory') },
 }
 
 const departmentName = "clinical-laboratory"

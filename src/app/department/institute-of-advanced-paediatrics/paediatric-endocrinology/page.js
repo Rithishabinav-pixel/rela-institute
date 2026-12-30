@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Endocrinology - Rela Hospital",
   description: "Paediatric endocrinologists treat patients from infancy to late adolescence and young adulthood.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-advanced-paediatrics/paediatric-endocrinology') },
 }
 
 const departmentName = "institute-of-advanced-paediatrics/paediatric-endocrinology"

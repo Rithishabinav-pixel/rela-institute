@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best Hepatologist in Chennai | Top Hepatology Doctor Near Me',
   description: 'Dr. Rela Hospital has an eminent team of hepatologists in Chennai. Book an appointment with our best hepatology doctors in India.',
+  alternates: { canonical: canonicalUrl('/department/hepatology-medical-gastroenterology/team') },
 }
 
 

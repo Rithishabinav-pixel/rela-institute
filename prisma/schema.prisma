@@ -49,22 +49,24 @@ model DepartmentSymptom {
 }
 
 model Doctor {
-  id             Int      @id @default(autoincrement())
-  slug           String   @unique
-  name           String
-  education      String
-  position       String
-  mainPosition   String
-  image          String?
-  specialityId   Int
-  showInHomepage Boolean  @default(false)
-  quickSearch    Boolean  @default(false)
-  isActive       Boolean  @default(true)
-  sortOrder      Int      @default(0)
-  createdAt      DateTime @default(now())
-  updatedAt      DateTime @updatedAt
+  id              Int      @id @default(autoincrement())
+  slug            String   @unique
+  name            String
+  education       String
+  position        String
+  mainPosition    String
+  image           String?
+  specialityId    Int
+  showInHomepage  Boolean  @default(false)
+  quickSearch     Boolean  @default(false)
+  isActive        Boolean  @default(true)
+  sortOrder       Int      @default(0)
+  metaTitle       String?
+  metaDescription String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
 
-  speciality      Department              @relation("DoctorSpeciality", fields: [specialityId], references: [id])
+  speciality      Department               @relation("DoctorSpeciality", fields: [specialityId], references: [id])
   departments     DoctorDepartment[]
   clinicalHeads   DepartmentClinicalHead[]
   tabs            DoctorTab[]

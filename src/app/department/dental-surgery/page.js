@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Dental Surgery - Rela Hospital",
   description: "The service here includes hospital dentistry where comprehensive dental care is provided for medically compromised patients integrated with general medicine and other specialities.",
+  alternates: { canonical: canonicalUrl('/department/dental-surgery') },
 }
 
 const departmentName = "dental-surgery"

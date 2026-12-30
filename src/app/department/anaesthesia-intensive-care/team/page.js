@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best Anaesthesiology and Critical Care Surgeons in India | Dr. Rela Institute, Chennai',
   description: 'Dr. Rela Hospital has a best team of anaesthesia and critical care surgeons who are treating critical care patients. On emergency, meet the top anaesthesia and critical care specialist in Chennai. Read More',
+  alternates: { canonical: canonicalUrl('/department/anaesthesia-intensive-care/team') },
 }
 
 

@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best ENT Doctors in Chennai | ENT Specialist Near Me | Rela',
   description: 'ENT Doctors in Chennai | Find ✓ENT Specialist, ✓ENT Clinics, ✓Ear Specialist | Get Online Booking, Reviews, Photos, Maps for ENT Specialist Near Me in Chennai',
+  alternates: { canonical: canonicalUrl('/department/ear-nose-throat/team') },
 }
 
 

@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Pulmonologist Near Me | Pulmonary Medicine | Rela Hospital",
   description: "Pulmonologists and pulmonary medicine offer treatment for the pulmonary condition of the lungs. We have the best pulmonologist doctors in Chennai | Pulmonologist Near Me",
+  alternates: { canonical: canonicalUrl('/department/pulmonary-medicine') },
 }
 
 const departmentName = "pulmonary-medicine"

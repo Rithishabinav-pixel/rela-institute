@@ -32,6 +32,8 @@ export default function DoctorEditForm({
   const [specialityDepartmentId, setSpecialityDepartmentId] = useState(
     doctor?.speciality?.departmentId ?? null
   )
+  const [metaTitle, setMetaTitle] = useState(doctor?.metaTitle ?? '')
+  const [metaDescription, setMetaDescription] = useState(doctor?.metaDescription ?? '')
   const [image, setImage] = useState(doctor?.image ?? '')
   const [imageUploading, setImageUploading] = useState(false)
   const [imageError, setImageError] = useState('')
@@ -106,6 +108,8 @@ export default function DoctorEditForm({
       departmentIds,
       specialityDepartmentId,
       image,
+      metaTitle,
+      metaDescription,
       tabs,
       articleSlugs,
       mediaArticleIds,
@@ -247,6 +251,30 @@ export default function DoctorEditForm({
               <p className={style.hint}>Exactly 360×423px. Leave empty to use the placeholder image.</p>
             )}
           </div>
+        </div>
+      </div>
+
+      <div className={style.formRow}>
+        <div className={style.field}>
+          <label className={style.label}>SEO Meta Title</label>
+          <input
+            className={style.input}
+            value={metaTitle}
+            onChange={(event) => setMetaTitle(event.target.value)}
+            placeholder={doctor?.name || 'Leave empty to use the doctor name'}
+          />
+          <p className={style.hint}>Shown in the browser tab and search results. Defaults to the doctor&apos;s name if left empty.</p>
+        </div>
+        <div className={style.field}>
+          <label className={style.label}>SEO Meta Description</label>
+          <textarea
+            className={style.textarea}
+            rows={3}
+            value={metaDescription}
+            onChange={(event) => setMetaDescription(event.target.value)}
+            placeholder="Leave empty to generate one from the doctor's details"
+          />
+          <p className={style.hint}>Shown in search results. Defaults to an auto-generated summary if left empty.</p>
         </div>
       </div>
 

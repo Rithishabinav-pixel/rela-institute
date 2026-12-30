@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Department Of Neuro Spine - Rela Hospital",
   description: "Spine service at Institute of Orthopaedics is fully equipped with high end technology to improve safety and accuracy in complex spine surgeries",
+  alternates: { canonical: canonicalUrl('/department/neuro-spine') },
 }
 
 const departmentName = "neuro-spine"

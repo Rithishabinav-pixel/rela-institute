@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Orthopaedics - Rela Hospital",
   description: "Kids are not small adults. Their orthopaedic problems and its solutions require special and unique expertise. Institute of Orthopaedics has a qualified full time paediatric orthopedic specialist to deliver high quality paediatric orthopedic care.",
+  alternates: { canonical: canonicalUrl('/department/paediatric-orthopaedics-2') },
 }
 
 const departmentName = "paediatric-orthopaedics-2"

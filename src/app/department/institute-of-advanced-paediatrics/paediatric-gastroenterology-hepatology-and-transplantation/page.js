@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Gastroenterology, Hepatology and Transplantation - Rela Hospital",
   description: "The Paediatric Gastroenterology Hepatology & Transplantation department sees paediatric patients from birth through 18 years of age. It provides a comprehensive, multidisciplinary approach to diagnosing and treating gastrointestinal, liver, pancreatic and nutritional disorders.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-advanced-paediatrics/paediatric-gastroenterology-hepatology-and-transplantation') },
 }
 
 const departmentName = "institute-of-advanced-paediatrics/paediatric-gastroenterology-hepatology-and-transplantation"

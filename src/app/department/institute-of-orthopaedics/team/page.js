@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Ortho Doctor Near Me | Orthopedic Surgeon | Rela Hospital',
   description: 'Find ✓Ortho Doctor Near Me, ✓Orthopedic Doctor Near Me | Book an Appointment with an Orthopedic surgeon (View Doctor\'s List, Timings, Appointment, and more)',
+  alternates: { canonical: canonicalUrl('/department/institute-of-orthopaedics/team') },
 }
 
 

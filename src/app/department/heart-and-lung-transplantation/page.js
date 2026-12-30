@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Heart and Lung Transplantation - Rela Hospital",
   description: "The circulatory and respiratory systems of the human body are the most prominent biological systems.",
+  alternates: { canonical: canonicalUrl('/department/heart-and-lung-transplantation') },
 }
 
 const departmentName = "heart-and-lung-transplantation"

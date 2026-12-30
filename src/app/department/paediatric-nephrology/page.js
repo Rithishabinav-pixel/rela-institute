@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Nephrology - Rela Hospital",
   description: "At Rela Hospital’s Department of Paediatric Nephrology, we believe childhood kidney disease is a continuum from prevention, to acute kidney injury (AKI) or disease, to chronic kidney disease (CKD), to dialysis, to transplantation, to rehabilitation.",
+  alternates: { canonical: canonicalUrl('/department/paediatric-nephrology') },
 }
 
 const departmentName = "paediatric-nephrology"

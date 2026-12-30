@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import DepartmentReleaseSections from "@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections";
 import Client from "./client";
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Obstetrics and Gynaecology - Rela Hospital",
   description: "The importance of women's health cannot be emphasized enough. In several instances, women have neglected their health and well-being due to a lack of time and prioritizing their families and children before their own health.",
+  alternates: { canonical: canonicalUrl('/department/obstetrics-and-gynaecology') },
 };
 
 const MAX_SLIDER_DOCTORS = 7;

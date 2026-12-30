@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Top Emergency Specialists in Chennai | Dr. Rela Institute, India.',
   description: 'Our international emergency medicine specialists : Dr. Sai Surendar, Dr. Imran Shaik Azeez, Dr. M. Divya Bharathi, Dr. Mohanna Priyan helps us provide personalised and prompt emergency medical care to all our patients at Rela Institute in Chennai, India.',
+  alternates: { canonical: canonicalUrl('/department/emergency-medicine/team') },
 }
 
 

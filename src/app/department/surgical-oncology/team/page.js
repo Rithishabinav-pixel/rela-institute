@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Surgical Oncology Specialists in Chennai | Dr. P. Saravanan - Oncologist, India',
   description: 'Rela Institute has a team of highly specialized surgical oncologists in Chennai. Dr. P. Saravanan is expert in treating cancer patients with well-advanced surgical treatments for various cancer tumors.',
+  alternates: { canonical: canonicalUrl('/department/surgical-oncology/team') },
 }
 
 

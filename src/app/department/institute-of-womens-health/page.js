@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Women's Health - Rela Hospital",
   description: "Women’s Health is a “Comprehensive Perinatal Centre” – a relatively new concept which deals in totality from pre-pregnancy to post-delivery including newborn care under one roof",
+  alternates: { canonical: canonicalUrl('/department/institute-of-womens-health') },
 }
 
 const departmentName = "institute-of-womens-health"

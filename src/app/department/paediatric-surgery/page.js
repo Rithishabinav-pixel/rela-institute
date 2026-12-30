@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Surgery - Rela Hospital",
   description: "Rela Hospital’s Department of Paediatric Surgery is well-known across the globe for our nonpareil surgeons, who are globally recognized in paediatric surgery and they have a long history of providing advanced and compassionate treatment to their patients.",
+  alternates: { canonical: canonicalUrl('/department/paediatric-surgery') },
 }
 
 const departmentName = "paediatric-surgery"

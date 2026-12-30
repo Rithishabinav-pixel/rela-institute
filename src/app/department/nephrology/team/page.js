@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best Nephrologist in Chennai | #1 Kidney Specialist Doctor India',
   description: 'Dr. Rela Hospital has a renowned team of kidney specialist doctors in Chennai. Book an appointment with our best nephrologist in India.',
+  alternates: { canonical: canonicalUrl('/department/nephrology/team') },
 }
 
 

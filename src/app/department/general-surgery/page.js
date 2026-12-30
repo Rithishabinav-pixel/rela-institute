@@ -1,9 +1,12 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "General Surgery - Rela Hospital",
+  description: "The Department of General Surgery at Rela Hospital delivers safe, advanced care from routine procedures to complex interventions, for your fastest recovery.",
+  alternates: { canonical: canonicalUrl('/department/general-surgery') },
 }
 
 const departmentName = "general-surgery"

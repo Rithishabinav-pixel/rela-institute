@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best Neurologist In Chennai | Top Neurology Doctor Near Me',
   description: 'Dr. Rela Hospital has an expert team of best Neurologist specialists in Chennai. Book an appointment with our neurologist doctor | Neurology Doctor Near Me',
+  alternates: { canonical: canonicalUrl('/department/neurology/team') },
 }
 
 

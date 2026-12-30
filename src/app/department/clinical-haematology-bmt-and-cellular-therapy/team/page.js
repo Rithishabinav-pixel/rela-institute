@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Blood Cancer Doctors in Chennai | Dr. Rela Institute, India',
   description: 'Dr. Rela Institute has a multidisciplinary team of doctors in Chennai who treat each cancer patient with utmost care.',
+  alternates: { canonical: canonicalUrl('/department/clinical-haematology-bmt-and-cellular-therapy/team') },
 }
 
 

@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Department of Nephrology - Rela Hospital",
   description: "Renal medicine is an exciting field in modern era and essential one considering the growing prevalence of diabetes and metabolic syndrome. It is important to diagnose renal disease at an early stage as it helps to treat or delay the progression of renal disease",
+  alternates: { canonical: canonicalUrl('/department/nephrology') },
 }
 
 const departmentName = "nephrology"

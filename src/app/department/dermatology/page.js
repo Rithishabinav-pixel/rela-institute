@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Department of Dermatology - Rela Hospital",
   description: "Dermatology is a specialised branch of medicine that focuses on diagnosing and treating disorders of the skin, hair, and nails",
+  alternates: { canonical: canonicalUrl('/department/dermatology') },
 }
 
 const departmentName = "dermatology"

@@ -5,6 +5,7 @@ import DoctorCard from "@/app/components/UI/DoctorCard";
 import Button from "@/app/components/UI/Button";
 import DoctorTabs from "./DoctorTabs";
 import { getDoctorBySlugPublic } from "@/lib/doctors";
+import { canonicalUrl } from "@/lib/seo";
 
 export const revalidate = 3600
 
@@ -14,7 +15,11 @@ export async function generateMetadata({ params }) {
   try {
     const doctor = await getDoctorBySlugPublic(slug);
     if (!doctor) return {};
-    return { title: doctor.name };
+    return {
+      title: doctor.metaTitle || doctor.name,
+      description: doctor.metaDescription || `${doctor.name}, ${doctor.position} at Rela Hospital${doctor.speciality?.name ? ` specialising in ${doctor.speciality.name}` : ""}. ${doctor.education}. Book an appointment or request a second opinion.`,
+      alternates: { canonical: canonicalUrl(`/doctor/${slug}`) },
+    };
   } catch {
     return {};
   }

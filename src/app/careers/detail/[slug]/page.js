@@ -5,14 +5,20 @@ import Image from 'next/image'
 import CareerForm from '@/app/components/CareerForm/CareerForm'
 import { getJobBySlugPublic } from '@/lib/jobs'
 import MobileApplyButton from './MobileApplyButton'
+import { canonicalUrl } from '@/lib/seo'
 
 export const revalidate = 3600
 
+// Not linked anywhere in the app; /careers/[slug] is the real, linked route
+// for the same job content, so this duplicate's canonical points there.
 export async function generateMetadata({ params }) {
   const { slug } = await params
   const job = await getJobBySlugPublic(slug)
   if (!job) return {}
-  return { title: job.title }
+  return {
+    title: job.title,
+    alternates: { canonical: canonicalUrl(`/careers/${slug}`) },
+  }
 }
 
 export default async function Page({ params }) {

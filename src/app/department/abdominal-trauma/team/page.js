@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: 'Best Abdominal Trauma Surgeon in Chennai | Surgical Treatment for Abdominal Trauma in India',
   description: 'Dr. Rela Hospital has renowned team of abdominal surgeons and specialists who are treating trauma patients. On emergency, meet the top trauma specialist in Chennai. Read More',
+  alternates: { canonical: canonicalUrl('/department/abdominal-trauma/team') },
 }
 
 

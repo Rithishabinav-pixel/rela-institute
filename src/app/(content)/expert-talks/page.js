@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import { listExpertTalksPublic, getExpertTalkDepartmentsForFilter, getExpertTalkDepartmentsForDropdown } from '@/lib/expert-talks'
 import ContentListing from '@/app/components/content/ContentListing'
 
@@ -5,6 +6,8 @@ export const revalidate = 3600
 
 export const metadata = {
   title: 'Expert Talks',
+  description: 'Explore expert talks from the specialists at Rela Hospital, featuring insights, advice and the latest updates on a wide range of health topics.',
+  alternates: { canonical: canonicalUrl('/expert-talks') },
 }
 
 export default async function Page() {

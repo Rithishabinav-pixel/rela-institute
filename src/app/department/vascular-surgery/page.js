@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import { listDoctorsByDepartmentSlug } from "@/lib/doctors";
 import Client from "./client";
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Vascular surgery - Rela Hospital",
   description: "The world runs on a supply chain that brings us essential goods. The human body is no different and its supply chain is the vascular system.",
+  alternates: { canonical: canonicalUrl('/department/vascular-surgery') },
 };
 
 const MAX_SLIDER_DOCTORS = 7;

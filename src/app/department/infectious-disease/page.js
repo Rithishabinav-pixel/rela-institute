@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Infectious Disease - Rela Hospital",
   description: "From your winter sniffles to notorious pneumonia, infectious diseases are one of the most common causes of ailments that haunt us.",
+  alternates: { canonical: canonicalUrl('/department/infectious-disease') },
 }
 
 const departmentName = "infectious-disease"

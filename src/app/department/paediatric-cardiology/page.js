@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Cardiology - Rela Hospital",
   description: "The Department of Paediatric Cardiology at Rela Hospital offers a team-based specialized approach that provides the best care for tender hearts to children.",
+  alternates: { canonical: canonicalUrl('/department/paediatric-cardiology') },
 }
 
 const departmentName = "paediatric-cardiology"

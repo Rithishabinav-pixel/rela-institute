@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Pediatric Surgery and Urology - Rela Hospital",
   description: "The Pediatric Surgery and Urology department offers comprehensive and complete care from the smallest pre-term neonates to adolescents, with an emphasis on safe surgical practices and the best evidence-based guidelines followed worldwide.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-advanced-paediatrics/pediatric-surgery-and-urology') },
 }
 
 const departmentName = "institute-of-advanced-paediatrics/pediatric-surgery-and-urology"

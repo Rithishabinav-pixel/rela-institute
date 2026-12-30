@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import ContentPageBanner from '../components/UI/ContentPageBanner'
 import "@/app/components/UI/ContentPageBanner.css"
@@ -6,6 +7,7 @@ import Link from 'next/link'
 export const metadata = {
   title: "TERMS AND CONDITIONS - Rela Hospital",
   description: "Please read these terms and conditions carefully before accessing or using the services of this website.",
+  alternates: { canonical: canonicalUrl('/terms-and-conditions') },
 }
 
 export default function page() {

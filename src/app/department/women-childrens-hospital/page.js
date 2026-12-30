@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
@@ -6,6 +7,8 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Women & Children's Hospital - Rela Hospital",
+  description: "Rela Hospital's Women & Children's Hospital brings together compassionate care and expertise for women's health and paediatric care under one roof.",
+  alternates: { canonical: canonicalUrl('/department/women-childrens-hospital') },
 }
 
 const WomendepartmentName = "institute-of-womens-health"

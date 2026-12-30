@@ -13,14 +13,8 @@ const DEPARTMENT_APP_DIR = path.join(process.cwd(), 'src', 'app', 'department')
 //   (which also exists locally); this older institute-of-cardiac-sciences
 //   copy is not in the official sitemap, though the page itself still works
 //   and is intentionally left in place (not deleted).
-// - 'endocrine-surgery/infrastructure-and-technology': the official sitemap
-//   only lists the misspelled 'endocrine-surgery/infrastucture-and-technology'
-//   (which exists locally too, and redirects here). This correctly-spelled
-//   canonical content page is the one that's actually "extra" relative to
-//   the official sitemap, even though it's the real/intended page.
 export const SITEMAP_EXCLUDED_DEPARTMENT_PATHS = new Set([
   'institute-of-cardiac-sciences/lung-transplantation',
-  'endocrine-surgery/infrastructure-and-technology',
 ])
 
 // Walks src/app/department on disk and returns the relative path (no leading

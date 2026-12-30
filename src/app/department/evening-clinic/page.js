@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import Clients from './client'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -5,6 +6,8 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 
 export const metadata = {
   title: "Evening Clinic - Rela Hospital",
+  description: "Consult experienced specialists across multiple departments at Rela Hospital's Evening Clinic, Monday to Saturday 5:30 PM to 8:30 PM, with reduced waiting times.",
+  alternates: { canonical: canonicalUrl('/department/evening-clinic') },
 }
 
 

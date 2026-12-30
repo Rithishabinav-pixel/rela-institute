@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import style from './career.module.css'
 import Button from '../components/UI/Button'
@@ -8,6 +9,7 @@ import CareersTableClient from './CareersTableClient'
 export const metadata = {
   title: "Careers - Rela Hospital",
   description: "Discover exciting career opportunities at Rela Hospital. Join our team of dedicated healthcare professionals and make a difference in patient care. Apply now!",
+  alternates: { canonical: canonicalUrl('/careers') },
 }
 
 

@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import Clients from './Clients'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -7,6 +8,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Liver Diseases and Transplantation in India | Expert Liver Specialists",
   description: "Get expert care for liver diseases and liver transplantation in India at Rela Institute. Trusted specialists and advanced medical facilities.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-liver-disease-transplantation') },
 }
 
 const departmentName = "institute-of-liver-disease-transplantation"

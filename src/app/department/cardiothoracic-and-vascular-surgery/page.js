@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Cardiothoracic and Vascular Surgery - Rela Hospital",
   description: "The heart is an incredible muscular organ and the lifeline of human body. Our mere existence depends on its functioning and how it aids other vital organs in the absorption of nutrients, flushing out wastes, even as it pumps us with oxygen.",
+  alternates: { canonical: canonicalUrl('/department/cardiothoracic-and-vascular-surgery') },
 }
 
 const departmentName = "cardiothoracic-and-vascular-surgery"

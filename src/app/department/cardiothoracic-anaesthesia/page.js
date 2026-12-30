@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Best Cardiac anesthesia Doctors in Chennai Dr. Rela Hospital",
   description: "Dr Rela Hospital have a renowned team of Cardiothoracic Anaesthesia doctors in Chennai who are experts in treating Cardiothoracic patients.",
+  alternates: { canonical: canonicalUrl('/department/cardiothoracic-anaesthesia') },
 }
 
 const departmentName = "cardiothoracic-anaesthesia"

@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Orthopaedics - Rela Hospital",
   description: "Rela Hospital's Orthopaedic and Spine Surgery' team is comprised of some of the area's most dedicated and respected doctors and clinical staff, who specialize in Orthopaedics, joint replacement, knee replacement, advanced joint replacement treatments in Chennai and some of the best hip resurfacing doctors in India and Spinal Surgery.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-orthopaedics') },
 }
 
 const departmentName = "institute-of-orthopaedics"

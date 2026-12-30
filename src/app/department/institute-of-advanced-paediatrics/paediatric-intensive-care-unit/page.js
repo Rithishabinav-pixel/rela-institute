@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections'
@@ -7,6 +8,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Intensive Care Unit - Rela Hospital",
   description: "Welcome to Our Pediatric Intensive Care Unit (PICU) where we provide specialized care for Critically ill children and adolescents upto 18 years – The little Champs.",
+  alternates: { canonical: canonicalUrl('/department/institute-of-advanced-paediatrics/paediatric-intensive-care-unit') },
 }
 
 const departmentName = "institute-of-advanced-paediatrics/paediatric-intensive-care-unit"

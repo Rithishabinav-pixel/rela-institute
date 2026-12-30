@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "HPB Surgery & Liver Transplantation - Rela Hospital",
   description: "Rela Hospital has a team comprising the best pancreas and liver specialists in Chennai who perform liver and pancreas operations with both the traditional open method and minimally invasive approaches, including robotic and laparoscopic procedures.",
+  alternates: { canonical: canonicalUrl('/department/hpb-surgery-liver-transplantation') },
 }
 
 const departmentName = "hpb-surgery-liver-transplantation"

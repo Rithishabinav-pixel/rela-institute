@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Radiation Oncology - Rela Hospital",
   description: "The Department of Radiation Oncology at Rela multispeciality hospital uses next-generation technology, the latest protocols, and the renowned expertise of highly qualified doctors to create some of the most progressive and advanced radiation therapy services.",
+  alternates: { canonical: canonicalUrl('/department/radiation-oncology') },
 }
 
 const departmentName = "radiation-oncology"

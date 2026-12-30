@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Internal Medicine - Rela Hospital",
   description: "Internists at Rela Hospital Department of Internal Medicine in Chennai are primary care doctors who are experts in treating patients with common as well as rare diseases.",
+  alternates: { canonical: canonicalUrl('/department/internal-medicine') },
 }
 
 const departmentName = "internal-medicine"

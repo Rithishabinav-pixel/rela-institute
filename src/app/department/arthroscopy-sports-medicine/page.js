@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Arthroscopy: Purpose, Procedure, Recovery",
   description: "Arthroscopy is a surgical procedure that is performed on joints. It is done to diagnose and treat joint problems. It is a minimally invasive procedure.",
+  alternates: { canonical: canonicalUrl('/department/arthroscopy-sports-medicine') },
 }
 
 const departmentName = "arthroscopy-sports-medicine"

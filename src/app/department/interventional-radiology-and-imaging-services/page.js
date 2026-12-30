@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import DepartmentReleaseSections from '@/app/components/DepartmentComponents/ReleaseSection/DepartmentReleaseSections';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
@@ -6,6 +7,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Interventional Radiology and Imaging Services - Rela Hospital",
   description: "Interventional radiology (IR) is a radiological subdiscipline providing minimally invasive treatments performed under image guidance.",
+  alternates: { canonical: canonicalUrl('/department/interventional-radiology-and-imaging-services') },
 }
 
 const departmentName = "interventional-radiology-and-imaging-services"

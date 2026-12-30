@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import React from 'react'
 import { listDepartmentTeamDoctors, getQuickSearchDepartments } from '@/lib/doctors'
 import { getPublicDepartmentList } from '@/lib/departments'
@@ -8,6 +9,7 @@ export const revalidate = 3600
 export const metadata = {
   title: "Breast Care - Rela Hospital",
   description: "Rela Hospital's Breast Care' team is comprised of some of the area's most dedicated and respected doctors and clinical staff, who specialize in Breast Care.",
+  alternates: { canonical: canonicalUrl('/department/breast-care/team') },
 }
 
 

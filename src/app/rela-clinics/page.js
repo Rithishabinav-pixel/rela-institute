@@ -2,6 +2,13 @@ import React from 'react'
 import style from './locations.module.css'
 import Image from 'next/image';
 import Button from '../components/UI/Button';
+import { canonicalUrl } from '@/lib/seo';
+
+export const metadata = {
+  title: "Rela Clinics - Rela Hospital",
+  description: "Closer to you, here when you need us. Find a Rela Clinic near you for accessible, expert healthcare across multiple convenient locations.",
+  alternates: { canonical: canonicalUrl('/rela-clinics') },
+};
 
 const locationData = [
 

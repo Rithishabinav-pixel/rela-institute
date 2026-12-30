@@ -1,3 +1,4 @@
+import { canonicalUrl } from '@/lib/seo'
 import Client from './client';
 import { listDoctorsByDepartmentSlug } from '@/lib/doctors'
 import { getDepartmentTeamLink } from '@/lib/departments'
@@ -5,6 +6,7 @@ import { getDepartmentTeamLink } from '@/lib/departments'
 export const metadata = {
   title: "Paediatric Trauma - Rela Hospital",
   description: "According to statistics, the leading cause for death in children between the ages of 1 and 14 years is trauma, which also is one of the reasons for temporary or permanent disability in kids.",
+  alternates: { canonical: canonicalUrl('/department/paediatric-trauma') },
 }
 
 const departmentName = "paediatric-trauma"
