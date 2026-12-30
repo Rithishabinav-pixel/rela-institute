@@ -95,8 +95,8 @@ const womenMenu = {
   ],
   "Allied Specialities": [
     { label: "Fetal Medicine", link: "/department/fetal-medicine" },
-    { label: "Cosmetology", link: "/department" },
-    { label: "Breast Care", link: "/department" },
+    { label: "Cosmetology", link: "/department/cosmetology" },
+    { label: "Breast Care", link: "/department/breast-care" },
   ],
    "Reproductive Medicine": [
     { label: "Reproductive Medicine", link: "/department/institute-of-reproductive-medicine" },

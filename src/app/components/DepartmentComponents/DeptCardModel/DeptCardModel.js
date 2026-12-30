@@ -30,7 +30,7 @@ export default function DeptCardModel({bg,data}) {
 
 {item.link && 
             <div className={style.bottom}>
-                <Button type="link" text="Read more" classname="orange_btn" link={item.link}/>
+                <Button type="link" text="Read More" classname="orange_btn" link={item.link}/>
                 {item.departmentLink && <Button type="link" text="Learn More" classname="orange_btn" link={item.departmentLink}/>}
 
             </div>

@@ -67,7 +67,7 @@ export default function ImageContent({ ImageContentData }) {
                 className="common_btn orange_btn"
                 onClick={() => setExpanded(!expanded)}
               >
-                {expanded ? 'Read less' : 'Read more'}
+                {expanded ? 'Read less' : 'Read More'}
                 <Image
                   src="/assets/images/btn-arrow.svg"
                   width={24}

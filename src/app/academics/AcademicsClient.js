@@ -171,7 +171,7 @@ export default function page() {
 <div className={style.text}>
     <p className='white_text'>Candidates who have completed postgraduate medical degree programmes recognised by the Medical Council of India are eligible to apply for the Post-Doctoral Fellowship Programmes. Eligible qualifications include MD, MS, DM, MCh and DNB in the relevant speciality.</p>
     <p className='white_text'>Medical professionals who have completed their postgraduate medical education outside India may also apply. Candidates holding qualifications such as postgraduate medical degrees, diplomas in clinical disciplines, FRCS, MRCP, MRCS, FRACS, AB or other equivalent speciality qualifications recognised in their respective countries are eligible for admission to the relevant fellowship programmes.</p>
-    <Button text={`Read more`} classname={`orange_btn`} link={`/eligibility-for-admission`}/>
+    <Button text={`Read More`} classname={`orange_btn`} link={`/eligibility-for-admission`}/>
 </div>
     </div>
 

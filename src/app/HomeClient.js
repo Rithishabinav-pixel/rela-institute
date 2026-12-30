@@ -9,7 +9,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import Button from "./components/UI/Button";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import DepartmentCard from "./components/UI/DepartmentCard";
 import DoctorCard from "./components/UI/DoctorCard";
@@ -17,6 +17,8 @@ import AnimatedCounter from "./components/UI/AnimatedCounter";
 import useSectionInView from "./components/UI/useSectionInView";
 import TestimonialSection from "./components/TestimonialSection/TestimonialSection";
 import AllLocationsSlider from "./components/AllLocationsSlider/AllLocationsSlider";
+import HeartBeat from "./components/UI/HeartBeat";
+import Accordion from "./components/DepartmentComponents/Accordion/Accordion";
 
 
 const stats = [
@@ -98,13 +100,63 @@ const internationalPatients = [
 ];
 
 
-
+const faqData = [
+    {
+        title: "Why choose Rela Hospital for multispeciality medical care?",
+        content: "Dr. Rela Institute & Medical Centre offers comprehensive multispeciality and quaternary care supported by experienced specialists, advanced medical technology and multidisciplinary teams. With more than 50+ medical specialities, the hospital provides integrated care ranging from preventive health assessments and specialist consultations to complex surgeries and critical care."
+    },
+    {
+        title: "How can I book an appointment with a specialist at Rela Hospital?",
+        content: (
+            <>
+                Patients can schedule an appointment through the <Link href="https://appointments.relainstitute.com/">Rela Hospital online appointment portal</Link> or by contacting the hospital's appointment desk. Appointments can be booked based on the required speciality and preferred consultant.
+            </>
+        )
+    },
+    {
+        title: "Does Rela Hospital provide liver transplant surgery for paediatric and adult patients?",
+        content: "Yes. Rela Hospital specialises in the management of liver diseases, complex hepatobiliary surgery and liver transplantation for paediatric and adult patients. The liver transplant programme includes pre-transplant evaluation, surgical care, post-transplant monitoring and long-term follow-up."
+    },
+    {
+        title: "Does Rela Hospital offer robotic-assisted and minimally invasive surgery?",
+        content: "Yes. Rela Hospital offers robotic-assisted, laparoscopic and other minimally invasive surgical procedures across multiple specialities. The most appropriate surgical approach is determined by the patient's clinical condition, the requirements of the procedure and the treating specialist's assessment."
+    },
+    {
+        title: "Does Rela Hospital provide 24/7 emergency and trauma care?",
+        content: (
+            <>
+                Yes. Rela Hospital provides 24/7 emergency and trauma care for medical, surgical and trauma emergencies. The emergency department is supported by specialist medical teams, advanced diagnostic facilities and critical care infrastructure. For emergency assistance, call <Link href="tel:+914466667788">+91 44 6666 7788</Link>
+            </>
+        )
+    },
+    {
+        title: "What diagnostic and critical care facilities are available at Rela Hospital?",
+        content: "Rela Hospital provides advanced diagnostic imaging, specialised laboratories, modern operating theatres and intensive care units. These facilities support complex surgical procedures, organ transplantation and the multidisciplinary management of critically ill patients."
+    },
+    {
+        title: "What cardiac treatment options are available at Rela Hospital?",
+        content: "Cardiac services include interventional cardiology, cardiovascular and thoracic surgery, electrophysiological cardiology and paediatric cardiology. The department also provides heart and lung transplantation and ECMO services."
+    },
+    {
+        title: "How does Rela Hospital treat patients with acute stroke?",
+        content: "Rela Hospital provides rapid triage for acute ischaemic stroke, with IV thrombolysis (clot-dissolving medicine) and a 24/7 pathway for mechanical thrombectomy (clot removal). A dedicated neurocritical care unit manages serious cases."
+    },
+    {
+        title: "What specialised cancer care services are provided at Rela Hospital?",
+        content: (
+            <>
+                Cancer treatment is planned according to the patient's diagnosis, cancer type and stage. Available treatment approaches include chemotherapy, targeted therapy, immunotherapy, surgery (including robotic-assisted procedures) and radiation therapy, with specialists coordinating care throughout the treatment journey. Patients can explore the <Link href="/department/institute-of-cancer-centre/">Cancer Care Services</Link> for more information.
+            </>
+        )
+    }
+];
 
 export default function HomeClient({ coeData, deptData, doctorsData, heroBanners, healthPackages, allTestimonials, featuredTestimonials }) {
 
   const [mobile,setMobile] = useState(false);
   const [strictMobile,setStrictMobile] = useState(false);
   const [advancedSectionRef, countersInView] = useSectionInView();
+  const [yourCareSectionRef, yourCareInView] = useSectionInView();
 
   useEffect(()=>{
 
@@ -122,6 +174,9 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
 
 
   },[])
+
+
+
 
 
   return (
@@ -205,7 +260,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
    </section>
 
 
-<section className={`common_section ${style.yourCare_section}`}>
+<section ref={yourCareSectionRef} className={`common_section ${style.yourCare_section} ${ yourCareInView ? style.active : "" }`} >
   <div className={`container ${style.container}`}>
 <div className={style.statsArea}>
     <div className={`${style.blurLayer}`}>
@@ -215,12 +270,17 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
     <div className={style.content} data-aos="fade-right">
       <h2 className="common_heading white_text">Your Care <span>Starts Here</span></h2>
     </div>
-    <div className={style.image}>
+
+<div className={style.beat}>
+  {yourCareInView && <HeartBeat/>}
+</div>
+
+    {/* <div className={style.image}>
       {mobile?<Image src="/assets/images/your-care-m.svg" width={347} height={299} alt=""/>
       :
       <Image src="/assets/images/your-care.png" width={328} height={297} alt=""/>
       }
-    </div>
+    </div> */}
     <div className={style.stats} data-aos="fade-left">
       {stats.map((item,index)=>(
         <Link key={index} href={item.link} target={item.link.includes("https")?"_blank":""} className={style.card} >
@@ -274,7 +334,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
   <div className={style.left} data-aos="fade-right">
       <div className={`top_heading column ${style.top_heading}`}>
 <h2 className="common_heading">A Vision for <br className="desktop_break"/><span>Better Healthcare</span></h2>
-<Button text={<>Read more<span className={style.srOnly}> from the desk of Prof. Mohamed Rela</span></>} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
+<Button text={<>Read More<span className={style.srOnly}> from the desk of Prof. Mohamed Rela</span></>} classname={`orange_btn`} link={`/about-us/from-the-desk-of-prof-mohamed-rela`}/>
       </div>
       </div>
 
@@ -310,7 +370,7 @@ export default function HomeClient({ coeData, deptData, doctorsData, heroBanners
 </p>
 </div>
 
-<Button link="/doctors" classname="orange_btn" text="Find a Doctor" data-aos="fade-left"/>
+<Button link="/doctors" classname="orange_btn" text="View All" data-aos="fade-left"/>
       </div>
     </div>
 
@@ -413,8 +473,8 @@ slidesPerView: 1.8,
 
 <div className={style.center} data-aos="zoom-in" data-aos-delay="500">
 <div className="" data-aos="zoom-in" data-aos-delay="500">
-<h3 className="white_text"><AnimatedCounter target={99.2} start={countersInView} /><span>%</span></h3>
-<p className="white_text">Patient Survival Rate for Liver Transplants</p>
+<h3 className="white_text"><AnimatedCounter target={80} start={countersInView} /><span>+</span></h3>
+<p className="white_text">Centres of Excellence and Specialised Departments</p>
 </div>
 </div>
 
@@ -696,6 +756,7 @@ slidesPerView: 1.5,
 
 <AllLocationsSlider />
 
+<Accordion AccordionData={faqData} title={"Frequently Asked Questions"} cardBg={`gray`} />
 
    </>
   );

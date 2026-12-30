@@ -66,7 +66,7 @@ export default function page() {
             <h3>{item.title}</h3>
             <p>{item.content.length > 300 ? item.content.slice(0, 300) + "..." : item.content}</p>
             {item.content.length > 300 && 
-            <button className={`orange_btn link_btn`} onClick={()=>{setActivePopup(i);setPopup(true)}} >Read more <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt=''/> </button>
+            <button className={`orange_btn link_btn`} onClick={()=>{setActivePopup(i);setPopup(true)}} >Read More <Image src="/assets/images/btn-arrow.svg" width={24} height={24} alt=''/> </button>
             }
         </div>
     </div>

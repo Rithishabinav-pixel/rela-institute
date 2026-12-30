@@ -56,6 +56,15 @@ const diseasesData = [
     },
 ];
 
+const CtaData = {
+    title: "Expertise You<br/><span>Can Trust</span>",
+    content: "Connect with our experienced specialists for personalised care and expert medical guidance.",
+    link: "/department/cosmetology/team",
+    linkText: "Meet Our Experts",
+    desktopImage: "your-care.svg",
+    mobileImage: "your-care-m.svg"
+};
+
 
 export default function Client() {
   return (
@@ -73,6 +82,7 @@ export default function Client() {
       title="Why Choose Rela Hospital for Cosmetology?"
 text="At Rela Hospital, we combine medical expertise with personalised aesthetic care, focusing on your individual goals, safety and overall well-being throughout your treatment journey."
       AccordionData={diseasesData}/>
+      <Cta paddingTop={0} bg={`gray_bg`} CtaData={CtaData}/>
     </>
   );
 }

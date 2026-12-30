@@ -139,6 +139,10 @@ max-height: 2500px;
     cursor: pointer;
 }
 
+.faq_section .faq .card .body div a{
+    color: var(--orange);
+    display: contents;
+}
 
 
 /* responsive  */

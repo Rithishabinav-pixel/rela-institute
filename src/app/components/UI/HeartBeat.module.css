@@ -1,0 +1,11 @@
+#heartBeat{
+  height: 100%;
+  width: auto;
+}
+
+@media screen and (max-width:1200px) {
+  #heartBeat{
+  height: auto;
+  width: 100%;
+}
+}
