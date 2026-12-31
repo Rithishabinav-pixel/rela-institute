@@ -44,7 +44,7 @@ export default function Accordion({
             }
           >
             <h3>{item.title}</h3>
-            <button type="button" aria-expanded={activeFaq === actualIndex}>
+            <button type="button" aria-expanded={activeFaq === actualIndex} aria-label={`${activeFaq === actualIndex ? "Collapse" : "Expand"} ${item.title}`}>
               <Image
                 src="/assets/images/faq-arrow.svg"
                 width={32}

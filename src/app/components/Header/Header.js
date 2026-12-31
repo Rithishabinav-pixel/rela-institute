@@ -336,10 +336,10 @@ const closeMenusOnNavClick = (e) => {
     
     <header className={revScroll?`${style.fixedHeader} fixed_header`:""} id={style.header}>
 
-{mobile &&
-            <div className={`${style.topbarCta} ${searchBar?style.hide:""} `}>
+
+            <div className={`${style.topbarCta} ${style.topbarCtaStandalone} ${searchBar?style.hide:""} `}>
                 <ul>
-                    <li> 
+                    <li>
                         <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/ambulance.svg" width={40} height={40} alt=''/></div>
 
@@ -350,31 +350,31 @@ const closeMenusOnNavClick = (e) => {
                         </a>
                          </li>
 
-                           <li> 
+                           <li>
                         <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>
                                 <p className={style.text}>+91 44 6666 7777</p>
                                 </div>
-                             
+
                         </a>
                          </li>
 
-                         <li> 
+                         <li>
                         <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Emergency:</p>
                                 <p className={style.text}>+91 44 66667788</p>
                                 </div>
-                             
+
                         </a>
                          </li>
-                       
+
                 </ul>
             </div>
-            }
+
 
 
 
@@ -391,10 +391,10 @@ const closeMenusOnNavClick = (e) => {
 
 {mobile && showMenu && <div className={style.mobileMenuOverlay} onClick={()=>setShowMenu(false)}></div>}
 
-{!searchBar && !mobile &&
-            <div className={`${style.topbarCta} ${searchBar?style.hide:""}`}>
+{!searchBar &&
+            <div className={`${style.topbarCta} ${style.topbarCtaInline} ${searchBar?style.hide:""}`}>
                 <ul>
-                    <li> 
+                    <li>
                         <a href='tel:+914466667788'>
                             <div className={style.icon}> <Image src="/assets/images/ambulance.svg" width={40} height={40} alt=''/></div>
 
@@ -404,24 +404,24 @@ const closeMenusOnNavClick = (e) => {
                                 </div>
                         </a>
                          </li>
-                         <li> 
+                         <li>
                         <a href='tel:+914471111117'>
                             <div className={style.icon}> <Image src="/assets/images/emergency.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>24/7 Emergency:</p>
                                 <p className={style.text}>+91 44 66667788</p>
                                 </div>
-                             
+
                         </a>
                          </li>
-                         <li> 
+                         <li>
                         <a href='tel:+914466667777'>
                             <div className={style.icon}> <Image src="/assets/images/apointment.svg" width={40} height={40} alt=''/></div>
                             <div className={style.content}>
                                 <p className={style.label}>Appointment:</p>
                                 <p className={style.text}>+91 44 6666 7777</p>
                                 </div>
-                             
+
                         </a>
                          </li>
                 </ul>
@@ -440,7 +440,7 @@ const closeMenusOnNavClick = (e) => {
 
 <div className={`${style.searchBar} ${searchBar?style.active:""}`} ref={desktopSearchContainer}>
     {/* {!mobile && <input type='text' placeholder='Search...' aria-label='Search' value={search} onChange={(e)=>setSearch(e.target.value)}/>} */}
-        <Link href={`/search`} className={style.searchBtn} aria-label="Search"> <Image src="/assets/images/search.svg" width={32} height={32} alt=''/>  </Link>
+        <Link id="search" href={`/search`} className={style.searchBtn} aria-label="Search"> <Image src="/assets/images/search.svg" width={32} height={32} alt=''/>  </Link>
 
 </div>
 

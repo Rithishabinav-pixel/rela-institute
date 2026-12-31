@@ -141,6 +141,10 @@
     color: black;
 }
 
+.topbarCtaStandalone{
+    display: none;
+}
+
 .navigations{
     background-color: var(--orange);
     min-height: 60px;
@@ -760,6 +764,14 @@ color: white;
         width: 100%;
         padding: 8px 20px;
         border-bottom: solid var(--orange) 1px;
+    }
+
+    .topbarCtaStandalone{
+        display: block;
+    }
+
+    .topbarCtaInline{
+        display: none;
     }
 
 .topbarCta ul{
