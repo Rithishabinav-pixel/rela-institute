@@ -28,7 +28,7 @@ export const metadata = {
   description: "Rela Institute is the best multispecialty hospital in Chennai. We deliver high quality medical treatment with expert doctors. Your path to a healthier life starts here.",
   robots: { index: ALLOW_SEARCH_INDEXING, follow: ALLOW_SEARCH_INDEXING },
    verification: {
-    google: 'ewMPBPka4bTrlTphhLlagAPaut6C5kgK-9i88FqO5cM',
+    google: 'qZi3Kki1wKMC6xw7gdwgU5Z8qhCSCSCZe2b8qcGNUEo',
   },
   icons: {
     icon: [
@@ -75,8 +75,18 @@ export default function RootLayout({ children }) {
 <Script id="typekit-stylesheet" strategy="beforeInteractive">
 {`if(!document.querySelector('link[rel="stylesheet"][href="${TYPEKIT_STYLESHEET}"]')){var l=document.createElement("link");l.rel="stylesheet";l.href="${TYPEKIT_STYLESHEET}";document.head.appendChild(l);}`}
 </Script>
+<Script id="gtm-script" strategy="afterInteractive">
+{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5D54SB3');`}
+</Script>
 </head>
       <body>
+        <noscript>
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D54SB3" height="0" width="0" style={{ display: 'none', visibility: 'hidden' }}></iframe>
+        </noscript>
         <AOSInit/>
         <LenisInit/>
         <ReferrerInit/>
