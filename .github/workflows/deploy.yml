@@ -1,4 +1,4 @@
-name: Deploy Rela to Production and Staging
+name: Deploy Rela to Production
 
 on:
   push:
@@ -15,18 +15,11 @@ permissions:
 
 jobs:
   deploy:
-    name: Deploy Rela to ${{ matrix.target }}
+    name: Deploy Rela Production
     runs-on: ubuntu-latest
 
-    strategy:
-      fail-fast: false
-      matrix:
-        target:
-          - production
-          - staging
-
     environment:
-      name: ${{ matrix.target }}
+      name: production
 
     steps:
       - name: Deploy over verified SSH

@@ -26,6 +26,10 @@ uploads/
 /build
 dist/
 
+rela-db.sql
+rela-db.sql.age
+*.dump
+backup-*-tmp.json
 
 /rela-db.sql.age
 
