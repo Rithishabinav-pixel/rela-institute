@@ -15,11 +15,13 @@ permissions:
 
 jobs:
   deploy:
-    name: Deploy Rela Production
+    name: Deploy Rela Live Website
     runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
 
     environment:
-      name: production
+      name: staging
+      url: https://www.relainstitute.com/
 
     steps:
       - name: Deploy over verified SSH
@@ -33,6 +35,11 @@ jobs:
         run: |
           set -eu
           umask 077
+
+          if [ "$SERVER_HOST" != "62.72.56.14" ]; then
+            echo "Deployment refused: incorrect production server."
+            exit 1
+          fi
 
           install -m 700 -d "$HOME/.ssh"
 
@@ -48,5 +55,6 @@ jobs:
             -o IdentitiesOnly=yes \
             -o StrictHostKeyChecking=yes \
             -o BatchMode=yes \
+            -o ConnectTimeout=15 \
             "$SERVER_USER@$SERVER_HOST" \
-            'sudo /usr/local/sbin/deploy-rela'
+            'test "$(hostname -s)" = "srv2299100" && sudo -n /usr/local/sbin/deploy-rela'
