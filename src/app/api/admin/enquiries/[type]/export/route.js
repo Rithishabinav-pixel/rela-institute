@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { isAuthenticated } from '@/lib/admin-session'
+import { isEnquiriesViewer } from '@/lib/admin-session'
 import { listEnquiriesForExport, getEnquiryTypeKeys } from '@/lib/enquiries'
 import { stringifyCsv } from '@/lib/csv'
 import { ENQUIRY_TYPES } from '@/app/admin/(dashboard)/enquiries/enquiryTypes'
@@ -18,7 +18,7 @@ function csvValue(key, value, dateFields) {
 }
 
 export async function GET(request, { params }) {
-  if (!(await isAuthenticated())) {
+  if (!(await isEnquiriesViewer())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 

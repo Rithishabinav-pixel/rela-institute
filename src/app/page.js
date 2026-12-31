@@ -5,6 +5,12 @@ import { getHomepageHealthPackageCards } from "@/lib/health-packages";
 import { listAllTestimonialsPublic, listFeaturedTestimonialsPublic } from "@/lib/testimonials";
 import HomeClient from "./HomeClient";
 import { canonicalUrl } from "@/lib/seo";
+import schemaData from "./schema.json";
+
+const webPageSchema = {
+  "@context": schemaData["@context"],
+  "@graph": schemaData["@graph"].filter((node) => node["@type"] === "WebPage"),
+};
 
 export const revalidate = 3600;
 
@@ -287,6 +293,12 @@ export default async function Home() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(webPageSchema).replace(/</g, "\\u003c")
+        }}
+      />
       {firstBanner?.image && (
         <link rel="preload" as="image" href={firstBanner.image} media="(min-width: 1200px)" fetchPriority="high" />
       )}

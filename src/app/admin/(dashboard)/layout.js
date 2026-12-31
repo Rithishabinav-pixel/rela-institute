@@ -1,11 +1,12 @@
 import { redirect } from 'next/navigation'
-import { isAuthenticated } from '@/lib/admin-session'
+import { getCurrentSession } from '@/lib/admin-session'
 import Sidebar from '../Sidebar'
 import LogoutButton from '../LogoutButton'
 import style from '../admin.module.css'
 
 export default async function AdminDashboardLayout({ children }) {
-  if (!(await isAuthenticated())) {
+  const session = await getCurrentSession()
+  if (!session) {
     redirect('/admin/login')
   }
 
@@ -18,7 +19,7 @@ export default async function AdminDashboardLayout({ children }) {
         <LogoutButton />
       </header>
       <div className={style.body}>
-        <Sidebar />
+        <Sidebar role={session.role} />
         <main className={style.main}>{children}</main>
       </div>
     </div>

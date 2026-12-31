@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation'
-import { isAuthenticated } from '@/lib/admin-session'
+import { getCurrentSession, ROLES } from '@/lib/admin-session'
 import LoginForm from './LoginForm'
 
 export const metadata = {
@@ -7,8 +7,9 @@ export const metadata = {
 }
 
 export default async function AdminLoginPage() {
-  if (await isAuthenticated()) {
-    redirect('/admin/departments')
+  const session = await getCurrentSession()
+  if (session) {
+    redirect(session.role === ROLES.SEO ? '/admin/enquiries' : '/admin/departments')
   }
 
   return <LoginForm />

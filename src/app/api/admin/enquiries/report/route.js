@@ -1,11 +1,11 @@
 import { NextResponse } from 'next/server'
-import { isAuthenticated } from '@/lib/admin-session'
+import { isEnquiriesViewer } from '@/lib/admin-session'
 import { countEnquiriesByType } from '@/lib/enquiries'
 import { generateEnquiryOverviewReportPdf } from '@/lib/enquiry-report'
 import { ENQUIRY_TYPES } from '@/app/admin/(dashboard)/enquiries/enquiryTypes'
 
 export async function GET(request) {
-  if (!(await isAuthenticated())) {
+  if (!(await isEnquiriesViewer())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 

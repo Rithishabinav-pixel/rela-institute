@@ -16,7 +16,7 @@ export function DeliveryBadge({ enquiry, channel, applicable }) {
   return <span className={`${style.badge} ${style[`badge_${state.key}`] || ''}`}>{state.label}</span>
 }
 
-export function DeliveryDetail({ typeKey, enquiry, channel, applicable, onUpdated }) {
+export function DeliveryDetail({ typeKey, enquiry, channel, applicable, onUpdated, readOnly }) {
   const [retrying, setRetrying] = useState(false)
   const [message, setMessage] = useState('')
   const state = getDeliveryState(enquiry, channel, applicable)
@@ -71,7 +71,7 @@ export function DeliveryDetail({ typeKey, enquiry, channel, applicable, onUpdate
         {state.historical && state.key !== 'not_applicable' && (
           <p className={style.deliveryNote}>Submitted before delivery tracking was introduced. Not retried automatically.</p>
         )}
-        {state.retryable && (
+        {state.retryable && !readOnly && (
           <button type="button" className={adminStyle.secondaryButton} onClick={handleRetry} disabled={retrying}>
             {retrying ? 'Retrying…' : `Retry ${CHANNEL_LABELS[channel]}`}
           </button>

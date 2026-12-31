@@ -24,14 +24,17 @@ const NAV_ITEMS = [
   { label: 'Testimonials & Reviews', href: '/admin/testimonials' },
 ]
 
-export default function Sidebar() {
+const SEO_NAV_ITEMS = [{ label: 'Enquiries', href: '/admin/enquiries' }]
+
+export default function Sidebar({ role }) {
   const pathname = usePathname()
+  const navItems = role === 'SEO' ? SEO_NAV_ITEMS : NAV_ITEMS
 
   return (
     <aside className={style.sidebar}>
       <p className={style.sidebarTitle}>Admin</p>
       <nav className={style.sidebarNav}>
-        {NAV_ITEMS.map((item) => {
+        {navItems.map((item) => {
           const isActive = pathname === item.href || pathname.startsWith(`${item.href}/`)
 
           return (

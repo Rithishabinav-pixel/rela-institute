@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { isAuthenticated } from '@/lib/admin-session'
+import { isEnquiriesViewer } from '@/lib/admin-session'
 import { getWebsiteEnquiryByIdAdmin } from '@/lib/enquiries'
 import { readStoredResume } from '@/lib/resume-upload'
 
@@ -12,7 +12,7 @@ const CONTENT_TYPES = {
 }
 
 export async function GET(request, { params }) {
-  if (!(await isAuthenticated())) {
+  if (!(await isEnquiriesViewer())) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 

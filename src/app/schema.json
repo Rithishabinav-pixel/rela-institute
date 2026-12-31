@@ -1,0 +1,200 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Hospital",
+      "@id": "https://www.relainstitute.com/#hospital",
+      "name": "Dr. Rela Institute & Medical Centre",
+      "alternateName": "Rela Hospital",
+      "url": "https://www.relainstitute.com/",
+      "description": "Rela Hospital, one of the best multispecialty hospitals in Chennai, offers advanced medical treatments, expert doctors and comprehensive patient care.",
+      "logo": "https://www.relainstitute.com/assets/images/logo.svg",
+      "image": "https://www.relainstitute.com/uploads/hero-banners/1798021339837-123d35049144.webp",
+      "email": "info@relainstitute.com",
+      "telephone": "+91-44-6666-7777",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7, CLC Works Road, Chromepet",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600044",
+        "addressCountry": "IN"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "emergency",
+          "telephone": "+91-44-6666-7788"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "appointments",
+          "telephone": "+91-44-6666-7777"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "ambulance",
+          "telephone": "+91-44-6666-7788"
+        }
+      ],
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "Book an Appointment",
+        "target": "https://www.relainstitute.com/book-an-appointment"
+      },
+      "sameAs": [
+        "https://www.facebook.com/dr.relainstitute/",
+        "https://www.instagram.com/relainstitute/",
+        "https://www.linkedin.com/company/dr-rela-institute-and-medical-centre/",
+        "https://twitter.com/Rela_Institute",
+        "https://www.youtube.com/c/RelaHospital"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.relainstitute.com/#website",
+      "url": "https://www.relainstitute.com/",
+      "name": "Rela Hospital",
+      "publisher": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.relainstitute.com/#webpage",
+      "url": "https://www.relainstitute.com/",
+      "name": "Rela Hospital | Best Multispecialty Hospital in Chennai",
+      "isPartOf": {
+        "@id": "https://www.relainstitute.com/#website"
+      },
+      "about": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://www.relainstitute.com/locations/#kilpauk",
+      "name": "Kumaran Hospitals & Rela Institute",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "214, E.V.R. Periyar Salai, Poonamallee High Road, Kilpauk",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600010",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-98410-04625",
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://www.relainstitute.com/locations/#red-hills",
+      "name": "Rela MS Hospital - Red Hills",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4/833, GNT Road, Padiyanallur, Red Hills",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600052",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-44-7111-1111",
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://www.relainstitute.com/locations/#trichy",
+      "name": "Rela Hospital - Trichy",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plot B7, 11th Cross West, Thillai Nagar, Tennur",
+        "addressLocality": "Tiruchirappalli",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "620018",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://www.relainstitute.com/locations/#pune",
+      "name": "Rela Hospital - Mirayee",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sopanbaug, Balewadi",
+        "addressLocality": "Pune",
+        "addressRegion": "Maharashtra",
+        "postalCode": "411045",
+        "addressCountry": "IN"
+      },
+      "email": "care@mirayee.in",
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://www.relainstitute.com/locations/#nanganallur",
+      "name": "Rela Clinic - Nanganallur",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sri Vari Illam, 35, 1st Main Road, opposite Bata Showroom, Nanganallur",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600061",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-93846-02207",
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://www.relainstitute.com/locations/#adyar",
+      "name": "Rela Clinic - Adyar",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "34/29, Second Main Road, Kasturba Nagar, Adyar",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600020",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-93846-02201",
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://www.relainstitute.com/locations/#pallikaranai",
+      "name": "Rela Clinic - Pallikaranai",
+      "url": "https://www.relainstitute.com/locations/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "144, 6th Street, Kamakoti Nagar, Pallikaranai",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600100",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-93846-02718",
+      "parentOrganization": {
+        "@id": "https://www.relainstitute.com/#hospital"
+      }
+    }
+  ]
+}

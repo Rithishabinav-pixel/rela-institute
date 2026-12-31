@@ -27,12 +27,13 @@ export async function POST(request) {
     return NextResponse.json({ error: 'Username and password are required' }, { status: 400 })
   }
 
-  if (!verifyCredentials(username, password)) {
+  const result = verifyCredentials(username, password)
+  if (!result) {
     recordFailedAttempt(ip)
     return NextResponse.json({ error: 'Invalid username or password' }, { status: 401 })
   }
 
   clearAttempts(ip)
-  await createSession(username)
-  return NextResponse.json({ ok: true })
+  await createSession(username, result.role)
+  return NextResponse.json({ ok: true, role: result.role })
 }

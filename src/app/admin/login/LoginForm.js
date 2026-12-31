@@ -36,7 +36,11 @@ export default function LoginForm() {
         return
       }
 
-      router.push('/admin/departments')
+      if (data.role === 'SEO') {
+        router.push('/admin/enquiries')
+      } else {
+        router.push('/admin/departments')
+      }
       router.refresh()
     } catch {
       setError('Something went wrong. Please try again.')

@@ -8,6 +8,12 @@ import LenisInit from "./components/LenisInit";
 import ReferrerInit from "./components/ReferrerInit";
 import FloatingLinks from "./components/FloatingLinks/FloatingLinks";
 import { SITE_URL } from "@/lib/sitemap/config";
+import schemaData from "./schema.json";
+
+const globalSchema = {
+  ...schemaData,
+  "@graph": schemaData["@graph"].filter((node) => node["@type"] !== "WebPage"),
+};
 
 const ALLOW_SEARCH_INDEXING = process.env.ALLOW_SEARCH_INDEXING === "true";
 
@@ -53,13 +59,7 @@ export const viewport = {
   themeColor: "#F47502",
 };
 
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Hospital",
-  name: "Rela Hospital",
-  url: SITE_URL,
-  logo: `${SITE_URL}/organisation-logo.png`,
-};
+
 
 export default function RootLayout({ children }) {
   return (
@@ -68,10 +68,7 @@ export default function RootLayout({ children }) {
 <link rel="preconnect" href="https://use.typekit.net"/>
 <link rel="preconnect" href="https://p.typekit.net" crossOrigin="anonymous"/>
 <link rel="preload" as="style" href={TYPEKIT_STYLESHEET}/>
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-/>
+
 <Script id="typekit-stylesheet" strategy="beforeInteractive">
 {`if(!document.querySelector('link[rel="stylesheet"][href="${TYPEKIT_STYLESHEET}"]')){var l=document.createElement("link");l.rel="stylesheet";l.href="${TYPEKIT_STYLESHEET}";document.head.appendChild(l);}`}
 </Script>
@@ -84,6 +81,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </Script>
 </head>
       <body>
+
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(globalSchema).replace(/</g, "\\u003c")
+  }}
+/>
+
         <noscript>
           <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D54SB3" height="0" width="0" style={{ display: 'none', visibility: 'hidden' }}></iframe>
         </noscript>

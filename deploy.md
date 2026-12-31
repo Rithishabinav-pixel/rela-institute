@@ -1,233 +1,225 @@
 # Rela Institute -- Deployment Guide
 
-This guide explains how to deploy code changes from your local VS Code
-project to the Rela Institute production server.
+This guide documents the **current** production setup for the Rela
+Institute website. It replaces all earlier documentation referencing the
+old `relainstitute.designagency.in` server — that server and its
+deployment workflow are no longer in use.
 
-## 1. Make and push changes locally
+## 1. Production environment
 
-After making changes in VS Code, commit and push them to the `main`
-branch:
+  ------------------------------------------------------------------
+  Item                          Value
+  ------------------------------ -------------------------------------
+  Live website                  https://www.relainstitute.com/
+  Server hostname                srv2299100
+  Server IP                      62.72.56.14
+  Application directory          /var/www/staging.relainstitute.com
+  PM2 process name                rela-staging
+  PM2 ecosystem config            /etc/rela/ecosystem.config.js
+  Node.js runtime (PM2 + CI/CD)   v22.23.5
+  Next.js internal port           3010
+  Production database             rela_production (PostgreSQL)
+  Database host                   127.0.0.1:5432
+  Database user                   rela_user
+  Deployment script               /usr/local/sbin/deploy-rela
+  GitHub repository               Rithishabinav-pixel/rela-institute
+  Deployment branch               main
+  GitHub Actions workflow         .github/workflows/deploy.yml
+  GitHub Actions environment      "staging" (name is historical — this
+                                   environment deploys the live
+                                   production site; there is no
+                                   separate staging deployment)
+  ------------------------------------------------------------------
 
-``` bash
+Do not use or reference, anywhere in docs or commands:
+- `relainstitute.designagency.in`
+- `/var/www/relainstitute.designagency.in/public`
+- PM2 process `rela-frontend`
+
+## 2. How a deployment happens
+
+Deployment is **CI/CD-driven**, not manual. Pushing to `main` is the
+only step a developer takes:
+
+```bash
 git add .
-git commit -m "Update website"
+git commit -m "Describe the change"
 git push origin main
 ```
 
-This uploads your latest code to GitHub.
+GitHub Actions ("Deploy Rela to Production") then connects to
+`62.72.56.14` over verified SSH (host and hostname are checked before
+anything runs) and executes:
 
-## 2. Connect to the server and open the application directory
-
-SSH into the server, then run:
-
-``` bash
-cd /var/www/relainstitute.designagency.in/public
+```bash
+sudo -n /usr/local/sbin/deploy-rela
 ```
 
-**Important:** This is the application root. Do not run deployment
-commands from the parent directory.
+That script performs, in order:
 
-## 3. Deploy normal code changes
+1. Production environment verification.
+2. Deployment locking (prevents overlapping deploys).
+3. Git working-tree validation.
+4. Git fetch and fast-forward code update.
+5. Production PostgreSQL backup.
+6. Dependency installation (`npm ci`).
+7. Pending Prisma migrations (`prisma migrate deploy`).
+8. Prisma migration status verification.
+9. Prisma Client generation.
+10. Next.js production build.
+11. Restart of the `rela-staging` PM2 process.
+12. Application health checks.
+13. Automatic rollback attempt if any step fails.
 
-For changes such as:
+**Do not** run `git pull`, `npm install`, `prisma migrate deploy`,
+`npm run build`, or a PM2 restart manually on the server for a routine
+deployment — the script above already does this. Manual intervention is
+only for the exceptional cases below.
 
--   Adding or updating pages
--   Updating React components
--   Changing CSS or frontend content
--   Adding API routes without changing the database structure
--   Updating application logic without changing the Prisma schema
+### What the deployment script does NOT do
 
-Run:
+- It does not restore `rela-db.sql.age` or any other backup file.
+- It does not replace, import, or reset the production database.
+- The local and production databases are completely independent —
+  pushing code never transfers local data to production.
+- Routine deployments only ever touch application code and Prisma
+  migrations. Content and patient enquiry records already in production
+  are preserved.
 
-``` bash
-git pull origin main
-npm run build
-pm2 restart rela-frontend
-```
+## 3. Prisma migrations
 
-If `package.json` or `package-lock.json` changed, install the updated
-dependencies before building:
+Create and commit migrations locally, the same as any other code change:
 
-``` bash
-npm install
-```
-
-## 4. Deploy database schema changes
-
-Use this process when you add or modify Prisma models, tables, columns,
-or relations.
-
-### On your local machine
-
-1.  Update `prisma/schema.prisma`.
-2.  Create a migration:
-
-``` bash
-npx prisma migrate dev --name add_new_table
-```
-
-Replace `add_new_table` with a short description of the change.
-
-3.  Commit and push the schema and generated migration files:
-
-``` bash
+```bash
+npx prisma migrate dev --name describe_the_change
 git add .
-git commit -m "Add database table"
+git commit -m "Add <whatever> migration"
 git push origin main
 ```
 
-### On the production server
+The deployment script applies pending migrations with
+`prisma migrate deploy` (never `migrate dev` or `migrate reset`) as part
+of its normal run — no separate manual step.
 
-From the application root, run:
+### If `prisma migrate deploy` ever reports a failed migration (P3009)
 
-``` bash
-git pull origin main
-npm install
-npx prisma migrate deploy
-npm run build
-pm2 restart rela-frontend
+Don't assume anything about *why* — verify first, on the server, every
+time this happens:
+
+```bash
+cd /var/www/staging.relainstitute.com
+npx prisma migrate status
 ```
 
-`prisma migrate deploy` applies pending migration files to the
-production database. It does not reset the database.
+Compare the failed migration's `migration.sql` against what's actually
+in the `rela_production` database (tables, columns, constraints). Only
+if every change in that file is confirmed already present and correct,
+mark it resolved:
 
-**Important:** Do not run `prisma migrate dev` on the production server.
-Create migrations locally and apply them on the server using
-`prisma migrate deploy`.
+```bash
+npx prisma migrate resolve --applied <migration_name>
+```
 
-## 5. Handle database data changes carefully
+Never run `migrate resolve --rolled-back`, delete tables, or reset the
+database to work around a failed migration without first confirming
+exactly what state the database is actually in.
 
-A schema migration and a data change are different things.
+## 4. Data changes vs. schema changes
 
   -----------------------------------------------------------------------
-  Change                              Production action
+  Change                              How it ships
   ----------------------------------- -----------------------------------
-  Add a page or component             Pull, build, restart
+  Page, component, CSS, API route     Push to main — CI/CD builds and
+                                       restarts automatically.
 
-  Update CSS or frontend content      Pull, build, restart
+  New Prisma table/column/relation    Commit the migration, push to main
+                                       — CI/CD applies it automatically.
 
-  Add an API route                    Pull, build, restart
+  Update existing records             Use the admin panel, an API route,
+                                       or a reviewed, one-off script — not
+                                       a database restore.
 
-  Add a Prisma table or column        Pull, apply migrations, build,
-                                      restart
+  Seed / one-time account creation    Run the specific script for it
+                                       (e.g. `npm run admin:create-seo`)
+                                       directly on the server, once.
 
-  Update existing database records    Use the admin panel, API, or a
-                                      controlled data-import script
-
-  Add initial/seed data               Run an appropriate, reviewed seed
-                                      script
-
-  Replace the entire production       Back up production first, then
-  database                            intentionally restore the
-                                      replacement database
+  Full database restore               Never part of a routine deploy.
+                                       Requires a verified backup and an
+                                       explicit, deliberate decision —
+                                       see §6.
   -----------------------------------------------------------------------
 
-Do not copy or restore your entire local database over production for
-every deployment. Doing so can overwrite or remove data that has been
-entered on the live site.
+## 5. Verifying a deployment
 
-If you intentionally need to replace the production database with a
-local copy:
+After a push, check the run in the GitHub Actions tab of the repository
+(workflow: "Deploy Rela to Production"). Once it finishes, on the
+server:
 
-1.  Confirm that replacing production data is intended.
-2.  Take a backup of the current production database.
-3.  Verify the local backup file.
-4.  Restore it using a planned database procedure.
-5.  Verify the application and data afterwards.
-
-Never perform a database replacement without a verified backup.
-
-## 6. Check the deployment
-
-After restarting the application, check PM2:
-
-``` bash
+```bash
 pm2 status
-pm2 logs rela-frontend --lines 50
-```
-
-Check that the Next.js application responds locally on the server:
-
-``` bash
+pm2 logs rela-staging --lines 50
 curl -I http://127.0.0.1:3010
 ```
 
-The application should return a successful HTTP response.
+The app should respond successfully on its internal port, and `pm2
+status` should show `rela-staging` as `online`.
 
-## 7. Quick command reference
+## 6. Full database restore (exceptional, not routine)
 
-### Normal code-only deployment
+Only when explicitly intended:
 
-Run on the server:
+1. Confirm that replacing production data is actually intended.
+2. Take a fresh backup of the current production database first.
+3. Verify the replacement backup file is the correct, intended one.
+4. Restore it through a planned, reviewed procedure.
+5. Verify the application and its data afterwards.
 
-``` bash
-cd /var/www/relainstitute.designagency.in/public
+Never perform this as part of a routine code deployment.
 
-git pull origin main
-npm run build
-pm2 restart rela-frontend
+## 7. Managing the SEO admin login
+
+The restricted SEO admin account is not stored in the database — it
+authenticates purely against two environment variables, the same way the
+super-admin account does against `ADMIN_USERNAME`/`ADMIN_PASSWORD`:
+
+```
+SEO_ADMIN_USERNAME="..."
+SEO_ADMIN_PASSWORD="..."
 ```
 
-### Deployment with Prisma schema changes
+To create, change, or disable the SEO login in production:
 
-First create and commit the migration locally. Then run on the server:
+1. Edit the production `.env` on the server to set (or change, or
+   remove) `SEO_ADMIN_USERNAME` and `SEO_ADMIN_PASSWORD`.
+2. Restart the existing PM2 process so it picks up the new values:
+   ```bash
+   pm2 restart rela-staging
+   ```
 
-``` bash
-cd /var/www/relainstitute.designagency.in/public
+That's it — no script, no database migration, no seeding. Leaving
+either variable unset or empty disables SEO login entirely. This is not
+part of the automatic CI/CD deployment; it's a manual server step,
+same as any other env var change.
 
-git pull origin main
-npm install
-npx prisma migrate deploy
-npm run build
-pm2 restart rela-frontend
-```
+## 8. Environment variables
 
-Run `npm install` when dependencies or the lockfile have changed. It is
-also acceptable to run it during a schema-change deployment.
+Production environment variables (`SITE_URL`, `ALLOW_SEARCH_INDEXING`,
+`TURNSTILE_ALLOWED_HOSTNAMES`, `WORDPRESS_API_URL`, database connection
+details, session secrets, etc.) are configured directly on the server
+and in GitHub Actions secrets — never in this repository. See
+`.env.example` for the list of variable *names* the application expects;
+it must never contain real values.
 
-## 8. Important note about the current migration issue
+## 9. WordPress integration
 
-The production database previously reported a failed migration named:
-
-`20261022120000_add_enquiries`
-
-Prisma also reported `P3009`, which means a failed migration is recorded
-in the database migration history.
-
-Before running `npx prisma migrate deploy` again, safely verify and
-reconcile that migration. Do not delete tables, reset the database, or
-mark the migration as applied until you have verified that all tables,
-columns, and constraints created by that migration are present and
-correct.
-
-## 9. Recommended deployment order
-
-Keep this order for deployments:
-
-1.  Make changes locally.
-2.  Create a Prisma migration locally if the database schema changed.
-3.  Commit and push the code and migration files to GitHub.
-4.  Pull the latest code on the server.
-5.  Install dependencies if required.
-6.  Apply pending Prisma migrations if the schema changed.
-7.  Build the Next.js application.
-8.  Restart the PM2 process.
-9.  Check PM2 logs and test the website.
-
-**Remember:** Code deployment does not automatically transfer local
-database data to the server. Database schema migrations, data imports,
-and full database backups/restores are separate operations.
+Article content is sourced from a separately hosted WordPress site at
+`https://articles.relainstitute.com/`. This deployment process does not
+touch that WordPress installation, its database, or its hosting in any
+way.
 
 
-/department-image-sync
-
-age -r age1j7k3z28yleuyfy4c7kgm8j5fr88cldncuyuz0tvd9cy0cz578u6qd7e7rw -o rela-db.sql.age rela-db.sql
-
-<!-- ------------------------------ -->
 git add .
-git add -f rela-db.sql.age
 
-git commit -m "Update Rela database and application"
-
+git commit -m "Update Latest Codes to Live"
 
 git push origin main

@@ -59,7 +59,7 @@ const DELIVERY_FILTER_OPTIONS = [
   ['not_recorded', 'Not Recorded'],
 ]
 
-function DetailModal({ typeConfig, enquiry, onClose, onUpdated }) {
+function DetailModal({ typeConfig, enquiry, onClose, onUpdated, readOnly }) {
   const dateFields = new Set(['createdAt', ...(typeConfig.dateFields || [])])
 
   return (
@@ -82,6 +82,7 @@ function DetailModal({ typeConfig, enquiry, onClose, onUpdated }) {
           channel="email"
           applicable={typeConfig.emailTracking}
           onUpdated={onUpdated}
+          readOnly={readOnly}
         />
         <DeliveryDetail
           typeKey={typeConfig.key}
@@ -89,6 +90,7 @@ function DetailModal({ typeConfig, enquiry, onClose, onUpdated }) {
           channel="zoho"
           applicable={typeConfig.zohoTracking}
           onUpdated={onUpdated}
+          readOnly={readOnly}
         />
 
         {typeConfig.hasResume && (
@@ -165,7 +167,7 @@ function triggerFileDownload(blob, filename) {
   URL.revokeObjectURL(url)
 }
 
-export default function EnquiriesPageClient({ initialResults }) {
+export default function EnquiriesPageClient({ initialResults, readOnly }) {
   const [activeType, setActiveType] = useState(ENQUIRY_TYPES[0].key)
   const [results, setResults] = useState(initialResults)
   const [loading, setLoading] = useState(false)
@@ -475,6 +477,7 @@ export default function EnquiriesPageClient({ initialResults }) {
           enquiry={detailEnquiry}
           onClose={() => setDetailEnquiry(null)}
           onUpdated={handleEnquiryUpdated}
+          readOnly={readOnly}
         />
       )}
     </>
