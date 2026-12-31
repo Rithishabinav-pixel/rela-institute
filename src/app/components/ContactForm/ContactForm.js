@@ -3,8 +3,6 @@
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
 import style from "../UI/form.module.css";
-import PhoneInput from "react-phone-number-input";
-import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { validateMobileNumber } from "@/lib/phone-validation";
 import { getSubmissionPageContext } from "@/lib/referrer-tracking";
@@ -108,11 +106,14 @@ export default function ContactForm() {
         {errors.email && <p className={style.fieldError}>{errors.email}</p>}
 
         <div className={style.inputCont}>
-          <PhoneInput
-            international
-            defaultCountry="IN"
+          <input
+            type="tel"
+            inputMode="numeric"
+            minLength={10}
+            maxLength={10}
+            pattern="[0-9]{10}"
             value={phone}
-            onChange={setPhone}
+            onChange={(e) => setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))}
             placeholder="Enter phone number"
           />
         </div>

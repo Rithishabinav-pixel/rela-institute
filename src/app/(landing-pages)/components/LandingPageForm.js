@@ -4,8 +4,6 @@ import React, { useState } from "react"
 import { useRouter } from "next/navigation"
 import Link from "next/link"
 import Image from "next/image"
-import PhoneInput from "react-phone-number-input"
-import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
 import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
@@ -107,11 +105,14 @@ export default function LandingPageForm({ heading = "Book an Appointment", looki
         {errors.email && <p className={formStyle.fieldError}>{errors.email}</p>}
 
         <div className={formStyle.inputCont}>
-          <PhoneInput
-            international
-            defaultCountry="IN"
+          <input
+            type="tel"
+            inputMode="numeric"
+            minLength={10}
+            maxLength={10}
+            pattern="[0-9]{10}"
             value={phone}
-            onChange={setPhone}
+            onChange={(e) => setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))}
             placeholder="Phone Number"
           />
         </div>

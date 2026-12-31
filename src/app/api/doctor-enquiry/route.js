@@ -51,7 +51,7 @@ export async function POST(request) {
 
   // Repeat of an enquiry this visitor just sent (double click / resubmit):
   // acknowledge it without saving a second copy or calling Zoho again.
-  const duplicate = await findRecentDuplicateEnquiry(prisma.doctorEnquiry, { phone: phoneResult.e164, email })
+  const duplicate = await findRecentDuplicateEnquiry(prisma.doctorEnquiry, { phone: phoneResult.value, email })
   if (duplicate) {
     return NextResponse.json({ ok: true, id: duplicate.id, duplicate: true })
   }
@@ -61,7 +61,7 @@ export async function POST(request) {
       submissionKey: guard.submissionKey,
       name,
       email,
-      phone: phoneResult.e164,
+      phone: phoneResult.value,
       country: getCountryName(country) || null,
       state: getStateName(country, state) || null,
       enquiryType: enquiryType || null,

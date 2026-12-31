@@ -255,7 +255,7 @@ export async function POST(request) {
     return NextResponse.json({ ok: true, id: existing.id, duplicate: true })
   }
 
-  const duplicate = await findRecentDuplicateEnquiry(prisma.websiteEnquiry, { phone: phoneResult.e164, formName })
+  const duplicate = await findRecentDuplicateEnquiry(prisma.websiteEnquiry, { phone: phoneResult.value, formName })
   if (duplicate) {
     return NextResponse.json({ ok: true, id: duplicate.id, duplicate: true })
   }
@@ -275,7 +275,7 @@ export async function POST(request) {
       submissionKey: guard.submissionKey,
       formName,
       name,
-      phone: phoneResult.e164,
+      phone: phoneResult.value,
       email: email || null,
       message: message || null,
       details: Object.keys(details).length > 0 ? details : undefined,

@@ -1,29 +1,10 @@
-import { parsePhoneNumber } from 'libphonenumber-js'
+const MOBILE_NUMBER_REGEX = /^[0-9]{10}$/
+const VALIDATION_MESSAGE = 'Please enter a valid 10-digit mobile number.'
 
 export function validateMobileNumber(value) {
-  if (!value || typeof value !== 'string') {
-    return { valid: false, error: 'Mobile number is required' }
+  if (typeof value !== 'string' || !MOBILE_NUMBER_REGEX.test(value)) {
+    return { valid: false, error: VALIDATION_MESSAGE }
   }
 
-  let parsed
-  try {
-    parsed = parsePhoneNumber(value)
-  } catch {
-    return { valid: false, error: 'Enter a valid mobile number' }
-  }
-
-  if (!parsed || !parsed.isValid()) {
-    return { valid: false, error: 'Enter a valid mobile number' }
-  }
-
-  if (!/^\d{10}$/.test(parsed.nationalNumber)) {
-    return { valid: false, error: 'Mobile number must contain exactly 10 digits' }
-  }
-
-  return {
-    valid: true,
-    nationalNumber: parsed.nationalNumber,
-    callingCode: parsed.countryCallingCode,
-    e164: parsed.number,
-  }
+  return { valid: true, value }
 }

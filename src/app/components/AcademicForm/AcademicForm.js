@@ -3,8 +3,6 @@
 
 import React, { useState } from "react";
 import style from "../UI/form.module.css";
-import PhoneInput from "react-phone-number-input";
-import "react-phone-number-input/style.css";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
@@ -113,11 +111,14 @@ export default function AcademicForm({bgStyle}) {
         {errors.age && <p className={style.fieldError}>{errors.age}</p>}
 
         <div className={`${style.inputCont} ${style.phoneCont}`}>
-          <PhoneInput
-            international
-            defaultCountry="IN"
+          <input
+            type="tel"
+            inputMode="numeric"
+            minLength={10}
+            maxLength={10}
+            pattern="[0-9]{10}"
             value={phone}
-            onChange={setPhone}
+            onChange={(e) => setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))}
             placeholder="Mobile No."
           />
         </div>

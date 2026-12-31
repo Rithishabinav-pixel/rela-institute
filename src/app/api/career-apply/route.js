@@ -84,7 +84,7 @@ export async function POST(request) {
         submissionKey: guard.submissionKey,
         name,
         email,
-        phone: phoneResult.e164,
+        phone: phoneResult.value,
         jobId: job?.id ?? null,
         jobTitleSnapshot: job?.jobTitle?.name ?? null,
         jobCategorySnapshot: job?.jobCategory?.name ?? null,

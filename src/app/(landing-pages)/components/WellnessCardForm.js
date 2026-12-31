@@ -3,8 +3,6 @@
 import React, { useState } from "react"
 import { useRouter } from "next/navigation"
 import Image from "next/image"
-import PhoneInput from "react-phone-number-input"
-import "react-phone-number-input/style.css"
 import { validateMobileNumber } from "@/lib/phone-validation"
 import { getSubmissionPageContext } from "@/lib/referrer-tracking"
 import formStyle from "@/app/components/UI/form.module.css"
@@ -104,7 +102,16 @@ export default function WellnessCardForm() {
         </div>
 
         <div className={`${formStyle.inputCont} ${formStyle.half_cont}`}>
-          <PhoneInput international defaultCountry="IN" value={phone} onChange={setPhone} placeholder="Mobile No." />
+          <input
+            type="tel"
+            inputMode="numeric"
+            minLength={10}
+            maxLength={10}
+            pattern="[0-9]{10}"
+            value={phone}
+            onChange={(e) => setPhone(e.target.value.replace(/\D/g, "").slice(0, 10))}
+            placeholder="Mobile No."
+          />
         </div>
         {errors.phone && <p className={formStyle.fieldError}>{errors.phone}</p>}
 

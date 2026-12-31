@@ -139,9 +139,10 @@ exactly what state the database is actually in.
                                        or a reviewed, one-off script — not
                                        a database restore.
 
-  Seed / one-time account creation    Run the specific script for it
-                                       (e.g. `npm run admin:create-seo`)
-                                       directly on the server, once.
+  SEO admin account                   Set `SEO_ADMIN_USERNAME` /
+                                       `SEO_ADMIN_PASSWORD` in the
+                                       production `.env` and restart PM2
+                                       — see §7. No script, no migration.
 
   Full database restore               Never part of a routine deploy.
                                        Requires a verified backup and an

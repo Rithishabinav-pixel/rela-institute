@@ -2,8 +2,6 @@
 "use client"
 import React, { useState } from 'react'
 import style from "@/app/components/UI/form.module.css";
-import PhoneInput from "react-phone-number-input";
-import "react-phone-number-input/style.css";
 import Image from 'next/image';
 import { useRouter } from "next/navigation";
 import { validateMobileNumber } from "@/lib/phone-validation";
@@ -253,11 +251,14 @@ export default function AppointmentForm({ bgStyle, padding, step, setStep, setMa
                         </div>
 
                         <div className={`${style.inputCont} ${style.col30}`} style={fieldBorder("phone")}>
-                            <PhoneInput
-                                international
-                                defaultCountry="IN"
+                            <input
+                                type="tel"
+                                inputMode="numeric"
+                                minLength={10}
+                                maxLength={10}
+                                pattern="[0-9]{10}"
                                 value={phone}
-                                onChange={(value) => { setPhone(value); clearFieldError("phone"); }}
+                                onChange={(e) => { setPhone(e.target.value.replace(/\D/g, "").slice(0, 10)); clearFieldError("phone"); }}
                                 placeholder="Phone Number *"
                             />
                         </div>

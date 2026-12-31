@@ -107,7 +107,7 @@ export async function POST(request) {
   }
 
   const existing = await prisma.appointmentEnquiry.findFirst({
-    where: { email, phone: phoneResult.e164, createdAt: { gte: new Date(Date.now() - DUPLICATE_WINDOW_MS) } },
+    where: { email, phone: phoneResult.value, createdAt: { gte: new Date(Date.now() - DUPLICATE_WINDOW_MS) } },
     orderBy: { createdAt: 'desc' },
   })
   if (existing) {
@@ -135,7 +135,7 @@ export async function POST(request) {
       gender,
       dateOfBirth,
       email,
-      phone: phoneResult.e164,
+      phone: phoneResult.value,
       country,
       medicalIssue,
       reportMethod,
