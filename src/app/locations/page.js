@@ -55,7 +55,7 @@ const locationData = [
     unit: "Center for Transplant Excellence",
     image: "/assets/images/mirayee-hospital.png",
     location: "Sopanbaug, Balewadi, Pune – 411045",
-    locationLink: "https://maps.app.goo.gl/WU5BV3FQNTzd7f4Z6",
+    locationLink: "https://maps.app.goo.gl/3ZV25pj1xe6XmF2bA",
     mail: "care@mirayee.in",
     link: "/locations/rela-hospital-mirayee/"
   },
