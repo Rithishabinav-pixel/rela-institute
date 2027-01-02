@@ -39,6 +39,11 @@ const nextConfig = {
   // /lp/enquiry-form.js) are not matched.
   async redirects() {
     return [
+      {source: '/wp-content/uploads/2026/03/MHC-04-03-2026.pdf',
+        destination: '/assets/pdf/MHC.pdf',
+        permanent: true,
+
+      },
       {
         source: '/lp/:name([^/.]+)/index.html',
         destination: '/lp/:name',
